@@ -1,18 +1,20 @@
 # GitHub Radar — 2026-11-28
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 19 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 17 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[NVIDIA-NeMo/Gym](https://github.com/NVIDIA-NeMo/Gym)** 🟡 WATCH · score 60/100 · ⭐ 1,364 · Apache-2.0 · updated 0d ago
-  - Evaluate and improve AI agents: run agents on tasks, score every attempt, and use the results to optimize the agent or train the model
-  - Why: 1,364 stars; updated this week; Apache-2.0 license
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
-## New inside repos you watch (1)
+## Just launched — new repos (1)
 
-- **[vercel/ai](https://github.com/vercel/ai)** 🟡 WATCH · ⭐ 28,258 · no license
-  - Added: [skills/add-guideline/SKILL.md](https://github.com/vercel/ai/blob/HEAD/skills/add-guideline/SKILL.md)
-  - Watch out: no license — check before reusing
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[clipy-recorder/clipy](https://github.com/clipy-recorder/clipy)** 🟡 WATCH · score 84/100 · ⭐ 507 · Apache-2.0 · updated 0d ago
+  - The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.
+  - Why: filed under skills; 507 stars; updated this week; Apache-2.0 license; new repo, 6 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 
