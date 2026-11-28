@@ -49,8 +49,8 @@ jobs:
           EXAAI_API_KEY: ${{ secrets.EXAAI_API_KEY }}
           MAGIC_HOUR_API_KEY: ${{ secrets.MAGIC_HOUR_API_KEY }}
           MAGICHOUR_API_KEY: ${{ secrets.MAGICHOUR_API_KEY }}
-          RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY }}
-          MODELSLAB_API_KEY: ${{ secrets.MODELSLAB_API_KEY }}
+          RUNCRATE_API_KEY: ${{ secrets.RUNCRATE_API_KEY || secrets.RUNCRATE_KEY || secrets.RUNCRATE }}
+          MODELSLAB_API_KEY: ${{ secrets.MODELSLAB_API_KEY || secrets.MODEL_API_KEY }}
           MAGIC_HOUR_KEY: ${{ secrets.MAGIC_HOUR_KEY }}
           MAGICHOUR_KEY: ${{ secrets.MAGICHOUR_KEY }}
           MAGIC_HOUR: ${{ secrets.MAGIC_HOUR }}
