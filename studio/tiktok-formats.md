@@ -1,97 +1,90 @@
-# TikTok Format Watcher (updated 2026-11-27)
+# TikTok Format Watcher (updated 2026-11-28)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 1) “The Moment When…” (story-order micro-montage)
-- **What makes it work:** You don’t explain the whole plot—just label *one* turning point. Viewers stay for the reveal, then rewatch to catch the exact beat.
-- **How the studio could use it (specific title):**  
-  **Anime:** *The Apothecary Diaries* (Season 3)  
-  - Cut to 2–3 short clips that ladder tension → then the “moment when” Maomao realizes the truth / makes the decisive move.  
-  - On-screen text: **“THE MOMENT WHEN she realized…”** → hit the final reaction face with a hard bass beat.
-- **Source link:** Use Anilist for season tracking: https://anilist.co/anime/195516  
-- **Trending signal from your repo data:** *The Apothecary Diaries Season 3* is actively releasing right now (and has attention).
+## 1) “The Moment When…” (story beat reenactment)
+- **Format:** Fast hook → “THE MOMENT WHEN…” text overlay → 3–5 consecutive micro-beats in story order → final impact frame.
+- **What makes it work:** Viewers instantly know what to watch, and the edit “pays off” at the end (replay bait).
+- **How MotionVault could use it (specific title):**  
+  - **Title:** *Cyberpunk: Edgerunners 2* (anime)  
+  - **Edit idea:** “THE MOMENT WHEN he realizes it’s over” → cut to the first clear betrayal/choice moment → show the immediate aftermath reaction faces → end on the hardest visual beat (the “no going back” expression).
+- **Source link (example of the style):** https://youtu.be/qa5t8dp5gZc *(“movie edit” viral example; format parallels this beat-driven approach)*  
+- **Source link note:** I’m using this as a “style example,” since your repo data doesn’t provide exact *“Moment When”* naming for TikTok—so treat it as inspiration, not a confirmed template title.
 
 ---
 
-## 2) “Ranking edits” (1–5 / tiers: who’s strongest / coldest / smartest)
-- **What makes it work:** Rankings create “completion pressure” (“wait where does X go?”). Quick cuts between 5 contenders keeps retention high.
-- **How the studio could use it (specific title):**  
-  **Game:** *Grand Theft Auto VI*  
-  - Title on screen: **“TOP 5 MOST ‘WTF’ GTA VI Missions (so far)”** (only if your clips are from available material—don’t guess).  
-  - Template structure: 0.5s hook (“#1 is diabolical…”) → 4 fast entries → final entry ends with a loopable reaction shot.
-- **Source link:** Wikipedia most-read mention (as a reference point; release specifics may be out of date): https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI  
-- **Flag:** **Still strong**, but the *topic* matters—generic “best moments” without a fresh angle can fade.
+## 2) Ranking Edit (A/B/C: best scenes, worst decisions, “top X”)
+- **Format:** “TOP 3…” or “RANKING…” overlay + quick scene labels; each rank lasts ~2–4 seconds; final rank hits hardest.
+- **What makes it work:** Rankings trigger completion behavior (“what’s #1?”) and are easy to binge.
+- **How MotionVault could use it (specific title):**
+  - **Title:** *Black Clover Season 2*  
+  - **Edit idea:** “TOP 3 Most Violent Finishers in Black Clover S2” → rank #3/#2 with clean action clarity → **#1** is the most readable KO/turning point panel → end with a “rematch?!” question text.
+- **Source link (example of the style):** (No exact ranking-template link provided in your live-data excerpt for ranking specifically.)  
+- **Flag:** **Needs studio sourcing.** If you want, I can propose a repeatable on-screen text structure you can apply without needing a specific “source link.”
 
 ---
 
-## 3) Velocity / Impact Cuts (beat-synced, speed ramp + zoom punches)
-- **What makes it work:** Modern shorts win on *kinetic editing*: speed ramps, motion blur, zoom-to-impact, and sound hits that land exactly when the character strikes/dodges.
-- **How the studio could use it (specific title):**  
-  **Movie:** *John Wick: Chapter 4* (from your Shorts top list)  
-  - Build: reload → doorway → first takedown (tight).  
-  - Text overlay: **“He’s not even aiming…”** (keep it minimal).  
-  - Use 2–3 “unbroken” micro stretches (each 1–2s max), then cut hard on every punch.
-- **Source link:** YouTube Shorts example (same style category):  
-  https://youtu.be/FVyhRH9imHY  
-- **Flag:** **Not fading**—this style remains consistently rewarded.
+## 3) Side-by-side “Then vs Now / Before vs After” (paired contrast)
+- **Format:** Split-screen (or quick A-roll → B-roll) with “BEFORE” and “AFTER” labels; match composition if possible.
+- **What makes it work:** Contrast creates instant meaning; comments usually compare “which version was better.”
+- **How MotionVault could use it (specific title):**
+  - **Title:** *GTA VI* (game)  
+  - **Edit idea:** “BEFORE he trusted them / AFTER he realized the plan”  
+  - **Cut plan:** show two similar stances/angles (even if from different moments) → first clip is calm/naive → second is betrayal/chaos → final beat: the decisive gun/escape moment.
+- **Source link (example of the style):** (Your excerpt doesn’t include a direct “before/after” link; this is a commonly used shorts edit pattern.)  
+- **Flag:** **Needs studio sourcing** for a specific example URL.
 
 ---
 
-## 4) Side-by-side “Before / After” (same character: changed by 1 event)
-- **What makes it work:** Split-screen comparisons are instantly scannable. It also creates a satisfying “transformation payoff.”
-- **How the studio could use it (specific title):**  
-  **Anime:** *One Piece*  
-  - “Before/After” framing around a crew moment (e.g., confidence → chaos → resolve).  
-  - Split layout: left = hesitation panel; right = instant action panel.  
-  - End beat: right side freezes on the signature expression while left side replays 0.25x for the loop.
-- **Source link:** Anilist: https://anilist.co/anime/21  
-- **Flag:** **Slightly fading** in generic form, but *works again* if you tie it to a very specific event/character moment.
+## 4) POV Text Overlay (player/character POV with captions that “feel like gameplay”)
+- **Format:** Full-screen subject focus → big POV text like “I thought I was safe…” “DON’T DO IT” “HE’S LYING” → sound synced to the decision.
+- **What makes it work:** POV makes the viewer “inside” the moment; captions boost retention and accessibility.
+- **How MotionVault could use it (specific title):**
+  - **Title:** *Cyberpunk: Edgerunners 2* (anime) or *Black Clover Season 2*  
+  - **Edit idea:** “POV: you see the trap… too late”  
+  - **Cut plan:** setup shot → micro hesitation (text: “maybe it’s fine?”) → immediate consequence shot → final frame reaction close-up.
+- **Source link (example of the style):** https://youtu.be/muC64zx_lBI *(“Elemental” viral #shorts edit; caption/POV-style presentation is similar even if not explicitly POV-labeled in the title)*
 
 ---
 
-## 5) POV Text Overlays (“POV: you’re the one who…”)
-- **What makes it work:** POV captions sell the viewer’s imagination. Best when the text matches a visible action (not background exposition).
-- **How the studio could use it (specific title):**  
-  **Anime:** *Black Clover*  
-  - Clip ladder: magic charge → first clash → stunned realization.  
-  - On-screen captions (very short):  
-    - **“POV: you said ‘it’s over’…”**  
-    - **“(it wasn’t)”**  
-  - Final beat: quick rewind of the last slash + re-hit the caption.
-- **Source link:** Anilist: https://anilist.co/anime/97940  
-- **Flag:** **Fading if overused**, but stays effective when the POV is *scene-specific* and the text is minimal.
+## 5) Velocity Edit (speed ramp + hard audio hits; “unbroken energy” montage)
+- **Format:** Very fast clip cadence with **speed ramp** at transitions; on-screen text is minimal (“NO WAY”, “RUN”, “HE DIDN’T”).
+- **What makes it work:** High arousal pacing + audio synch = loop-friendly.
+- **How MotionVault could use it (specific title):**
+  - **Title:** *ONE PIECE*  
+  - **Edit idea:** “THE SECOND HE MOVES, IT’S OVER”  
+  - **Cut plan:** choose a single recognizably intense sequence (multi-swing / multi-step escalation) and keep stretches **short** (so it doesn’t feel like a single long extract) → end on the clean “final frame” slam.
+- **Source link (example of the style):** https://youtu.be/HTyCpjnKoak *(high-cadence “movie edit” example)*
+
+**Flag (possible fading):** Not “fading” overall, but **very high-speed edits are increasingly oversaturated**—if MotionVault uses it, keep the **final beat slower/clearer** so it doesn’t all blur together.
 
 ---
 
-## 6) Meme Template “Facts vs. Fiction” (caption cards over real scenes)
-- **What makes it work:** Fast alternating caption cards create rhythm: “They said X” → “Reality: Y”. Comment bait works (“true or cap?”) *without* needing dialogue quotes.
-- **How the studio could use it (specific title):**  
-  **Anime:** *Tokyo Revengers: War of the Three Titans Arc*  
-  - Template:  
-    - Card 1: **“They’ll change…”**  
-    - Card 2: **“Reality:”**  
-    - Card 3 (final): **“They always come back.”**  
-  - Use 3 quick cards over 3 matching reactions (anger → shock → determination).
-- **Source link:** Anilist: https://anilist.co/anime/178083  
-- **Flag:** **Moderately fading** if it becomes too text-heavy; keep it to 3 cards max.
+## 6) “Unexpected Twist” / “He Never Expected…” (promise → realization → payoff)
+- **Format:** Hook phrase in title text (“HE DIDN’T EXPECT…”, “HE THOUGHT…”) → show the setup beat → sudden reveal beat → reaction beat.
+- **What makes it work:** It baits curiosity; the payoff is a specific reveal moment that people rewatch to confirm “how they missed it.”
+- **How MotionVault could use it (specific title):**
+  - **Title:** *Elemental* (movie)  
+  - **Edit idea:** Recreate the vibe: “He didn’t expect the city to change him”  
+  - **Cut plan:** establish emotional context → quick montage of “small kindnesses / small tells” → final reveal on a face/gesture that signals the twist.
+- **Source link (example of the style):** https://youtu.be/muC64zx_lBI *(explicitly aligns with “unexpected” short-edit vibe in title + pacing)*
 
 ---
 
-## 7) “Side quests / Hidden detail” micro-ditches (easter-egg cuts)
-- **What makes it work:** Short “teaser → reveal” structure (“you missed this”), plus zoom on the detail. People rewatch to verify.
-- **How the studio could use it (specific title):**  
-  **Game:** *Cyberpunk 2077* (has strong ongoing relevance; your Steam list mentions it)  
-  - Format: show normal moment → quick cut to an earlier frame → zoom on a symbol/NPC behavior → caption **“This is why it matters…”**  
-  - Final beat: loop back to the first frame with a small “now you see it” label.
-- **Source link:** Steam listing isn’t specific per item in your repo, so use a stable reference:  
-  https://en.wikipedia.org/wiki/Cyberpunk_2077 (only for general context; details can be out of date)
-- **Flag:** **Growing**, but depends on having a *real* visible detail in your footage (don’t invent).
+## 7) Meme Template: “POV / Can’t believe they…” + Reaction Cutaways (comment bait)
+- **Format:** Meme caption in 1 line (“POV: you said it was ‘just a joke’…”) → quick scene beat → hard cut to character reaction (wide eye / flinch) → optional “bro…” overlay.
+- **What makes it work:** Meme captions outperform generic captions; reaction shots are naturally loopable.
+- **How MotionVault could use it (specific title):**
+  - **Title:** *The Apothecary Diaries Season 3*  
+  - **Edit idea:** “POV: you trusted the wrong person with the medicine”  
+  - **Cut plan:** build tension with close-ups → betrayal/realization moment → reaction close-up is the “meme punchline” frame.
+- **Source link (example of the style):** https://youtu.be/ynED3mrBAKk *(viral “movie edit” example; meme-style punchy captions are common in this category—no exact template label provided in your data)*
+
+**Flag (fading):** Some meme templates get stale fast when they’re **too generic**. Keep the caption specific to the scene, not just “POV: you’re him.”
 
 ---
 
-### Quick “fading” watchlist (from the typical short-form lifecycle)
-- **Fading risk (medium):** Generic **POV** + generic **Before/After** without a pinpoint event.
-- **Fading risk (low right now):** **Velocity/impact edits** + **Moment When** (these are resilient).
-- **Most likely to need freshness:** **Ranking** (must be tied to a current arc/episode/mission or it feels stale).
+### Quick studio note (so we pick winners fast)
+From your YouTube Shorts “movie edit” examples, the strongest repeatable pattern across the top videos is: **hook phrase + tight cadence + emotional/payoff final beat**. For anime, the same applies but with clearer “face reaction” endings.
 
-If you want, tell me **which 2–3 titles MotionVault wants to prioritize today** (from your trending lists), and I’ll turn these into **exact 30–40s shot-by-shot outlines** (hook text, cut points, end loop beat, and caption styling).
+If you tell me **which 3 titles** MotionVault wants to prioritize today (1 movie, 1 game, 1 anime), I’ll convert these formats into **exact 30–40s shot lists** (timestamps + on-screen text beats) while keeping each “single source stretch” short.
