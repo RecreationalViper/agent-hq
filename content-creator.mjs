@@ -11,6 +11,7 @@
 // It never publishes anywhere itself: the owner posts what they like.
 //
 // Usage: node content-creator.mjs            (CREATOR_POSTS=5, CREATOR_DRY=1 skips Discord)
+import { modelslabImage } from "./modelslab.mjs";
 import fs from "node:fs/promises";
 import { trackResponse, flushUsage } from "./usage-log.mjs";
 import { addPins } from "./pins.mjs";
@@ -280,7 +281,8 @@ async function cfImage(prompt, { width = 832, height = 1248 } = {}) {
 
 async function paint(prompt, scene, t = THEMES["soft-botanical"]) {
   // Owner's dedicated art AI goes here first once its key is added (ART_API_KEY); see README.
-  if (scene) return cfImage(`${scene === "scene-venue" ? t.venue : t.table}. Props: ${prompt}. ${t.photo}, ${PHOTO_RULES}`);
+  // Photo scenes try ModelsLab first (paid, capped at 3 a day in modelslab.mjs), then the free Cloudflare models.
+  if (scene) return (await modelslabImage(`${scene === "scene-venue" ? t.venue : t.table}. Props: ${prompt}. ${t.photo}, ${PHOTO_RULES}`)) || cfImage(`${scene === "scene-venue" ? t.venue : t.table}. Props: ${prompt}. ${t.photo}, ${PHOTO_RULES}`);
   return cfImage(`${prompt}. ${t.art}, no text, no letters, no words, no people, no faces`);
 }
 

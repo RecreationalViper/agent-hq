@@ -53,6 +53,7 @@ jobs:
           EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
           EXA_API_KEY_2: ${{ secrets.EXA_API_KEY_2 || secrets.EXA_KEY_2 || secrets.EXA_API_KEY2 }}
           ART_API_KEY: ${{ secrets.ART_API_KEY }}
+          MODELSLAB_API_KEY: ${{ secrets.MODELSLAB_API_KEY || secrets.MODEL_API_KEY }}
           PAYHIP_API_KEY: ${{ secrets.PAYHIP_API_KEY }}
           CREATOR_POSTS: ${{ github.event.inputs.posts || '8' }}
       - name: Keep the images for 30 days
@@ -70,7 +71,7 @@ jobs:
         run: |
           # Other agents push all day: save.sh rebases and retries so a race never loses the pins.
           SAVE_STRATEGY="-X theirs" SAVE_RETRIES=5 bash tools/save.sh "Content Creator update" \
-            reports content pinterest exa-usage.json claude-usage.json store/landing store/pins store/ig ploy/shift
+            reports content pinterest exa-usage.json claude-usage.json modelslab-usage.json store/landing store/pins store/ig ploy/shift
       - name: Tell Discord if this run failed
         if: failure()
         run: node tools/discord-alert.mjs "Content Creator run failed"
