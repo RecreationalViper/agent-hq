@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+    "https://beijingpost.com/amzevp-china-s-moonshot-s-kimi-k3-narrows-the-gap-with-anthropic-through-scale-openness-and-lower-cost",
+    "https://research.google/blog/supercharging-transformer-residual-connections/",
+    "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "https://github.com/skeeto/prospero",
+    "https://tabernet.es/",
+    "https://shattered.io/deepseek-api-pricing-vs-kimi-k3-1-pro-cached-input-0-006-vs-0-20-2026/",
+    "https://officechai.com/ai/caching-not-price-cuts-drove-the-83-fall-in-price-per-token-on-openrouter-this-year/",
+    "https://dev.to/sebastian_gs/i-built-an-automated-daily-verifier-for-free-llm-apis-7-popular-tiers-that-quietly-stopped-being-4n0p",
+    "https://eprint.iacr.org/2026/3020.pdf",
+    "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
     "https://www.deeplearning.ai/the-batch/carbon-hydrogen-neon-oh-my",
     "https://www.the-ai.news/en/sakana-ai-launches-namazu-small-30b-model-nemotron-3-nano/",
     "https://gigazine.net/gsc_news/en/20261127-nemotron-labs-image-30b-a3b",
@@ -208,6 +219,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-11-27",
-  "lastNotion": "2026-11-27"
+  "lastRun": "2026-11-28",
+  "lastNotion": "2026-11-28"
 }
