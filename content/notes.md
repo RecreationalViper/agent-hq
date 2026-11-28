@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-11-27
+# Content Creator notes - 2026-11-28
 
-Theme: Last-minute Thanksgiving remembrance prints and early planning for winter memorial services
-Headlines made: Saving a seat for someone missed | Gentle prompts for Thanksgiving memory sharing | Personalize an empty seat place card | Remembering loved ones at Thanksgiving dinner | Meaningful ways to honor Christmas memories | Organizing a peaceful Longest Night service | Thoughtful wording for memorial welcome signs | Creating a memorial program on phone
+Theme: gentle planning guides for holiday remembrance and celebration of life
+Headlines made: What to write on a welcome sign | Edit program on phone fast | Memory cards for guests | First Christmas without them | Candle table sign wording | Blue Christmas program ideas | Candle‑lighting card moments
 
 ## For the Content Planner
-Created 8 unique social assets (6 Pinterest pins and 2 vertical video stories). As 2026-11-27 marks the final cutoff for Thanksgiving, prioritized 4 Harvest Table assets focusing on last-minute, print-tonight accessibility. Promoted Evergreen & Candlelight (1 post) and Longest Night (1 post) for upcoming December events, along with Soft Botanical (2 posts) addressing mobile phone program creation and welcome signage. Approved coupon THANKFUL15 was applied to exactly 2 Harvest Table captions.
+Used 3 angles for Soft Botanical (checklist, phone edit, memory cards) and 2 holiday angles (first Christmas, candle‑lighting).,Each post spotlights a single piece and matches required picture list.,Provided 6 pins (4 Soft Botanical, 2 holiday) and 2 story videos (both Longest Night).,Included 2 tips‑style pins as required and varied backgrounds (scene‑table, scene‑venue, tips).,Next week: create a pin focusing on the Soft Botanical welcome sign wording (still needed) and a story for Evergreen memory table setup.
 
 ## For the SEO Scout
-1. What are the highest-volume search queries for DIY Christmas memorial tree ornament cards? 2. Can we compare search velocity between 'Blue Christmas bulletin' versus 'Longest Night service program' as Dec 21 approaches?
+What long‑tail phrases do families use when searching for "holiday memory table"?,Keyword volume for "blue christmas printable program" vs "longest night printable"
