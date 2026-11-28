@@ -256,3 +256,17 @@ if (process.env.SILICONFLOW_API_KEY?.trim()) {
   const j = await r.json().catch(() => ({}));
   console.log(`RESULT siliconflow-models: HTTP ${r.status}: ${(j.data || []).map((m) => m.id).join(", ").slice(0, 1500)}`);
 }
+
+// Paid providers parked until the owner says go (Runcrate, ModelsLab): key check only, no paid calls
+if (process.env.RUNCRATE_API_KEY?.trim()) {
+  const r = await fetch("https://api.runcrate.ai/v1/models", { headers: { Authorization: `Bearer ${process.env.RUNCRATE_API_KEY.trim()}` } });
+  const j = await r.json().catch(() => ({}));
+  const ids = (j.data || []).map((m) => m.id);
+  console.log(`RESULT runcrate (paid, parked): HTTP ${r.status} ${r.ok ? `key works, ${ids.length} models, e.g. ${ids.slice(0, 8).join(", ")}` : JSON.stringify(j).slice(0, 160)}`);
+} else console.log("RESULT runcrate: no key found (secret RUNCRATE_API_KEY)");
+if (process.env.MODELSLAB_API_KEY?.trim()) {
+  const r = await fetch("https://modelslab.com/api/subscribed_products", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ key: process.env.MODELSLAB_API_KEY.trim() }) });
+  const t = await r.text(); let j = {}; try { j = JSON.parse(t); } catch {}
+  const bad = j.status === "error" || /invalid|unauthor/i.test(j.message || "");
+  console.log(`RESULT modelslab (paid, parked): HTTP ${r.status} ${bad ? "KEY PROBLEM: " + (j.message || t).slice(0, 160) : "key accepted; " + JSON.stringify(j.data ?? j).slice(0, 200)}`);
+} else console.log("RESULT modelslab: no key found (secret MODELSLAB_API_KEY)");
