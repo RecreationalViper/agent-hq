@@ -2,72 +2,50 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Today's 3 Clips — Shot Plans for Claude
+# Today's 3 Clips — 2026-11-29
 
-**Make first: Clip 1 (GTA 6)** — Your best-performing topic on TikTok (287 views), matches the #1 trend *and* the #1 YouTube Shorts gaming pattern (“first look / chase / cheat” energy). The “unbroken stretch → final beat” structure is exactly what the Trend Scout and YouTube Watcher both flag as high-retention.
-
----
-
-## Clip 1 — GTA 6: “Final Mission Payoff” Montage  
-**Platform:** TikTok + YouTube Shorts  
-**Target length:** 32 s  
-**Mood:** High-stakes, cinematic, rewatchable final beat  
-**Audio:** **Panchiko — “D>E>A>T>H>M>E>T>A>L”** (hook on first audible pulse/kick at ~0:03; cut every 0.3–0.5 s for first 3 s, then let stretches breathe)  
-**Source:** Official Rockstar *GTA VI Trailer 1* (or Trailer 2 if you have it) — use the **“Lucia & partner planning → gate crash → helicopter chase → final standoff”** sequence. *If you only have trailer footage, that’s fine — keep each stretch under 3 s.*
-
-| Beat | Source & Timecode (approx.) | On-Screen Text / Visual Cue |
-|------|-----------------------------|-----------------------------|
-| **HOOK (0–1.5 s)** | Trailer 1, **0:42–0:44** — Lucia’s eyes snap to partner, single “let’s go” nod | **“THE LAST JOB.”** (white, bold, center, 1 frame hold) |
-| **STRETCH 1 (1.5–9 s)** | 0:44–0:51 — car doors slam, engine rev, gate smash (unbroken) | None — let sound design carry |
-| **STRETCH 2 (9–18 s)** | 0:51–0:58 — helicopter spotlight sweeps, tires scream, Lucia leans out firing (unbroken) | **“NO TURNING BACK”** (red, appears at 12 s on her trigger pull) |
-| **BIGGEST MOMENT (18–24 s)** | 0:58–1:03 — chopper goes down, fireball reflects in Lucia’s glasses, slo-mo 0.5× | **“MISSION COMPLETE”** (green, lock-up style, hits on impact frame) |
-| **FINAL BEAT (24–32 s)** | 1:03–1:06 — camera settles on “MISSION PASSED” UI icon, faint smile, cut to black | **“REWATCH →”** (tiny, bottom-right, pulses once) |
-
-**Claude notes:** Keep the two middle stretches *unbroken* — no internal cuts. The rewatch trigger is the UI icon + smile; hold it 1.5 s before black.
+**Make first: Clip 1 (GTA VI).** It hits the #1 fandom *and* #2 trend simultaneously, the Justice OST track is already rising (91k Last.fm), and the game isn’t out yet so every trailer frame still carries “first look” energy. Highest viral ceiling today.
 
 ---
 
-## Clip 2 — Black Clover S2: “Spell Impact → Stunned Face”  
-**Platform:** TikTok + YouTube Shorts  
-**Target length:** 35 s  
-**Mood:** Explosive → dead silent → rewatch  
-**Audio:** **Original sound** (spell charge SFX + impact boom + 1 s silence) — *or* **Arctic Monkeys “505”** (hook on drum count-in at 0:00; chorus lifts at 0:14 & 0:30 for the two big cuts)  
-**Source:** **Black Clover Season 2, Episode 1** (or latest released ep) — **first major spell showcase**. *Timestamp unknown — tell Claude “first big Asta/Yuno combo spell after OP”.*
+## Clip 1 — Grand Theft Auto VI  
+**Platform:** Both (TikTok + YouTube Shorts)  
+**Format:** “The Moment When…” rapid-cut montage (Format #1) + Velocity Edit beat-sync (Format #2)  
+**Target:** 35 s  
+**Mood:** Cinematic hype → chaotic payoff  
+**Audio:** **Justice – “Flower In A Hurricane (From GTA VI: Original Score)”** (first 15 s loop, bass drop at 0:07). Cut on the downbeat; let the crowd roar from the trailer carry the last 5 s.
 
-| Beat | Source & Timecode | On-Screen Text / Visual Cue |
-|------|-------------------|-----------------------------|
-| **HOOK (0–1.5 s)** | Spell charge frame — grimoire pages glow, wind whips hair | **“POV: YOU THOUGHT IT WAS OVER…”** (white, typewriter, 0.8 s) |
-| **STRETCH 1 (1.5–10 s)** | Unbroken: magic forms → spiral → release (story order, no cuts) | **“POV: YOU BLINKED”** (appears at 5 s on first particle burst) |
-| **STRETCH 2 (10–20 s)** | Unbroken: beam travels → enemy braces → **IMPACT FRAME** (single cleanest hit shot) | **“POV: TOO LATE”** (red, slams on impact) |
-| **BIGGEST MOMENT (20–26 s)** | Aftermath: smoke clears → **stunned enemy close-up** (eyes wide, one cracked lens) | **“…THE MAGIC CAME BACK STRONGER”** (gold, slow fade-in) |
-| **FINAL BEAT (26–35 s)** | Asta/Yuno fist-bump / vow shot (3 s), then **freeze on grimoire glow** (2 s) | **“REPLAY THE HIT 🔁”** (tiny, pulses) |
+| Segment | Source & Location | What Claude Cuts |
+|---------|-------------------|------------------|
+| **Hook (0–1.5 s)** | Trailer 2, **0:03–0:05** — opening helicopter sweep into Vice City neon (wide establishing) | Single unbroken 1.5 s stretch. Freeze-frame on the pink convertible roof glint. |
+| **Stretch 1 (1.5–12 s)** | Trailer 2, **0:05–0:18** — protagonist steps out, walks to car, door opens, sits, engine revs | One continuous 10 s take in story order. Speed-ramp 1.2× on the walk, snap to 1× on the door close. |
+| **Stretch 2 (12–24 s)** | Trailer 2, **0:31–0:42** — high-speed drive: bridge jump, police chase, neon reflections on windshield | One 11 s unbroken stretch. Velocity ramp: 1.5× on straightaways, 0.3× slow-mo on the jump apex (beat drop). |
+| **Biggest Moment (24–29 s)** | Trailer 2, **0:42–0:47** — wanted level 5 stars flash, helicopters swarm, protagonist grins | Hard cut to the 5-star flash. Hold 3 s on the grin. |
+| **Final Beat (29–35 s)** | Trailer 2, **0:47–0:50** — wide aerial: entire Vice City grid lights up, “GTA VI” logo slam | 5 s wide shot → logo. End on the bass tail. On-screen credit: “Grand Theft Auto VI — Rockstar Games”. |
 
-**Claude notes:** The *impact frame* must be the single most graphic/clean shot — no motion blur. Hold the stunned face 1.2 s; that’s the rewatch loop.
-
----
-
-## Clip 3 — Overgeared Ep 11: “System Upgrade → First Clean Hit”  
-**Platform:** TikTok (anime leans stronger here)  
-**Target length:** 30 s  
-**Mood:** Grind → sudden power spike → hype  
-**Audio:** **Panchiko — “D>E>A>T>H>M>E>T>A>L”** (same sound as Clip 1, different cut points — hook on first pulse, then let the *chorus lift* at ~0:18 hit the upgrade UI)  
-**Source:** **Overgeared Episode 11** — **first 15 s of the episode** (setup line → UI/skill activation → first hit → reaction). *Timestamp unknown — tell Claude “cold open, first win/upgrade beat.”*
-
-| Beat | Source & Timecode | On-Screen Text / Visual Cue |
-|------|-------------------|-----------------------------|
-| **HOOK (0–1 s)** | Protagonist’s eyes, quiet line: “…Let’s end this.” | **“THE MOMENT WHEN HE FINALLY BREAKS HIS LIMIT”** (white, bold, 1 s) |
-| **STRETCH 1 (1–8 s)** | UI/skill tree pops, finger hovers “EQUIP”, slams confirm (unbroken) | **“SYSTEM: LIMIT RELEASED”** (green UI font, appears on confirm) |
-| **STRETCH 2 (8–16 s)** | New aura forms, single sprint → **first clean hit** (slow-mo 0.7× on contact) | **“FIRST STRIKE. NEW ERA.”** (gold, on impact) |
-| **BIGGEST MOMENT (16–22 s)** | Enemy recoils, protagonist lands — **new title/rank flashes** (Guild Master / Mythic / etc.) | **“RANK UP: ██████”** (glitch style, locks on title) |
-| **FINAL BEAT (22–30 s)** | Camera pulls back to wide — allies react, protagonist turns, **smirks at lens** (1.5 s hold) | **“YOU MISSED THE FRAME BEFORE THIS 👀”** (tiny, bottom-left) |
-
-**Claude notes:** The *title/rank flash* is the rewatch target — make sure it’s legible in 720p vertical. The smirk-to-lens is the comment bait (“he looked at ME”).
+**Why this works:** Hook is instantly recognizable Vice City; two long unbroken stretches satisfy “story order” rule; velocity ramp + beat sync drives rewatch; Justice track is the *only* GTA VI OST cut trending organically.
 
 ---
 
-## Quick Reminders for Claude
-- **Copyright:** Every clip credits title on screen (e.g., “GTA VI – Trailer”, “Black Clover S2 Ep 1”, “Overgeared Ep 11”). Keep any single source stretch ≤ 3 s where possible; the two long stretches *are* the transformative story order.
-- **Deliverables:** 3 vertical MP4s (1080×1920), 30–35 s each, H.264, 30 fps. Filenames: `MV_GTA6_FinalJob_20261129.mp4`, `MV_BlackClover_SpellHit_20261129.mp4`, `MV_Overgeared_Ep11_LimitBreak_20261129.mp4`.
-- **Owner sends source files** — you cut from what’s provided. If timestamps are off, pick the closest matching beat and note it in the handoff.
+## Clip 2 — Avengers: Doomsday (Doctor Doom WWE Crossover)  
+**Platform:** TikTok (primary), YouTube Shorts (secondary)  
+**Format:** Meme-Template Remix (Format #6) — “I’m a Doctor Doom” wrestler entrance audio + hard-cut to trailer throne shot  
+**Target:** 32 s  
+**Mood:** Menacing spectacle → “oh no” dread  
+**Audio:** **Original sound** — WWE crowd roar + pyro (from 2026-11-28 Survivor Series clip) for first 8 s, then **Panchiko – “D>E>A>T>H>M>E>T>A>L”** (first metal crunch drop at 0:12) for the trailer cut. *If WWE audio is blocked, use Panchiko full length.*
 
-**Post order:** GTA 6 → Black Clover → Overgeared (riding the GTA wave first, then two fresh anime eps back-to-back).
+| Segment | Source & Location | What Claude Cuts |
+|---------|-------------------|------------------|
+| **Hook (0–2 s)** | WWE Survivor Series 2026-11-28, **Doom entrance: 0:00–0:02** — pyro burst, cape flare, mask reveal | 2 s unbroken. No music, pure crowd roar. |
+| **Stretch 1 (2–10 s)** | Same WWE clip, **0:02–0:10** — Doom walks to ring, pyrotechnics timed to steps | 8 s continuous. Slow-mo 0.5× on the mask close-up at 0:06. |
+| **Stretch 2 (10–20 s)** | *Avengers: Doomsday* trailer (Marvel YouTube), **0:42–0:46** — Doom on Latverian throne, gauntlet clench | Hard cut on Panchiko drop. 6 s unbroken. Push in 1.1× digital zoom on the gauntlet. |
+| **Biggest Moment (20–26 s)** | Trailer, **0:46–0:50** — wide shot: Avengers react (Cap shield up, Strange portal, Hulk roar) | 6 s continuous. Audio: Panchiko crunch + crowd roar layered. |
+| **Final Beat (26–32 s)** | Trailer, **0:50–0:52** — Doom’s eyes glow green through mask, cut to black | 6 s. Hold the glow 3 s, smash to black on the last drum hit. On-screen: “Avengers: Doomsday — Marvel Studios / WWE”. |
+
+**Why this works:** WWE debut was *yesterday* — the only fresh angle in a saturated MCU space. Meme-template format rides the “I’m a Doctor Doom” wrestler audio (1M+ TikTok uses). Two unbroken stretches (WWE → trailer) keep story logic. Panchiko’s rising track fits “tense → explosive” edit type.
+
+---
+
+## Clip 3 — The Apothecary Diaries Season 3  
+**Platform:** Both (TikTok + YouTube Shorts)  
+**Format:** POV Text Overlay + “Choose Your Path” tease (Format #

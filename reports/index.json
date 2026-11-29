@@ -1,14 +1,8 @@
 [
   {
-    "file": "2026-11-29-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-11-29"
-  },
-  {
-    "file": "2026-11-29-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
+    "file": "2026-11-29-review.md",
+    "agent": "review",
+    "name": "Weekly Review (Manager)",
     "date": "2026-11-29"
   },
   {
@@ -63,6 +57,30 @@
     "file": "2026-11-29-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
+    "date": "2026-11-29"
+  },
+  {
+    "file": "2026-11-29-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-11-29"
+  },
+  {
+    "file": "2026-11-29-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-11-29"
+  },
+  {
+    "file": "2026-11-29-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-11-29"
+  },
+  {
+    "file": "2026-11-29-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
     "date": "2026-11-29"
   },
   {

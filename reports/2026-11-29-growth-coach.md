@@ -2,76 +2,108 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# MotionVault Growth & Monetization Coach — 2026-11-29
+## 1) Where we stand vs money goals (Shorts monetization paths)
+
+### YouTube Partner Program (YPP) → **Shorts route**
+From your scan (2026-11-29):
+- **Subscribers:** 0  
+- **Total views:** **57** across **19** videos
+
+**Problem:** You’re nowhere near typical YPP thresholds yet.  
+**What to do now:** confirm the *current* Shorts/YPP requirements inside YouTube Studio / the monetization eligibility page—these numbers can change over time and I can’t verify live policy from here.
+
+### TikTok Creator Rewards
+From your scan:
+- **TikTok followers:** 24  
+- No Creator Rewards eligibility shown in your repo data.
+
+**Problem:** You’re likely below follower/view thresholds (not sure which tier you’re applying for).  
+**What to do now:** open TikTok → Creator Tools/Rewards and confirm:
+- eligibility type (follower-based vs video-performance-based),
+- the exact **minimum views** and **minimum videos/time window**,
+- and whether your **video length** affects eligibility.
+
+> ✅ Quick reality check: with YouTube total views at 57 and TikTok still early, today’s focus is **momentum + consistency**, not monetization thresholds.
 
 ---
 
-## 1. Where We Stand vs. Money Goals
+## 2) The 3 highest-impact actions for today
 
-| Platform | Current | Requirement (confirm in-app — they change) | Gap |
-|----------|---------|--------------------------------------------|-----|
-| **YouTube Partner Program (Shorts route)** | 0 subs, 56 total Shorts views (19 videos) | 1,000 subs **+** 10M valid public Shorts views / 90 days | **Subs: 0/1,000** • **Views: 56/10,000,000 (0.0006%)** |
-| **TikTok Creator Rewards** | 24 followers, ~1,500 views last 30 days (est.) | 10,000 followers **+** 100,000 views / 30 days • 18+ • eligible country • original content | **Followers: 24/10,000** • **Views: ~1,500/100,000 (1.5%)** |
+### Action 1 — Post **Clip 1 (GTA VI “The Moment When…”)** first (highest ceiling)
+**Platform:** TikTok + YouTube Shorts  
+**When:** schedule for **your earliest high-activity window** (for most creators: post in the first hour of local morning or early evening). If you don’t know yours yet, pick **one fixed daily slot** and keep it consistent.
 
-**Reality check:** TikTok is the only platform showing *any* traction (287–336 views on best posts). YouTube Shorts are flatlining at 0–4 views/video. Instagram is a ghost town. **Focus 80% of energy on TikTok until you hit 1K+ followers**, then cross-post winners to Shorts.
+**Hook (0–2s test):** use the most recognizable Vice City establishing shot, plus an aggressive on-screen promise:
+- Text idea (change per test):  
+  - **Test A:** “THE VICE CITY MOMENT”  
+  - **Test B:** “WAIT… THIS IS REAL?!”  
+**Test plan:** upload the same edit, but change **only** the first 1–2 lines of text + whether you start with the logo moment vs the neon establishing shot.
 
----
-
-## 2. Three Highest-Impact Actions for Today
-
-### 🎯 Action 1 — Post **Clip 1 (GTA 6 “Final Mission Payoff”)** on TikTok at **7:00 PM local**
-- **Why:** Your #1 TikTok performer (287 views) was GTA 6. Trend Scout flags GTA 6 “final mission / comeback” as the strongest trend. Clip plan is built for retention (unbroken stretches → rewatch beat).
-- **Hook:** “THE LAST JOB.” (white text, center, 1-frame hold at 0–1.5s)
-- **Sound:** Panchiko — “D>E>A>T>H>M>E>T>A>L” (hook on first pulse at ~0:03, cut every 0.3–0.5s for 3s)
-- **Caption test:** “Lucia’s final mission 🎮💥 Which GTA protagonist had the best send-off? #gta6 #gaming #fyp”
-- **CTA:** Pin comment: “Rewatch for the ‘MISSION PASSED’ frame 👀”
-
-### 🎯 Action 2 — Cross-post **same GTA 6 clip** to YouTube Shorts at **7:30 PM** (different metadata)
-- **Why:** Test if YouTube responds to the *exact same edit* with platform-native packaging.
-- **Title:** “GTA 6 Final Mission Montage — The Last Job 🎮 #shorts #gta6”
-- **Description (2 lines):** “Lucia’s final stand. Trailer footage only. Full credit: Rockstar Games.”
-- **Tags:** gta6, grandtheftauto6, gamingmontage, rockstargames, shortsvideo
-- **Test:** Compare 24h views vs. TikTok. If YT > 50 views, double down on cross-posting.
-
-### 🎯 Action 3 — Post **Clip 2 (Black Clover “Spell Impact → Stunned Face”)** on TikTok at **10:30 PM**
-- **Why:** Anime leans stronger on TikTok (Trend Scout). Black Clover S2 Ep 1 “first major spell” is fresh, no-dialogue, high rewatch (impact frame + stunned face).
-- **Hook:** “POV: YOU THOUGHT IT WAS OVER…” (typewriter, 0.8s)
-- **Sound:** Arctic Monkeys “505” (drum count-in at 0:00 = hook; chorus lifts at 0:14 & 0:30 = two big cuts)
-- **Caption test:** “That impact frame tho 😳🔥 Black Clover S2 Ep 1. Tag someone who blinked. #blackclover #anime #fyp”
-- **CTA:** “Replay the hit 🔁” (on-screen, pulses at end)
+**What to verify during cutting:** keep the two “story order” stretches unbroken (as planned) and make the final 4–5 seconds a “rewatch trigger” (wanted level / chaos payoff).
 
 ---
 
-## 3. One Risk to Fix — **Reused-Content / Copyright Strike Exposure**
+### Action 2 — Post **Clip 2 (Avengers: Doomsday / Doctor Doom) as TikTok primary**
+**Platform:** TikTok first, then YouTube Shorts 6–12 hours later  
+**When (TikTok):** post during a time you can monitor for 30–60 minutes (you need to spot immediate retention drop-off)
 
-**Evidence:** 19 YT Shorts + 47 TikToks = 66 videos, nearly all raw movie/game/anime clips with only text overlays. No commentary, reaction, analysis, or transformative narrative. YouTube’s “reused content” policy and TikTok’s “unoriginal content” filter will **block monetization** even if you hit the numbers.
+**Hook (0–2s test):** Doom entrance audio beat + instant cut
+- **Test A:** start on **pyro burst** only (no text)  
+- **Test B:** start on pyro burst with text: **“DOOM ARRIVED.”** (keep it minimal)
 
-**Fix (do this week):**
-1. **Add 2–3 seconds of on-camera reaction or voiceover** to *every* new clip (even just “That frame at 0:12…”). Filmed on iPhone, vertical, same lighting.
-2. **Credit title on screen** *during* the clip (already in plan — keep doing it).
-3. **Keep any single source stretch ≤ 3s** where possible (the two long stretches in the plan are the *transformative story order* — that’s your defense, but add the reaction layer).
-4. **Delete / re-edit** the 5 lowest-performing YT Shorts (0 views) as “reaction remixes” to clean the channel history.
-
----
-
-## 4. One Metric to Watch This Week
-
-**TikTok Follower Growth Rate (target: +50–100 followers / week)**
-
-- Current: 24 followers / 47 videos = 0.51 followers/video
-- Need: ~100 followers/week to hit 10K in ~2 years *at current pace* — too slow.
-- **Levers to move it:** Post 2×/day (GTA 6 + anime), pin comments with CTAs, reply to every comment in first hour, use “Follow for Part 2” on cliffhanger edits.
-- **Check daily** in TikTok Analytics → Followers → “New followers by date.” If flat after 3 posts, pivot format (add reaction cam, try “ranking edit” format from tiktok-formats.md).
+**What to change if it flops:** if viewers bounce in the first second, shorten the hook to 0.5–1.0s and start on the mask/eye-reveal beat rather than the walk.
 
 ---
 
-## If You Haven’t Set These Up Yet (Do Today)
+### Action 3 — Post **Clip 3 (Apothecary Diaries S3 teaser concept)**
+Your clip-plan cuts off before the full structure, so today’s priority is to **finish the edit blueprint in a way Claude can execute quickly**.
 
-1. **TikTok Creator Tools → Analytics** (enable if not on)
-2. **YouTube Studio → Analytics → Advanced Mode → “Shorts feed”** traffic source
-3. **Google Sheet / Notion log:** Date | Platform | Clip | Hook | Sound | Views@24h | Followers gained | Notes
-4. **Link in bio (link.me):** Add “🎮 GTA 6 clips” and “🐉 Anime edits” buttons pointing to TikTok profile (drives follows from cross-platform)
+**Goal:** tighter “POV text + discovery + shock” pacing to drive completion.
+
+**Hook test (on-screen text):**
+- **Test A:** “YOU’LL NEVER UNRAVEL THIS TRUTH…”  
+- **Test B:** “THIS IS WHY THEY FEAR HER.”
+
+**Structure requirement (for retention):**
+- 0–2s: tense close-up + text
+- 2–12s: discovery explanation beat (keep one unbroken micro-stretch)
+- 12–30s: reaction expression + hard cut
+- 30–35s: end on shock (no extra fade)
 
 ---
 
-**Bottom line:** You have a working GTA 6 hook on TikTok. Ride it *hard* for 7–10 days (2 posts/day, same franchise, varied hooks). That’s the fastest path to 1K followers → Creator Rewards eligibility → reinvest into
+## 3) One key risk to fix today
+
+### Risk: **Reused-content / copycat feel (and possible copyright claims)**
+You’ve already posted multiple movie/game clips across YouTube Shorts and TikTok, and early videos have low performance. That often means:
+- edits aren’t distinctive enough yet (viewers scroll because they’ve “seen this exact clip framing” elsewhere),
+- or the content is too close to source pacing/continuity.
+
+**Fix (practical for today’s edits):**
+- Ensure every upload has **a unique framing signature**: same edit style every time, but the *specific* hook moment + text promise + beat-sync change each video.
+- Keep **single-source stretches short** (your plan already does this—stick to it).
+- Always show **on-screen title/credit** of the source (you already do some of this in the plan).
+
+*(I can’t confirm any strikes/claims from your repo stats—so I’m flagging the likely risk based on early-stage performance.)*
+
+---
+
+## 4) One metric to watch this week
+
+### **First 3-second retention (or “views → avg percentage watched”)**
+Because your clips are all ~19–50 seconds, the biggest lever for Shorts/TikTok is:
+- whether the hook stops the scroll immediately.
+
+**How to use it this week:**
+- Track, per post, the **average % watched** (YouTube) and **3s view-through** (TikTok, if available).
+- Compare **Hook A vs Hook B** (only one variable changed).
+- Double down on the hook style that wins—even if views are still small.
+
+---
+
+## What I need from you (1-minute checklist)
+To give you the most accurate monetization guidance:
+1) In TikTok Creative Rewards → paste the **exact current thresholds** you see (screenshot or text).
+2) In YouTube Studio → Monetization → paste the **current Shorts/YPP requirements**.
+
+Then I’ll map your current state to a clear “days to goal” plan.

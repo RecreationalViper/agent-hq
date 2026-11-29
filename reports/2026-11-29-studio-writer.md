@@ -2,40 +2,86 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 🎬 Clip 1 – GTA VI “Final Mission Payoff”  
+# Social Pack — 2026-11-29
 
-| Item | Details |
-|------|---------|
-| **TikTok captions** (3‑4) | 1️⃣ “When the last job ends in a blaze 🔥” <br>2️⃣ “Did you catch the UI icon? 👀” <br>3️⃣ “That helicopter crash… why does it feel epic?” <br>4️⃣ **Question:** “What would you do in Lucia’s shoes? 🤔” |
-| **On‑screen hook text** (≤6 words) | **THE LAST JOB.** |
-| **Hashtags** (5‑6) | `#GTA6` `#GTAVIBrief` `#Gaming` `#GameMontage` `#EpicChase` `#Shorts` |
-| **YouTube Shorts title** (≤60 chars) | **GTA VI Final Job – Epic Helicopter Standoff** |
-| **Best posting time (NY EST)** | **TikTok:** **7:30 PM** – peak evening scroll when gamers are unwinding. <br>**YouTube Shorts:** **12:00 PM** – lunchtime boost; viewers often browse Shorts while on break. |
+---
 
----  
+## Clip 1 — Grand Theft Auto VI  
+**Audio:** Justice – “Flower In A Hurricane (From GTA VI: Original Score)”  
+**Format:** “The Moment When…” rapid-cut + Velocity Edit beat-sync | 35 s
 
-## 🎬 Clip 2 – Black Clover S2 “Spell Impact → Stunned Face”  
+### TikTok Captions
+1. Vice City never looked this alive 🌴💥 #GTA6  
+2. That helicopter sweep → convertible glint → bass drop. Rewatched 10x.  
+3. **Which GTA VI trailer frame made you pause?** 👇  
+4. Justice cooked the only OST cut trending before the game even drops.
 
-| Item | Details |
-|------|---------|
-| **TikTok captions** | 1️⃣ “Spell charge… then total silence 🌀” <br>2️⃣ “Impact frame you can’t miss!” <br>3️⃣ “The magic strikes back harder 🔥” <br>4️⃣ **Question:** “Which spell combo blew your mind the most? ✨” |
-| **On‑screen hook text** | **POV: YOU THOUGHT IT WAS OVER…** |
-| **Hashtags** | `#BlackClover` `#AnimeTok` `#SpellImpact` `#Shonen` `#MagicMoment` `#Shorts` |
-| **YouTube Shorts title** | **Black Clover S2 – Spell Impact That Shocks** |
-| **Best posting time (NY EST)** | **TikTok:** **8:00 PM** – anime fans are active after dinner. <br>**YouTube Shorts:** **1:00 PM** – lunchtime binge for the anime community. |
+### On-Screen Hook (6 words max)
+**VICE CITY NEON. BASS DROP. GO.**
 
----  
+### Hashtags (5–6)
+#GTA6 #GTAVI #ViceCity #GTA6Leaks #Justice #FlowerInAHurricane
 
-## 🎬 Clip 3 – Overgeared Ep 11 “System Upgrade → First Clean Hit”  
+### YouTube Shorts Title (≤60 chars)
+**GTA VI Trailer 2: Vice City Velocity Edit 🌴💥**
 
-| Item | Details |
-|------|---------|
-| **TikTok captions** | 1️⃣ “When the limit finally breaks 🚀” <br>2️⃣ “New rank flashing – pure hype” <br>3️⃣ “That smirk says ‘I’m unstoppable’ 😏” <br>4️⃣ **Question:** “What’s your favorite power‑up moment in Overgeared? ⚔️” |
-| **On‑screen hook text** | **THE MOMENT HE BREAKS HIS LIMIT** |
-| **Hashtags** | `#Overgeared` `#Isekai` `#PowerUp` `#AnimeEdit` `#LevelUp` `#Shorts` |
-| **YouTube Shorts title** | **Overgeared Ep 11 – Limit Break & First Clean Hit** |
-| **Best posting time (NY EST)** | **TikTok:** **6:30 PM** – after‑school/after‑work peak for anime viewers. <br>**YouTube Shorts:** **11:00 AM** – mid‑morning scroll when fans check Shorts before lunch. |
+### Best Post Times (NY)
+- **TikTok:** 12:00 PM — lunch scroll, East Coast gamers active, West Coast waking up  
+- **Shorts:** 3:00 PM — post-school/work Shorts binge window, algorithm favors fresh gaming edits
 
----  
+---
 
-*All captions are short, punchy, and include a comment‑driving question. Hashtags blend high‑volume tags with niche ones to maximize discoverability while staying within platform limits.*
+## Clip 2 — Avengers: Doomsday (Doctor Doom WWE Crossover)  
+**Audio:** WWE crowd roar → Panchiko “D>E>A>T>H>M>E>T>A>L” drop  
+**Format:** Meme-Template Remix | 32 s
+
+### TikTok Captions
+1. Doom didn’t walk to the ring. He *arrived*. 😱 #DoctorDoom  
+2. WWE pyro → Latverian throne → Panchiko crunch. The crossover nobody expected.  
+3. **Who wins: MCU Avengers or WWE roster?** 👇  
+4. Survivor Series was yesterday. This edit is the only recap that matters.
+
+### On-Screen Hook (6 words max)
+**DOOM WWE ENTRANCE → THRONE. DREAD.**
+
+### Hashtags (5–6)
+#AvengersDoomsday #DoctorDoom #MCU #DoomWWE #Panchiko #SurvivorSeries
+
+### YouTube Shorts Title (≤60 chars)
+**Doctor Doom WWE Debut → Doomsday Trailer Cut 😱**
+
+### Best Post Times (NY)
+- **TikTok:** 7:00 PM — prime-time East Coast, MCU/WWE overlap audience scrolling after dinner  
+- **Shorts:** 8:00 PM — Shorts shelf refresh, high retention on crossover edits late evening
+
+---
+
+## Clip 3 — The Apothecary Diaries Season 3  
+**Audio:** (POV text overlay — choose sound from rising list; Olivia Rodrigo “the cure” or ASMR mortar-pestle)  
+**Format:** POV Text Overlay + “Choose Your Path” tease | ~30 s
+
+### TikTok Captions
+1. Maomao doesn’t solve mysteries for justice. She solves them because they’re *interesting*. 🧪  
+2. Ep 10 drops Friday. That ledger slam? Still echoes. #ApothecaryDiaries  
+3. **Poison or cure? You decide what’s in the vial.** 👇  
+4. New art style, same chaotic brilliance. Mortar-and-pestle ASMR included.
+
+### On-Screen Hook (6 words max)
+**SHE SOLVES MYSTERIES FOR FUN.**
+
+### Hashtags (5–6)
+#薬屋のひとりごと #ApothecaryDiaries #Maomao #Jinshi #AnimeEdit #Fall2026Anime
+
+### YouTube Shorts Title (≤60 chars)
+**Maomao’s Best Line → Ledger Slam 🧪 #ApothecaryDiaries**
+
+### Best Post Times (NY)
+- **TikTok:** 11:00 AM — anime Twitter/X crossover crowd active, pre-lunch discovery scroll  
+- **Shorts:** 1:00 PM — anime Shorts community lunch break, ep 10 hype building for Friday drop
+
+---
+
+### Quick Notes for Claude (Editor)
+- **Clip 1:** Freeze-frame pink convertible roof glint at 0:03–0:05; velocity ramp 1.5×→0.3× on bridge jump at Justice bass drop (0:07).  
+- **Clip 2:** Pure crowd roar first 8 s (no music), hard cut to Panchiko drop at 0:12 on Doom throne shot; digital zoom 1.1× on gauntlet.  
+- **Clip 3:** Subtitle Maomao’s Japanese line (ep 9, 14:22–14:38), smash cut to ledger slam; consider “the cure” instrumental or mortar ASMR bed.
