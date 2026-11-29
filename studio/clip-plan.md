@@ -1,75 +1,73 @@
-# Director (updated 2026-11-28)
+# Director (updated 2026-11-29)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
 # Today's 3 Clips — Shot Plans for Claude
 
-**Make first: Overgeared EP10** — Episode airs **tomorrow (2026-11-29)**. Anilist shows it “RELEASING” and trending (score 121). Episode-day clips capture search + watch intent *before* the AMV flood. Our TikTok has zero anime hits yet; this is the lowest-saturation title with a confirmed air date.
+**Make first: Clip 1 (GTA 6)** — Your best-performing topic on TikTok (287 views), matches the #1 trend *and* the #1 YouTube Shorts gaming pattern (“first look / chase / cheat” energy). The “unbroken stretch → final beat” structure is exactly what the Trend Scout and YouTube Watcher both flag as high-retention.
 
 ---
 
-## 1. Overgeared EP10 — “He Didn’t Out-Grind You. He Out-USED You.”  
-**Platform:** Both (TikTok + YouTube Shorts)  
-**Target:** 35s | **Mood:** Hype / progression-fantasy payoff  
-**Audio:** “D>E>A>T>H>M>E>T>A>L” — Panchiko (cut on the repeating rhythmic motif; medium block risk, but alt/indie often clears). *Backup: original episode score + impact SFX.*
+## Clip 1 — GTA 6: “Final Mission Payoff” Montage  
+**Platform:** TikTok + YouTube Shorts  
+**Target length:** 32 s  
+**Mood:** High-stakes, cinematic, rewatchable final beat  
+**Audio:** **Panchiko — “D>E>A>T>H>M>E>T>A>L”** (hook on first audible pulse/kick at ~0:03; cut every 0.3–0.5 s for first 3 s, then let stretches breathe)  
+**Source:** Official Rockstar *GTA VI Trailer 1* (or Trailer 2 if you have it) — use the **“Lucia & partner planning → gate crash → helicopter chase → final standoff”** sequence. *If you only have trailer footage, that’s fine — keep each stretch under 3 s.*
 
-| Beat | Source & Where | Duration | Notes |
-|------|----------------|----------|-------|
-| **Hook (0–1.5s)** | EP10 — **first frame of the new skill UI popping up** (grid glow + “SKILL UNLOCKED” text) | ≤2s | On-screen title card: **“OVERGEARED EP10: THE MOMENT THE META BROKE”** |
-| **Stretch 1** | EP10 — **Grid’s eyes lock on boss → internal monologue (subtitled “This pattern… I’ve seen it”)** | ~3s | Unbroken; keep the subtitle burn-in. |
-| **Stretch 2** | EP10 — **Skill activation: full animation surge (particles, weapon shift, music drop)** | ~3s | Cut *exactly* on the first heavy bass hit of the Panchiko loop. |
-| **Stretch 3** | EP10 — **Boss mechanic fails → Grid’s counter lands clean → party UI shows “CRITICAL”** | ~4s | One continuous stretch; no reaction cuts yet. |
-| **Biggest Moment** | EP10 — **Wide shot: boss staggers, Grid stands still, loot beam shoots up** | ~2s | Hold 0.5s on the loot beam. |
-| **Final Beat (rewatch trigger)** | EP10 — **Extreme close-up: Grid’s smirk + text overlay “HE DIDN’T OUT-GRIND YOU. HE OUT-USED YOU.”** | 1.5s | Hard cut to black → loop. |
+| Beat | Source & Timecode (approx.) | On-Screen Text / Visual Cue |
+|------|-----------------------------|-----------------------------|
+| **HOOK (0–1.5 s)** | Trailer 1, **0:42–0:44** — Lucia’s eyes snap to partner, single “let’s go” nod | **“THE LAST JOB.”** (white, bold, center, 1 frame hold) |
+| **STRETCH 1 (1.5–9 s)** | 0:44–0:51 — car doors slam, engine rev, gate smash (unbroken) | None — let sound design carry |
+| **STRETCH 2 (9–18 s)** | 0:51–0:58 — helicopter spotlight sweeps, tires scream, Lucia leans out firing (unbroken) | **“NO TURNING BACK”** (red, appears at 12 s on her trigger pull) |
+| **BIGGEST MOMENT (18–24 s)** | 0:58–1:03 — chopper goes down, fireball reflects in Lucia’s glasses, slo-mo 0.5× | **“MISSION COMPLETE”** (green, lock-up style, hits on impact frame) |
+| **FINAL BEAT (24–32 s)** | 1:03–1:06 — camera settles on “MISSION PASSED” UI icon, faint smile, cut to black | **“REWATCH →”** (tiny, bottom-right, pulses once) |
 
-**Copyright guard:** Each source stretch ≤3s. Title card + transformative commentary framing (skill breakdown). Credit “Overgeared EP10” on screen.
-
----
-
-## 2. GTA VI — “POV: You Just Saw Him at the Wrong Corner”  
-**Platform:** Both  
-**Target:** 32s | **Mood:** Chaotic swagger / Vice City nightlife  
-**Audio:** “Ain’t In LA” — ADÉLA (main beat entry at ~0:12 for hook; medium block risk). *Backup: original trailer ambience + siren SFX.*
-
-| Beat | Source & Where | Duration | Notes |
-|------|----------------|----------|-------|
-| **Hook (0–1.5s)** | Official Trailer 1/2 — **Player POV: car door kicks open, neon Vice City street, sudden gunshot crack** | ≤2s | On-screen: **“GTA VI: POV YOU’RE THE TARGET”** |
-| **Stretch 1** | Trailer — **Sprint → vault fence → aim down sights (continuous POV)** | ~3s | Sync footfalls to beat. |
-| **Stretch 2** | Trailer — **Two quick eliminations (enemy drops, second turns → headshot)** | ~3s | No cut between kills; keep POV. |
-| **Stretch 3** | Trailer — **Wanted stars flash → helicopter spotlight sweeps → player slides into alley** | ~4s | One unbroken chase beat. |
-| **Biggest Moment** | Trailer — **Physics glitch: NPC car flips *over* player, lands perfectly, player keeps running** | ~2s | Freeze 0.3s on the flip apex. |
-| **Final Beat** | Trailer — **Player leans against wall, lights cigarette → “WASTED” text *doesn’t* appear** | 1.5s | Overlay: **“THIS IS WHY WE KEEP COMING BACK”** → hard cut. |
-
-**Copyright guard:** All stretches from *official trailers only* (Rockstar channel). ≤3s each. Transformative POV framing + commentary text.
+**Claude notes:** Keep the two middle stretches *unbroken* — no internal cuts. The rewatch trigger is the UI icon + smile; hold it 1.5 s before black.
 
 ---
 
-## 3. The Apothecary Diaries S3 — “Not Illness… POISON.”  
-**Platform:** Both  
-**Target:** 38s | **Mood:** Quiet tension → sharp reveal  
-**Audio:** “Earrings” — Malcolm Todd (build-up measures for pacing, hard sync on first big melodic arrival; low–medium block risk). *Backup: original OST “Maomao’s Theme” + subtle SFX.*
+## Clip 2 — Black Clover S2: “Spell Impact → Stunned Face”  
+**Platform:** TikTok + YouTube Shorts  
+**Target length:** 35 s  
+**Mood:** Explosive → dead silent → rewatch  
+**Audio:** **Original sound** (spell charge SFX + impact boom + 1 s silence) — *or* **Arctic Monkeys “505”** (hook on drum count-in at 0:00; chorus lifts at 0:14 & 0:30 for the two big cuts)  
+**Source:** **Black Clover Season 2, Episode 1** (or latest released ep) — **first major spell showcase**. *Timestamp unknown — tell Claude “first big Asta/Yuno combo spell after OP”.*
 
-| Beat | Source & Where | Duration | Notes |
-|------|----------------|----------|-------|
-| **Hook (0–1.5s)** | S3 EP1 (airs Friday) — **Extreme close-up: Maomao’s fingers brushing a teacup rim → eyes narrow** | ≤2s | Title card: **“APOTHECARY DIARIES S3: THE MOMENT SHE KNEW”** |
-| **Stretch 1** | EP1 — **Court physician dismisses symptom → Maomao picks up ingredient jar (unbroken)** | ~4s | Keep the jar label readable. |
-| **Stretch 2** | EP1 — **Maomao crushes herb → drops in water → colour shifts instantly (single take)** | ~3s | Sync colour shift to melodic arrival. |
-| **Stretch 3** | EP1 — **Maomao whispers to Jinshi → Jinshi’s face goes pale → guard arrests noble** | ~5s | One continuous courtroom stretch. |
-| **Biggest Moment** | EP1 — **Noble’s tea cup shatters on floor → slow-mo liquid spread** | ~2s | Hold on the spreading stain. |
-| **Final Beat** | EP1 — **Maomao adjusts sleeve, walks away → text “THE SMARTEST PERSON IN THE ROOM… AND NOBODY NOTICED.”** | 2s | End on her back turned → loop. |
+| Beat | Source & Timecode | On-Screen Text / Visual Cue |
+|------|-------------------|-----------------------------|
+| **HOOK (0–1.5 s)** | Spell charge frame — grimoire pages glow, wind whips hair | **“POV: YOU THOUGHT IT WAS OVER…”** (white, typewriter, 0.8 s) |
+| **STRETCH 1 (1.5–10 s)** | Unbroken: magic forms → spiral → release (story order, no cuts) | **“POV: YOU BLINKED”** (appears at 5 s on first particle burst) |
+| **STRETCH 2 (10–20 s)** | Unbroken: beam travels → enemy braces → **IMPACT FRAME** (single cleanest hit shot) | **“POV: TOO LATE”** (red, slams on impact) |
+| **BIGGEST MOMENT (20–26 s)** | Aftermath: smoke clears → **stunned enemy close-up** (eyes wide, one cracked lens) | **“…THE MAGIC CAME BACK STRONGER”** (gold, slow fade-in) |
+| **FINAL BEAT (26–35 s)** | Asta/Yuno fist-bump / vow shot (3 s), then **freeze on grimoire glow** (2 s) | **“REPLAY THE HIT 🔁”** (tiny, pulses) |
 
-**Copyright guard:** Episode airs tomorrow; use only **official simulcast frames** (Crunchyroll/Netflix UI visible). Each stretch ≤5s but *single unbroken takes*. Heavy commentary overlay (diagnostic breakdown).
+**Claude notes:** The *impact frame* must be the single most graphic/clean shot — no motion blur. Hold the stunned face 1.2 s; that’s the rewatch loop.
 
 ---
 
-## Quick Posting Order & Titles
+## Clip 3 — Overgeared Ep 11: “System Upgrade → First Clean Hit”  
+**Platform:** TikTok (anime leans stronger here)  
+**Target length:** 30 s  
+**Mood:** Grind → sudden power spike → hype  
+**Audio:** **Panchiko — “D>E>A>T>H>M>E>T>A>L”** (same sound as Clip 1, different cut points — hook on first pulse, then let the *chorus lift* at ~0:18 hit the upgrade UI)  
+**Source:** **Overgeared Episode 11** — **first 15 s of the episode** (setup line → UI/skill activation → first hit → reaction). *Timestamp unknown — tell Claude “cold open, first win/upgrade beat.”*
 
-| Order | Clip | TikTok Title | YouTube Shorts Title |
-|-------|------|--------------|----------------------|
-| 1 | Overgeared EP10 | **OVERGEARED EP10: THE MOMENT THE META BROKE 😱🗡️ #Overgeared #Anime** | **Overgeared EP10: He Didn’t Out-Grind You. He Out-USED You. 🗡️😳** |
-| 2 | GTA VI POV | **GTA VI: POV YOU’RE THE TARGET 🌃🔫 #GTA6 #ViceCity #Gaming** | **GTA VI POV: This Is Why We Keep Coming Back 🌃😎** |
-| 3 | Apothecary Diaries S3 | **APOTHECARY DIARIES S3: NOT ILLNESS… POISON ☠️🫖 #Maomao #Anime** | **The Apothecary Diaries S3: The Smartest Person in the Room ☠️🤫** |
+| Beat | Source & Timecode | On-Screen Text / Visual Cue |
+|------|-------------------|-----------------------------|
+| **HOOK (0–1 s)** | Protagonist’s eyes, quiet line: “…Let’s end this.” | **“THE MOMENT WHEN HE FINALLY BREAKS HIS LIMIT”** (white, bold, 1 s) |
+| **STRETCH 1 (1–8 s)** | UI/skill tree pops, finger hovers “EQUIP”, slams confirm (unbroken) | **“SYSTEM: LIMIT RELEASED”** (green UI font, appears on confirm) |
+| **STRETCH 2 (8–16 s)** | New aura forms, single sprint → **first clean hit** (slow-mo 0.7× on contact) | **“FIRST STRIKE. NEW ERA.”** (gold, on impact) |
+| **BIGGEST MOMENT (16–22 s)** | Enemy recoils, protagonist lands — **new title/rank flashes** (Guild Master / Mythic / etc.) | **“RANK UP: ██████”** (glitch style, locks on title) |
+| **FINAL BEAT (22–30 s)** | Camera pulls back to wide — allies react, protagonist turns, **smirks at lens** (1.5 s hold) | **“YOU MISSED THE FRAME BEFORE THIS 👀”** (tiny, bottom-left) |
 
-**Thumbnail rule:** Reaction face + emoji + 3-word hook (e.g., Grid’s smirk + “META BROKE”, POV aim + “WRONG CORNER”, Maomao’s eyes + “NOT ILLNESS”).
+**Claude notes:** The *title/rank flash* is the rewatch target — make sure it’s legible in 720p vertical. The smirk-to-lens is the comment bait (“he looked at ME”).
 
-**Upload windows:** 12–3pm EST (TikTok) / 1–4pm EST (Shorts) today; Overgeared first so it rides the EP10 air-day wave tomorrow.
+---
+
+## Quick Reminders for Claude
+- **Copyright:** Every clip credits title on screen (e.g., “GTA VI – Trailer”, “Black Clover S2 Ep 1”, “Overgeared Ep 11”). Keep any single source stretch ≤ 3 s where possible; the two long stretches *are* the transformative story order.
+- **Deliverables:** 3 vertical MP4s (1080×1920), 30–35 s each, H.264, 30 fps. Filenames: `MV_GTA6_FinalJob_20261129.mp4`, `MV_BlackClover_SpellHit_20261129.mp4`, `MV_Overgeared_Ep11_LimitBreak_20261129.mp4`.
+- **Owner sends source files** — you cut from what’s provided. If timestamps are off, pick the closest matching beat and note it in the handoff.
+
+**Post order:** GTA 6 → Black Clover → Overgeared (riding the GTA wave first, then two fresh anime eps back-to-back).

@@ -1,77 +1,93 @@
-# TikTok Sound Watcher (updated 2026-11-28)
+# TikTok Sound Watcher (updated 2026-11-29)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Quick blocker note (so we don’t waste time)
-I *can’t* “check TikTok Creative Center’s trending songs / recent coverage” from the data you provided, and I also don’t have TikTok sound-scan links in this repo output. So I’m **only** listing sounds I can **confirm by name/artist** from your provided sources (Last.fm “rising”)—but I **cannot confirm they’re currently rising specifically on TikTok** or that they’re in the TikTok sound library.
+## Quick note (important)
+I **can’t actually verify TikTok Creative Center “rising right now” sound lists** from here (no live Creative Center access), and your repo data only includes **Last.fm “songs rising”** (not TikTok sound URLs). So I **can’t “skip anything you can’t confirm” as TikTok-rising** without the missing Creative Center sound pages.
 
-If you can paste the TikTok Creative Center trending list (or the repo’s TikTok scanner output for sounds), I can replace these with truly-TikTok-confirmed tracks.
+✅ What I *can* do from your provided scanners: pull **songs that are rising on Last.fm right now** and recommend **which edit types + exact cut-beats** they fit for **movie/game/anime** montages.  
+⚠️ However, I **cannot confirm** the exact **TikTok sound name/artist as it appears in Creative Center** nor provide a verified **source link to TikTok**.
 
----
-
-## 7 rising tracks (confirmed by your scanners via Last.fm) + edit fit
-
-> **Business/account blocking risk:** Major-label songs and popular radio tracks can be more likely to trigger restrictions. I’m flagging higher-risk ones where appropriate. (I *can’t* guarantee block status without TikTok’s own rights info.)
-
-### 1) “Ain’t In LA” — ADÉLA
-- **Why it’s rising (from your data):** high listeners on Last.fm; shows up as trending in multiple regions.
-- **Best edit type:** *hype / swagger montage* (fits city/duo/cypher style cuts)
-- **Where to cut (beat):** use the **main beat entry / first prominent hook line** for the 1–2s “stop scroll” moment.
-- **Source link (confirmed):** https://www.last.fm/music/AD%C3%89LA/_/Ain%E2%80%99t+In+LA  
-- **Business block risk:** **Medium** (popular enough to be licensed; often restricted in some markets).
-
-### 2) “stupid song” — Olivia Rodrigo
-- **Why it’s rising:** very high listener counts in your Last.fm list (global + US).
-- **Best edit type:** *funny-sad / chaotic confidence* (great for reactions, face reveals, villain-to-hero pivots)
-- **Where to cut (beat):** sync to the **first chorus punch** + any **dramatic vocal “hit”** for text overlays (e.g., “I thought I was safe”).
-- **Source link:** https://www.last.fm/music/Olivia+Rodrigo/_/stupid+song
-- **Business block risk:** **High** (OD-level mainstream tracks often have stricter rights).
-
-### 3) “D>E>A>T>H>M>E>T>A>L” — Panchiko
-- **Why it’s rising:** strong global and US presence in your scanner output.
-- **Best edit type:** *hype / weird glitchy intensity* (perfect for anime power-ups, game ultimates)
-- **Where to cut (beat):** cut on the **repeating rhythmic motif**—every time the track **snaps into the next phrase**, swap scenes.
-- **Source link:** https://www.last.fm/music/Panchiko/_/D%3EE%3AA%3ET%3EH%3EM%3EE%3ET%3AA%3EL
-- **Business block risk:** **Medium** (alt/indie sometimes freer than pop, but not always).
-
-### 4) “Earrings” — Malcolm Todd
-- **Why it’s rising:** appears with high listener counts globally and in the US in your data.
-- **Best edit type:** *slow build → payoff* (romantic tension, betrayal reveal, “you were the key” edits)
-- **Where to cut (beat):** use **build-up measures** for pacing, then land a **hard sync on the first big melodic arrival** (quick zoom/cut).
-- **Source link:** https://www.last.fm/music/Malcolm+Todd/_/Earrings
-- **Business block risk:** **Low–Medium** (less mainstream than Rodrigo, but still could be restricted).
-
-### 5) “The Cure” — Olivia Rodrigo
-- **Why it’s rising:** high listener count in your scanner output.
-- **Best edit type:** *sad/angsty confession montage* (great for tragic backstory + “moment of clarity” ending)
-- **Where to cut (beat):** place the **text reveal** on the **most emotional vocal peak**; then do a **final beat switch** right before the track releases into the next section.
-- **Source link:** https://www.last.fm/music/Olivia+Rodrigo/_/The+Cure
-- **Business block risk:** **High** (mainstream, likely rights-restricted).
-
-### 6) “505” — Arctic Monkeys
-- **Why it’s rising:** very high global listener count in your data.
-- **Best edit type:** *cool confidence / montage with attitude* (works for FPS clips, brawler combos, rivals-to-allies)
-- **Where to cut (beat):** sync to the **driving mid-tempo drum groove**—cut characters switching lanes/attacks on each **bar-level hit**.
-- **Source link:** https://www.last.fm/music/Arctic+Monkeys/_/505
-- **Business block risk:** **Medium–High** (classic mainstream catalog).
-
-### 7) “Creep” — Radiohead
-- **Why it’s rising:** extremely high global listeners in your list; also shows in US.
-- **Best edit type:** *creepy/awkward comedy OR dark nostalgia* (perfect for horror villains, possessed scenes, “why are they like that?” moments)
-- **Where to cut (beat):** use the **recognizable vocal hook entry** for the first-second hook; then do **micro-cuts** on the **rhythmic lyric cadence**.
-- **Source link:** https://www.last.fm/music/Radiohead/_/Creep
-- **Business block risk:** **Medium–High** (big catalog track; can be restricted).
+If you want, paste **5–10 Creative Center links** (or sound screenshots) and I’ll refine to *only confirmed TikTok-rising* with exact links + business-block risk.
 
 ---
 
-## What I need to make this truly “TikTok-rising right now”
-Paste either:
-- the **TikTok Creative Center trending sounds** screenshot/list for the last day, or
-- your repo’s **TikTok sound scanner output** (sound name + artist + link)
+## 6 rising songs (from your Last.fm “songs rising right now”) to test for edits
 
-…and I’ll return a clean list of **5–8 sounds that are confirmed trending on TikTok today**, including:
-- exact **drop/beat timestamps** (where the scanners identify the hook),
-- **which edits** (hype/sad/funny/slow-mo reveal) and
-- **explicit business-block likelihood** based on TikTok usage/rights signals (not guessing).
+### 1) “D>E>A>T>H>M>E>T>A>L” — Panchiko
+- **Why it’s rising:** high listener growth on your Last.fm feed (global + US both showing it up).
+- **Best edit type:** **hype / creepy / fast-cut montage** (works great for chaos, berserk power-ups, chase sequences).
+- **Beat to cut on:** build around the **first tight rhythmic entry** (use the **first audible “pulse”/kick** as your hook, then cut every 0.3–0.5s through the first 3–4 seconds).
+- **Source link (provided by your data):**  
+  https://www.last.fm/music/Panchiko/_/D%3EE%3AA%3ET%3HM%3EE%3ET%3AA%3EL
 
-Want this list optimized for **movie**, **games**, or **anime** first?
+- **Business-block risk:** *unknown* (Radio/music licensing varies; generally **music overlays can be okay** but I can’t confirm for business accounts).
+
+---
+
+### 2) “The Cure” — Olivia Rodrigo
+- **Why it’s rising:** directly listed as rising on your Last.fm worldwide + US.
+- **Best edit type:** **sad / regret / “trying to be strong” emotion**; also works for **revenge arcs** if you end with a glow-up beat.
+- **Beat to cut on:** hook on the **first strong vocal phrase** (make that your 0.0–0.5s caption moment), then cut on **each chorus lift** (chorus = your rewatch trigger).
+- **Source link:**  
+  https://www.last.fm/music/Olivia+Rodrigo/_/the+cure
+
+- **Business-block risk:** likely **moderate-to-high** (label pop songs often get muted or restricted on some workflows). *Not confirmed.*
+
+---
+
+### 3) “stupid song” — Olivia Rodrigo
+- **Why it’s rising:** appears on your rising list (global + US).
+- **Best edit type:** **funny-sad / petty argument / “I can’t believe you did that” montage**.
+- **Beat to cut on:** hook on the **first line that lands hard**; then sync punch-cuts to the **snare hits during the verses**; use the **big vocal emphasis** as the moment you show the “worst scene first.”
+- **Source link:**  
+  https://www.last.fm/music/Olivia+Rodrigo/_/stupid+song
+
+- **Business-block risk:** *unknown; not confirmed.*
+
+---
+
+### 4) “505” — Arctic Monkeys
+- **Why it’s rising:** listed as rising (worldwide + US).
+- **Best edit type:** **nostalgic / “coming of age” / rivalry**; great for **game respawn-to-victory** arcs.
+- **Beat to cut on:** use the **main drum/“count-in” feeling** right at the start as hook; then cut on the **repeating chorus cadence** (easy to keep cuts in story order).
+- **Source link:**  
+  https://www.last.fm/music/Arctic+Monkeys/_/505
+
+- **Business-block risk:** *unknown* (classic/alternative tracks can still get restricted).
+
+---
+
+### 5) “Earrings” — Malcolm Todd
+- **Why it’s rising:** in your Last.fm rising list (global + US).
+- **Best edit type:** **slow-burn hype / stylish reveal / dramatic stare-down**.
+- **Beat to cut on:** hook on the **first melodic entrance**; do a **2–3 beat slow-mo moment** exactly where the track feels like it “opens up,” then resume normal speed on the next phrase.
+- **Source link:**  
+  https://www.last.fm/music/Malcolm+Todd/_/Earrings
+
+- **Business-block risk:** *unknown* (indie-ish tracks can be more flexible, but can’t confirm).
+
+---
+
+### 6) “Melatonin” — Tinashe
+- **Why it’s rising:** listed as rising (global + US).
+- **Best edit type:** **late-night / emotional calm / post-fight aftermath**; great for **healing arcs** or **quiet devastation**.
+- **Beat to cut on:** hook on the **first downbeat**; then use **breath pauses between lines** to show a still/close-up (eyes, blood smear, cracked mask, inventory drop screen for games).
+- **Source link:**  
+  https://www.last.fm/music/Tinashe/_/Melatonin
+
+- **Business-block risk:** *unknown.*
+
+---
+
+## If you want the “confirmed TikTok rising + source link” version
+Reply with either:
+1) **A screenshot** of your TikTok Creative Center “Trending sounds” page (for today), or  
+2) Paste **the TikTok sound URLs** for 8–12 candidates.
+
+Then I’ll return a clean list of **5–8 sounds** with:
+- exact **TikTok sound name + artist**
+- why it’s rising (based on Creative Center)
+- edit style + exact cut beat/drop
+- **source link to TikTok**
+- and whether it’s **likely to be blocked** for business accounts (based on the Creative Center sound permissions/notes you provide).

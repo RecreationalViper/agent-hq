@@ -1,40 +1,70 @@
-# Trend Scout (updated 2026-11-28)
+# Trend Scout (updated 2026-11-29)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 1) **Grand Theft Auto VI (GTA VI)** — “Vice City chaos” clip
-- **Why it’ll get views today:** GTA VI is already being heavily watched/streamed right now (Twitch GTA VI is #1). When live hype is high, Shorts/TikTok do well with *fast, punchy* “look what’s happening” edits.
-- **Exact moment to clip:** **Any short “Vice City / city-street” gameplay beat** from widely available trailers (ideally one with a sudden fight/chase moment or a jump-scare-y environment change). Keep the source stretch **≤2–3 seconds** and end on the first loud impact (gunshot / car crash / chase cut).
-- **Source link (trailer page):** https://www.rockstargames.com/gta-vitrilogy (If you need the official GTA VI trailer link specifically, tell me which region you use and I’ll format the exact URL you have—release/trailer URLs can vary and I can’t confirm one single “latest” URL from this repo data.)
+## 1) **Grand Theft Auto VI (GTA 6)** — “Final missions / comeback” montage (strongest)
+- **Why it’ll get views now:** GTA VI is still drawing massive attention on live streams right now (“GTA VI” + people watching finales/drops). Shorts do well with *high-stakes payoff* + *rewatchable final beat*.
+- **Exact moment to clip (best cut point):**  
+  - **Pick the “final missions” / end-of-story sequence** *in any official gameplay trailer or official Rockstar release footage you can access*, focusing on one tight chain: **brief planning → gunfire rush → one decisive beat**.  
+  - If you have multiple sources: make a 25–35s montage that ends on a **single “camera settles / mission complete”** moment (the rewatch hook).
+- **Source link (official, confirmable):**  
+  - Rockstar Games (GTA VI): https://www.rockstargames.com/gta-6  
 
-## 2) **Overgeared (anime)** — “power spike / transformation” episode tease
-- **Why it’ll get views today:** **Overgeared is releasing/airing today (Anilist shows it trending and “RELEASING” with ep 10 tied to 2026-11-29).** Releasing shows get immediate search + watch intent, which Shorts/TikTok reward with episode recaps and “WTF moment” edits.
-- **Exact moment to clip:** **The strongest “upgrade/level-up” or “sudden fight turn” beat** from the episode (common structure: hero realizes a new mechanic → cuts to a dramatic panel/animation surge → instant win/KO or boss reveal). Choose **the first major spike** in the episode, and cut just as the music hits the *first* big drop.
-- **Source link:** https://anilist.co/anime/64340
-
-## 3) **Black Clover Season 2** — “new spell / domination” montage (episode-day energy)
-- **Why it’ll get views today:** Black Clover Season 2 is **highly followed and airing on a regular schedule** (MyAnimeList + AniList both show it as releasing/trending). Episode-day clips tend to outperform generic AMVs because people want “that moment” instantly.
-- **Exact moment to clip:** **A 1–2 second “spell reveal” frame** (when the character’s magic shape forms) → then **one short follow-through cut** (impact on opponent). End on the **first stunned reaction** from the enemy or squad.
-- **Source link:** https://myanimelist.net/anime/61967
-
-## 4) **The Apothecary Diaries (Season 3)** — “poison solve / calm reveal” beat
-- **Why it’ll get views today:** Apothecary Diaries Season 3 is listed as **releasing** and has a big audience that actively checks episode moments. Shorts do well when the edit is *solve → reveal* with quick text.
-- **Exact moment to clip:** **The moment the protagonist realizes the poison/culprit** (typically: close-up of an item/ingredient → micro-expression → quick explanation beat). Clip **tight facial + hands** frames, overlay 3–5 words like: “Not illness… **POISON**.”
-- **Source link:** https://myanimelist.net/anime/61987
-
-## 5) **Halo Infinite (custom games / classics stream day)** — “insane play” (game-launch style even without a launch)
-- **Why it’ll get views today:** Halo Infinite is showing up as a **big live-stream category right now** (Twitch Halo Infinite is explicitly listed with high watching). Live interest = viewers browse for “best moment” clips.
-- **Exact moment to clip:** From any *recently broadcast* match, clip **one clean multi-kill / turnaround** sequence:  
-  - start: **enemy first sight**  
-  - middle: **2 quick eliminations** (no more than ~4–6 seconds total)  
-  - end beat: **finish with a celebratory taunt / close-out headshot** or last-second flag/round swing
-- **Source link:** https://www.xbox.com/games/store/halo-infinite/9NBLGGH4R2C7 (game page; the exact match footage will come from your saved broadcast clips—use this as the referenced title source)
+*(Note: I can’t confirm the exact scene/timecode without you telling me which official trailer/source you’re using or sending the specific clip timestamps.)*
 
 ---
 
-### Quick production note (so these work for MotionVault)
-- Keep each **single-source stretch ≤2–3 seconds**, then cut aggressively to reactions/impacts.
-- Use an on-screen title card in the first 1 second: **“GTA VI: ____” / “Overgeared EP10: ____”** etc.
-- End with a **re-watch trigger** (magic reveal → pause on opponent reaction → hard cut to your next beat).
+## 2) **Overgeared (Anime)** — Episode hook: “system/performance moment” cliffhanger style
+- **Why it’ll get views now:** AniList shows **Overgeared** is actively releasing (ep 11 listed) and trending; “game/anime performance + sudden power-up” edits usually spike on Shorts/TikTok.
+- **Exact moment to clip:**  
+  - **Clip the first 10–15 seconds of Episode 11** where the episode *immediately delivers a win/upgrade/fight premise* (the “they’re about to pull it off” beat).  
+  - Montage structure: **(1) setup line/body language → (2) UI/skill/power activation → (3) first clean hit → (4) reaction close-up**.
+- **Source link (confirmable listing):**  
+  - AniList: https://anilist.co/anime/212888  
 
-If you want, tell me which anime ep(s) you can access today on your preferred platform, and I’ll propose *3 alternate exact beats per anime* (solve moment vs boss reveal vs character motivation) while keeping everything copyright-safe.
+*(Note: I can’t confirm the exact scene composition inside ep 11 without you providing the episode timestamp or a short description.)*
+
+---
+
+## 3) **Black Clover (Season 2)** — “devastating spell landing” + instant reaction cut
+- **Why it’ll get views now:** AniList + MAL both show **Black Clover** is releasing/actively discussed this season. Edits that end on a **devastating spell impact** with a **split-second shocked face** perform well because they’re understandable with no dialogue.
+- **Exact moment to clip:**  
+  - Take the episode’s **first major spell showcase**: **spell charge → magic forms → the hit/impact frame** (use the single most “graphic” / clean impact shot).  
+  - End on the **aftermath reaction** (silence beat or stunned stare) for rewatch.
+- **Source link (confirmable listing):**  
+  - AniList: https://anilist.co/anime/195604  
+  - (If you prefer MAL season page) MAL entry: https://myanimelist.net/anime/97940  
+
+*(Note: I can’t verify episode-specific timecodes from the data you provided.)*
+
+---
+
+## 4) **The Apothecary Diaries Season 3** — “poison/solution reveal” (mystery payoff)
+- **Why it’ll get views now:** It’s one of the top currently followed seasonal shows; mystery/reveal moments do extremely well as Shorts because viewers rewatch to “catch what changes.”
+- **Exact moment to clip:**  
+  - Clip the moment where the protagonist **realizes the cause** (test/result/observation) and then **the camera lands on the definitive reveal** (poison type / culprit / cure).  
+  - Montage: **(1) suspicious symptom close-up → (2) investigation montage → (3) reveal frame → (4) shocked reaction**.
+- **Source link (confirmable listing):**  
+  - AniList (if you want an entry): https://anilist.co/anime/195516  
+
+*(Note: I can’t confirm the exact “reveal” scene without your episode timestamps.)*
+
+---
+
+## 5) **STEAM: Cyberpunk 2077 (Ultimate Edition / related attention)** — “character/weapon loadout” montage format
+- **Why it’ll get views now:** Steam listing + ongoing live interest around major AAA titles means loadout/ability previews convert on Shorts. “Build + power reveal” is a reliable format, especially with UI overlays + sound design.
+- **Exact moment to clip:**  
+  - Use any official gameplay footage you can confirm, then clip the **UI/build setup → “equip/weapon unlock” → first combat hit** sequence.  
+  - Make it a **25–30s uninterrupted “setup → unleash → kill/escape”** chain; end on the **score/level-up/victory** frame.
+- **Source link (confirmable):**  
+  - Steam (Cyberpunk 2077 store page): https://store.steampowered.com/app/1091500/Cyberpunk_2077/  
+
+*(Note: the repo scanner notes “Cyberpunk 2077: Ultimate Edition” as top/new elsewhere, but I can’t confirm today-specific release changes from your data alone.)*
+
+---
+
+### Quick questions (so Claude can cut precisely)
+1) For **GTA 6**, which *official trailer/video URL* do you want to use for the montage (send 1 link + the timestamp range you think is best)?  
+2) For **Overgeared / Black Clover / Apothecary Diaries**, can you paste the **episode number + the exact timestamp** (or 2–3 timestamps) of the “best impact/reveal” moments you want clipped?
+
+If you send those, I’ll tighten each plan into a second-by-second shot list (hook line → exact frame beats → final rewatch ending).

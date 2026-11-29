@@ -1,75 +1,96 @@
-# TikTok Format Watcher (updated 2026-11-28)
+# TikTok Format Watcher (updated 2026-11-29)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 1) “The Moment When…” (story trigger + rewatch button)
-- **What makes it work:** Starts with a *single* emotional/plot switch (“the moment when…”) then cuts only around reactions + consequence. Viewers rewatch to catch the exact beat.
-- **How the studio could use it (specific title):**  
-  **Anime:** *One Piece* — montage the “turning point” from a major fight into the instant the tide shifts (arm/weapon clench → determined face → crowd/goal impact).  
-  **On-screen text:** “THE MOMENT WHEN THE FIGHT CHANGED FOREVER…”  
-  **Ending beat:** hard zoom on the result reaction for 0.5–1s.
-- **Source link:** Use a known viral example format from YouTube Shorts edits:  
-  https://youtu.be/htPpUjF0FO8
-
-## 2) “POV You Are…” (identity hook + subtitles)
-- **What makes it work:** Immediately answers “whose eyes am I in?” with a POV label, then subtitles mirror the viewer’s “thoughts.” Works great for games and high-intensity anime.
-- **How the studio could use it (specific title):**  
-  **Game:** *Grand Theft Auto VI* — POV “You’re the one taking control mid-chase.” Cut: ignition sound → sprint/aim → near-miss → NPC reaction → escape/lock-in.
-  - **Text layers:** “POV: YOU JUST SAW HIM AT THE WRONG CORNER…” then “DON’T PANIC.”
-  - **Audio:** sync subtitle changes to footsteps / gun clicks.
-- **Source link (relevant viral edit style):**  
-  https://youtu.be/CnDa_ZKi-HA
-
-## 3) Velocity / “Speed Ramp” Edit (staccato pacing + impact SFX)
-- **What makes it work:** Rapid pacing with speed ramps + repeated visual beats. Best for action: viewers feel the momentum even without context.
-- **How the studio could use it (specific title):**  
-  **Movie:** *The Hunger Games* — “arrow/weapon build-up → release → impact” chain.  
-  - Keep each source stretch short (0.3–1.0s) and stack quick angles.  
-  - **On-screen tag:** “SPEED = PANIC MODE”
-- **Source link (movie edit viral example):**  
-  https://youtu.be/ynED3mrBAKk
-
-## 4) Before/After (consequence ladder)
-- **What makes it work:** Simple transformation arc: “BEFORE” shows calm/naive state, “AFTER” shows the result (damage, victory, betrayal). Viewers swipe for the reveal.
-- **How the studio could use it (specific title):**  
-  **Anime:** *Black Clover Season 2* — “before the spell/decision” vs “after the outcome.”  
-  - Before: quiet determination shots  
-  - After: aftermath reaction + power-up frames  
-  - **Text:** “BEFORE: HE BELIEVED” / “AFTER: HE PAID THE PRICE”
-- **Source link (viral short edit approach):**  
+## 1) “The moment when…” (micro-story beat)
+- **What makes it work:** It’s basically a suspense hook + instant payoff. Viewers rewatch because the on-screen text “calls” the exact emotional turn (fight → regret, betrayal → realization, etc.).
+- **How to use it (specific title):**  
+  **Anime:** *Blue Box Season 2* → make a 35s montage that follows:  
+  - Hook (0-2s): “**THE MOMENT WHEN he finally chose her**” (match it to the first clear decision/shot)  
+  - Middle: 2–3 unbroken stretches in story order (practice / staring / close-up)  
+  - Final beat (last 4-6s): “**…and everything changed**” on the biggest expression/impact shot.
+- **Source link (format example):**  
   https://youtu.be/UlltlStEWjM
-
-## 5) Side-by-Side Comparison (A vs B with “who won the moment”)
-- **What makes it work:** Two timelines on screen (or fast alternating) with a verdict label. Works especially well for rivalries: “attack vs counter,” “monster vs hero,” “plan vs failure.”
-- **How the studio could use it (specific title):**  
-  **Anime:** *Jujutsu Kaisen* (Gojo/Sukuna-style rivalry) — compare “first dominance moment” vs “moment the momentum flips.”  
-  - Split-screen for 2–3 beats, then full-screen for the win/flip.
-  - **Text:** “WHO COOKED?” then “MOMENT OF THE MATCH”
-- **Source link (comparison/rivalry pacing found in trending anime edits):**  
-  https://youtu.be/lf2rzOMv7ZI
-
-## 6) Meme Template: “Squishy cheeks / trend overlay” (fun sticker + caption punchline)
-- **What makes it work:** Uses an existing recognizable overlay style; the humor carries the retention even when the story is secondary. Best for anime with expressive faces.
-- **How the studio could use it (specific title):**  
-  **Anime:** *Jujutsu Kaisen* — apply squishy-cheeks style to a short “expression peak” (anger → deadpan → smug).  
-  - **Caption punchline:** “WHEN HE SAYS HE’S ‘FINE’ (HE’S LYING)”
-- **Flag (fading?):** **Fading risk = medium.** Meme overlays cycle fast; keep it to 1–2 shots and don’t rely on it alone—pair with a “moment” caption.
-- **Source link (template used in viral anime edits):**  
-  https://youtu.be/lf2rzOMv7ZI
-
-## 7) “Title + Emotional One-Liner” (minimal text, max face/emotion)
-- **What makes it work:** A single strong line (often 3–7 words) + heavy emotion close-ups. Keeps comprehension fast and encourages rewatch.
-- **How the studio could use it (specific title):**  
-  **Movie:** *John Wick* — pick one emotional micro-beat (focus on eyes/hands) and add a one-liner.  
-  - **On-screen:** include the movie title + short line: “HE DIDN’T HAVE A CHOICE.”  
-  - End on the cleanest reaction frame (no extra clips after).
-- **Source link (movie edit viral example):**  
-  https://youtu.be/FVyhRH9imHY
 
 ---
 
-### Quick flags for “what’s fading”
-- **Higher fading risk (medium/low novelty):** pure *meme-overlay-only* edits (like squishy-cheeks) if they don’t also include a “moment when” payoff.
-- **Lower fading risk:** “The Moment When…”, “POV You Are…”, and “Before/After” because they’re story-structured and work across any title.
+## 2) “Ranking edits” (0→5 / 1→10 countdown)
+- **What makes it work:** Rankings create natural retention: people wait to see where their favorite lands. Works especially well with **clear visual contrast** (different moves, different forms, different outcomes).
+- **How to use it (specific title):**  
+  **Game:** *Cyberpunk 2077* (or any high-icon action title you’re clipping) → “Top 5 [coolest] takedowns” montage:  
+  - Hook: “**TOP 5 FINISHERS (no skip)**”  
+  - Each rank: 2–3 clips max, quick text overlay (“#5… #4…”)  
+  - Final: “**#1 was illegal**” + slow zoom on the best moment.
+- **Source link (format example):**  
+  https://youtu.be/Lxk1j7inD4I
 
-If you want, tell me which 2–3 titles MotionVault should prioritize this week (e.g., *One Piece*, *Black Clover S2*, *GTA VI*, *Cyberpunk: Edgerunners 2* if you’re clipping it), and I’ll turn these formats into 2–3 concrete 30–40s storyboard outlines with exact beat order.
+---
+
+## 3) Side-by-side / “Same scene, different outcome” (A vs B)
+- **What makes it work:** Split-screen forces comparison and kills the “scroll past” instinct. Especially effective when you can contrast **before training vs after**, **before betrayal vs after consequences**, or **good ending vs bad ending** (or just two different characters reacting).
+- **How to use it (specific title):**  
+  **Movie:** *John Wick (2023)* → “Before vs After one phone call” style:  
+  - Left panel: calm → decision moment  
+  - Right panel: chaos → consequences moment  
+  - Final beat: smash cut to the most iconic reaction/impact shot with “**Pick one. Regret guaranteed.**”
+- **Source link (format example):**  
+  https://youtu.be/htPpUjF0FO8
+
+---
+
+## 4) POV text overlays (“POV: You just…”) + match-cut action
+- **What makes it work:** POV text is fast, repeatable, and works even when audio isn’t perfect. The key is: **the text must align to the exact character motion** (turn, punch, flinch, dodge).
+- **How to use it (specific title):**  
+  **Anime:** *Black Clover Season 2* → “**POV: You thought it was over…**”  
+  - Hook: POV line appears on the first “won’t land” moment  
+  - Middle: 2–3 continuous action beats with POV text updating (“POV: you blinked” → “POV: too late”)  
+  - Final: “**POV: the magic came back stronger**” on the biggest ability reveal.
+- **Source link (format example):**  
+  https://youtu.be/ynED3mrBAKk
+
+---
+
+## 5) “Meme template” reaction sandwich (scene → reaction → scene)
+- **What makes it work:** It’s basically: **emotion transfer**. The meme-style reaction card (or caption) gives viewers an excuse to comment (“REAL,” “Bro I can’t,” “Sheesh”). Works best with anime because reactions are readable.
+- **How to use it (specific title):**  
+  **Anime:** *Overgeared* → “Me vs Them” reaction sandwich:  
+  - Clip A (setup): quiet confidence  
+  - Reaction card: “**Me:** ‘We’re good.’”  
+  - Clip B (payoff): sudden loss/turn  
+  - Reaction card: “**Them:** ‘That was cute.’”
+  - Final: text “**Yeah… rewatch that last second.**” on the turn.
+- **Source link (format example):**  
+  (Closest match from provided Shorts-style examples) https://youtu.be/qaWvSyLkYjQ  
+  *(Note: I can’t confirm the exact same meme template from the link alone—just that it fits the reaction-driven short-edit pattern.)*
+
+---
+
+## 6) “Before/After learning curve” (upgrade montage)
+- **What makes it work:** Viewers love seeing progression—especially when the “before” is clearly smaller/weaker and the “after” is a visual power-up (new form, new weapon, new confidence posture).
+- **How to use it (specific title):**  
+  **Game:** *Dota 2* (or *VALORANT/CS* style if you’re using gameplay clips) → “Before vs After you actually figured it out”:  
+  - Before: early mistake/failed play (1–2 clips)  
+  - After: first clean execution + follow-up win/impact  
+  - Final beat: “**This is the moment it clicked.**” on the success.
+- **Source link (format example):**  
+  https://youtu.be/P5edCw6zdZY
+
+---
+
+## 7) “Unbroken stretch” story-order montage (few cuts, then a final punch)
+- **What makes it work:** The best-performing edits often *don’t* chop every second—they keep 6–12s story clarity, then hit a strong last beat (replay trigger).
+- **How to use it (specific title):**  
+  **Anime:** *One Piece* (or *The Apothecary Diaries Season 3* if you want calmer pacing) → “3 acts, 1 final impact”:  
+  - Act 1 (0–12s): setup emotion  
+  - Act 2 (12–26s): conflict escalation  
+  - Act 3 (26–35s): payoff with biggest facial expression/impact shot + rewatch CTA.
+- **Source link (format example):**  
+  https://youtu.be/JTSvLGJzyzs
+
+---
+
+### Fading / lower priority flags (based on what’s *not* clearly represented in the provided “top Shorts” set)
+- **Long, lecture-style edits** (slow voiceover + lots of text explanations) — *not clearly dominant* in the sample you provided.
+- **Overly busy “template spam”** (changing templates every 2 seconds) — tends to lose the story-order clarity your brand relies on.
+
+If you want, tell me **which 3 titles** MotionVault is most focused on this week (movie / game / anime), and I’ll convert these formats into **3 concrete 30–40s shot lists** (with exact hook lines and where the final rewatch beat lands).

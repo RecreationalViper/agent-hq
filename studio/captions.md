@@ -1,47 +1,41 @@
-# Social Strategist (updated 2026-11-28)
+# Social Strategist (updated 2026-11-29)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 📽️ 1️⃣ Overgeared EP10 – “He Didn’t Out‑Grind You. He Out‑USED You.”
+## 🎬 Clip 1 – GTA VI “Final Mission Payoff”  
 
 | Item | Details |
 |------|---------|
-| **TikTok captions** (3‑4) | 1. “When the meta finally shatters 😱⚔️”  <br>2. “Grid just out‑used the whole raid 🤯” <br>3. “Did you see that skill drop? 👀” <br>4. **“What would you do with this power?”** |
-| **On‑screen hook text** (≤6 words) | **META BREAKS: Skill Unlocked!** |
-| **Hashtags** (5‑6) | `#Overgeared` `#Anime` `#VRMMO` `#SkillUp` `#MetaBreak` `#AnimeEdit` |
-| **YouTube Shorts title** (≤60 chars) | **Overgeared EP10: Meta Breaks & Skill Unlocked!** |
-| **Best posting time (NY)** | **TikTok 1:00 pm EST** – lunch‑scroll window when anime fans are looking for new episode buzz.<br>**YouTube Shorts 1:30 pm EST** – same high‑traffic window for Shorts, gives a few extra minutes for the algorithm to surface the clip. |
+| **TikTok captions** (3‑4) | 1️⃣ “When the last job ends in a blaze 🔥” <br>2️⃣ “Did you catch the UI icon? 👀” <br>3️⃣ “That helicopter crash… why does it feel epic?” <br>4️⃣ **Question:** “What would you do in Lucia’s shoes? 🤔” |
+| **On‑screen hook text** (≤6 words) | **THE LAST JOB.** |
+| **Hashtags** (5‑6) | `#GTA6` `#GTAVIBrief` `#Gaming` `#GameMontage` `#EpicChase` `#Shorts` |
+| **YouTube Shorts title** (≤60 chars) | **GTA VI Final Job – Epic Helicopter Standoff** |
+| **Best posting time (NY EST)** | **TikTok:** **7:30 PM** – peak evening scroll when gamers are unwinding. <br>**YouTube Shorts:** **12:00 PM** – lunchtime boost; viewers often browse Shorts while on break. |
 
----
+---  
 
-## 📽️ 2️⃣ GTA VI – “POV: You Just Saw Him at the Wrong Corner”
-
-| Item | Details |
-|------|---------|
-| **TikTok captions** (3‑4) | 1. “Caught on the wrong corner? 🚗💥” <br>2. “When the city turns on you 😎🔫” <br>3. **“Ever had a glitch this wild? 🤔”** <br>4. **“What would you do when NPCs flip?”** |
-| **On‑screen hook text** (≤6 words) | **Wrong Corner? You’re Targeted!** |
-| **Hashtags** (5‑6) | `#GTA6` `#Gaming` `#ViceCity` `#GameClips` `#Chaos` `#GTAEdit` |
-| **YouTube Shorts title** (≤60 chars) | **GTA VI POV: Wrong Corner, Wrong Time** |
-| **Best posting time (NY)** | **TikTok 6:30 pm EST** – prime evening gaming scroll, high‑energy content performs best.<br>**YouTube Shorts 7:00 pm EST** – aligns with the same audience on the Shorts feed. |
-
----
-
-## 📽️ 3️⃣ The Apothecary Diaries S3 – “Not Illness… POISON.”
+## 🎬 Clip 2 – Black Clover S2 “Spell Impact → Stunned Face”  
 
 | Item | Details |
 |------|---------|
-| **TikTok captions** (3‑4) | 1. “Poison not illness – mind blown 🧪😳” <br>2. “Maomao’s detective moment is everything 🔍” <br>3. **“When the truth hits like tea 🍵💥”** <br>4. **“Did you spot the poison before she did?”** |
-| **On‑screen hook text** (≤6 words) | **Poison Revealed: Not Illness!** |
-| **Hashtags** (5‑6) | `#ApothecaryDiaries` `#Anime` `#Mystery` `#Maomao` `#Poison` `#AnimeEdit` |
-| **YouTube Shorts title** (≤60 chars) | **Apothecary Diaries S3: The Poison Reveal** |
-| **Best posting time (NY)** | **TikTok 12:30 pm EST** – midday scroll when anime fans are on break and looking for fresh episode clips.<br>**YouTube Shorts 1:00 pm EST** – captures the same audience on Shorts before the afternoon dip. |
+| **TikTok captions** | 1️⃣ “Spell charge… then total silence 🌀” <br>2️⃣ “Impact frame you can’t miss!” <br>3️⃣ “The magic strikes back harder 🔥” <br>4️⃣ **Question:** “Which spell combo blew your mind the most? ✨” |
+| **On‑screen hook text** | **POV: YOU THOUGHT IT WAS OVER…** |
+| **Hashtags** | `#BlackClover` `#AnimeTok` `#SpellImpact` `#Shonen` `#MagicMoment` `#Shorts` |
+| **YouTube Shorts title** | **Black Clover S2 – Spell Impact That Shocks** |
+| **Best posting time (NY EST)** | **TikTok:** **8:00 PM** – anime fans are active after dinner. <br>**YouTube Shorts:** **1:00 PM** – lunchtime binge for the anime community. |
 
----
+---  
 
-### Quick posting order (as suggested)
+## 🎬 Clip 3 – Overgeared Ep 11 “System Upgrade → First Clean Hit”  
 
-1️⃣ **Overgeared EP10** – 1 pm EST (TikTok) → 1:30 pm EST (Shorts)  
-2️⃣ **GTA VI POV** – 6:30 pm EST (TikTok) → 7:00 pm EST (Shorts)  
-3️⃣ **Apothecary Diaries S3** – 12:30 pm EST (TikTok) → 1:00 pm EST (Shorts)
+| Item | Details |
+|------|---------|
+| **TikTok captions** | 1️⃣ “When the limit finally breaks 🚀” <br>2️⃣ “New rank flashing – pure hype” <br>3️⃣ “That smirk says ‘I’m unstoppable’ 😏” <br>4️⃣ **Question:** “What’s your favorite power‑up moment in Overgeared? ⚔️” |
+| **On‑screen hook text** | **THE MOMENT HE BREAKS HIS LIMIT** |
+| **Hashtags** | `#Overgeared` `#Isekai` `#PowerUp` `#AnimeEdit` `#LevelUp` `#Shorts` |
+| **YouTube Shorts title** | **Overgeared Ep 11 – Limit Break & First Clean Hit** |
+| **Best posting time (NY EST)** | **TikTok:** **6:30 PM** – after‑school/after‑work peak for anime viewers. <br>**YouTube Shorts:** **11:00 AM** – mid‑morning scroll when fans check Shorts before lunch. |
 
-These times hit the highest engagement windows for each audience segment while keeping the daily flow smooth for Claude’s editing schedule. 🎬🚀
+---  
+
+*All captions are short, punchy, and include a comment‑driving question. Hashtags blend high‑volume tags with niche ones to maximize discoverability while staying within platform limits.*
