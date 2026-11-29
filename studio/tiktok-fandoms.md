@@ -2,24 +2,161 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## TikTok‑Ready Fandom Pulse (Week of 28 Nov 2026)  
+## What’s “most active this week” (based on your repo scans)
+**Note:** I can’t directly measure *TikTok* activity from the data you provided (no per-title TikTok scanner output). So I’m inferring likely TikTok buzz from:  
+- **AniList / MyAnimeList “RELEASING/airs”** (strongest signal for weekly posting bursts)  
+- **Twitch + Google Trends + Wikipedia most-read** (secondary buzz signals for games/major mainstream titles)
 
-| # | Title (movie / game / anime) | Why it’s hot **now** | Hot TikTok hashtags (most‑used) | Moment that **clips 30‑40 s** well | Source link (official / trailer / episode) | Oversaturation? |
-|---|------------------------------|----------------------|--------------------------------|-----------------------------------|-------------------------------------------|-----------------|
-| 1 | **Grand Theft Auto VI** (game) | Wikipedia’s “most‑read” list shows **109 k** views yesterday – the *launch trailer* just dropped on 27 Nov and fans are flooding TikTok with “first‑play” reactions. | `#GTA6`, `#GTA6Trailer`, `#GTA6FirstLook`, `#RockstarGames` | **First 15 s of the opening chase** (city skyline → police siren) → cut to the *“steal the car”* moment, then end on the **“Press X to start”** prompt for a strong re‑watch loop. | **Yes** – dozens of creators already posting the same 5‑second clip. |
-| 2 | **One Piece** (anime) – Episode 1181 (airing 3 Jan 2027) | AniList shows **773 k** fans, and the weekly “New World Arc Finale” teaser (released 26 Nov) is trending on TikTok. | `#OnePiece`, `#OnePieceFinale`, `#LuffyVs`, `#AnimeTikTok` | **Luffy’s “Gear 5 Full‑Body Flash”** (the moment the light bursts and the screen shakes) – 8 s of pure visual impact, followed by the **enemy’s shocked reaction** (≈ 12 s), then a quick **“Will he win?”** text overlay. | **Medium** – many clips of the flash, but the reaction cut is still fresh. |
-| 3 | **The Apothecary Diaries S3** (anime) | New episode (ep 10) aired 4 Dec 2026; fans are dissecting the **“Poison Reveal”** scene that sparked a meme wave. | `#ApothecaryDiaries`, `#PoisonScene`, `#AnimeDrama`, `#MangaToAnime` | **The moment the protagonist holds up the vial** (≈ 6 s) → cut to the **villain’s gasp** (≈ 4 s) → end on the **“What will happen next?”** freeze‑frame with a sound‑effect sting. | Low – still early in the season, few clips exist. |
-| 4 | **Black Clover Season 2** (anime) | AniList trending score 573, episode 10 (5 Dec) just released the **“Wizard King’s Sword‑Burst”** battle. | `#BlackClover`, `#WizardKing`, `#AnimeFight`, `#MagicClash` | **Wizard King’s signature sword slash** (slow‑mo + spark effect, ~ 7 s) → cut to **Asta’s shocked face** (~ 3 s) → finish with a **“Did you see that?”** caption and a beat‑drop. | Medium – a few creators already using the slash, but the reaction angle is under‑used. |
-| 5 | **Avengers: Doomsday** (movie) | Wikipedia “most‑read” shows 69 k views on 28 Nov; a **new teaser** (released 27 Nov) leaked a **“Infinity Gauntlet‑shatter”** moment that fans are looping. | `#AvengersDoomsday`, `#MarvelTikTok`, `#GauntletShatter`, `#MCU` | **The Gauntlet cracking** (≈ 5 s) → cut to **the hero’s gasp** (≈ 3 s) → end on the **“Is this the end?”** text with a cinematic sting. | **Yes** – dozens of meme‑style loops already posted. |
-| 6 | **Blade Runner 2099** (movie) | Wikipedia shows 74 k reads; a **mid‑night “Neon City” trailer** was released 27 Nov, and the synth‑wave opening is being used for aesthetic clips. | `#BladeRunner2099`, `#Cyberpunk`, `#NeonCity`, `#FutureFilm` | **First 12 s of the rain‑slick street** (neon signs, flying cars) → cut to **the protagonist’s close‑up** (4 s) → finish with a **“What’s next?”** glitch overlay. | Low – trailer is fresh, few clips exist. |
-| 7 | **You Can See Everything** (film) – “must‑see” buzz in UK Google Trends | UK Trend “you can see everything where to watch” (≈ 500 views) indicates a **viral mystery‑thriller** just released on streaming. | `#YouCanSeeEverything`, `#MysteryFilm`, `#TikTokMovie`, `#MustWatch` | **Opening “camera‑pan” that reveals a hidden clue** (≈ 8 s) → cut to **the protagonist’s shocked reaction** (≈ 4 s) → end with a **“Did you notice?”** caption. | Low – film just dropped, clip space open. |
-| 8 | **Steam – Cyberpunk 2077: Phantom Liberty** (game DLC) | New DLC released 28 Nov; gamers are posting the **“Night City rooftop chase”** highlight. | `#Cyberpunk2077`, `#PhantomLiberty`, `#GamingTikTok`, `#NightCity` | **First 10 s of the rooftop sprint** (neon lights, music beat) → cut to **the “kill‑cam”** (≈ 5 s) → end on a **“Can you beat this?”** challenge text. | Medium – a few creators posting the same chase, but the kill‑cam angle is fresh. |
+I’ll also flag **oversaturated** titles (likely already heavily clipped).
 
-### How to use this list
-1. **Pick a title with low‑to‑medium saturation** (e.g., *Apothecary Diaries S3*, *Blade Runner 2099*, *You Can See Everything*) for quick virality.
-2. **Grab the exact timestamps** from the source (trailer or episode) and keep any single‑source stretch under ~ 6 seconds to stay transformative.
-3. **Add on‑screen credit** (movie/series title) and a short hook text (e.g., “Did you see that?”) in the first 2 seconds.
-4. **End on a strong beat** (sound‑effect, freeze‑frame, or question) to encourage re‑watch and comments.
-5. **Use the hashtags** listed; combine a “big‑tag” (`#GTA6`) with a niche tag (`#GTA6FirstLook`) to reach both broad and fan‑specific audiences.  
+---
 
-Happy clipping! 🚀
+## 1) BLACK CLOVER (Season 2) — Anime
+**Why fans care now (buzz trigger):** Actively **RELEASING**; your scan shows **ep 10 airs 2026-12-05** and it’s trending on AniList right now. That usually drives a daily meme/edit cycle.  
+**Most common hashtags (suggested from fandom norms; verify on TikTok search):**
+- #BlackClover
+- #BlackCloverAnime
+- #Asta
+- #Yuno  
+**Moment to clip (30–40s montage plan):**
+- Opening hook: pick the **latest episode’s biggest fight beat** (the moment the action peaks—spell impacts / transformation / sudden power-up).
+- Structure: **3 micro-beats** in story order:
+  1) “setup” shot (rival appears / Asta commits)  
+  2) “power spike” (spell name or visual transformation)  
+  3) “finisher” (impact + stunned reaction)
+- Final beat: end on **Asta’s expression + a short caption** like “Bro had zero reason to win… and still did.”
+**Source link (scan source):** https://anilist.co/anime/195604  
+**Oversaturated?** **Medium–High** (Black Clover has a big clip/AMV pipeline, but fresh episodes keep it alive.)
+
+---
+
+## 2) THE APOTHECARY DIARIES (Season 3) — Anime
+**Why fans care now:** AniList shows it as **RELEASING** and MyAnimeList says **airs Friday 23:00 JST** (seasonal burst posting).  
+**Hashtags:**
+- #TheApothecaryDiaries
+- #Maomao
+- #Jinshi
+- #Anime  
+**Moment to clip:**
+- Hook: **Maomao being underestimated** → immediate cut to her **calm “I know exactly what this is”** vibe (quick reaction montage).
+- Montage beats (short, unbroken stretches only):
+  1) problem introduced (poison/illness/object detail)  
+  2) Maomao’s diagnostic reasoning (close-ups)  
+  3) resolution reveal (success + shock)
+- Final beat: “The smartest person in the room… and nobody noticed.”
+**Source link:** https://anilist.co/anime/195516  
+**Oversaturated?** **Medium** (less fight-saturation than shonen, good contrast for virality).
+
+---
+
+## 3) ONE PIECE — Anime
+**Why fans care now:** MyAnimeList shows it’s **airs Sunday 23:15 JST** and AniList shows huge fanbase + still **RELEASING** status. Weekly episodes = reposting/recap demand.  
+**Hashtags:**
+- #OnePiece
+- #Luffy
+- #StrawHats
+- #Gear5 (use only if the clip actually matches)  
+**Moment to clip (safe general approach):**
+- Hook: choose a **new-episode “signature moment”** (the panel-to-motion moment fandom instantly quotes—often a reveal or decisive attack).
+- Montage:
+  1) reaction shots (shock/laughter/fear)  
+  2) decisive swing/charge  
+  3) aftermath (silence + crowd stunned)
+- Final beat: end on the **most “replayable” line visually** (use on-screen captions—don’t rely on exact dialogue).
+**Source link:** https://myanimelist.net/anime/21  
+**Oversaturated?** **High** (but you can win by clipping *the specific new episode’s* freshest beat).
+
+---
+
+## 4) OVERGEARED — Anime
+**Why fans care now:** AniList shows **RELEASING**, trending score 121, and **ep 10 airs 2026-11-29** (very “this week” friendly).  
+**Hashtags:**
+- #Overgeared
+- #VRMMO
+- #Anime  
+- #ProgressionFantasy (optional; check what fits on TikTok)  
+**Moment to clip:**
+- Hook: pick the **first big in-episode win/skill showcase** (players leveling / gear swap / ability reveal).
+- Montage beats:
+  1) strategy thought (UI + intent)  
+  2) execution (combo / boss lock-on)  
+  3) payoff (boss/mechanics fail + teammates reactions)
+- Final beat: “He didn’t out-grind you. He out-USED you.”
+**Source link:** https://anilist.co/anime/212888  
+**Oversaturated?** **Low–Medium** (smaller fandom than One Piece—easier to stand out).
+
+---
+
+## 5) STEEL BALL RUN (JoJo’s Bizarre Adventure) — Anime
+**Why fans care now:** Your MyAnimeList entry shows **Steel Ball Run** as top airing right now (high attention funnel), and it’s inherently clip-friendly (poses, combat choreography).  
+**Hashtags:**
+- #SteelBallRun
+- #JoJo
+- #JojosBizarreAdventure
+- #Stands  
+**Moment to clip:**
+- Hook: **Stand/ability reveal moment** (the instant the power becomes “real” on screen).
+- Montage:
+  1) reveal (close-up visual cue)  
+  2) consequence (opponent reaction)  
+  3) escalation (next beat that forces a rematch)
+- Final beat: end on a **face/pose** frame + bold text overlay: “That’s the whole gimmick. That’s why it works.”
+**Source link:** https://myanimelist.net/anime/61469  
+**Oversaturated?** **Medium–High** (JoJo is constantly clipped, but SBR-specific beats can still pop).
+
+---
+
+## 6) GRAND THEFT AUTO VI — Game / mainstream culture
+**Why fans care now:** Twitch shows it as **#1 by viewers** in your scan, and your Wikipedia most-read includes **Grand Theft Auto VI** with high yesterday reads. (That combination screams ongoing viral clips + drama/updates.)  
+**Hashtags:**
+- #GTA6
+- #Gaming
+- #RockstarGames
+- #ViceCity (if you use Vice City visuals)  
+**Moment to clip (transformative, non-quote-heavy):**
+- Hook: use a **“system glitch / fail / chaos” gameplay moment** (or stream highlight moment—*only if you can legally source the footage from existing creators/official channels*).
+- Montage:
+  1) chaos trigger (player decision)  
+  2) escalating consequence (wanted level / chase / physics)  
+  3) unexpected recovery (comedic save or clutch escape)
+- Final beat: “This is why everyone keeps coming back.”
+**Source link (scan sources):**
+- Twitch list (top game): (no direct URL in your snippet)  
+- Wikipedia most-read: (no direct URL in your snippet)  
+**Oversaturated?** **High** (massive mainstream saturation—still, humor/chaos edits are evergreen).
+
+---
+
+## 7) XBOX GAME PASS — Game platform (watch for trailer/release cycle)
+**Why fans care now:** Google Trends spike in the last 24h (US) for **“Xbox Game Pass … Coming Soon In December 2026”** indicates fans searching for what’s dropping. Even though this isn’t a single title, it drives cross-fandom clip waves.  
+**Hashtags:**
+- #GamePass
+- #Xbox
+- #Gaming
+- #WhatToPlay  
+**Moment to clip:**
+- “New-to-GamePass reaction” edit: montage of **three genre trailers** (match what’s actually in the Game Pass list—needs confirmation from the specific article on release day).
+- Hook: “If you’re on Game Pass… you need to see THIS.”
+- Final beat: “December is stacked. Pick your mood.”
+**Source link:** (Google Trends entries provided in your scan only; no direct link included.)  
+**Oversaturated?** **Low** (platform recaps are less saturated than specific AAA games—if you keep it fast and mood-based).
+
+---
+
+## 8) BLACK CLOVER / Demon Slayer “edit pipeline overlap” (YouTube evidence) — caution
+Your YouTube “movie/anime edit” list shows Demon Slayer/ Tanjiro edits trending heavily recently on Shorts, which often spills into TikTok *but your repo doesn’t confirm TikTok this week*.  
+**Recommendation:** Don’t rank Demon Slayer above the actively airing items unless you confirm TikTok repost volume for **this week’s** episode/clip cycle.
+
+If you want, I can produce an alternate list that swaps in **Demon Slayer**—but I’d need *some* TikTok-side signal beyond YouTube-only data.
+
+---
+
+# Quick oversaturated ranking (most to least)
+**High:** One Piece, GTA VI, JoJo (SBR can be medium-high), Black Clover (mid-high)  
+**Medium:** The Apothecary Diaries, Steel Ball Run  
+**Low–Medium:** Overgeared, Game Pass platform recap
+
+---
+
+## Next step (so Claude can cut accurately)
+For each of the top 5 anime picks, tell me which **exact episode number** you want to clip (or I can choose “the most recent airing” from the schedules you already have). Without the episode’s exact scenes, we risk missing the true “viral moment” and landing on generic action.
