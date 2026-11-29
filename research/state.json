@@ -1,5 +1,17 @@
 {
   "covered": [
+    "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/",
+    "https://computeruser.com/openai-and-microsoft-release-new-ai-models-as-nvidia-and-anthropic-dominate-headlines",
+    "https://zicq.com/articles/n-98c8147cfa7bd808574a4b72667206d1-Thinking-Machines-Lab-Launches-Inkling-2.html",
+    "https://www.zeniteq.com/news/z-ai-launches-glm-5-4-with-a-loop-transformer-pe0yo5",
+    "https://www.zeniteq.com/news/sakana-ai-announces-30b-namazu-small-reasoning-model-n0tjcd",
+    "https://www.deai.org/news/gemini-4-api-price-doubling",
+    "https://twitter.com/complex_maths/status/2126864616538165581",
+    "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+    "https://shattered.io/free-llm-api-open-source-ai-models-weights-0-hosting-from-0-15-2026/",
+    "https://www.phoronix.com/news/AMD-GAIA-0.27",
+    "https://ochtendkrant.be/en/2026-11-29/jdk-28-functiebevriezing-3-december",
+    "https://dev.to/hleliofficiel/rust-1100-is-out-the-never-type-allocators-and-cargo-dependency-cooldowns-1pei",
     "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
     "https://beijingpost.com/amzevp-china-s-moonshot-s-kimi-k3-narrows-the-gap-with-anthropic-through-scale-openness-and-lower-cost",
     "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -219,6 +231,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-11-28",
-  "lastNotion": "2026-11-28"
+  "lastRun": "2026-11-29",
+  "lastNotion": "2026-11-29"
 }
