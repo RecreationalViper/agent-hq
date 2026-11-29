@@ -465,7 +465,7 @@ async function storeFacts(q, ctx) {
 }
 const STOP = new Set("the and for you your are can how what with this that have does from about when where which will would should could there their them they our out any all get got just like want need into was were been its it's than then also more most some such very".split(" "));
 
-const timeout = () => AbortSignal.timeout(25000);
+const timeout = (ms = 10000) => AbortSignal.timeout(ms);
 async function openAiStyle(url, key, model, system, history, extra = {}) {
   const r = await fetch(url, { method: "POST", signal: timeout(), headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
     body: JSON.stringify({ model, messages: [{ role: "system", content: system }, ...history], max_tokens: 1400, temperature: 0.5, ...extra }) });
@@ -476,7 +476,7 @@ async function openAiStyle(url, key, model, system, history, extra = {}) {
 async function groqChat(env, system, history) {
   if (!env.GROQ_API_KEY) throw new Error("no key");
   const errs = [];
-  for (const [model, extra] of [["openai/gpt-oss-120b", { reasoning_effort: "low" }], ["llama-3.3-70b-versatile", {}], ["openai/gpt-oss-20b", { reasoning_effort: "low" }], ["meta-llama/llama-4-scout-17b-16e-instruct", {}], ["qwen/qwen3-32b", { reasoning_effort: "none" }]]) {
+  for (const [model, extra] of [["llama-3.3-70b-versatile", {}], ["llama-3.1-8b-instant", {}], ["mixtral-8x7b-32768", {}], ["gemma2-9b-it", {}]]) {
     try { const t = await openAiStyle("https://api.groq.com/openai/v1/chat/completions", env.GROQ_API_KEY, model, system, history, extra); if (t) return t; }
     catch (e) { errs.push(e.message.slice(0, 60)); if (!/HTTP (429|413|404|5\d\d)/.test(e.message)) throw e; }
   }
@@ -486,7 +486,7 @@ async function geminiChat(env, system, history) {
   if (!env.GEMINI_API_KEY) throw new Error("no key");
   const contents = history.map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
   let last = "gemini: no model answered";
-  for (const model of ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest"]) {
+  for (const model of ["gemini-2.0-flash", "gemini-1.5-flash", "gemini-1.5-flash-8b"]) {
     // newer flash models reject thinkingBudget (HTTP 400): ask once with it, once without
     for (const thinking of [{ thinkingBudget: 0 }, null]) {
       const generationConfig = { maxOutputTokens: 1400, temperature: 0.5, ...(thinking ? { thinkingConfig: thinking } : {}) };
