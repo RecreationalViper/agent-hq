@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T23:48:15.862Z",
-  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T07:44:02.983Z",
+  "date": "2026-11-29",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,169 +9,15 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 18,
-  "rateRemaining": 8,
-  "newItems": 3,
+  "apiCalls": 16,
+  "rateRemaining": 4996,
+  "newItems": 0,
   "blockedToday": 0,
-  "shortlist": [
-    {
-      "name": "zhouxiaoka/autoclip",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "stars": 18117,
-      "forks": 2584,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-11-28T15:53:02Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "adopt",
-      "reasons": [
-        "18,117 stars",
-        "updated this week",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "LLMQuant/awesome-trading-agents",
-      "url": "https://github.com/LLMQuant/awesome-trading-agents",
-      "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.",
-      "stars": 1043,
-      "forks": 188,
-      "language": "",
-      "license": "CC0-1.0",
-      "pushedAt": "2026-11-28T17:45:08Z",
-      "category": "skills",
-      "score": 62,
-      "tier": "watch",
-      "reasons": [
-        "1,043 stars",
-        "updated this week",
-        "CC0-1.0 license"
-      ],
-      "flags": [],
-      "skillFiles": false,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "Jakeschincariol/replica-skill",
-      "url": "https://github.com/Jakeschincariol/replica-skill",
-      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-      "stars": 10907,
-      "forks": 2018,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-10-03T12:07:53Z",
-      "category": "skills",
-      "score": 61,
-      "tier": "watch",
-      "reasons": [
-        "10,907 stars",
-        "MIT license",
-        "well established"
-      ],
-      "flags": [
-        "tos-risk"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "shortlist": [],
   "watched": [],
   "newborn": [],
   "byCategory": {
-    "skills": [
-      {
-        "name": "zhouxiaoka/autoclip",
-        "url": "https://github.com/zhouxiaoka/autoclip",
-        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-        "stars": 18117,
-        "forks": 2584,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2026-11-28T15:53:02Z",
-        "category": "skills",
-        "score": 82,
-        "tier": "adopt",
-        "reasons": [
-          "18,117 stars",
-          "updated this week",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
-        ],
-        "flags": [],
-        "skillFiles": true,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "LLMQuant/awesome-trading-agents",
-        "url": "https://github.com/LLMQuant/awesome-trading-agents",
-        "description": "Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.",
-        "stars": 1043,
-        "forks": 188,
-        "language": "",
-        "license": "CC0-1.0",
-        "pushedAt": "2026-11-28T17:45:08Z",
-        "category": "skills",
-        "score": 62,
-        "tier": "watch",
-        "reasons": [
-          "1,043 stars",
-          "updated this week",
-          "CC0-1.0 license"
-        ],
-        "flags": [],
-        "skillFiles": false,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "Jakeschincariol/replica-skill",
-        "url": "https://github.com/Jakeschincariol/replica-skill",
-        "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
-        "stars": 10907,
-        "forks": 2018,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2026-10-03T12:07:53Z",
-        "category": "skills",
-        "score": 61,
-        "tier": "watch",
-        "reasons": [
-          "10,907 stars",
-          "MIT license",
-          "well established"
-        ],
-        "flags": [
-          "tos-risk"
-        ],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []

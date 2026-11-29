@@ -1,20 +1,10 @@
-# GitHub Radar — 2026-11-28
+# GitHub Radar — 2026-11-29
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (3)
+## Start here (0)
 
-- **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)** 🟢 ADOPT · score 82/100 · ⭐ 18,117 · MIT · updated 0d ago
-  - AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪…
-  - Why: 18,117 stars; updated this week; MIT license; well established; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
-- **[LLMQuant/awesome-trading-agents](https://github.com/LLMQuant/awesome-trading-agents)** 🟡 WATCH · score 62/100 · ⭐ 1,043 · CC0-1.0 · updated 0d ago
-  - Curated list of LLM-driven trading agents, MCP servers, and agent skills for market research, strategy, and execution.
-  - Why: 1,043 stars; updated this week; CC0-1.0 license
-- **[Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)** 🟡 WATCH · score 61/100 · ⭐ 10,907 · MIT · updated 56d ago
-  - Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
-  - Why: 10,907 stars; MIT license; well established
-  - Watch out: unofficial/scraping based — may break or breach terms
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
 ## Agent skills you could install (0)
 
