@@ -255,8 +255,7 @@ const EXTRA = [
   ["Mistral", "MISTRAL_API_KEY", "https://api.mistral.ai/v1", ["ministral-14b-latest", "ministral-8b-latest", "open-mistral-nemo"]],
   ["SambaNova", "SAMBANOVA_API_KEY", "https://api.sambanova.ai/v1", ["DeepSeek-V3.1", "gpt-oss-120b", "Meta-Llama-3.3-70B-Instruct"]],
   ["Cerebras", "CEREBRAS_API_KEY", "https://api.cerebras.ai/v1", ["gpt-oss-120b", "llama-3.3-70b"]],
-  ["SiliconFlow", "SILICONFLOW_API_KEY", "https://api.siliconflow.com/v1", ["Qwen/Qwen3-8B", "THUDM/GLM-4-9B-0414", "THUDM/glm-4-9b-chat", "Qwen/Qwen2.5-7B-Instruct", "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B", "internlm/internlm2_5-7b-chat"]],
-  ["SiliconFlow-CN", "SILICONFLOW_API_KEY", "https://api.siliconflow.cn/v1", ["Qwen/Qwen3-8B", "THUDM/GLM-4-9B-0414", "THUDM/glm-4-9b-chat", "Qwen/Qwen2.5-7B-Instruct", "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B", "internlm/internlm2_5-7b-chat"]],
+  ["SiliconFlow", "SILICONFLOW_API_KEY", "https://api.siliconflow.com/v1", ["Qwen/Qwen3-8B", "Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen3-14B", "zai-org/GLM-4.5-Air", "openai/gpt-oss-20b"]],
   ["DeepSeek", "DEEPSEEK_API_KEY", "https://api.deepseek.com/v1", ["deepseek-chat"]],
   ["Pollinations", "POLLINATIONS_API_KEY", "https://gen.pollinations.ai/v1", ["openai", "mistral", "openai-fast"]]
 ];
@@ -277,7 +276,7 @@ function extraProvider([name, env, base, models]) {
         if (!out) throw new Error(`${name} returned an empty reply`);
         console.log(`  answered by backup AI: ${name} ${model}`);
         return out;
-      } catch (e) { lastErr = e; if (e.status === 401) break; } // 402/403 on one model: another may still be free
+      } catch (e) { lastErr = e; console.log(`  ${name} ${model} failed: ${e.message}`); if (e.status === 401) break; } // 402/403 on one model: another may still be free
     }
     throw lastErr || new Error(`${name} could not answer`);
   };
