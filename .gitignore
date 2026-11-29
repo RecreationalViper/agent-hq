@@ -3,3 +3,5 @@ content/*/*.pdf
 content/*/_*.html
 .film/
 __pycache__/
+video-toolkit/
+.claude/skills/editing-videos/library/
