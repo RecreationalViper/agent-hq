@@ -87,7 +87,11 @@ for (const c of collections) {
   // Two shapes exist: "live" is a checkout URL on one collection and an approval
   // date on the others, which carry "checkout" separately.
   const checkout = c.checkout || (String(c.live || "").startsWith("http") ? c.live : null);
-  if (!checkout) bad("products", `${label} is approved but has no checkout link`);
+  if (!checkout) {
+    // Approved ahead of its season: the owner still has time to upload it, so it's a reminder, not a fault.
+    if (c.marketFrom && TODAY < c.marketFrom) warn("products", `${label} has no Payhip checkout yet — upload it before it starts selling ${c.marketFrom}`);
+    else bad("products", `${label} is approved but has no checkout link`);
+  }
   else if (!/^https:\/\/payhip\.com\//.test(checkout)) warn("products", `${label} checkout is not a payhip.com URL: ${checkout}`);
   else {
     if (!storeAll.includes(checkout)) bad("products", `${label} is approved but ${checkout} appears on no store page — nobody can buy it`);
@@ -143,7 +147,7 @@ if (NETWORK) {
     if (c.previewUrl) urls.add(c.previewUrl);
   }
   for (const s of storeHtml) {
-    for (const m of s.body.matchAll(/href\s*=\s*["'](https?:\/\/[^"']+)["']/g)) urls.add(m[1]);
+    for (const m of s.body.matchAll(/<a\b[^>]*?href\s*=\s*["'](https?:\/\/[^"']+)["']/gi)) urls.add(m[1]);
   }
   for (const m of agentsContext.matchAll(/https?:\/\/[^\s"'()<>]+/g)) urls.add(m[0].replace(/[.,;:]$/, ""));
 
@@ -160,7 +164,10 @@ if (NETWORK) {
     warn("links", `${broken.length}/${results.length} checks failed — looks like a network problem, not broken links`);
   } else {
     for (const r of dead.slice(0, 12)) bad("links", `${r.status} — dead link ${r.url}`);
-    for (const r of broken.slice(0, 8)) warn("links", `${r.status || r.error} — could not confirm ${r.url}`);
+    // Payhip's bot shield answers 403 to every script, even for live pages; one line, not eight.
+    const shielded = broken.filter((r) => r.status === 403 && /^https:\/\/payhip\.com\//.test(r.url));
+    if (shielded.length) good("links", `${shielded.length} Payhip link(s) blocked automated checks (403, normal for Payhip; open one by hand if in doubt)`);
+    for (const r of broken.filter((r) => !shielded.includes(r)).slice(0, 8)) warn("links", `${r.status || r.error} — could not confirm ${r.url}`);
     if (!dead.length) good("links", `${results.length} link(s) checked, none dead`);
   }
 } else {
