@@ -1,10 +1,24 @@
 # GitHub Radar — 2026-11-30
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 28 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+- **[openlit/openlit](https://github.com/openlit/openlit)** 🟡 WATCH · score 60/100 · ⭐ 3,113 · Apache-2.0 · updated 0d ago
+  - Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU …
+  - Why: 3,113 stars; updated this week; Apache-2.0 license
+  - Watch out: needs a machine running, not phone-only
+
+## New inside repos you watch (4)
+
+- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
+  - Added: [skills/flowstudio-power-apps-canvas-edit/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/flowstudio-power-apps-canvas-edit/SKILL.md)
+- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
+  - Added: [skills/flowstudio-power-apps-canvas-mcp/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/flowstudio-power-apps-canvas-mcp/SKILL.md)
+- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
+  - Added: [skills/flowstudio-power-apps-canvas-read/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/flowstudio-power-apps-canvas-read/SKILL.md)
+- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
+  - Added: [see the commit](https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67)
 
 ## Agent skills you could install (0)
 

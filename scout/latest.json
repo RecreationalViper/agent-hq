@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:30:43.631Z",
+  "generatedAt": "2026-11-30T14:02:51.371Z",
   "date": "2026-11-30",
   "token": true,
   "searches": {
@@ -9,16 +9,175 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 16,
-  "rateRemaining": 4996,
-  "newItems": 0,
+  "apiCalls": 28,
+  "rateRemaining": 9,
+  "newItems": 5,
   "blockedToday": 0,
-  "shortlist": [],
-  "watched": [],
+  "shortlist": [
+    {
+      "name": "openlit/openlit",
+      "url": "https://github.com/openlit/openlit",
+      "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
+      "stars": 3113,
+      "forks": 500,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-11-30T10:37:27Z",
+      "category": "enhancement",
+      "score": 60,
+      "tier": "watch",
+      "reasons": [
+        "3,113 stars",
+        "updated this week",
+        "Apache-2.0 license"
+      ],
+      "flags": [
+        "self-host-required"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
+  "watched": [
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41688,
+      "forks": 5468,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T03:40:53Z",
+      "category": "skills",
+      "score": 94,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/flowstudio-power-apps-canvas-edit/SKILL.md",
+        "41,688 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/flowstudio-power-apps-canvas-edit/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41688,
+      "forks": 5468,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T03:40:53Z",
+      "category": "skills",
+      "score": 94,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/flowstudio-power-apps-canvas-mcp/SKILL.md",
+        "41,688 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/flowstudio-power-apps-canvas-mcp/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41688,
+      "forks": 5468,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T03:40:53Z",
+      "category": "skills",
+      "score": 94,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/flowstudio-power-apps-canvas-read/SKILL.md",
+        "41,688 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/flowstudio-power-apps-canvas-read/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41688,
+      "forks": 5468,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T03:40:53Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "adopt",
+      "reasons": [
+        "3 more new skill file(s) in this repo",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
+    }
+  ],
   "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [],
+    "enhancement": [
+      {
+        "name": "openlit/openlit",
+        "url": "https://github.com/openlit/openlit",
+        "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
+        "stars": 3113,
+        "forks": 500,
+        "language": "TypeScript",
+        "license": "Apache-2.0",
+        "pushedAt": "2026-11-30T10:37:27Z",
+        "category": "enhancement",
+        "score": 60,
+        "tier": "watch",
+        "reasons": [
+          "3,113 stars",
+          "updated this week",
+          "Apache-2.0 license"
+        ],
+        "flags": [
+          "self-host-required"
+        ],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "free-tokens": [],
     "efficiency": []
   },
@@ -69,6 +228,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 6
   }
 }
