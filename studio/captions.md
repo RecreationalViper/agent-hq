@@ -6,82 +6,76 @@
 
 ---
 
-## Clip 1 — Grand Theft Auto VI  
-**Audio:** Justice – “Flower In A Hurricane (From GTA VI: Original Score)”  
-**Format:** “The Moment When…” rapid-cut + Velocity Edit beat-sync | 35 s
+## 1) Red Dead Redemption 2 — "The Moment Arthur's Composure Breaks"
 
 ### TikTok Captions
-1. Vice City never looked this alive 🌴💥 #GTA6  
-2. That helicopter sweep → convertible glint → bass drop. Rewatched 10x.  
-3. **Which GTA VI trailer frame made you pause?** 👇  
-4. Justice cooked the only OST cut trending before the game even drops.
+1. Arthur Morgan didn't flinch at bullets. This broke him. 😔 #RDR2
+2. The doctor said "months." Arthur said "watch me." 🤠
+3. **What would you do with your last sunrise?**
+4. That eagle scream wasn't random. It was a salute. 🦅
 
 ### On-Screen Hook (6 words max)
-**VICE CITY NEON. BASS DROP. GO.**
+**THE MOMENT HE KNEW IT WAS OVER**
 
 ### Hashtags (5–6)
-#GTA6 #GTAVI #ViceCity #GTA6Leaks #Justice #FlowerInAHurricane
+#RDR2 #RedDeadRedemption2 #ArthurMorgan #RockstarGames #GamingEdits #RDR2Arthur
 
-### YouTube Shorts Title (≤60 chars)
-**GTA VI Trailer 2: Vice City Velocity Edit 🌴💥**
+### YouTube Shorts Title (<60 chars)
+Arthur's Final Ride Broke Me 😔 #RDR2
 
-### Best Post Times (NY)
-- **TikTok:** 12:00 PM — lunch scroll, East Coast gamers active, West Coast waking up  
-- **Shorts:** 3:00 PM — post-school/work Shorts binge window, algorithm favors fresh gaming edits
+### Best Post Times (New York)
+- **TikTok:** 7:30 PM EST — Evening wind-down, RDR2 nostalgia peaks after work/school
+- **YouTube Shorts:** 12:30 PM EST — Lunch-break scroll, algorithm favors gaming shorts midday
 
 ---
 
-## Clip 2 — Avengers: Doomsday (Doctor Doom WWE Crossover)  
-**Audio:** WWE crowd roar → Panchiko “D>E>A>T>H>M>E>T>A>L” drop  
-**Format:** Meme-Template Remix | 32 s
+## 2) Overgeared (Anime) — "Grid Draws the Legendary Sword"
 
 ### TikTok Captions
-1. Doom didn’t walk to the ring. He *arrived*. 😱 #DoctorDoom  
-2. WWE pyro → Latverian throne → Panchiko crunch. The crossover nobody expected.  
-3. **Who wins: MCU Avengers or WWE roster?** 👇  
-4. Survivor Series was yesterday. This edit is the only recap that matters.
+1. Grid just pulled a mythic item OUT OF NOWHERE 🤯 #Overgeared
+2. Episode 10 → Episode 11 in 7 days. The sword changes EVERYTHING.
+3. **How would you react if your UI flashed "LEGENDARY UNLOCKED"?**
+3. That grin. He KNEW he won the second he gripped it. ⚔️
 
 ### On-Screen Hook (6 words max)
-**DOOM WWE ENTRANCE → THRONE. DREAD.**
+**LEGENDARY SWORD: IFRIT UNLOCKED**
 
 ### Hashtags (5–6)
-#AvengersDoomsday #DoctorDoom #MCU #DoomWWE #Panchiko #SurvivorSeries
+#Overgeared #WebNovelAnime #Grid #SwordSummon #Crunchyroll #AnimeEdits
 
-### YouTube Shorts Title (≤60 chars)
-**Doctor Doom WWE Debut → Doomsday Trailer Cut 😱**
+### YouTube Shorts Title (<60 chars)
+Grid Unlocks LEGENDARY Sword Ifrit 🤯 #Overgeared
 
-### Best Post Times (NY)
-- **TikTok:** 7:00 PM — prime-time East Coast, MCU/WWE overlap audience scrolling after dinner  
-- **Shorts:** 8:00 PM — Shorts shelf refresh, high retention on crossover edits late evening
+### Best Post Times (New York)
+- **TikTok:** 8:00 PM EST — Anime Twitter/TikTok overlap, ep 11 hype (Dec 6) building
+- **YouTube Shorts:** 3:00 PM EST — After-school anime crowd, Shorts shelf refresh window
 
 ---
 
-## Clip 3 — The Apothecary Diaries Season 3  
-**Audio:** (POV text overlay — choose sound from rising list; Olivia Rodrigo “the cure” or ASMR mortar-pestle)  
-**Format:** POV Text Overlay + “Choose Your Path” tease | ~30 s
+## 3) One Piece — "Gear 5: The Roar That Shook Onigashima"
 
 ### TikTok Captions
-1. Maomao doesn’t solve mysteries for justice. She solves them because they’re *interesting*. 🧪  
-2. Ep 10 drops Friday. That ledger slam? Still echoes. #ApothecaryDiaries  
-3. **Poison or cure? You decide what’s in the vial.** 👇  
-4. New art style, same chaotic brilliance. Mortar-and-pestle ASMR included.
+1. The drumbeat of liberation. You HEAR it before you see it. 🥁 #OnePiece
+2. Gear 5 isn't a power-up. It's FREEDOM animated. ☀️
+3. **Which Gear 5 moment made you replay it 10x?**
+4. Kaido thought he won. Then the "Drums of Liberation" started. 😤
 
 ### On-Screen Hook (6 words max)
-**SHE SOLVES MYSTERIES FOR FUN.**
+**THE ROAR THAT SHOOK ONIGASHIMA**
 
 ### Hashtags (5–6)
-#薬屋のひとりごと #ApothecaryDiaries #Maomao #Jinshi #AnimeEdit #Fall2026Anime
+#OnePiece #Gear5 #Luffy #WanoArc #AnimeTikTok #OnePiece1071
 
-### YouTube Shorts Title (≤60 chars)
-**Maomao’s Best Line → Ledger Slam 🧪 #ApothecaryDiaries**
+### YouTube Shorts Title (<60 chars)
+Luffy's Gear 5 Roar Shook Onigashima 🥁 #OnePiece
 
-### Best Post Times (NY)
-- **TikTok:** 11:00 AM — anime Twitter/X crossover crowd active, pre-lunch discovery scroll  
-- **Shorts:** 1:00 PM — anime Shorts community lunch break, ep 10 hype building for Friday drop
+### Best Post Times (New York)
+- **TikTok:** 9:00 PM EST — Peak One Piece fandom hours, "elite" community active
+- **YouTube Shorts:** 11:00 AM EST — Morning anime recap scroll, high Shorts CTR for OP clips
 
 ---
 
-### Quick Notes for Claude (Editor)
-- **Clip 1:** Freeze-frame pink convertible roof glint at 0:03–0:05; velocity ramp 1.5×→0.3× on bridge jump at Justice bass drop (0:07).  
-- **Clip 2:** Pure crowd roar first 8 s (no music), hard cut to Panchiko drop at 0:12 on Doom throne shot; digital zoom 1.1× on gauntlet.  
-- **Clip 3:** Subtitle Maomao’s Japanese line (ep 9, 14:22–14:38), smash cut to ledger slam; consider “the cure” instrumental or mortar ASMR bed.
+### Quick Notes for Owner
+- **RDR2:** If "Creep" blocked, use Arthur's Theme (low strings) — swap caption 1 to "No music. Just that breath."  
+- **Overgeared:** Ep 11 drops Dec 6 — schedule a follow-up "reaction" Short for Dec 7 AM.  
+- **One Piece:** Keep source stretches ≤3s; credit "Episode 1071" on-screen for transformative safety.

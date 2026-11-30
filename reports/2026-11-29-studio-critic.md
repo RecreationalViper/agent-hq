@@ -6,50 +6,51 @@
 
 ---
 
-## Clip 1 — Grand Theft Auto VI (Velocity Edit)
+## 1) Red Dead Redemption 2 — "The Moment Arthur's Composure Breaks"
 
-| Metric | Score | Notes |
-|--------|-------|-------|
-| **Hook Strength** | 8/10 | Helicopter sweep → pink convertible glint is instantly readable Vice City. Freeze-frame on the glint is a smart micro-hook. |
-| **Rewatch Value** | 9/10 | Two long unbroken stretches + velocity ramp synced to Justice bass drop at 0:07 creates the "rush" Format #2 demands. Logo slam on bass tail is clean. |
-| **Comment Bait** | 5/10 | "Which GTA VI trailer frame made you pause?" is generic. No specific frame called out, no debate trigger. |
-| **Copyright Risk** | 5/10 | Official trailer footage (promotional) + Justice OST cut. Transformative edit helps, but Rockstar strikes hard on pre-release trailer montages. No gameplay capture = safer, but not safe. |
+| Metric | Score | Why |
+|---|---|---|
+| **Hook strength** | 8/10 | Extreme close-up + breath intake + bold text = instant emotional contract. Loses 2 pts because "THE MOMENT HE KNEW IT WAS OVER" is generic phrasing — could be any tragic protagonist. |
+| **Rewatch value** | 7/10 | Eagle scream + hat removal + single piano note + title card frame = clean loop. Loses pts: the 3 unbroken stretches (ride, campfire, cliff) risk feeling *slow* on repeat if pacing drags. |
+| **Comment bait** | 6/10 | "What would you do with your last sunrise?" is fine but abstract. RDR2 fans comment on *specifics* (Dutch, Micah, the money, John). |
+| **Copyright risk** | 5/10 | **Major issue**: Radiohead "Creep" will almost certainly be blocked/muted on business accounts. Rockstar tolerates transformative edits, but the *music* makes this a strike magnet. Fallback to Arthur's Theme is smart — but the plan builds the entire emotional arc around the "Creep" chorus lift at 26s. |
 
-**One change that would most improve it:**  
-Replace the generic comment hook with a **specific frame callout**: *"That bridge-jump freeze-frame at 0:07 — did you catch the 5-star wanted hint in the HUD?"* Forces a re-watch to verify, drives replies.
+**One change that would most improve it**: **Replace "Creep" with a royalty-free soundalike *before* editing**, and re-time the emotional beats to *that* track's chorus lift. Do not build around music you can't clear.
 
----
-
-## Clip 2 — Avengers: Doomsday (Doctor Doom WWE Crossover)
-
-| Metric | Score | Notes |
-|--------|-------|-------|
-| **Hook Strength** | 9/10 | WWE pyro + cape flare + mask reveal in pure crowd roar (no music) is visceral. Fresh — happened *yesterday*. |
-| **Rewatch Value** | 8/10 | Hard cut to Panchiko crunch on throne shot, digital zoom on gauntlet, Avengers reaction wide, eyes-glow-to-black. Strong "tense → explosive" arc. |
-| **Comment Bait** | 7/10 | "Who wins: MCU Avengers or WWE roster?" crosses two rabid fandoms. Will get replies. |
-| **Copyright Risk** | **2/10** | **Critical flaw.** You're using: (1) WWE Survivor Series footage from *yesterday* (live broadcast, not promotional), (2) Marvel trailer footage, (3) Panchiko track (business-account status unknown). Two major rights holders, one fresh broadcast clip. This gets struck or demonetized fast. |
-
-**One change that would most improve it:**  
-**Drop the WWE footage entirely.** Rebuild as a pure *Avengers: Doomsday* trailer edit using the "I'm a Doctor Doom" meme audio (1M+ TikTok uses, per Format #6) or original sound design. Single IP, same menace, transformative commentary angle. Keep the Panchiko drop on the throne shot — that edit works.
-
-**Verdict on this clip:** **Drop it.** The copyright exposure is unacceptable for a $0-budget operation. Replace with **Black Clover Season 2** (trending per trends.md) using Format #1 "The Moment When…" — Asta's devil-union transformation + spell release, cut to Panchiko's first crunch drop. Single IP (Shueisha/TV Tokyo), high hype, same audio asset, safer.
+**Verdict**: **Keep** — but only if you swap the audio plan *today*. The GTA 6 FOMO spike is real and this format answers "why RDR2?" perfectly.
 
 ---
 
-## Clip 3 — The Apothecary Diaries Season 3 (POV Text Overlay)
+## 2) Overgeared — "Grid Draws the Legendary Sword"
 
-| Metric | Score | Notes |
-|--------|-------|-------|
-| **Hook Strength** | 5/10 | Text hook "SHE SOLVES MYSTERIES FOR FUN" is decent copy but **no visual hook** — starts on dialogue subtitle, not action. Maomao's line (ep 9, 14:22) is talky, not punch-in-the-face. |
-| **Rewatch Value** | 6/10 | Ledger slam payoff + binary "poison or cure" choice works, but the middle stretch (discovery beat) is vague in the plan. No velocity/beat-sync element. |
-| **Comment Bait** | 8/10 | "Poison or cure? You decide what's in the vial" — clean binary, drives replies. Best comment bait of the three. |
-| **Copyright Risk** | 4/10 | Current-season anime footage (ep 9) from streaming source + Olivia Rodrigo "the cure" (business license unknown) or ASMR bed. Two uncertain audio paths, fresh episode footage. |
+| Metric | Score | Why |
+|---|---|---|
+| **Hook strength** | 9/10 | UI stat pop-up + golden particles + sharp *shing* in frame 1 = instantly readable "power-up" visual language. Anime/Shorts native. |
+| **Rewatch value** | 8/10 | Freeze on "OVERGEARED: TRUE" stance + EP 11 countdown card = hard loop trigger. The single swing + 0.8s impact hold is rewatchable. |
+| **Comment bait** | 8/10 | "How would you react if your UI flashed 'LEGENDARY UNLOCKED'?" speaks directly to gamer fantasy. Episode 11 hype (Dec 6) adds urgency. |
+| **Copyright risk** | 4/10 | **Double risk**: A-1 Pictures/Crunchyroll *and* Arctic Monkeys "505". Anime distributors are aggressive; major-label music is blocked on business accounts. The plan has no cleared fallback track named. |
 
-**One change that would most improve it:**  
-**Lead with the ledger slam** (visual impact), *then* cut to Maomao's face/line. Swap the uncertain Olivia Rodrigo track for **mortar-and-pestle ASMR** (original, zero copyright risk) layered under the Panchiko instrumental from Clip 2 — cohesive sonic brand, safe. Also: specify the exact "discovery beat" timestamp so Claude can cut a 6–8s unbroken stretch (Format #3 requires it).
+**One change that would most improve it**: **Cut the Arctic Monkeys plan entirely**. Use the original "Overgeared Main Theme" (driving percussion) — it's *made* for this moment, avoids strikes, and the guitar hits in "505" aren't worth the account risk.
+
+**Verdict**: **Keep** — highest viral ceiling of the three *if* you secure the audio. Episode 11 drops Dec 6; this rides the pre-air wave.
+
+---
+
+## 3) One Piece — "Gear 5: The Roar That Shook Onigashima"
+
+| Metric | Score | Why |
+|---|---|---|
+| **Hook strength** | 5/10 | "THE ROAR THAT SHOOK ONIGASHIMA" is vague — no visual promise, no character beat. Gear 5 clips are oversaturated; you need a *specific* micro-moment (Luffy's laugh, the drum SFX, Kaido's face). |
+| **Rewatch value** | ?/10 | **Plan is incomplete** — cuts off at "Episode 1071 (Luffy's Gear 5 transformation". Cannot score. |
+| **Comment bait** | 5/10 | "Which Gear 5 moment made you replay it 10x?" is generic engagement bait. One Piece comments fight over *power-scaling*, not feelings. |
+| **Copyright risk** | **1/10** | **Toei Animation is the most aggressive copyright enforcer in anime.** They strike transformative edits, Shorts, *reaction videos*. Even 2-second stretches get flagged. "Keep source stretches ≤3s" does not protect you. |
+
+**One change that would most improve it**: **Drop this clip entirely.** The copyright risk is existential for a $0-budget channel with no legal cover. The plan is unfinished. The trend data shows One Piece is "evergreen" — not *spiking* today.
+
+**Instead, make**: **A GTA VI "Vice City Arrival" montage** (Trend Scout #1). The FOMO spike is *live*. Use Rockstar's own trailer footage (fair use: commentary/montage) + royalty-free synthwave. Hook: "GTA 6 made RDR2 hit all-time Steam peak." Structure: 0.5s weapon close-up → 3 trailer beats → "city awake" transition. Credits: "Grand Theft Auto VI © Rockstar Games." This captures the *exact* search traffic Trend Scout confirmed.
 
 ---
 
 ## ONE-LINE VERDICT
 
-**Cut Clip 2 (Avengers: Doomsday WWE crossover) first — replace with Black Clover Season 2 devil-union transformation edit using Panchiko drop; single IP, trending, same audio, zero broadcast-footage risk.**
+**Cut the One Piece clip first — Toei will strike it, the plan is half-written, and the GTA VI FOMO spike deserves that slot today.**

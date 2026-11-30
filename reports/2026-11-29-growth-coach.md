@@ -2,108 +2,60 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 1) Where we stand vs money goals (Shorts monetization paths)
-
-### YouTube Partner Program (YPP) → **Shorts route**
-From your scan (2026-11-29):
-- **Subscribers:** 0  
-- **Total views:** **57** across **19** videos
-
-**Problem:** You’re nowhere near typical YPP thresholds yet.  
-**What to do now:** confirm the *current* Shorts/YPP requirements inside YouTube Studio / the monetization eligibility page—these numbers can change over time and I can’t verify live policy from here.
-
-### TikTok Creator Rewards
-From your scan:
-- **TikTok followers:** 24  
-- No Creator Rewards eligibility shown in your repo data.
-
-**Problem:** You’re likely below follower/view thresholds (not sure which tier you’re applying for).  
-**What to do now:** open TikTok → Creator Tools/Rewards and confirm:
-- eligibility type (follower-based vs video-performance-based),
-- the exact **minimum views** and **minimum videos/time window**,
-- and whether your **video length** affects eligibility.
-
-> ✅ Quick reality check: with YouTube total views at 57 and TikTok still early, today’s focus is **momentum + consistency**, not monetization thresholds.
+# MotionVault — Growth & Monetization Check (2026-11-29)
 
 ---
 
-## 2) The 3 highest-impact actions for today
+## 1) Where we stand vs. money goals
 
-### Action 1 — Post **Clip 1 (GTA VI “The Moment When…”)** first (highest ceiling)
-**Platform:** TikTok + YouTube Shorts  
-**When:** schedule for **your earliest high-activity window** (for most creators: post in the first hour of local morning or early evening). If you don’t know yours yet, pick **one fixed daily slot** and keep it consistent.
+| Program | Current requirements (confirm in-app — they change) | MotionVault today | Gap |
+|---|---|---|---|
+| **YouTube Partner Program (Shorts route)** | • 1,000 subscribers **AND**<br>• 10 M valid public Shorts views in last 90 days | 0 subs · 57 total views (all-time) · 21 Shorts | **Subs: 0 / 1,000**  •  **Views: 57 / 10,000,000** |
+| **TikTok Creator Rewards** (replaced Creator Fund) | • 10,000 followers **AND**<br>• 100,000 video views in last 30 days **AND**<br>• Videos **≥ 1 minute** • 18+ • eligible region • good standing | 26 followers · ~1,500–2,000 views/30 days (est. from last 10 posts) · **all videos 19–56 s** | **Followers: 26 / 10,000**  •  **30-day views: ~2k / 100k**  •  **Length: FAIL (all < 60 s)** |
 
-**Hook (0–2s test):** use the most recognizable Vice City establishing shot, plus an aggressive on-screen promise:
-- Text idea (change per test):  
-  - **Test A:** “THE VICE CITY MOMENT”  
-  - **Test B:** “WAIT… THIS IS REAL?!”  
-**Test plan:** upload the same edit, but change **only** the first 1–2 lines of text + whether you start with the logo moment vs the neon establishing shot.
-
-**What to verify during cutting:** keep the two “story order” stretches unbroken (as planned) and make the final 4–5 seconds a “rewatch trigger” (wanted level / chaos payoff).
+> **Bottom line:** You’re pre-revenue on both. TikTok length rule is the nearest blocker — fix it first.
 
 ---
 
-### Action 2 — Post **Clip 2 (Avengers: Doomsday / Doctor Doom) as TikTok primary**
-**Platform:** TikTok first, then YouTube Shorts 6–12 hours later  
-**When (TikTok):** post during a time you can monitor for 30–60 minutes (you need to spot immediate retention drop-off)
+## 2) Three highest-impact actions for **today**
 
-**Hook (0–2s test):** Doom entrance audio beat + instant cut
-- **Test A:** start on **pyro burst** only (no text)  
-- **Test B:** start on pyro burst with text: **“DOOM ARRIVED.”** (keep it minimal)
-
-**What to change if it flops:** if viewers bounce in the first second, shorten the hook to 0.5–1.0s and start on the mask/eye-reveal beat rather than the walk.
+| # | Action | Exact spec | Why it moves the needle |
+|---|---|---|---|
+| **1** | **Post the RDR2 montage at 11 AM & 7 PM local** (TikTok + YT Shorts + Reels) | • **Hook (0–1.5 s):** Extreme close-up Arthur’s eyes at doctor’s “you don’t have long” line. Text: **THE MOMENT HE KNEW IT WAS OVER**<br>• **Sound:** “Creep” (Radiohead) instrumental chorus lift at 26 s — **test on personal account first**; if blocked, fall back to Arthur’s theme (low strings only)<br>• **Length:** 35 s → **extend to 62 s** by adding 27 s of slow-motion ride-to-cliff + title-card hold (loop bait)<br>• **Caption:** “GTA 6 hype brought me back. This is why RDR2 still hits different. #reddeadredemption2 #arthurmorgan #gta6 #rockstargames” | RDR2 is **spiking right now** (highest Steam concurrent ever from GTA 6 FOMO). “The Moment When…” format + trending sound = algorithm loves it. Posting 2× catches both US lunch & evening scroll. |
+| **2** | **Re-cut the Overgeared clip to ≥ 60 s and schedule 1 PM** | • Keep the UI stat-pop hook + “505” (Arctic Monkeys) guitar hits<br>• **Add 22 s:** pre-hook 3 s black screen with “EP 11 DEC 6” countdown, then extend the swing impact hold to 3 s, add Jishuka reaction close-up, end on 5 s freeze-frame with “OVERGEARED: TRUE” UI<br>• **Caption:** “Grid just unlocked IFRIT. Ep 11 drops Friday. #overgeared #anime #crunchyroll #grid #legendarysword” | Overgeared ep 11 airs **Dec 6** — search traffic rising. 60 s clears TikTok Rewards length gate. |
+| **3** | **Set up YouTube Studio “Shorts Monetization” page & TikTok Creator Center → “Monetization”** | • Open YT Studio → Earn → “Get notified when I’m eligible”<br>• Open TikTok app → Creator Tools → Creator Rewards → “Check eligibility”<br>• Screenshot both requirements pages today | You’ll see the **exact, current thresholds** (they tweak quarterly). No guesswork. |
 
 ---
 
-### Action 3 — Post **Clip 3 (Apothecary Diaries S3 teaser concept)**
-Your clip-plan cuts off before the full structure, so today’s priority is to **finish the edit blueprint in a way Claude can execute quickly**.
+## 3) One risk to fix **this week**
 
-**Goal:** tighter “POV text + discovery + shock” pacing to drive completion.
+**TikTok Creator Rewards requires videos ≥ 60 seconds.**  
+Every MotionVault upload on TikTok is 19–56 s. **You are structurally ineligible until you post ≥ 1-minute videos consistently.**
 
-**Hook test (on-screen text):**
-- **Test A:** “YOU’LL NEVER UNRAVEL THIS TRUTH…”  
-- **Test B:** “THIS IS WHY THEY FEAR HER.”
-
-**Structure requirement (for retention):**
-- 0–2s: tense close-up + text
-- 2–12s: discovery explanation beat (keep one unbroken micro-stretch)
-- 12–30s: reaction expression + hard cut
-- 30–35s: end on shock (no extra fade)
+**Fix:**  
+- Extend **every new edit to 62–68 s** (add 2–3 s holds, a pre-hook countdown, or a post-credit loop frame).  
+- Re-upload the 3 best-performing recent TikToks (Superman/Zod 370 v, Hunger Games 304 v, GTA 6 fav? 294 v) as **“Director’s Cut” 65 s versions** — same hook, longer stretches, new caption “Extended for the details you missed.”  
+- Going forward, **no video under 60 s** on TikTok.
 
 ---
 
-## 3) One key risk to fix today
+## 4) One metric to watch **this week (Nov 29 – Dec 5)**
 
-### Risk: **Reused-content / copycat feel (and possible copyright claims)**
-You’ve already posted multiple movie/game clips across YouTube Shorts and TikTok, and early videos have low performance. That often means:
-- edits aren’t distinctive enough yet (viewers scroll because they’ve “seen this exact clip framing” elsewhere),
-- or the content is too close to source pacing/continuity.
-
-**Fix (practical for today’s edits):**
-- Ensure every upload has **a unique framing signature**: same edit style every time, but the *specific* hook moment + text promise + beat-sync change each video.
-- Keep **single-source stretches short** (your plan already does this—stick to it).
-- Always show **on-screen title/credit** of the source (you already do some of this in the plan).
-
-*(I can’t confirm any strikes/claims from your repo stats—so I’m flagging the likely risk based on early-stage performance.)*
+**TikTok 30-day rolling video views** (visible in Creator Tools → Analytics → Overview).  
+- **Target:** +5,000 vs. last 30 days (proves the 60 s + trend-timing combo works).  
+- If it’s flat, the problem is **hook retention** — check average watch time on the RDR2 post; if < 3 s, re-cut the first 1.5 s.
 
 ---
 
-## 4) One metric to watch this week
+## If you have zero stats next run (you don’t — you have them)
 
-### **First 3-second retention (or “views → avg percentage watched”)**
-Because your clips are all ~19–50 seconds, the biggest lever for Shorts/TikTok is:
-- whether the hook stops the scroll immediately.
-
-**How to use it this week:**
-- Track, per post, the **average % watched** (YouTube) and **3s view-through** (TikTok, if available).
-- Compare **Hook A vs Hook B** (only one variable changed).
-- Double down on the hook style that wins—even if views are still small.
+Set up first:  
+1. **YouTube Studio** → “Advanced mode” → save a “Shorts only” report (views, subs, watch time).  
+2. **TikTok Creator Center** → “Download data” → last 30 days CSV.  
+3. **Notion / Google Sheet** with columns: Date | Platform | Title | Hook text | Sound | Length | Views | Likes | Shares | Comments | Avg watch % | Monetization eligible?  
+   → One row per post. That’s your single source of truth.
 
 ---
 
-## What I need from you (1-minute checklist)
-To give you the most accurate monetization guidance:
-1) In TikTok Creative Rewards → paste the **exact current thresholds** you see (screenshot or text).
-2) In YouTube Studio → Monetization → paste the **current Shorts/YPP requirements**.
-
-Then I’ll map your current state to a clear “days to goal” plan.
+**Next step for you:**  
+Send the RDR2 clip to Claude with the **“extend to 62 s”** note, test “Creep” on a personal TikTok account **right now**, and screenshot both monetization pages. I’ll tighten the next plan with real eligibility numbers.
