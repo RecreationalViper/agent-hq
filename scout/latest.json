@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T18:00:02.971Z",
-  "date": "2026-11-29",
+  "generatedAt": "2026-11-30T00:30:43.631Z",
+  "date": "2026-11-30",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,102 +9,13 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 21,
-  "rateRemaining": 7,
-  "newItems": 4,
+  "apiCalls": 16,
+  "rateRemaining": 4996,
+  "newItems": 0,
   "blockedToday": 0,
   "shortlist": [],
   "watched": [],
-  "newborn": [
-    {
-      "name": "davidalfasunarna/3d-engineering-video-claude-skills",
-      "url": "https://github.com/davidalfasunarna/3d-engineering-video-claude-skills",
-      "description": "",
-      "stars": 106,
-      "forks": 32,
-      "language": "Python",
-      "license": "GPL-3.0",
-      "pushedAt": "2026-11-23T13:03:00Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "106 stars",
-        "updated this week",
-        "GPL-3.0 license",
-        "new repo, 6 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "Rick-newbit/memory-curator",
-      "url": "https://github.com/Rick-newbit/memory-curator",
-      "description": "给 AI 助手的长期记忆整理 skill — organize an AI assistant's long-term memory",
-      "stars": 76,
-      "forks": 10,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-11-29T08:20:13Z",
-      "category": "skills",
-      "score": 70,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "updated this week",
-        "MIT license",
-        "new repo, 1 day old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "Nyxera0x/blueprint",
-      "url": "https://github.com/Nyxera0x/blueprint",
-      "description": "A pen sketch, a floor plan or 3 references in, a 3D house that builds itself out. A Claude Code skill: every part in Blender as code.",
-      "stars": 186,
-      "forks": 30,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-11-24T12:23:57Z",
-      "category": "skills",
-      "score": 66,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "186 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 5 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": false,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
