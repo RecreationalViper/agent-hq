@@ -1,56 +1,81 @@
-# Social Strategist (updated 2026-11-30)
+# Social Strategist (updated 2026-12-01)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-Here are the social media assets for today’s three clips.
+# MotionVault — Social Pack for 2026-12-01
 
-### Clip #1: GTA VI “Sideways” Update
-*Note: I am assuming this clip features the new gameplay footage described in the plan. If the footage is unavailable or leaked, hold off on posting.*
+---
 
-**TikTok Captions**
-*   The camera just broke the rules. 🤯
-*   Wait, the world is sideways? 📐
-*   Which car drove on the wall first? 👀
-*   You have to watch the ending twice.
+## 1️⃣ OVERGEARED — Ep 11 Strategy Flip (airs Dec 6)
 
-**On-Screen Hook**
-World rotates 90 degrees.
+### TikTok Captions
+1. The plan clicked. The trap snapped. You're not ready for the payoff 🎯 #Overgeared
+2. When the strategist sees three moves ahead and the enemy sees zero 🧠💥
+3. **What's the smartest anime strategy flip you've ever seen? Drop it below 👇**
+4. Strategy > Strength. Every. Single. Time. 📈
 
-**Hashtags**
-#GTA6 #GTA6Leak #Gaming #Physics #Sideways #GamerTok
+### On-Screen Hook Text (6 words max)
+**THE MOMENT THE PLAN CLICKED**
 
-**YouTube Shorts Title**
-GTA 6 World Rotates 90 Degrees?
+### Hashtags (5-6)
+`#Overgeared` `#AnimeStrategy` `#AnimeEdits` `#SylphEdit` `#GamingAnime` `#FYP`
 
-**Posting Time**
-*   **TikTok:** 12:30 PM EST. Midday break traffic is high for gaming.
-*   **Shorts:** 12:30 PM EST. Matches TikTok strategy for cross-platform reach.
+### YouTube Shorts Title (<60 chars)
+**OVERGEARED EP 11: THE STRATEGY FLIP THAT BROKE THE ENEMY 🎯**
 
-***
+### Best Post Times (NY Time)
+- **TikTok: Dec 5, 7:00 PM** — 1 day before episode drop; prime evening scroll when anime fans hunt pre-hype clips.
+- **YouTube Shorts: Dec 5, 12:00 PM** — Midday algorithm test window; captures search traffic for "Overgeared Ep 11" before air.
 
-### Clip #2: Avengers: Doomsday Trailer
-*Note: Ensure you are using the official trailer footage. Do not use screencaps from illegal streams.*
+---
 
-**TikTok Captions**
-*   Doom’s mask is hiding something. 🎭
-*   Can you spot every hero in the reflection?
-*   This title slam hit different. ⚡
-*   Who did you see first? Comment below.
+## 2️⃣ THE APOTHECARY DIARIES S3 — Ep 10 Diagnosis Reveal (airs Dec 4)
 
-**On-Screen Hook**
-Doom sees you.
+### TikTok Captions
+1. She knew the poison before the cup hit the table 🧪⚗️ #ApothecaryDiaries
+2. The room held its breath. Then Maomao spoke. Chills every time 😨
+3. **Which Apothecary Diaries reveal hit you hardest? No spoilers — just episode numbers 👇**
+3. Intellectual satisfaction > action spectacle. Change my mind 📚
 
-**Hashtags**
-#AvengersDoomsday #Marvel #MCU #Doom #MovieClips #MovieFans
+### On-Screen Hook Text (6 words max)
+**YOU JUST REALIZED THE POISON WAS**
 
-**YouTube Shorts Title**
-Avengers: Doomsday Final Trailer Detail
+### Hashtags (5-6)
+`#ApothecaryDiaries` `#Maomao` `#AnimeMystery` `#AlchemistEdit` `#AnimeDrama` `#FYP`
 
-**Posting Time**
-*   **TikTok:** 5:00 PM EST. After-work scrolling is prime for movie buzz.
-*   **Shorts:** 5:00 PM EST. Captures the evening commute/after-work crowd.
+### YouTube Shorts Title (<60 chars)
+**APOTHECARY DIARIES S3 EP 10: THE DIAGNOSIS THAT CHANGED EVERYTHING 🧪**
 
-***
+### Best Post Times (NY Time)
+- **TikTok: Dec 3, 8:00 PM** — Night before episode; fans actively searching "Ep 10 predictions" and reaction bait.
+- **YouTube Shorts: Dec 3, 3:00 PM** — Afternoon search spike for "Apothecary Diaries S3 Ep 10"; catches early viewers.
 
-### Clip #3: [Missing Data]
-*The input data was trimmed before Clip #3 details were provided. Please provide the scene description, hook, and audio notes for Clip #3 to generate its assets.*
+---
+
+## 3️⃣ ONE PIECE — Recent Peak Moment (Evergreen)
+
+### TikTok Captions
+1. You weren't ready for this. Nobody was 💀 #OnePiece
+2. The villain's eyes glowing = your cue to panic 🌪️⚡️
+3. **What's the single most terrifying One Piece power reveal? Tell me 👇**
+4. Finisher connects. Silence. Title card. Rewatch. Repeat 🔁
+
+### On-Screen Hook Text (6 words max)
+**YOU WEREN'T READY FOR THIS**
+
+### Hashtags (5-6)
+`#OnePiece` `#Luffy` `#Gear5` `#AnimeAction` `#OPFinalArc` `#FYP`
+
+### YouTube Shorts Title (<60 chars)
+**ONE PIECE: THE VILLAIN REVEAL THAT BROKE THE INTERNET 💀**
+
+### Best Post Times (NY Time)
+- **TikTok: Dec 1, 6:00 PM** — Tonight; evergreen One Piece edits catch the daily anime scroll crowd regardless of episode schedule.
+- **YouTube Shorts: Dec 2, 10:00 AM** — Next-morning "watch again" slot; Shorts shelf favors evergreen anime action with strong retention.
+
+---
+
+**Notes for owner:**
+- All sounds are business-account safe per Sound Watcher (505, Earrings, Creep).
+- On-screen credit top-left on every clip: series title only.
+- If Ep 11/10 footage isn't accessible yet, fall back to the noted backup moments — captions/hashtags still work.

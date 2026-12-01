@@ -76,5 +76,18 @@
       "posts": 9
     },
     "creditsLeft": 1278
+  },
+  {
+    "date": "2026-12-01",
+    "tiktok": {
+      "followers": 30,
+      "likes": 729,
+      "videos": 49
+    },
+    "instagram": {
+      "followers": 0,
+      "posts": 11
+    },
+    "creditsLeft": 1275
   }
 ]

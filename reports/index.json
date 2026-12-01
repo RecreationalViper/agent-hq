@@ -1,5 +1,59 @@
 [
   {
+    "file": "2026-12-01-growth-coach.md",
+    "agent": "growth-coach",
+    "name": "Growth Coach",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-studio-critic.md",
+    "agent": "studio-critic",
+    "name": "Studio Critic",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-studio-writer.md",
+    "agent": "studio-writer",
+    "name": "Social Strategist",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-studio-director.md",
+    "agent": "studio-director",
+    "name": "Director",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-youtube-watcher.md",
+    "agent": "youtube-watcher",
+    "name": "YouTube Shorts Watcher",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-tiktok-fandoms.md",
+    "agent": "tiktok-fandoms",
+    "name": "TikTok Fandom Watcher",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-tiktok-formats.md",
+    "agent": "tiktok-formats",
+    "name": "TikTok Format Watcher",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-tiktok-sounds.md",
+    "agent": "tiktok-sounds",
+    "name": "TikTok Sound Watcher",
+    "date": "2026-12-01"
+  },
+  {
+    "file": "2026-12-01-studio-scout.md",
+    "agent": "studio-scout",
+    "name": "Trend Scout",
+    "date": "2026-12-01"
+  },
+  {
     "file": "2026-12-01-trading-desk.md",
     "agent": "trading-desk",
     "name": "Trading Desk",
@@ -1743,60 +1797,6 @@
     "file": "2026-11-09-trading-desk.md",
     "agent": "trading-desk",
     "name": "Trading Desk",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-backtest.md",
-    "agent": "backtest",
-    "name": "Backtest Analyst",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-credit-scout.md",
-    "agent": "credit-scout",
-    "name": "Credit Scout",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-content.md",
-    "agent": "content",
-    "name": "Content Planner",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-partner-finder.md",
-    "agent": "partner-finder",
-    "name": "Partner Finder",
-    "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-09-competitor-scout.md",
-    "agent": "competitor-scout",
-    "name": "Competitor Scout",
     "date": "2026-11-09"
   }
 ]

@@ -1,31 +1,57 @@
-# TikTok Sound Watcher (updated 2026-11-30)
+# TikTok Sound Watcher (updated 2026-12-01)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# TikTok Sounds Rising for Edits (2026-11-30)
+## TikTok/Shorts sound picks (rising now) — for movie/game/anime edits
+*Note: I only used what your scanners/feeds confirm right now (Last.fm “rising” + the provided dataset). I **can’t verify** TikTok Creative Center “Trending” lists or business-block status from here, so treat the “blocked” notes as *possibility flags*, not confirmed.*
 
-Based on live scanner data (Last.fm listeners, YouTube edit performance, Google Trends, Twitch/Steam game buzz, AniList/MAL anime heat). I only list sounds I can tie to a live signal—no guesses.
+### 1) **“The Cure” — Olivia Rodrigo**
+- **Why it’s rising:** Listed by Last.fm as rising worldwide + in the US (“the cure - Olivia Rodrigo”).
+- **Best edit type:** **Hype + sad flip** (big hook for betrayal/realization arcs; ends clean for rewatch).
+- **Cut beat:** Drop into the **main vocal line** (first strong “the cure”-type phrase) for the hook; then sync a **face/impact moment** to the first chorus lift.
+- **Source link:** https://www.last.fm/music/Olivia+Rodrigo/_/the+cure
 
----
+### 2) **“stupid song” — Olivia Rodrigo**
+- **Why it’s rising:** Also on the rising list worldwide + US.
+- **Best edit type:** **Funny-awkward → savage payoff** (good for “he thought he’d win” edits).
+- **Cut beat:** Start at the **first percussive entry** (right before lyrics), then cut every **bar** during the most “taunting” vocal section; final beat = **one-frame rewind-style** reaction shot.
+- **Source link:** https://www.last.fm/music/Olivia+Rodrigo/_/stupid+song
 
-### 1. **Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) – Justice**  
-**Why rising:** From the *GTA VI: Original Score*; GTA VI is #1 on Twitch (26k+ concurrent on one stream), top-10 Wikipedia page (95k views), and “ultima atualização gta vi” spiked 5k+ searches in Brazil.  
-**Edit style:** Hype / slow-mo reveal / montage opener.  
-**Cut point:** The first heavy bass hit at **~0:18** (after the ambient intro) and the second drop at **~1:12**—both land on a hard downbeat perfect for a scene change.  
-**Source:** Last.fm worldwide (94,756 listeners), Twitch top games, Google Trends BR, Wikipedia.  
-**Business account:** Likely **blocked** (major-label soundtrack).
+### 3) **“Earrings” — Malcolm Todd**
+- **Why it’s rising:** On worldwide + US rising lists.
+- **Best edit type:** **Slow-mo reveal / dramatic tease** (perfect for “she notices” / “he finally admits it” moments).
+- **Cut beat:** Use the **first clean instrumental/intro lead-in**; then hit the **first lyric consonant** exactly on a character close-up. For a rewatch hook: underline the moment with a **single zoom** on the lyric peak.
+- **Source link:** https://www.last.fm/music/Malcolm+Todd/_/Earrings
 
----
+### 4) **“Maggots for brains” — Olivia Rodrigo**
+- **Why it’s rising:** Listed worldwide + US (higher intensity track).
+- **Best edit type:** **Hype rage / revenge montage** (works with villain POVs, rage cutaways, “don’t mess with me” beatdowns).
+- **Cut beat:** Start at the **hardest rhythm entrance**; then do **short, unbroken 3–5 second chunks** aligned to lyric stresses. Final beat = weapon draw / punch landing on the **bigest vocal spike**.
+- **Source link:** https://www.last.fm/music/Olivia+Rodrigo/_/maggots+for+brains
 
-### 2. **Nicole Kidman – ADÉLA** / **Ain’t In LA – ADÉLA**  
-**Why rising:** BBC Sound of 2027 tipped ADÉLA (UK Google Trends: “BBC Sound of 2027 tips Adéla…”). Both tracks jumped to 340k+ Last.fm listeners in days.  
-**Edit style:** **Nicole Kidman** → sad / emotional character study; **Ain’t In LA** → funny / ironic / “pretending I’m fine” montage.  
-**Cut point:** *Nicole Kidman* chorus kick at **0:31** (“…like Nicole Kidman”); *Ain’t In LA* synth stab at **0:24** (“ain’t in LA no more”).  
-**Source:** Last.fm worldwide (342k/343k listeners), UK Google Trends.  
-**Business account:** **Likely clear** (indie/Warner developing artist—check TikTok Commercial Music Library).
+### 5) **“505” — Arctic Monkeys**
+- **Why it’s rising:** On worldwide + US rising lists.
+- **Best edit type:** **Moody hype / turning-point montage** (great for sports wins, escape sequences, “we’re not done yet” energy).
+- **Cut beat:** Use the **guitar-driven entrance** as hook; then cut to **on-the-beat action** (jump/door kick/door slam) during the verses; end on the **chorus lift** with a face reaction + title card.
+- **Source link:** https://www.last.fm/music/Arctic+Monkeys/_/505
 
----
+### 6) **“Creep” — Radiohead**
+- **Why it’s rising:** On worldwide + US rising lists (very reliable for emotion edits).
+- **Best edit type:** **Sad / lonely downfall** (perfect for tragic reversals, betrayal reveals, “I can’t save you” vibes).
+- **Cut beat:** Start slightly before the **first vocal phrase** so the viewer feels the entrance; align the **big “Creep”-type hooks** to slow character movement or a hands/eyes close-up.
+- **Source link:** https://www.last.fm/music/Radiohead/_/Creep
 
-### 3. **the cure – Olivia Rodrigo**  
-**Why rising:** Lead track from surprise EP; 940k Last.fm listeners worldwide, #1 US Last.fm (18.9k). Multiple companion tracks (“stupid song”, “maggots for brains”, “drop dead”) all top-20 US—album moment driving multi-sound trend.  
-**Edit style:** Sad
+### 7) **“Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]” — Justice**
+- **Why it’s rising:** On worldwide rising list.
+- **Best edit type:** **Cinematic montage / epic final beat** (works insanely well for long chase → confession → explosion endings).
+- **Cut beat:** Use the **first big orchestral swell** as hook; then plan 2–3 “long-ish” story stretches (since it’s cinematic):  
+  - Stretch 1: approach / plan  
+  - Stretch 2: chase/escape  
+  - Final: **hard percussion hit** = impact/arrival + quick title.
+- **Source link:** https://www.last.fm/music/Justice/_/Flower+In+A+Hurricane
+
+### Block / business-account risk (important)
+- Some tracks/versions with explicit titles (e.g., **“maggots for brains”**) *may* be flagged or limited on business accounts depending on content filters, regional policies, and whether the TikTok audio is under a “clean” label. **I can’t confirm from your dataset.**  
+- If you want the safest bets for movie/game/anime edits on business accounts, prefer: **“Creep,” “505,” “Earrings,” “The Cure.”**
+
+If you want, tell me which franchise you’re clipping today (e.g., One Piece / Black Clover / Cyberpunk / GTA VI vibes), and I’ll map each sound to **one exact 30–40s edit plan** (hook frame, 2–3 story stretches, final rewatch beat, and on-screen title text).

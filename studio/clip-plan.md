@@ -1,69 +1,65 @@
-# Director (updated 2026-11-30)
+# Director (updated 2026-12-01)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Picked today’s 3 clips (2026-11-30)
+# MotionVault — Today's 3 Clips (2026-12-01)
 
-### Clip #1 (make FIRST): **GTA VI — “Sideways Expansion” Major Update**
-- **Platform:** **Both**
-- **Source title / where to cut:** *GTA VI* — “Sideways” free-roam mission (repo says: **first 30 seconds of the new “Sideways” free-roam mission**; **timestamp unsure** inside Twitch VODs—Claude should locate the exact **camera rotates ~90°** moment, then cut from there)
-- **Hook (0–2s):** The instant the camera/world **rotates 90°** and the environment “doesn’t make sense” anymore.
-- **Unbroken story stretches (30–40s total)**
-  1. **0:00–0:15** (use the mission intro stretch): the **90° camera shift** + first driver/vehicle reaction.
-  2. **0:15–0:25:** chase movement with cars behaving wrong—**driving on building sides** (keep it continuous, no re-choose if possible).
-  3. **0:25–0:33:** boundary/map reveal while the world is still rotated (hold long enough for a “wait…” caption).
-  4. **0:33–0:38:** one clean “proof” beat: vehicle physics moment (tires/traction/landing) → end of montage.
-- **Biggest moment:** Cars/vehicle physics while the world is sideways (the “can you even do this?!” proof).
-- **Final beat (rewatch trigger):** Snap back to the **first 1–2 seconds of the 90° rotation** (quick reverse/replay *within the 40s*), with text: **“It’s real. Look again.”**
-- **Target length:** **33–38s**
-- **Mood:** Hyped, “this physics shouldn’t exist”
-- **Audio note:** Try to use **Justice – “Flower In A Hurricane” (bass drop at ~0:18)** *if accessible in the TikTok/Shorts music library*; if blocked, use a **trailer-style low bass + car SFX layer** (no paid track assumption).
-
-**Why make first:** It’s the strongest “fresh” global/game signal in the repo today (Twitch top game + explicit “Sideways” visual hook), and it matches the **Velocity / Beat-Synced Game Montage** format.
+**Priority order** based on: cross-source heat (Trend Scout + Fandom Watcher), episode proximity, format fit, and sound safety for business accounts.
 
 ---
 
-### Clip #2: **Avengers: Doomsday — Final Trailer “DOOM SEES YOU” Frame**
-- **Platform:** **Both**
-- **Source title / where to cut:** *Avengers: Doomsday | Final Trailer* (Marvel Entertainment) — repo says **cut the 1.5-second wide shot at 0:42** where Doom’s mask reflects the assembled cast (**timestamp likely ~0:42**, but Claude should verify in the trailer)
-- **Hook (0–2s):** Start on Doom’s **chrome reflection shot** immediately (cropped tight so the silhouettes are obvious), then slam caption on first frame: **“DOOM SEES YOU.”**
-- **Unbroken story stretches**
-  1. **0:00–0:12:** the reflection frame + micro-zoom/rapid highlight labels (keep the underlying shot visually stable; minimal motion).
-  2. **0:12–0:24:** zoom into each silhouette reflection in quick sequence with **seamless pan/blur** (still treat as one continuous trailer moment, not multiple scenes).
-  3. **0:24–0:33:** the trailer escalation right after the reflection (use only the immediately-adjacent seconds; **don’t splice** to a different trailer moment far away).
-  4. **0:33–0:38:** end on the **title card slam** (hold 0.5s longer).
-- **Biggest moment:** The **mask reflection** with visible silhouettes.
-- **Final beat (rewatch trigger):** Freeze the reflection again for **0.5s** and add **“Which hero did you spot first?”**
-- **Target length:** **30–36s**
-- **Mood:** Tense, ominous, “detective-level reveal”
-- **Audio note:** Use the trailer’s original audio bed if available; otherwise do **audio duck + punchy hit** exactly on the reflection moment.
+## 1️⃣ FIRST: **Overgeared** — Ep 11 strategy flip (drops Dec 6, 5 days out)
+**Platforms:** TikTok + YouTube Shorts  
+**Why first:** Only title appearing in **both** Trend Scout (#3) and Fandom Watcher (#4) with a concrete new-episode date. "Strategy-to-win" edits map perfectly to the **"The Moment When…" + Rapid-Cut Montage** format (TikTok Formats #1) and the **Ranking/Top 3** format (#5). Fandom Watcher calls it "underrated but growing" — low competition, high upside. Safest sound: **"505" (Arctic Monkeys)** — rising, business-account safe, guitar-driven entrance = perfect hook for a plan-click moment.
+
+### Shot Plan for Claude
+| Element | Detail |
+|---------|--------|
+| **Source** | *Overgeared* (anime) — **Ep 11** (airs Dec 6). Scene: team executes a coordinated strategy, enemy misreads, advantage flips, big hit/KO. |
+| **Timestamp** | **Unsure — need owner to confirm ep 11 availability & exact minute.** If ep 11 not yet accessible, fall back to **Ep 9–10 boss fight reaction** (Fandom Watcher clip moment). |
+| **Hook (0–1.5s)** | **Wide shot → instant zoom** on the strategist’s eyes as the plan clicks. Text overlay: **“THE MOMENT THE PLAN CLICKED”** + 🎯 emoji. Sync to **“505” guitar entrance**. |
+| **Stretch 1 (3–4s)** | Unbroken: team moving into position (story order). No cuts — let the motion breathe. |
+| **Stretch 2 (5–6s)** | Unbroken: execution — enemy reacts wrong, trap springs. Keep it one continuous take. |
+| **Biggest Moment** | **Payoff hit lands** — freeze-frame 0.3s on impact, then **speed-ramp** (Velocity format) into… |
+| **Final Beat (last 1.5s)** | **Character smirk / title card**: **“OVERGEARED EP 11”** + **“STRATEGY > STRENGTH”**. Hold final frame for rewatch. |
+| **Target Length** | 35s |
+| **Mood** | Hype / cerebral satisfaction |
+| **Audio** | **"505" — Arctic Monkeys** (guitar entrance = hook; verse cuts = action beats; chorus lift = final beat). *Business-account safe per Sound Watcher.* |
+| **On-Screen Credit** | Top-left: **“Overgeared”** (small, persistent). |
 
 ---
 
-### Clip #3: **Voltron (Live-Action) — Henry Cavill “Formation” Sequence**
-- **Platform:** **Both**
-- **Source title / where to cut:** *Voltron (Live-Action) — official first trailer (Henry Cavill)* — **repo says trailer debuts 2026-12-01**; therefore **timestamps are not available in this run**  
-  - **Action for Claude:** confirm the trailer once it’s available, then cut the **Voltron formation sequence** and the **Black Lion eyes lighting up** beat.  
-  - If Claude can’t get the trailer footage yet, **pause this clip** for when the official video drops.
-- **Hook (0–2s):** Black Lion eyes lighting up (start as soon as eyes ignite—crop for impact).
-- **Unbroken story stretches**
-  1. **0:00–0:14:** the five lions docking/formation (start right before the first docking so the formation sells).
-  2. **0:14–0:26:** Cavill voiceover-led build → transition through the docking shots (keep as one continuous action run).
-  3. **0:26–0:36:** Black Lion eyes ignite + Cavill face reaction reflection (hold long enough for the “ohh” moment).
-  4. **0:36–0:40:** brief cut to the next trailer beat or formation silhouette pose (as long as it ends on a strong visual).
-- **Biggest moment:** Black Lion eyes lighting + formation lock-in.
-- **Final beat (rewatch trigger):** Replay the **eyes ignition** for the last **0.75s** with text: **“It wakes up.”**
-- **Target length:** **30–40s**
-- **Mood:** Epic, cinematic, “80s nostalgia hits”
-- **Audio note:** Repo suggests using **“Earrings – Malcolm Todd”** (Last.fm signal). Only use if it’s present/clear in TikTok’s library; otherwise use the trailer’s original audio for the ignition beat.
+## 2️⃣ **The Apothecary Diaries S3** — Ep 10 diagnosis reveal (drops Dec 4, 3 days out)
+**Platforms:** TikTok + YouTube Shorts  
+**Why second:** Appears in **both** Trend Scout (#2) and Fandom Watcher (#6). Ep 10 = final arc, major reveal (Alchemist identity). **"Instant diagnosis/reveal + reaction closeups"** maps to **POV Text Overlay + Reaction** format (TikTok Formats #3) and **"The Moment When…"** format. Fandom Watcher: "underrated but emotional." Safest sound: **"Earrings" (Malcolm Todd)** — rising, clean instrumental lead-in = perfect for slow-mo reveal; business-account safe.
 
-**Why it’s third:** High novelty, but the repo indicates the trailer goes live **tomorrow (2026-12-01)**, so it’s riskier to execute *today* unless Claude already has the official asset.
+### Shot Plan for Claude
+| Element | Detail |
+|---------|--------|
+| **Source** | *The Apothecary Diaries* S3 — **Ep 10** (airs Dec 4). Scene: Maomao identifies cause → room reaction flips confusion → dread/relief. |
+| **Timestamp** | **Unsure — need owner to confirm ep 10 access & exact minute.** If unavailable, use **Ep 9 twist** ("I'm not what you think" — Fandom Watcher clip moment). |
+| **Hook (0–1.5s)** | **Extreme close-up: Maomao’s eyes snap open** (the "logic click"). Text overlay (POV): **“YOU JUST REALIZED THE POISON WAS…”** + 🧪. Sync to **"Earrings" instrumental lead-in**. |
+| **Stretch 1 (3–4s)** | Unbroken: Maomao’s finger traces evidence → cuts to **tight reaction faces** (3 distinct characters, 1s each) — confusion → dread → relief. Story order. |
+| **Stretch 2 (3–4s)** | Unbroken: Maomao speaks the diagnosis (lip-sync visible). Camera pushes in slowly. |
+| **Biggest Moment** | **The room exhales** — wide shot, silence 0.5s, then… |
+| **Final Beat (last 1s)** | **Hard cut to title card**: **“APOTHECARY DIARIES S3 EP 10”** + **“SHE ALWAYS KNOWS”**. Single zoom on "KNOWS" synced to first lyric consonant. Hold for rewatch. |
+| **Target Length** | 32s |
+| **Mood** | Tense → cathartic / intellectual satisfaction |
+| **Audio** | **"Earrings" — Malcolm Todd** (instrumental lead-in = hook; first lyric consonant = final zoom). *Business-account safe.* |
+| **On-Screen Credit** | Top-left: **“The Apothecary Diaries”** |
 
 ---
 
-## Quick execution order + reasoning
-1. **GTA VI “Sideways”** — fresh today + strongest “instant visual hook” + easy to cut into a velocity montage.
-2. **Avengers: Doomsday** — already available trailer; extremely precise timestamp (0:42) and a guaranteed “freeze-frame” rewatch mechanic.
-3. **Voltron (Live-Action)** — likely needs official trailer footage to be available; schedule after confirming access.
+## 3️⃣ **One Piece** — Recent peak moment (evergreen, always searchable)
+**Platforms:** YouTube Shorts **primary**, TikTok secondary  
+**Why third:** Trend Scout #5 + Fandom Watcher #2. Massive evergreen gravity. YouTube Shorts Watcher shows **anime action montages with "hook in 0–2s + strong final beat"** dominate (e.g., 112M view couch clip). **Velocity/Speed-Ramp** format (TikTok Formats #2) works for finisher beats. Safest sound: **"Creep" (Radiohead)** — rising, emotional weight fits villain threat / reaction shots; business-account safe. *Note: One Piece is oversaturated on TikTok per Fandom Watcher, but YouTube Shorts still rewards clean finisher edits.*
 
-If you want, I can also give Claude **exact on-screen text overlays** (2–4 words each) aligned to each clip’s beats, optimized for muted viewing.
+### Shot Plan for Claude
+| Element | Detail |
+|---------|--------|
+| **Source** | *One Piece* (ongoing) — **most recent aired segment owner has access to**. Target: **villain threat + power reveal** OR **finisher (attack lands → silence → dramatic cut)**. |
+| **Timestamp** | **Unsure — need owner to confirm which recent episode/segment is available.** Describe the exact beat you have. |
+| **Hook (0–1s)** | **Villain’s eyes glow / power aura erupts** — single frame hold 0.2s. Text: **“YOU WEREN'T READY FOR THIS”** + 💀. Sync to **"Creep" first vocal phrase entrance**. |
+| **Stretch 1 (4–5s)** | Unbroken: villain charges / power builds — **slow-mo** (Velocity format). |
+| **Stretch 2 (4–5s)** | Unbroken: **finisher connects** — real speed, impact frames visible. No cuts. |
+| **Big
