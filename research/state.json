@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://doitnews.cn/a/tencent-hunyuan-hy4-open-weights/",
+    "https://huggingface.co/blog/allenai/olmicro",
+    "https://mistral.ai/news/mistral-multimodal-embed/",
+    "https://embo.com/cortex",
+    "https://www.business-standard.com/content/press-releases-ani/sber-unveils-next-generation-of-gigachat-4-models-capable-of-operating-autonomously-and-solving-complex-tasks-126113000930_1.html",
+    "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+    "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+    "https://cirg.org/statements/1/?dedupe",
+    "https://twitter.com/justalexoki/status/2127397764250456277",
+    "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "https://weights-as-code.pages.dev/",
     "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/",
     "https://computeruser.com/openai-and-microsoft-release-new-ai-models-as-nvidia-and-anthropic-dominate-headlines",
     "https://zicq.com/articles/n-98c8147cfa7bd808574a4b72667206d1-Thinking-Machines-Lab-Launches-Inkling-2.html",
@@ -231,6 +245,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-11-29",
-  "lastNotion": "2026-11-29"
+  "lastRun": "2026-11-30",
+  "lastNotion": "2026-11-30"
 }

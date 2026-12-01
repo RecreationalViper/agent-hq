@@ -1,8 +1,9 @@
 {
   "month": "2026-12",
-  "spent": 0.014,
-  "calls": 2,
+  "spent": 0.035,
+  "calls": 5,
   "byAgent": {
-    "content-creator": 0.014
+    "content-creator": 0.014,
+    "researcher": 0.021
   }
 }
