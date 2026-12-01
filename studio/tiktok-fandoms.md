@@ -1,26 +1,147 @@
-# TikTok Fandom Watcher (updated 2026-11-29)
+# TikTok Fandom Watcher (updated 2026-11-30)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## TikTok‑Ready Fandom Hot‑List (Nov 30 2026)  
-*6‑8 titles, strongest buzz first.  All data comes from the live‑data dump above – no invented numbers.*
+## TikTok this week (2026-11-30) — fandoms most active (strongest first)
+**Note:** I only have *search-trending* + *anime-trending lists* + *recent YouTube short edits*. I **can’t** directly verify TikTok hashtag/clip “moments posted” counts this week without TikTok access, so the “moments fans keep posting” are **best-guess picks** based on what edits/tropes typically go viral from these titles + what’s explicitly flagged as trending/airing now in the repo’s data.
 
-| # | Title & Why It’s Hot (this week) | Hashtag(s) you’ll see on TikTok | Clip‑worthy Moment (≈ 3‑5 s hook + story beat + final beat) | Source link | Oversaturation? |
-|---|-----------------------------------|--------------------------------|------------------------------------------------------------|-------------|-----------------|
-| **1** | **Grand Theft Auto VI** – the Wikipedia “most‑read” entry jumped to **100 k + views** after the **official launch trailer** dropped on 2026‑11‑27.  Players are replaying the opening car‑chase and the *“choose your ending”* teaser. | `#GTAVI`, `#GTAVIlaunch`, `#Rockstar`, `#OpenWorld` | **Opening rooftop chase (first 2 s)** → cut to the *“Make your own destiny”* decision screen (≈ 4 s) → end on the *explosion of the neon billboard* (final beat that loops). | https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI | **Yes** – dozens of creators already posting the trailer; need a fresh spin (e.g., reaction, “what if…” commentary). |
-| **2** | **ONE PIECE** – Episode 1181 airs 2027‑01‑03 (still weeks away) but the **“Gear 5 vs Kaido”** flash‑back clip leaked from the official promo and is trending on TikTok.  Fans are re‑creating the iconic “Roar” line. | `#OnePiece`, `#Gear5`, `#Kaido`, `#AnimeTikTok` | **Kaido’s roar → Luffy’s Gear 5 transformation (first 1.5 s)** → cut to the *“I’m the pirate king!”* line (final beat). Keep the source < 3 s to stay transformative. | https://anilist.co/anime/21 | **Moderate** – many edits, but still room for quick‑fire meme cuts. |
-| **3** | **Overgeared** (Korean web‑novel anime) – **episode 11** drops 2026‑12‑06 and AniList shows **75 k fans** and a spike in “Overgeared ep 11 reaction” searches.  The *“Sword‑summon”* scene is the most replayed. | `#Overgeared`, `#WebNovelAnime`, `#SwordSummon`, `#KDramaAnime` | **Hero draws the “Legendary Sword” (first 2 s)** → quick flash of the enemy’s shocked face (≈ 2 s) → end on the *sword’s glowing aura* (loop‑able). | https://anilist.co/anime/212888 | **Low** – niche but growing; few clips yet. |
-| **4** | **Blue Box – Season 2** – new episode (ep 9) aired 2026‑12‑06; fans are obsessing over the **“First Kiss at the Rooftop”**.  The scene has a strong emotional hook that re‑watchers love. | `#BlueBox`, `#FirstKiss`, `#AnimeCouple`, `#RomanceTok` | **Close‑up of the two leads looking at each other (first 1 s)** → cut to the *kiss silhouette against city lights* (≈ 2 s) → end on the *soft music cue* that fades out (good for replay). | https://anilist.co/anime/189123 | **Low** – not yet saturated. |
-| **5** | **Black Clover – Season 2** – episode 10 (2026‑12‑05) features the **“Mana Burst showdown”** that fans are looping for the *“Power‑up”* sound effect. | `#BlackClover`, `#ManaBurst`, `#AnimePower`, `#ShonenTok` | **Protagonist shouts “Let’s go!” (first 1 s)** → cut to the *burst of green mana* (≈ 2 s) → finish on the *enemy’s stunned face* (loop‑able). | https://anilist.co/anime/195604 | **Moderate** – many “Power‑up” clips, but a fresh edit with on‑screen title credit works. |
-| **6** | **Survivor Series: WarGames (2026)** – Wikipedia page got **≈ 143 k views** after the **match‑highlights** were posted on the WWE YouTube channel.  The **“Last‑Man‑Standing finish”** is being meme‑ed. | `#WWE`, `#WarGames`, `#SurvivorSeries2026`, `#FinishLine` | **The final double‑pin (first 2 s)** → cut to the *crowd roar* (≈ 1 s) → end on the *champion’s shocked reaction* (good for replay). | https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026) | **Low** – wrestling clips are popular but still under‑served in short‑form. |
-| **7** | **Blade Runner 2099** – fresh sci‑fi film (release Nov 2026) and Wikipedia reads **≈ 69 k views** after the **“Neon‑rain chase”** trailer went viral.  Fans love the cyber‑punk aesthetic. | `#BladeRunner2099`, `#SciFi`, `#NeonRain`, `#FutureFilm` | **Neon‑lit street chase (first 2 s)** → cut to the *hero’s reflective visor* (≈ 1 s) → end on the *rain‑splash sound* (loop‑able). | https://en.wikipedia.org/wiki/Blade_Runner_2099 | **Moderate** – a lot of trailer re‑posts; need a twist (e.g., caption “What if…?”). |
-| **8** | **The Hunger Games: Sunrise on the Reaping** – Wikipedia shows **≈ 112 k views** after the **official teaser** released 2026‑11‑20.  The *“first light over the arena”* is a striking visual. | `#HungerGames2026`, `#SunriseReaping`, `#DystopiaTok`, `#MovieTeaser` | **Sunrise over the arena (first 2 s)** → cut to the *mockingjay pin glint* (≈ 1 s) → end on the *dramatic score hit* (good for loop). | https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping | **Low** – still early in the promotional cycle. |
+---
 
-### How to Use This List
-1. **Pick a hook ≤ 2 s** (the first beat that grabs attention).  
-2. **Add a short on‑screen title** (e.g., “GTAVI – Choose Your Destiny”) to satisfy fair‑use transformation.  
-3. **Keep any single source stretch ≤ 3 s** – most of the moments above are under that limit.  
-4. **End on a strong beat** (explosion, music cue, reaction) that encourages viewers to replay.  
-5. **Add 1‑2 quick reaction captions** (“What would you do?”) to boost engagement.  
+### 1) **ONE PIECE** (Anime)
+- **Why fans care now:** Ongoing series momentum; AniList says it’s **RELEASING** with **ep 1181 airs 2027-01-03** (huge evergreen base, consistent posting).
+- **Most-used hashtags (pick 3-4 to test):**
+  - `#onepiece`
+  - `#luffy`
+  - `#strawhats`
+  - `#onepieceedit`
+- **Moment to clip (edit target):**
+  - **“Kaizoku / arrival + immediate hype panel”** style beat (use an iconic scene transition: crowd reaction → reveal/resolve). Keep it to **~2–4 seconds per clip** with fast captions.
+- **Oversaturation:** **High** (One Piece is constantly clipped).
+- **Source link (for fandom-trend basis):**  
+  - https://anilist.co/anime/21
 
-*Remember*: Oversaturated titles (GTAVI, ONE PIECE, Black Clover) need a fresh angle—use commentary, meme text, or a “What if?” twist to stand out. The lower‑saturation picks (Overgeared, Blue Box, Survivor Series, Blade Runner 2099, Hunger Games) give you more room to be the first to post a compelling montage. Happy clipping!
+---
+
+### 2) **The Apothecary Diaries Season 3** (Anime)
+- **Why fans care now:** AniList + MAL both show **Season 3 RELEASING** (AniList: **ep 10 airs 2026-12-04**).
+- **Hashtags:**
+  - `#apothecarydiaries`
+  - `#maomao`
+  - `#jinshi`
+  - `#anime`
+- **Moment to clip:**
+  - **Maomao’s deduction moment**: show quick cut from investigation → “she figures it out” beat (use on-screen handwritten-style captions like “SHE NOTICED…”).
+- **Oversaturation:** **Medium** (big fans, but less constant than One Piece).
+- **Source link:**  
+  - https://anilist.co/anime/195516  
+  - (also present on MAL list: https://myanimelist.net/anime/61987)
+
+---
+
+### 3) **Black Clover Season 2** (Anime)
+- **Why fans care now:** AniList + MAL show **RELEASING** with **ep 10 airs 2026-12-05** and big established fandom.
+- **Hashtags:**
+  - `#blackclover`
+  - `#asta`
+  - `#yuno`
+  - `#animeedit`
+- **Moment to clip:**
+  - **Power-up / aura ignites → first hit lands** (setup → slam → recoil). This format rewatch-loops well.
+- **Oversaturation:** **Medium-High** (shonen edit staple).
+- **Source link:**  
+  - https://anilist.co/anime/195604  
+  - (also MAL: https://myanimelist.net/anime/61967)
+
+---
+
+### 4) **Overgeared** (Anime)
+- **Why fans care now:** AniList: **RELEASING**, **ep 11 airs 2026-12-06**, trending score **300** (strong “new episode” energy).
+- **Hashtags:**
+  - `#overgeared`
+  - `#anime`
+  - `#isekai`
+  - `#gameranime`
+- **Moment to clip:**
+  - **Login/game start + first “meta” explanation** beat (instant context helps new viewers; use bold hook text in first frame).
+- **Oversaturation:** **Low-Medium** (newer/less clipped than top 3).
+- **Source link:**  
+  - https://anilist.co/anime/212888
+
+---
+
+### 5) **Blue Box Season 2** (Anime)
+- **Why fans care now:** AniList + MAL show **RELEASING**, **ep 9 airs 2026-12-06**, and romance/sports crossover tends to drive saves.
+- **Hashtags:**
+  - `#bluebox`
+  - `#taiki`
+  - `#koyuki`
+  - `#anime`
+- **Moment to clip:**
+  - **Close-up emotional reaction**: small facial-change beats (the “did they just…?” look). Use slow zoom + subtitle emphasis on 1–2 key lines.
+- **Oversaturation:** **Medium** (more niche than One Piece, but consistent).
+- **Source link:**  
+  - https://anilist.co/anime/189123  
+  - (also MAL: https://myanimelist.net/anime/61323)
+
+---
+
+### 6) **Steel Ball Run: JoJo’s Bizarre Adventure** (Anime)
+- **Why fans care now:** MAL: extremely followed; AniList tag here is “Steel Ball Run JoJo’s…” **RELEASING ep 11 airs 2026-12-04** (style-driven fandom, lots of meme edits).
+- **Hashtags:**
+  - `#jojosaid`
+  - `#steelballrun`
+  - `#jojo`
+  - `#animeedit`
+- **Moment to clip:**
+  - **Stand reveal / impossible situation beat** with exaggerated captioning (JoJo fandom loves “WAIT WHAT” patterns).
+- **Oversaturation:** **High** (JoJo is relentlessly clipped).
+- **Source link:**  
+  - https://anilist.co/anime/210482  
+  - (also MAL main entry exists: https://myanimelist.net/anime/61469)
+
+---
+
+## Games (from repo data + safest “active now” bets)
+*(Repo data here is mostly Steam/Twitch/Google Trends. I don’t have TikTok hashtags for games, so these are “content traction candidates” rather than confirmed TikTok-top tags.)*
+
+### 7) **Grand Theft Auto VI (GTA VI)** (Game)
+- **Why fans care now:** Twitch shows **GTA VI as top game by viewers** and repo notes **mass stream presence** (also Wikipedia “most-read” includes GTA VI).
+- **Hashtags (test):**
+  - `#gtavi`
+  - `#gta6`
+  - `#gaming`
+  - `#rockstargames`
+- **Moment to clip:**
+  - **“Dramatic chase / cinematic intro beat”** (pick a tight 2–3 second segment and overlay text like “WHY THIS LOOKS ILLEGAL”).
+- **Oversaturation:** **Very High** (evergreen + huge audience).
+- **Source link (for traction basis):**
+  - Twitch list in repo (no direct URL in your data), but the repo snippet explicitly ranks it top.
+
+---
+
+### 8) **Warhammer 40,000: Dawn of War IV** (Game)
+- **Why fans care now:** Steam top sellers list includes it (still, repo doesn’t show a “this week release” spike).
+- **Hashtags (test):**
+  - `#dawnofwarr`
+  - `#warhammer40k`
+  - `#strategy`
+  - `#gaming`
+- **Moment to clip:**
+  - **Big fight/ability hit**: highlight one “ultimate / unit wipe” moment with a scoreboard-style overlay.
+- **Oversaturation:** **Medium-Low** (more niche than GTA/fortnite).
+- **Source link (for seller basis):**
+  - Repo Steam top sellers snippet (no URL provided in your data).
+
+---
+
+# Quick posting priorities (so MotionVault clips win)
+- **Best “new episode” timing (low-medium oversaturation):**  
+  **Overgeared**, **Apothecary Diaries S3**, **Black Clover S2**, **Blue Box S2**
+- **Best “meme-reactive” style (but oversaturated):**  
+  **JoJo SBR**, **One Piece**
+- **Best evergreen “global reach”:**  
+  **GTA VI** (but expect competition)
+
+---
+
+If you want, I can turn this into a **final clipping checklist** for Claude (exact 30–40s structure: hook frame ideas, where to insert title credit, and 3–5 subtitle caption variants per title).

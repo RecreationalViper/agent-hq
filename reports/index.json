@@ -1,5 +1,101 @@
 [
   {
+    "file": "2026-11-30-competitor-radar.md",
+    "agent": "competitor-radar",
+    "name": "Competitor Radar",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-studio-producer.md",
+    "agent": "studio-producer",
+    "name": "Producer",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-growth-coach.md",
+    "agent": "growth-coach",
+    "name": "Growth Coach",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-studio-critic.md",
+    "agent": "studio-critic",
+    "name": "Studio Critic",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-studio-writer.md",
+    "agent": "studio-writer",
+    "name": "Social Strategist",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-studio-director.md",
+    "agent": "studio-director",
+    "name": "Director",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-youtube-watcher.md",
+    "agent": "youtube-watcher",
+    "name": "YouTube Shorts Watcher",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-tiktok-fandoms.md",
+    "agent": "tiktok-fandoms",
+    "name": "TikTok Fandom Watcher",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-tiktok-formats.md",
+    "agent": "tiktok-formats",
+    "name": "TikTok Format Watcher",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-tiktok-sounds.md",
+    "agent": "tiktok-sounds",
+    "name": "TikTok Sound Watcher",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-studio-scout.md",
+    "agent": "studio-scout",
+    "name": "Trend Scout",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-credit-scout.md",
+    "agent": "credit-scout",
+    "name": "Credit Scout",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-content.md",
+    "agent": "content",
+    "name": "Content Planner",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-seasonal.md",
+    "agent": "seasonal",
+    "name": "Seasonal Planner",
+    "date": "2026-11-30"
+  },
+  {
+    "file": "2026-11-30-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-11-30"
+  },
+  {
     "file": "2026-11-30-researcher.md",
     "agent": "researcher",
     "name": "Deep Researcher",
@@ -1702,95 +1798,5 @@
     "agent": "launch",
     "name": "Launch Manager",
     "date": "2026-11-08"
-  },
-  {
-    "file": "2026-11-08-review.md",
-    "agent": "review",
-    "name": "Weekly Review (Manager)",
-    "date": "2026-11-08"
-  },
-  {
-    "file": "2026-11-08-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-11-08"
-  },
-  {
-    "file": "2026-11-08-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-11-08"
-  },
-  {
-    "file": "2026-11-08-head-trader.md",
-    "agent": "head-trader",
-    "name": "Head Trader",
-    "date": "2026-11-08"
-  },
-  {
-    "file": "2026-11-08-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-11-08"
-  },
-  {
-    "file": "2026-11-07-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-11-07"
-  },
-  {
-    "file": "2026-11-07-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-11-07"
-  },
-  {
-    "file": "2026-11-06-backtest.md",
-    "agent": "backtest",
-    "name": "Backtest Analyst",
-    "date": "2026-11-06"
-  },
-  {
-    "file": "2026-11-06-trading-desk.md",
-    "agent": "trading-desk",
-    "name": "Trading Desk",
-    "date": "2026-11-06"
-  },
-  {
-    "file": "2026-11-05-credit-scout.md",
-    "agent": "credit-scout",
-    "name": "Credit Scout",
-    "date": "2026-11-05"
-  },
-  {
-    "file": "2026-11-05-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-11-05"
-  },
-  {
-    "file": "2026-11-05-review.md",
-    "agent": "review",
-    "name": "Weekly Review (Manager)",
-    "date": "2026-11-05"
-  },
-  {
-    "file": "2026-11-05-listing.md",
-    "agent": "listing",
-    "name": "Listing Writer",
-    "date": "2026-11-05"
-  },
-  {
-    "file": "2026-11-05-ideas.md",
-    "agent": "ideas",
-    "name": "Product Ideas",
-    "date": "2026-11-05"
-  },
-  {
-    "file": "2026-11-05-content.md",
-    "agent": "content",
-    "name": "Content Planner",
-    "date": "2026-11-05"
   }
 ]

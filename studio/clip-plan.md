@@ -1,54 +1,69 @@
-# Director (updated 2026-11-29)
+# Director (updated 2026-11-30)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# MotionVault — Today's 3 Clip Plans (2026-11-29)
+## Picked today’s 3 clips (2026-11-30)
 
-**Priority order:** RDR2 → Overgeared → One Piece  
-**Why RDR2 first:** The GTA 6 FOMO spike is *live right now* (Trend Scout confirms RDR2 hit its highest Steam concurrent ever). New/returning players are actively searching "why RDR2?" — a character-beat montage answers that instantly, uses a proven format ("The Moment When…"), and avoids the oversaturated GTA VI trailer edits.
+### Clip #1 (make FIRST): **GTA VI — “Sideways Expansion” Major Update**
+- **Platform:** **Both**
+- **Source title / where to cut:** *GTA VI* — “Sideways” free-roam mission (repo says: **first 30 seconds of the new “Sideways” free-roam mission**; **timestamp unsure** inside Twitch VODs—Claude should locate the exact **camera rotates ~90°** moment, then cut from there)
+- **Hook (0–2s):** The instant the camera/world **rotates 90°** and the environment “doesn’t make sense” anymore.
+- **Unbroken story stretches (30–40s total)**
+  1. **0:00–0:15** (use the mission intro stretch): the **90° camera shift** + first driver/vehicle reaction.
+  2. **0:15–0:25:** chase movement with cars behaving wrong—**driving on building sides** (keep it continuous, no re-choose if possible).
+  3. **0:25–0:33:** boundary/map reveal while the world is still rotated (hold long enough for a “wait…” caption).
+  4. **0:33–0:38:** one clean “proof” beat: vehicle physics moment (tires/traction/landing) → end of montage.
+- **Biggest moment:** Cars/vehicle physics while the world is sideways (the “can you even do this?!” proof).
+- **Final beat (rewatch trigger):** Snap back to the **first 1–2 seconds of the 90° rotation** (quick reverse/replay *within the 40s*), with text: **“It’s real. Look again.”**
+- **Target length:** **33–38s**
+- **Mood:** Hyped, “this physics shouldn’t exist”
+- **Audio note:** Try to use **Justice – “Flower In A Hurricane” (bass drop at ~0:18)** *if accessible in the TikTok/Shorts music library*; if blocked, use a **trailer-style low bass + car SFX layer** (no paid track assumption).
 
----
-
-## 1) Red Dead Redemption 2 — "The Moment Arthur's Composure Breaks"  
-**Platform:** Both (TikTok + YouTube Shorts)  
-**Target:** 35 s | **Mood:** Quiet devastation → cold resolve  
-
-| Element | Plan |
-|---|---|
-| **Source & location** | *Red Dead Redemption 2* — Chapter 6, "Red Dead Redemption" mission (Arthur's final ride / diagnosis scene). **Timestamp unsure** — owner to locate the campfire confession to Sister Calderón or the doctor's office "you don't have long" beat. |
-| **Hook (0–1.5 s)** | Extreme close-up: Arthur's eyes flicker at the doctor's words. No music. Just the intake of breath. On-screen text (white, bold, center): **THE MOMENT HE KNEW IT WAS OVER** |
-| **Stretch 1 (1.5–9 s)** | Unbroken: Arthur rides out of Saint Denis at dawn. Camera holds on his face — jaw tight, one glance at his hand trembling on the reins. |
-| **Stretch 2 (9–18 s)** | Unbroken: Campfire night. Arthur writes the journal entry ("I gave you all I had…"). Voice line plays: *"I'm afraid."* Cut to Mary-Beth's reaction — she looks away. |
-| **Stretch 3 (18–26 s)** | Unbroken: The final ride to the cliff. Wide → slow push in. Radiohead **"Creep"** instrumental kicks in at the chorus lift (first "I don't care if it hurts" melodic hook). |
-| **Biggest moment (26–30 s)** | Arthur stops at the edge. Eagle screams overhead. He takes off his hat, wind in hair. Text flash: **HE STILL CHOSE TO PROTECT THEM** |
-| **Final beat (30–35 s)** | Hard cut to black. One frame of the "Red Dead Redemption" title card (white on black). Sound: single piano note + controller rumble SFX. Loop bait. |
-| **Audio note** | **Trending sound: "Creep" — Radiohead** (rising worldwide/US; slow dread/betrayal vibe fits perfectly). Use instrumental chorus lift at 26 s. **May be blocked for business accounts** — if so, fall back to original game score (Arthur's theme, low strings only). |
-| **On-screen credit** | Bottom-left, persistent: **Red Dead Redemption 2 © Rockstar Games** |
+**Why make first:** It’s the strongest “fresh” global/game signal in the repo today (Twitch top game + explicit “Sideways” visual hook), and it matches the **Velocity / Beat-Synced Game Montage** format.
 
 ---
 
-## 2) Overgeared (Anime) — "Grid Draws the Legendary Sword"  
-**Platform:** Both  
-**Target:** 38 s | **Mood:** Hype payoff → "how?!" curiosity  
-
-| Element | Plan |
-|---|---|
-| **Source & location** | *Overgeared* — Episode 10 (pre-ep11 hype), the **"Sword Summon / Legendary Sword reveal"** sequence. **Timestamp unsure** — owner to find the UI stat-change flash + sword materializing in Grid's grip. Episode 11 airs 2026-12-06; ep 10 is the freshest source. |
-| **Hook (0–1 s)** | UI-style **stat pop-up** slams on screen: `【LEGENDARY SWORD: IFRIT UNLOCKED】` + golden particle burst. First frame = this graphic. Sound: sharp *shing* + bass hit. |
-| **Stretch 1 (1–10 s)** | Unbroken: Grid's hand closes on the hilt. Camera orbits 180° — his face shifts from exhaustion to quiet grin. Opponent (unnamed boss) freezes mid-lunge. |
-| **Stretch 2 (10–20 s)** | Unbroken: Sword ignites — magma veins crawl up the blade. Two quick reaction cuts: (1) enemy's eye widen, (2) ally (Jishuka?) smiles. No dialogue needed. |
-| **Stretch 3 (20–30 s)** | Unbroken: Grid swings *once*. Impact frame holds 0.8 s — shockwave ripples the arena. Dust clears. Boss staggers, armor cracking. |
-| **Biggest moment (30–34 s)** | Freeze on Grid's new stance: sword rested on shoulder, UI overlay shows `【OVERGEARED: TRUE】`. Text: **HE ACTUALLY DID IT… HOW?** |
-| **Final beat (34–38 s)** | Smash cut to **episode 11 countdown card**: `EP 11 — DEC 6` + Crunchyroll logo. Sound: "505" Arctic Monkeys **guitar/bass rhythmic hit** on the cut. Loop bait. |
-| **Audio note** | **Trending sound: "505" — Arctic Monkeys** (rising worldwide/US; hype-with-attitude, guitar hits map to swing impacts). **May be blocked** — fallback: original anime OST "Overgeared Main Theme" (driving percussion). |
-| **On-screen credit** | Bottom-left: **Overgeared © A-1 Pictures / Crunchyroll** |
+### Clip #2: **Avengers: Doomsday — Final Trailer “DOOM SEES YOU” Frame**
+- **Platform:** **Both**
+- **Source title / where to cut:** *Avengers: Doomsday | Final Trailer* (Marvel Entertainment) — repo says **cut the 1.5-second wide shot at 0:42** where Doom’s mask reflects the assembled cast (**timestamp likely ~0:42**, but Claude should verify in the trailer)
+- **Hook (0–2s):** Start on Doom’s **chrome reflection shot** immediately (cropped tight so the silhouettes are obvious), then slam caption on first frame: **“DOOM SEES YOU.”**
+- **Unbroken story stretches**
+  1. **0:00–0:12:** the reflection frame + micro-zoom/rapid highlight labels (keep the underlying shot visually stable; minimal motion).
+  2. **0:12–0:24:** zoom into each silhouette reflection in quick sequence with **seamless pan/blur** (still treat as one continuous trailer moment, not multiple scenes).
+  3. **0:24–0:33:** the trailer escalation right after the reflection (use only the immediately-adjacent seconds; **don’t splice** to a different trailer moment far away).
+  4. **0:33–0:38:** end on the **title card slam** (hold 0.5s longer).
+- **Biggest moment:** The **mask reflection** with visible silhouettes.
+- **Final beat (rewatch trigger):** Freeze the reflection again for **0.5s** and add **“Which hero did you spot first?”**
+- **Target length:** **30–36s**
+- **Mood:** Tense, ominous, “detective-level reveal”
+- **Audio note:** Use the trailer’s original audio bed if available; otherwise do **audio duck + punchy hit** exactly on the reflection moment.
 
 ---
 
-## 3) One Piece — "Gear 5: The Roar That Shook Onigashima"  
-**Platform:** TikTok (primary) + YouTube Shorts  
-**Target:** 32 s | **Mood:** Absurd joy → primal hype  
+### Clip #3: **Voltron (Live-Action) — Henry Cavill “Formation” Sequence**
+- **Platform:** **Both**
+- **Source title / where to cut:** *Voltron (Live-Action) — official first trailer (Henry Cavill)* — **repo says trailer debuts 2026-12-01**; therefore **timestamps are not available in this run**  
+  - **Action for Claude:** confirm the trailer once it’s available, then cut the **Voltron formation sequence** and the **Black Lion eyes lighting up** beat.  
+  - If Claude can’t get the trailer footage yet, **pause this clip** for when the official video drops.
+- **Hook (0–2s):** Black Lion eyes lighting up (start as soon as eyes ignite—crop for impact).
+- **Unbroken story stretches**
+  1. **0:00–0:14:** the five lions docking/formation (start right before the first docking so the formation sells).
+  2. **0:14–0:26:** Cavill voiceover-led build → transition through the docking shots (keep as one continuous action run).
+  3. **0:26–0:36:** Black Lion eyes ignite + Cavill face reaction reflection (hold long enough for the “ohh” moment).
+  4. **0:36–0:40:** brief cut to the next trailer beat or formation silhouette pose (as long as it ends on a strong visual).
+- **Biggest moment:** Black Lion eyes lighting + formation lock-in.
+- **Final beat (rewatch trigger):** Replay the **eyes ignition** for the last **0.75s** with text: **“It wakes up.”**
+- **Target length:** **30–40s**
+- **Mood:** Epic, cinematic, “80s nostalgia hits”
+- **Audio note:** Repo suggests using **“Earrings – Malcolm Todd”** (Last.fm signal). Only use if it’s present/clear in TikTok’s library; otherwise use the trailer’s original audio for the ignition beat.
 
-| Element | Plan |
-|---|---|
-| **Source & location** | *One Piece* — **Wano Arc, Episode 1071** (Luffy's Gear 5 transformation
+**Why it’s third:** High novelty, but the repo indicates the trailer goes live **tomorrow (2026-12-01)**, so it’s riskier to execute *today* unless Claude already has the official asset.
+
+---
+
+## Quick execution order + reasoning
+1. **GTA VI “Sideways”** — fresh today + strongest “instant visual hook” + easy to cut into a velocity montage.
+2. **Avengers: Doomsday** — already available trailer; extremely precise timestamp (0:42) and a guaranteed “freeze-frame” rewatch mechanic.
+3. **Voltron (Live-Action)** — likely needs official trailer footage to be available; schedule after confirming access.
+
+If you want, I can also give Claude **exact on-screen text overlays** (2–4 words each) aligned to each clip’s beats, optimized for muted viewing.

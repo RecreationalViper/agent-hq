@@ -1,81 +1,56 @@
-# Social Strategist (updated 2026-11-29)
+# Social Strategist (updated 2026-11-30)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Social Pack — 2026-11-29
+Here are the social media assets for today’s three clips.
 
----
+### Clip #1: GTA VI “Sideways” Update
+*Note: I am assuming this clip features the new gameplay footage described in the plan. If the footage is unavailable or leaked, hold off on posting.*
 
-## 1) Red Dead Redemption 2 — "The Moment Arthur's Composure Breaks"
+**TikTok Captions**
+*   The camera just broke the rules. 🤯
+*   Wait, the world is sideways? 📐
+*   Which car drove on the wall first? 👀
+*   You have to watch the ending twice.
 
-### TikTok Captions
-1. Arthur Morgan didn't flinch at bullets. This broke him. 😔 #RDR2
-2. The doctor said "months." Arthur said "watch me." 🤠
-3. **What would you do with your last sunrise?**
-4. That eagle scream wasn't random. It was a salute. 🦅
+**On-Screen Hook**
+World rotates 90 degrees.
 
-### On-Screen Hook (6 words max)
-**THE MOMENT HE KNEW IT WAS OVER**
+**Hashtags**
+#GTA6 #GTA6Leak #Gaming #Physics #Sideways #GamerTok
 
-### Hashtags (5–6)
-#RDR2 #RedDeadRedemption2 #ArthurMorgan #RockstarGames #GamingEdits #RDR2Arthur
+**YouTube Shorts Title**
+GTA 6 World Rotates 90 Degrees?
 
-### YouTube Shorts Title (<60 chars)
-Arthur's Final Ride Broke Me 😔 #RDR2
+**Posting Time**
+*   **TikTok:** 12:30 PM EST. Midday break traffic is high for gaming.
+*   **Shorts:** 12:30 PM EST. Matches TikTok strategy for cross-platform reach.
 
-### Best Post Times (New York)
-- **TikTok:** 7:30 PM EST — Evening wind-down, RDR2 nostalgia peaks after work/school
-- **YouTube Shorts:** 12:30 PM EST — Lunch-break scroll, algorithm favors gaming shorts midday
+***
 
----
+### Clip #2: Avengers: Doomsday Trailer
+*Note: Ensure you are using the official trailer footage. Do not use screencaps from illegal streams.*
 
-## 2) Overgeared (Anime) — "Grid Draws the Legendary Sword"
+**TikTok Captions**
+*   Doom’s mask is hiding something. 🎭
+*   Can you spot every hero in the reflection?
+*   This title slam hit different. ⚡
+*   Who did you see first? Comment below.
 
-### TikTok Captions
-1. Grid just pulled a mythic item OUT OF NOWHERE 🤯 #Overgeared
-2. Episode 10 → Episode 11 in 7 days. The sword changes EVERYTHING.
-3. **How would you react if your UI flashed "LEGENDARY UNLOCKED"?**
-3. That grin. He KNEW he won the second he gripped it. ⚔️
+**On-Screen Hook**
+Doom sees you.
 
-### On-Screen Hook (6 words max)
-**LEGENDARY SWORD: IFRIT UNLOCKED**
+**Hashtags**
+#AvengersDoomsday #Marvel #MCU #Doom #MovieClips #MovieFans
 
-### Hashtags (5–6)
-#Overgeared #WebNovelAnime #Grid #SwordSummon #Crunchyroll #AnimeEdits
+**YouTube Shorts Title**
+Avengers: Doomsday Final Trailer Detail
 
-### YouTube Shorts Title (<60 chars)
-Grid Unlocks LEGENDARY Sword Ifrit 🤯 #Overgeared
+**Posting Time**
+*   **TikTok:** 5:00 PM EST. After-work scrolling is prime for movie buzz.
+*   **Shorts:** 5:00 PM EST. Captures the evening commute/after-work crowd.
 
-### Best Post Times (New York)
-- **TikTok:** 8:00 PM EST — Anime Twitter/TikTok overlap, ep 11 hype (Dec 6) building
-- **YouTube Shorts:** 3:00 PM EST — After-school anime crowd, Shorts shelf refresh window
+***
 
----
-
-## 3) One Piece — "Gear 5: The Roar That Shook Onigashima"
-
-### TikTok Captions
-1. The drumbeat of liberation. You HEAR it before you see it. 🥁 #OnePiece
-2. Gear 5 isn't a power-up. It's FREEDOM animated. ☀️
-3. **Which Gear 5 moment made you replay it 10x?**
-4. Kaido thought he won. Then the "Drums of Liberation" started. 😤
-
-### On-Screen Hook (6 words max)
-**THE ROAR THAT SHOOK ONIGASHIMA**
-
-### Hashtags (5–6)
-#OnePiece #Gear5 #Luffy #WanoArc #AnimeTikTok #OnePiece1071
-
-### YouTube Shorts Title (<60 chars)
-Luffy's Gear 5 Roar Shook Onigashima 🥁 #OnePiece
-
-### Best Post Times (New York)
-- **TikTok:** 9:00 PM EST — Peak One Piece fandom hours, "elite" community active
-- **YouTube Shorts:** 11:00 AM EST — Morning anime recap scroll, high Shorts CTR for OP clips
-
----
-
-### Quick Notes for Owner
-- **RDR2:** If "Creep" blocked, use Arthur's Theme (low strings) — swap caption 1 to "No music. Just that breath."  
-- **Overgeared:** Ep 11 drops Dec 6 — schedule a follow-up "reaction" Short for Dec 7 AM.  
-- **One Piece:** Keep source stretches ≤3s; credit "Episode 1071" on-screen for transformative safety.
+### Clip #3: [Missing Data]
+*The input data was trimmed before Clip #3 details were provided. Please provide the scene description, hook, and audio notes for Clip #3 to generate its assets.*

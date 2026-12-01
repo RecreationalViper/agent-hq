@@ -1,11 +1,11 @@
 {
-  "month": "2026-11",
-  "credits": 384,
+  "month": "2026-12",
+  "credits": 12,
   "byAgent": {
-    "tiktok-sounds": 66,
-    "studio-scout": 192,
-    "tiktok-formats": 62,
-    "tiktok-fandoms": 33,
-    "growth-coach": 31
+    "studio-scout": 6,
+    "tiktok-sounds": 2,
+    "tiktok-formats": 2,
+    "tiktok-fandoms": 1,
+    "growth-coach": 1
   }
 }
