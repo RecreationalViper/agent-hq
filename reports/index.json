@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-01-backtest.md",
+    "agent": "backtest",
+    "name": "Backtest Analyst",
+    "date": "2026-12-01"
+  },
+  {
     "file": "2026-11-30-competitor-radar.md",
     "agent": "competitor-radar",
     "name": "Competitor Radar",
@@ -1792,11 +1798,5 @@
     "agent": "seo",
     "name": "SEO Scout",
     "date": "2026-11-09"
-  },
-  {
-    "file": "2026-11-08-launch.md",
-    "agent": "launch",
-    "name": "Launch Manager",
-    "date": "2026-11-08"
   }
 ]
