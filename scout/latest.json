@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T14:02:51.371Z",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T05:56:02.041Z",
+  "date": "2026-12-01",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,175 +9,160 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 28,
-  "rateRemaining": 9,
-  "newItems": 5,
+  "apiCalls": 21,
+  "rateRemaining": 6,
+  "newItems": 8,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "openlit/openlit",
-      "url": "https://github.com/openlit/openlit",
-      "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-      "stars": 3113,
-      "forks": 500,
+      "name": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "stars": 143128,
+      "forks": 21108,
       "language": "TypeScript",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-11-30T10:37:27Z",
-      "category": "enhancement",
-      "score": 60,
-      "tier": "watch",
+      "license": "MIT",
+      "pushedAt": "2026-12-01T05:55:18Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "adopt",
       "reasons": [
-        "3,113 stars",
+        "143,128 stars",
         "updated this week",
-        "Apache-2.0 license"
+        "MIT license",
+        "well established",
+        "contains SKILL.md skill files"
       ],
-      "flags": [
-        "self-host-required"
-      ],
-      "skillFiles": null,
+      "flags": [],
+      "skillFiles": true,
       "source": "search",
       "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [
+  "watched": [],
+  "newborn": [
     {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41688,
-      "forks": 5468,
+      "name": "blotato/contentskills",
+      "url": "https://github.com/blotato/contentskills",
+      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
+      "stars": 360,
+      "forks": 86,
       "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-11-30T03:40:53Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/flowstudio-power-apps-canvas-edit/SKILL.md",
-        "41,688 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/flowstudio-power-apps-canvas-edit/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41688,
-      "forks": 5468,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-11-30T03:40:53Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/flowstudio-power-apps-canvas-mcp/SKILL.md",
-        "41,688 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/flowstudio-power-apps-canvas-mcp/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41688,
-      "forks": 5468,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-11-30T03:40:53Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/flowstudio-power-apps-canvas-read/SKILL.md",
-        "41,688 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/flowstudio-power-apps-canvas-read/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41688,
-      "forks": 5468,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-11-30T03:40:53Z",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-01T04:49:13Z",
       "category": "skills",
       "score": 84,
-      "tier": "adopt",
+      "tier": "watch",
       "reasons": [
-        "3 more new skill file(s) in this repo",
+        "filed under skills",
+        "360 stars",
+        "updated this week",
+        "AGPL-3.0 license",
+        "new repo, 10 days old",
+        "early traction",
         "contains SKILL.md skill files"
       ],
-      "flags": [],
+      "flags": [
+        "newborn"
+      ],
       "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
+      "source": "search",
+      "newborn": true,
       "skillPath": null,
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67"
+      "commitUrl": null
+    },
+    {
+      "name": "shifulegend/claude-ready",
+      "url": "https://github.com/shifulegend/claude-ready",
+      "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
+      "stars": 116,
+      "forks": 15,
+      "language": "Shell",
+      "license": "MIT",
+      "pushedAt": "2026-11-29T19:41:03Z",
+      "category": "skills",
+      "score": 77,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "116 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 2 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "skillland-io/skills",
+      "url": "https://github.com/skillland-io/skills",
+      "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
+      "stars": 157,
+      "forks": 4,
+      "language": "",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T20:31:26Z",
+      "category": "skills",
+      "score": 71,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "157 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 5 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": false,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
     }
   ],
-  "newborn": [],
   "byCategory": {
-    "skills": [],
-    "enhancement": [
+    "skills": [
       {
-        "name": "openlit/openlit",
-        "url": "https://github.com/openlit/openlit",
-        "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
-        "stars": 3113,
-        "forks": 500,
+        "name": "garrytan/gstack",
+        "url": "https://github.com/garrytan/gstack",
+        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+        "stars": 143128,
+        "forks": 21108,
         "language": "TypeScript",
-        "license": "Apache-2.0",
-        "pushedAt": "2026-11-30T10:37:27Z",
-        "category": "enhancement",
-        "score": 60,
-        "tier": "watch",
+        "license": "MIT",
+        "pushedAt": "2026-12-01T05:55:18Z",
+        "category": "skills",
+        "score": 84,
+        "tier": "adopt",
         "reasons": [
-          "3,113 stars",
+          "143,128 stars",
           "updated this week",
-          "Apache-2.0 license"
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
         ],
-        "flags": [
-          "self-host-required"
-        ],
-        "skillFiles": null,
+        "flags": [],
+        "skillFiles": true,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
     ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
@@ -228,6 +213,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 6
+    "newSkillFiles": 0
   }
 }

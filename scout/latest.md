@@ -1,24 +1,32 @@
-# GitHub Radar — 2026-11-30
+# GitHub Radar — 2026-12-01
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 28 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 21 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (1)
 
-- **[openlit/openlit](https://github.com/openlit/openlit)** 🟡 WATCH · score 60/100 · ⭐ 3,113 · Apache-2.0 · updated 0d ago
-  - Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU …
-  - Why: 3,113 stars; updated this week; Apache-2.0 license
-  - Watch out: needs a machine running, not phone-only
+- **[garrytan/gstack](https://github.com/garrytan/gstack)** 🟢 ADOPT · score 84/100 · ⭐ 143,128 · MIT · updated 0d ago
+  - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other cod…
+  - Why: 143,128 stars; updated this week; MIT license; well established; contains SKILL.md skill files
+  - Confirmed: contains `SKILL.md` skill files
 
-## New inside repos you watch (4)
+## Just launched — new repos (3)
 
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
-  - Added: [skills/flowstudio-power-apps-canvas-edit/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/flowstudio-power-apps-canvas-edit/SKILL.md)
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
-  - Added: [skills/flowstudio-power-apps-canvas-mcp/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/flowstudio-power-apps-canvas-mcp/SKILL.md)
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
-  - Added: [skills/flowstudio-power-apps-canvas-read/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/flowstudio-power-apps-canvas-read/SKILL.md)
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,688 · MIT
-  - Added: [see the commit](https://github.com/github/awesome-copilot/commits/2824beb742e016ff49afa323849982ffadecbf67)
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[blotato/contentskills](https://github.com/blotato/contentskills)** 🟡 WATCH · score 84/100 · ⭐ 360 · AGPL-3.0 · updated 0d ago
+  - Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create…
+  - Why: filed under skills; 360 stars; updated this week; AGPL-3.0 license; new repo, 10 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[shifulegend/claude-ready](https://github.com/shifulegend/claude-ready)** 🟡 WATCH · score 77/100 · ⭐ 116 · MIT · updated 1d ago
+  - One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.
+  - Why: filed under skills; 116 stars; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[skillland-io/skills](https://github.com/skillland-io/skills)** 🟡 WATCH · score 71/100 · ⭐ 157 · MIT · updated 0d ago
+  - Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.
+  - Why: filed under skills; 157 stars; updated this week; MIT license; new repo, 5 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 
