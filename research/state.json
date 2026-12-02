@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://www.aboutamazon.com/amazon-ergo",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+    "https://allenai.org/blog/dr-tulu2",
+    "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+    "https://astral.sh/blog/ty-1.0",
+    "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+    "https://newweb.media/en/a/261202-jhjey8",
+    "https://aichina.news/news/zhipu-ai-adds-glm-5-4-to-its-pricing-table-with-1-4-input-price-4eapgo/",
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "https://dev.to/thedaybreak0117/gemini-argon-and-carbon-prices-double-today-i-measured-what-that-does-to-my-free-tier-setup-22ge",
+    "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+    "https://openai.com/index/openai-aws-reinvent-2026",
+    "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
     "https://doitnews.cn/a/tencent-hunyuan-hy4-open-weights/",
     "https://huggingface.co/blog/allenai/olmicro",
     "https://mistral.ai/news/mistral-multimodal-embed/",
@@ -245,6 +259,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-11-30",
-  "lastNotion": "2026-11-30"
+  "lastRun": "2026-12-02",
+  "lastNotion": "2026-12-02"
 }
