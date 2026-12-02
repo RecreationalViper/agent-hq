@@ -1,65 +1,77 @@
-# Director (updated 2026-12-01)
+# Director (updated 2026-12-02)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# MotionVault — Today's 3 Clips (2026-12-01)
+## Today’s 3 best MotionVault clips (2026-12-02)
 
-**Priority order** based on: cross-source heat (Trend Scout + Fandom Watcher), episode proximity, format fit, and sound safety for business accounts.
-
----
-
-## 1️⃣ FIRST: **Overgeared** — Ep 11 strategy flip (drops Dec 6, 5 days out)
-**Platforms:** TikTok + YouTube Shorts  
-**Why first:** Only title appearing in **both** Trend Scout (#3) and Fandom Watcher (#4) with a concrete new-episode date. "Strategy-to-win" edits map perfectly to the **"The Moment When…" + Rapid-Cut Montage** format (TikTok Formats #1) and the **Ranking/Top 3** format (#5). Fandom Watcher calls it "underrated but growing" — low competition, high upside. Safest sound: **"505" (Arctic Monkeys)** — rising, business-account safe, guitar-driven entrance = perfect hook for a plan-click moment.
-
-### Shot Plan for Claude
-| Element | Detail |
-|---------|--------|
-| **Source** | *Overgeared* (anime) — **Ep 11** (airs Dec 6). Scene: team executes a coordinated strategy, enemy misreads, advantage flips, big hit/KO. |
-| **Timestamp** | **Unsure — need owner to confirm ep 11 availability & exact minute.** If ep 11 not yet accessible, fall back to **Ep 9–10 boss fight reaction** (Fandom Watcher clip moment). |
-| **Hook (0–1.5s)** | **Wide shot → instant zoom** on the strategist’s eyes as the plan clicks. Text overlay: **“THE MOMENT THE PLAN CLICKED”** + 🎯 emoji. Sync to **“505” guitar entrance**. |
-| **Stretch 1 (3–4s)** | Unbroken: team moving into position (story order). No cuts — let the motion breathe. |
-| **Stretch 2 (5–6s)** | Unbroken: execution — enemy reacts wrong, trap springs. Keep it one continuous take. |
-| **Biggest Moment** | **Payoff hit lands** — freeze-frame 0.3s on impact, then **speed-ramp** (Velocity format) into… |
-| **Final Beat (last 1.5s)** | **Character smirk / title card**: **“OVERGEARED EP 11”** + **“STRATEGY > STRENGTH”**. Hold final frame for rewatch. |
-| **Target Length** | 35s |
-| **Mood** | Hype / cerebral satisfaction |
-| **Audio** | **"505" — Arctic Monkeys** (guitar entrance = hook; verse cuts = action beats; chorus lift = final beat). *Business-account safe per Sound Watcher.* |
-| **On-Screen Credit** | Top-left: **“Overgeared”** (small, persistent). |
+> Note: For most anime “rough timestamp” is **unknown** from your repo data. Claude should locate the beats inside the episode and adjust to exact frames while keeping each continuous stretch short.
 
 ---
 
-## 2️⃣ **The Apothecary Diaries S3** — Ep 10 diagnosis reveal (drops Dec 4, 3 days out)
-**Platforms:** TikTok + YouTube Shorts  
-**Why second:** Appears in **both** Trend Scout (#2) and Fandom Watcher (#6). Ep 10 = final arc, major reveal (Alchemist identity). **"Instant diagnosis/reveal + reaction closeups"** maps to **POV Text Overlay + Reaction** format (TikTok Formats #3) and **"The Moment When…"** format. Fandom Watcher: "underrated but emotional." Safest sound: **"Earrings" (Malcolm Todd)** — rising, clean instrumental lead-in = perfect for slow-mo reveal; business-account safe.
+# 1) **Overgeared** (Anime) — “plan about to fail → instant victory”
+**Make first:** Best “fresh edit window” with likely lower competition than GTA/One Piece, while still being high hype.  
+**Post to:** **Both (TikTok + YouTube Shorts)**
 
-### Shot Plan for Claude
-| Element | Detail |
-|---------|--------|
-| **Source** | *The Apothecary Diaries* S3 — **Ep 10** (airs Dec 4). Scene: Maomao identifies cause → room reaction flips confusion → dread/relief. |
-| **Timestamp** | **Unsure — need owner to confirm ep 10 access & exact minute.** If unavailable, use **Ep 9 twist** ("I'm not what you think" — Fandom Watcher clip moment). |
-| **Hook (0–1.5s)** | **Extreme close-up: Maomao’s eyes snap open** (the "logic click"). Text overlay (POV): **“YOU JUST REALIZED THE POISON WAS…”** + 🧪. Sync to **"Earrings" instrumental lead-in**. |
-| **Stretch 1 (3–4s)** | Unbroken: Maomao’s finger traces evidence → cuts to **tight reaction faces** (3 distinct characters, 1s each) — confusion → dread → relief. Story order. |
-| **Stretch 2 (3–4s)** | Unbroken: Maomao speaks the diagnosis (lip-sync visible). Camera pushes in slowly. |
-| **Biggest Moment** | **The room exhales** — wide shot, silence 0.5s, then… |
-| **Final Beat (last 1s)** | **Hard cut to title card**: **“APOTHECARY DIARIES S3 EP 10”** + **“SHE ALWAYS KNOWS”**. Single zoom on "KNOWS" synced to first lyric consonant. Hold for rewatch. |
-| **Target Length** | 32s |
-| **Mood** | Tense → cathartic / intellectual satisfaction |
-| **Audio** | **"Earrings" — Malcolm Todd** (instrumental lead-in = hook; first lyric consonant = final zoom). *Business-account safe.* |
-| **On-Screen Credit** | Top-left: **“The Apothecary Diaries”** |
+- **Source title:** *Overgeared*  
+- **Where the scene is:** **Episode unknown** (AniList says releasing; exact ep/timestamp not provided)  
+- **Hook (0–1.5s):** The moment the MC’s “success route” looks doomed—**UI/quest indicator flicker** or a **countdown/plan failure stare** (pick the frame where it *feels like it’s over*).
+- **Unbroken story stretches (2–4):**
+  1. MC realizes the plan will fail (close-up reaction + environment shift)  
+  2. Quick build: his hands/weapon/skill prep (stay readable; **1 continuous gameplay/character-action span** cut down to key 3–5s beats)  
+  3. Assault/combination begins (a visible “combo start” moment—first clean hit + stance change)
+- **Biggest moment:** The **first undeniable combo landing** that flips the situation (enemy stagger / counter impact).
+- **Final beat (rewatch trigger):** **Hard cut on the victory frame**—instant confirmation (score/progress bar/“clear” feel) + 0.3s silence before text.
+- **Target length:** **33–38s**
+- **Mood:** tense → hype redemption
+- **Audio note:** **Trending-sound idea:** use a **silence-to-drop** edit with an instrumental beat similar to “#3 anime slowed templates” (since exact TikTok sound clearance is uncertain). If you can’t use label audio safely, do **original narration + SFX** and leave music as low/ambient.
+
+- **On-screen credit text (simple):** `Overgeared`
 
 ---
 
-## 3️⃣ **One Piece** — Recent peak moment (evergreen, always searchable)
-**Platforms:** YouTube Shorts **primary**, TikTok secondary  
-**Why third:** Trend Scout #5 + Fandom Watcher #2. Massive evergreen gravity. YouTube Shorts Watcher shows **anime action montages with "hook in 0–2s + strong final beat"** dominate (e.g., 112M view couch clip). **Velocity/Speed-Ramp** format (TikTok Formats #2) works for finisher beats. Safest sound: **"Creep" (Radiohead)** — rising, emotional weight fits villain threat / reaction shots; business-account safe. *Note: One Piece is oversaturated on TikTok per Fandom Watcher, but YouTube Shorts still rewards clean finisher edits.*
+# 2) **The Apothecary Diaries (Season 3)** (Anime) — “she realizes the clue mid-scene”
+**Post to:** **Both (TikTok + YouTube Shorts)**
 
-### Shot Plan for Claude
-| Element | Detail |
-|---------|--------|
-| **Source** | *One Piece* (ongoing) — **most recent aired segment owner has access to**. Target: **villain threat + power reveal** OR **finisher (attack lands → silence → dramatic cut)**. |
-| **Timestamp** | **Unsure — need owner to confirm which recent episode/segment is available.** Describe the exact beat you have. |
-| **Hook (0–1s)** | **Villain’s eyes glow / power aura erupts** — single frame hold 0.2s. Text: **“YOU WEREN'T READY FOR THIS”** + 💀. Sync to **"Creep" first vocal phrase entrance**. |
-| **Stretch 1 (4–5s)** | Unbroken: villain charges / power builds — **slow-mo** (Velocity format). |
-| **Stretch 2 (4–5s)** | Unbroken: **finisher connects** — real speed, impact frames visible. No cuts. |
-| **Big
+- **Source title:** *The Apothecary Diaries* (Season 3)  
+- **Where the scene is:** **Season 3 episode unknown** (MAL lists S3; your dataset suggests an ep window but not the exact one)  
+- **Hook (0–1.5s):** Maomao’s **realization look**—the instant her eyes change / she figures out the clue (the “oh… wait” expression).
+- **Unbroken story stretches (2–4):**
+  1. Setup: she’s underestimated / misreading a situation (keep dialogue minimal; focus on reaction + context shot)  
+  2. Demonstration: she uses knowledge to connect details (her hands/face reacting to evidence)  
+  3. Escalation: abrupt interruption—someone reacts like “no way” / danger appears (one continuous threat sequence, cut after the first impact)
+- **Biggest moment:** The **deduction reveal**—the exact frame where the “case clicks” (eye dilation + hard cut to consequence reaction).
+- **Final beat:** **Consequence hit** (someone gets hurt / case escalates / abrupt reveal) and end on Maomao frozen—then overlay text: `“So that’s why…”` (make it your own text overlay; don’t quote dialogue).
+- **Target length:** **30–35s**
+- **Mood:** pretty + tense deduction
+- **Audio note:** **TikTok sound strategy (risk-managed):** if you want the “slowed emotional template” vibe, use **a “slowed + reverb style” instrumental** rather than label-locked audio. If Claude can safely use it, the trend pick was **“Love Me Not (slowed + reverb)”**, but your watcher flags business-account risk—so default to **original music/SFX** or an instrumental cover.
+
+- **On-screen credit text:** `The Apothecary Diaries (S3)`
+
+---
+
+# 3) **GTA VI** (Game) — “NPC self-awareness → twist sign”
+**Post to:** **Both (TikTok + YouTube Shorts)**
+
+- **Source title:** *GTA VI*  
+- **Where the scene is:** **Owner-provided footage required** (your dataset can’t confirm mission/timestamp).  
+- **Hook (0–1.5s):** The UI/action beat immediately before the “NPC realizes something’s off”—e.g., a clerk/guard NPC **stares** at player behavior/wanted level and pauses.
+- **Unbroken story stretches (2–4):**
+  1. NPC confusion → self-correction (keep one continuous behavior span)  
+  2. Player/NPC interaction: the moment of “witness/chaos” (movement + quick escalation cue)  
+  3. The “aha” prop reveal: NPC reaches under/behind and pulls the **sign/notification** (don’t overcut—let the hand motion play through)
+- **Biggest moment:** **Sign reveal / message flip** (make this the clearest “twist” beat—add a pop SFX).
+- **Final beat:** **Cut on the sign flip** to near-black for 0.5s, then show `“It’s not what you think.”` (your text).
+- **Target length:** **35–40s**
+- **Mood:** meta/ironic → punchy twist
+- **Audio note:** **Audio strategy (copyright-safe):** since “Love Me Not” was flagged as risky for business accounts, use **original voiceover** like: “Bro… he knows.” + punchy whooshes. If you do want a trend sound, use the **Wrapped-style whoosh pacing** (but don’t claim it’s the exact CC track).
+
+- **On-screen credit text:** `GTA VI`
+
+---
+
+## Which to make first (and why)
+1) **Overgeared** — best odds of “fresh-window” performance with less saturation than mega-mainstream fandoms; easy to make into a tight redemption arc.  
+2) **Apothecary Diaries S3** — strong emotional deduction rewatch; good match to your “pretty + tense” montage style.  
+3) **GTA VI** — extremely clickable, but depends heavily on having the *exact* footage moment Claude can find; still worth doing once you’ve confirmed the best NPC “aha” prop frame.
+
+If you tell me your **preferred pacing style** for today (more “serious lore” vs more “chaos/funny meta”), I’ll adjust the hooks + final text overlays to match and provide exact **shot-to-shot prompts** for Claude (what to look for inside each segment).

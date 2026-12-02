@@ -1,81 +1,86 @@
-# Social Strategist (updated 2026-12-01)
+# Social Strategist (updated 2026-12-02)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# MotionVault — Social Pack for 2026-12-01
+Here are the social media drafts for today’s three clips.
+
+### 1. Overgeared
+**Vibe:** Tense → Hype Redemption
+
+**TikTok Captions**
+1. The plan was doomed. He wasn’t. 🎮
+2. Watch the UI flicker before the drop. 📉📈
+3. **What’s your go-to "just in time" save in anime games? 🗣️**
+4. That combo landing changed everything. ⚔️
+
+**On-Screen Hook (0–1.5s)**
+Plan failed. Wait for it.
+
+**Hashtags**
+`#overgeared` `#animegaming` `#rpgedit` `#animefyp` `#gamedevelopment` `#animeclips`
+
+**YouTube Shorts Title**
+Overgeared: The Combo That Saved His Life (33s)
+
+**Best Time to Post**
+*   **TikTok:** 18:00 EST
+*   **Shorts:** 18:00 EST
+*   **Reason:** Gaming/Anime audiences are off work/school and scrolling for evening entertainment.
 
 ---
 
-## 1️⃣ OVERGEARED — Ep 11 Strategy Flip (airs Dec 6)
+### 2. The Apothecary Diaries (S3)
+**Vibe:** Pretty + Tense Deduction
 
-### TikTok Captions
-1. The plan clicked. The trap snapped. You're not ready for the payoff 🎯 #Overgeared
-2. When the strategist sees three moves ahead and the enemy sees zero 🧠💥
-3. **What's the smartest anime strategy flip you've ever seen? Drop it below 👇**
-4. Strategy > Strength. Every. Single. Time. 📈
+**TikTok Captions**
+1. She saw what no one else did. 🧐💊
+2. The realization hit hard.
+3. **Who else notices the small clues Maomao misses? 👇**
+4. “So that’s why…” 🤯
 
-### On-Screen Hook Text (6 words max)
-**THE MOMENT THE PLAN CLICKED**
+**On-Screen Hook (0–1.5s)**
+She realized it instantly.
 
-### Hashtags (5-6)
-`#Overgeared` `#AnimeStrategy` `#AnimeEdits` `#SylphEdit` `#GamingAnime` `#FYP`
+**Hashtags**
+`#apothecarydiaries` `#maomao` `#animemystery` `#hianime` `#animeedit` `#fyp`
 
-### YouTube Shorts Title (<60 chars)
-**OVERGEARED EP 11: THE STRATEGY FLIP THAT BROKE THE ENEMY 🎯**
+**YouTube Shorts Title**
+Maomao’s Shocking Deduction in Apothecary Diaries S3
 
-### Best Post Times (NY Time)
-- **TikTok: Dec 5, 7:00 PM** — 1 day before episode drop; prime evening scroll when anime fans hunt pre-hype clips.
-- **YouTube Shorts: Dec 5, 12:00 PM** — Midday algorithm test window; captures search traffic for "Overgeared Ep 11" before air.
-
----
-
-## 2️⃣ THE APOTHECARY DIARIES S3 — Ep 10 Diagnosis Reveal (airs Dec 4)
-
-### TikTok Captions
-1. She knew the poison before the cup hit the table 🧪⚗️ #ApothecaryDiaries
-2. The room held its breath. Then Maomao spoke. Chills every time 😨
-3. **Which Apothecary Diaries reveal hit you hardest? No spoilers — just episode numbers 👇**
-3. Intellectual satisfaction > action spectacle. Change my mind 📚
-
-### On-Screen Hook Text (6 words max)
-**YOU JUST REALIZED THE POISON WAS**
-
-### Hashtags (5-6)
-`#ApothecaryDiaries` `#Maomao` `#AnimeMystery` `#AlchemistEdit` `#AnimeDrama` `#FYP`
-
-### YouTube Shorts Title (<60 chars)
-**APOTHECARY DIARIES S3 EP 10: THE DIAGNOSIS THAT CHANGED EVERYTHING 🧪**
-
-### Best Post Times (NY Time)
-- **TikTok: Dec 3, 8:00 PM** — Night before episode; fans actively searching "Ep 10 predictions" and reaction bait.
-- **YouTube Shorts: Dec 3, 3:00 PM** — Afternoon search spike for "Apothecary Diaries S3 Ep 10"; catches early viewers.
+**Best Time to Post**
+*   **TikTok:** 12:30 EST
+*   **Shorts:** 12:30 EST
+*   **Reason:** Midday lunch break hits catch-up viewers who follow anime schedules.
 
 ---
 
-## 3️⃣ ONE PIECE — Recent Peak Moment (Evergreen)
+### 3. GTA VI
+**Vibe:** Meta/Ironic Twist
 
-### TikTok Captions
-1. You weren't ready for this. Nobody was 💀 #OnePiece
-2. The villain's eyes glowing = your cue to panic 🌪️⚡️
-3. **What's the single most terrifying One Piece power reveal? Tell me 👇**
-4. Finisher connects. Silence. Title card. Rewatch. Repeat 🔁
+**TikTok Captions**
+1. Bro, he knows. 📸
+2. The NPC self-awareness is real.
+3. **Has GTA VI NPCs ever messed with YOU? 😂**
+4. It’s not what you think. 🚫
 
-### On-Screen Hook Text (6 words max)
-**YOU WEREN'T READY FOR THIS**
+**On-Screen Hook (0–1.5s)**
+Wait for the NPC's reaction.
 
-### Hashtags (5-6)
-`#OnePiece` `#Luffy` `#Gear5` `#AnimeAction` `#OPFinalArc` `#FYP`
+**Hashtags**
+`#gta6` `#gtavi` `#gamingmemes` `#rockstargames` `#gamingshorts` `#viral`
 
-### YouTube Shorts Title (<60 chars)
-**ONE PIECE: THE VILLAIN REVEAL THAT BROKE THE INTERNET 💀**
+**YouTube Shorts Title**
+GTA VI NPC Just Realized Something Weird...
 
-### Best Post Times (NY Time)
-- **TikTok: Dec 1, 6:00 PM** — Tonight; evergreen One Piece edits catch the daily anime scroll crowd regardless of episode schedule.
-- **YouTube Shorts: Dec 2, 10:00 AM** — Next-morning "watch again" slot; Shorts shelf favors evergreen anime action with strong retention.
+**Best Time to Post**
+*   **TikTok:** 19:30 EST
+*   **Shorts:** 19:30 EST
+*   **Reason:** Gaming content spikes in early evening when players are queuing up or watching streamers.
 
 ---
 
-**Notes for owner:**
-- All sounds are business-account safe per Sound Watcher (505, Earrings, Creep).
-- On-screen credit top-left on every clip: series title only.
-- If Ep 11/10 footage isn't accessible yet, fall back to the noted backup moments — captions/hashtags still work.
+### ⚠️ Production Notes for Claude
+*   **Audio Safety:** The data flags "Love Me Not" and "House of Memories" as high risk for business accounts. **Do not use these.**
+    *   For **Overgeared/GTA:** Use the "GTA VI Main Theme" fan instrumental (Low risk) or original SFX/narration.
+    *   For **Apothecary:** Use a royalty-free "slowed + reverb" piano track or original ambient SFX.
+*   **Footage Check:** GTA VI and specific Anime episodes require you to confirm the exact footage exists in the library before cutting. If the specific "NPC sign" or "Maomao realization" isn't in the source files, skip that clip and notify the owner.

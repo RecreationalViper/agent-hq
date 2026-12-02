@@ -1,56 +1,58 @@
-# YouTube trends, US (2026-12-01)
+# YouTube trends, US (2026-12-02)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [He Fell Into the COUCH… and Found a SECRET WORLD! 😱](https://youtu.be/Gpn3lwE3rJo) · Jett and Lyra · 112,269,078 views · 1,162,712/hr · 425,593 likes · 540 comments · 0:29
-- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 13,634,851 views · 805,187/hr · 239,497 likes · 20,113 comments · 1:35
-- [Teaching my GF how to dive 🤣😭](https://youtu.be/jU6cUtK_hGk) · Cadel and Mia · 97,566,134 views · 676,704/hr · 408,646 likes · 1,008 comments · 0:10
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 26,922,395 views · 464,797/hr · 312,373 likes · 1,737 comments · 0:21
-- [Avengers: Doomsday | Final Trailer | In Theaters December 18](https://youtu.be/Wb8Tq_HD4E8) · Marvel Entertainment · 80,417,203 views · 427,902/hr · 1,759,425 likes · 100,162 comments · 3:16
-- [He Wasn't Scared of the Monsters, But..😳](https://youtu.be/BzQVYJH6Pvo) ·  Shorts Render · 14,046,979 views · 355,129/hr · 139,761 likes · 416 comments · 0:17
-- [Bro Picked His Own Method 💀](https://youtu.be/H7Q9lyEeIZs) · Impact Cams · 12,601,432 views · 313,630/hr · 206,779 likes · 855 comments · 0:18
-- [A Special New Year's Eve Performance!#shorts #funny #comedy#trending](https://youtu.be/cyjRBUGIu5U) · TwistFinder · 8,482,186 views · 181,295/hr · 161,307 likes · 438 comments · 2:59
+- [Teaching my GF how to dive 🤣😭](https://youtu.be/jU6cUtK_hGk) · Cadel and Mia · 98,136,723 views · 580,009/hr · 411,124 likes · 1,014 comments · 0:10
+- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 18,751,178 views · 446,947/hr · 287,500 likes · 23,264 comments · 1:35
+- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 7,881,747 views · 403,181/hr · 64,776 likes · 127 comments · 0:19
+- [Avengers: Doomsday | Final Trailer | In Theaters December 18](https://youtu.be/Wb8Tq_HD4E8) · Marvel Entertainment · 82,382,406 views · 386,856/hr · 1,770,706 likes · 100,752 comments · 3:16
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 31,333,101 views · 377,766/hr · 348,440 likes · 2,067 comments · 0:21
+- [Bro Picked His Own Method 💀](https://youtu.be/H7Q9lyEeIZs) · Impact Cams · 16,626,053 views · 255,003/hr · 262,516 likes · 1,121 comments · 0:18
+- [Bro Unlocked His Villain Arc 💀🥀 #funny #memes](https://youtu.be/qyT8O7CihjQ) · Mivzo · 29,543,641 views · 242,335/hr · 580,538 likes · 3,893 comments · 0:14
+- [He Wasn't Scared of the Monsters, But..😳](https://youtu.be/BzQVYJH6Pvo) ·  Shorts Render · 14,777,875 views · 228,849/hr · 146,761 likes · 440 comments · 0:17
 
 ## Film & Animation: short videos (3 min or less)
-- [He Fell Into the COUCH… and Found a SECRET WORLD! 😱](https://youtu.be/Gpn3lwE3rJo) · Jett and Lyra · 112,269,078 views · 1,162,712/hr · 425,593 likes · 540 comments · 0:29
-- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 13,634,851 views · 805,187/hr · 239,497 likes · 20,113 comments · 1:35
-- [Teaching my GF how to dive 🤣😭](https://youtu.be/jU6cUtK_hGk) · Cadel and Mia · 97,566,134 views · 676,704/hr · 408,646 likes · 1,008 comments · 0:10
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 26,922,395 views · 464,797/hr · 312,373 likes · 1,737 comments · 0:21
-- [He Wasn't Scared of the Monsters, But..😳](https://youtu.be/BzQVYJH6Pvo) ·  Shorts Render · 14,046,979 views · 355,129/hr · 139,761 likes · 416 comments · 0:17
-- [Bro Picked His Own Method 💀](https://youtu.be/H7Q9lyEeIZs) · Impact Cams · 12,601,432 views · 313,630/hr · 206,779 likes · 855 comments · 0:18
-- [A Special New Year's Eve Performance!#shorts #funny #comedy#trending](https://youtu.be/cyjRBUGIu5U) · TwistFinder · 8,482,186 views · 181,295/hr · 161,307 likes · 438 comments · 2:59
-- [My kinda Love Language 💸💗💸](https://youtu.be/m9_J-ix--jg) · Ulfath Sadia · 29,979,355 views · 178,835/hr · 640,260 likes · 8,061 comments · 0:28
+- [Teaching my GF how to dive 🤣😭](https://youtu.be/jU6cUtK_hGk) · Cadel and Mia · 98,136,723 views · 580,009/hr · 411,124 likes · 1,014 comments · 0:10
+- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 18,751,178 views · 446,947/hr · 287,500 likes · 23,264 comments · 1:35
+- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 7,881,747 views · 403,181/hr · 64,776 likes · 127 comments · 0:19
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 31,333,101 views · 377,766/hr · 348,440 likes · 2,067 comments · 0:21
+- [Bro Picked His Own Method 💀](https://youtu.be/H7Q9lyEeIZs) · Impact Cams · 16,626,053 views · 255,003/hr · 262,516 likes · 1,121 comments · 0:18
+- [Bro Unlocked His Villain Arc 💀🥀 #funny #memes](https://youtu.be/qyT8O7CihjQ) · Mivzo · 29,543,641 views · 242,335/hr · 580,538 likes · 3,893 comments · 0:14
+- [He Wasn't Scared of the Monsters, But..😳](https://youtu.be/BzQVYJH6Pvo) ·  Shorts Render · 14,777,875 views · 228,849/hr · 146,761 likes · 440 comments · 0:17
+- ["The Society Of Uncompromising" 😭🥀](https://youtu.be/S5EGde18XGc) · SERGEANT · 2,903,385 views · 217,378/hr · 68,480 likes · 155 comments · 0:17
 
 ## Gaming: fastest-rising
-- [Wardogs (Portrait)](https://youtu.be/NeeoyP6eZe4) · GrndpaGaming · 1,541,317 views · 387,300/hr · 2,457 likes · 1 comments · 470:51
-- [ENFRENTÉ A ROXY EN ROBLOX!](https://youtu.be/52VJLPDUz8I) · FedeGames · 3,293,176 views · 383,277/hr · 83,584 likes · 5,715 comments · 17:53
-- [#AD INSANE LEVELS ALL DAYyYyYYyY](https://youtu.be/oZJNgpU63FU) · Vampyro111 · 2,389,069 views · 259,644/hr · 2,820 likes · 0 comments · 120:51
-- [50,000 Player Minecraft War: Nether VS Overworld](https://youtu.be/-YEo4K3UcRk) · Parrot · 9,554,242 views · 146,029/hr · 236,776 likes · 76,821 comments · 239:59
-- [Why Does Key Lento Feel So Real?](https://youtu.be/aRxLqjhQhWY) · Any Austin · 1,355,851 views · 111,012/hr · 46,311 likes · 2,524 comments · 20:09
-- [GTA 6 #3](https://youtu.be/YqDI8mOYZ5E) · CoryxKenshin · 3,662,176 views · 109,877/hr · 172,987 likes · 15,729 comments · 114:11
-- [Everything Changed in the NEW GTA 6 Update](https://youtu.be/OLVzsIdJkGs) · TGG · 1,710,753 views · 100,879/hr · 22,147 likes · 3,848 comments · 8:36
-- [It’s actually over..](https://youtu.be/fFiGWddOs4M) · Asmongold TV   · 1,939,143 views · 92,680/hr · 50,651 likes · 11,015 comments · 52:26
+- [Roblox Stories LIVE 🔴New Story Every Few Minutes! #shorts #shortslive #roblox](https://youtu.be/NTJP9_m_HYg) · Twilight · 2,996,977 views · 433,695/hr · 2,978 likes · 0 comments · 157:02
+- [#AD INSANE LEVELS ALL DAYyYyYyY](https://youtu.be/RVVq9PNFMpw) · Vampyro111 · 2,643,758 views · 257,236/hr · 3,539 likes · 0 comments · 120:26
+- [12 HOURS STRAIGHT OF THE NEW RAINBOW SIX SIEGE SEASON](https://youtu.be/EDX3lihPePU) · Jynxzi · 1,018,882 views · 172,512/hr · 8,322 likes · 35 comments · 715:00
+- [GTA 6 Review](https://youtu.be/0-DbFgPfz6k) · penguinz0 · 1,136,394 views · 117,180/hr · 31,676 likes · 4,949 comments · 18:34
+- [Ruby or Rey FOR FREE?! #Brawlidays](https://youtu.be/MZjnXoCOoPk) · Brawl Stars · 2,727,019 views · 101,157/hr · 67,669 likes · 2,315 comments · 2:52
+- [Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2](https://youtu.be/o0PrjF7u8ow) · Nintendo of America · 1,988,507 views · 94,910/hr · 66,859 likes · 10,063 comments · 2:43
+- [GTA 6 #3](https://youtu.be/YqDI8mOYZ5E) · CoryxKenshin · 4,379,907 views · 75,063/hr · 190,134 likes · 16,804 comments · 114:11
+- [Why Does Key Lento Feel So Real?](https://youtu.be/aRxLqjhQhWY) · Any Austin · 2,551,402 views · 68,524/hr · 73,237 likes · 3,610 comments · 20:09
 
 ## Gaming: short videos (3 min or less)
-- [I N J U R Y (VERIFIED) // TOP 20](https://youtu.be/vV_IzkpM58w) · Doggie · 421,477 views · 26,147/hr · 26,298 likes · 2,646 comments · 1:19
+- [Ruby or Rey FOR FREE?! #Brawlidays](https://youtu.be/MZjnXoCOoPk) · Brawl Stars · 2,727,019 views · 101,157/hr · 67,669 likes · 2,315 comments · 2:52
+- [Kirby and the World Beyond – Pre-Order Trailer – Nintendo Switch 2](https://youtu.be/o0PrjF7u8ow) · Nintendo of America · 1,988,507 views · 94,910/hr · 66,859 likes · 10,063 comments · 2:43
+- [The Outlast Trials - Project Cerberus | New Prime Asset Teaser Trailer](https://youtu.be/G-scyO4AAnM) · Red Barrels · 191,880 views · 15,641/hr · 9,394 likes · 760 comments · 0:31
 
 ## Entertainment: fastest-rising
-- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 13,634,851 views · 805,183/hr · 239,497 likes · 20,113 comments · 1:35
-- [Uncles top tier ragebaiter 😭🥀](https://youtu.be/cPBxNQPdf18) · evan · 15,356,517 views · 733,710/hr · 329,964 likes · 2,446 comments · 0:25
-- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 54,605,966 views · 575,257/hr · 318,933 likes · 2,506 comments · 0:12
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 26,922,395 views · 464,796/hr · 312,373 likes · 1,737 comments · 0:21
-- [His dad outsmarted him 😂🤯](https://youtu.be/Bk3xalpoRNE) · Kind Otter · 16,502,956 views · 444,708/hr · 135,143 likes · 1,066 comments · 0:19
-- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 56,848,856 views · 428,203/hr · 759,060 likes · 4,750 comments · 0:17
-- [Avengers: Doomsday | Final Trailer | In Theaters December 18](https://youtu.be/Wb8Tq_HD4E8) · Marvel Entertainment · 80,417,203 views · 427,902/hr · 1,759,425 likes · 100,162 comments · 3:16
-- [like why is it SO cold😭 #school #meme #relatable #schoolmemes #schoollife #schoolcomedy #fyp #viral](https://youtu.be/t2FTkhdWqT0) · Seasoned Sports · 7,177,461 views · 379,192/hr · 180,590 likes · 1,255 comments · 0:12
+- [Can Arnold Schwarzenegger Guess the Weight?](https://youtu.be/K1hX54cdhA8) · MrBeast · 49,356,913 views · 1,176,633/hr · 1,323,047 likes · 8,973 comments · 1:02
+- [Definitely born a villain 💔 #memes #funny #shorts](https://youtu.be/GLEo8J6XTj4) · Swirmly · 19,007,235 views · 576,898/hr · 273,864 likes · 7,902 comments · 0:15
+- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 68,652,387 views · 572,368/hr · 411,664 likes · 3,291 comments · 0:12
+- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 18,751,178 views · 446,946/hr · 287,500 likes · 23,264 comments · 1:35
+- [This is why Joe Bart caused the Jupiter Incident 💔🕊️](https://youtu.be/x41iUkkIwXE) · Einsteinium · 4,765,977 views · 445,773/hr · 77,874 likes · 1,833 comments · 0:30
+- [Uncles top tier ragebaiter 😭🥀](https://youtu.be/cPBxNQPdf18) · evan · 19,166,784 views · 417,122/hr · 386,468 likes · 2,865 comments · 0:25
+- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 7,881,747 views · 403,179/hr · 64,776 likes · 127 comments · 0:19
+- [OFFICIALLY DATING!! 🥳😍  #lolpodcast #podcast #funny #ivyjones](https://youtu.be/Q2FbfUSOsrA) · GEMZ · 4,896,285 views · 395,870/hr · 65,490 likes · 1,012 comments · 0:13
 
 ## Entertainment: short videos (3 min or less)
-- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 13,634,851 views · 805,183/hr · 239,497 likes · 20,113 comments · 1:35
-- [Uncles top tier ragebaiter 😭🥀](https://youtu.be/cPBxNQPdf18) · evan · 15,356,517 views · 733,710/hr · 329,964 likes · 2,446 comments · 0:25
-- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 54,605,966 views · 575,257/hr · 318,933 likes · 2,506 comments · 0:12
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 26,922,395 views · 464,796/hr · 312,373 likes · 1,737 comments · 0:21
-- [His dad outsmarted him 😂🤯](https://youtu.be/Bk3xalpoRNE) · Kind Otter · 16,502,956 views · 444,708/hr · 135,143 likes · 1,066 comments · 0:19
-- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 56,848,856 views · 428,203/hr · 759,060 likes · 4,750 comments · 0:17
-- [like why is it SO cold😭 #school #meme #relatable #schoolmemes #schoollife #schoolcomedy #fyp #viral](https://youtu.be/t2FTkhdWqT0) · Seasoned Sports · 7,177,461 views · 379,192/hr · 180,590 likes · 1,255 comments · 0:12
-- [Bro Picked His Own Method 💀](https://youtu.be/H7Q9lyEeIZs) · Impact Cams · 12,601,432 views · 313,629/hr · 206,779 likes · 855 comments · 0:18
+- [Can Arnold Schwarzenegger Guess the Weight?](https://youtu.be/K1hX54cdhA8) · MrBeast · 49,356,913 views · 1,176,633/hr · 1,323,047 likes · 8,973 comments · 1:02
+- [Definitely born a villain 💔 #memes #funny #shorts](https://youtu.be/GLEo8J6XTj4) · Swirmly · 19,007,235 views · 576,898/hr · 273,864 likes · 7,902 comments · 0:15
+- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 68,652,387 views · 572,368/hr · 411,664 likes · 3,291 comments · 0:12
+- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 18,751,178 views · 446,946/hr · 287,500 likes · 23,264 comments · 1:35
+- [This is why Joe Bart caused the Jupiter Incident 💔🕊️](https://youtu.be/x41iUkkIwXE) · Einsteinium · 4,765,977 views · 445,773/hr · 77,874 likes · 1,833 comments · 0:30
+- [Uncles top tier ragebaiter 😭🥀](https://youtu.be/cPBxNQPdf18) · evan · 19,166,784 views · 417,122/hr · 386,468 likes · 2,865 comments · 0:25
+- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 7,881,747 views · 403,179/hr · 64,776 likes · 127 comments · 0:19
+- [OFFICIALLY DATING!! 🥳😍  #lolpodcast #podcast #funny #ivyjones](https://youtu.be/Q2FbfUSOsrA) · GEMZ · 4,896,285 views · 395,870/hr · 65,490 likes · 1,012 comments · 0:13

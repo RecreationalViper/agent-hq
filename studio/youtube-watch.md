@@ -1,116 +1,119 @@
-# YouTube Shorts Watcher (updated 2026-12-01)
+# YouTube Shorts Watcher (updated 2026-12-02)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-### **YouTube Shorts Trends Report – 2026-12-01**
-*(Movie, Game, Anime Clips – Viral Patterns & Clipping Opportunities)*
+## What’s working on YouTube right now (US, 2026-12-02) — relevant to movie / game / anime clips
+
+### Fastest-rising (5–8) — patterns + real view numbers
+1) **“Teaching my GF how to dive 🤣😭”** — **98,136,723 views** (580,009/hr) — **0:10** — *Cadel and Mia*  
+2) **“Avengers: Doomsday | Final Trailer | In Theaters December 18”** — **82,382,406 views** (386,856/hr) — **3:16** — *Marvel Entertainment*  
+3) **“Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027”** — **18,751,178 views** (446,947/hr) — **1:35** — *Star Wars*  
+4) **“🎥 YouTube: Togi”** — **7,881,747 views** (403,181/hr) — **0:19** — *Togi Animated*  
+5) **“Auntie was just tryna help 🙏”** — **31,333,101 views** (377,766/hr) — **0:21** — *TruthMemes*  
+6) **“Bro Picked His Own Method 💀”** — **16,626,053 views** (255,003/hr) — **0:18** — *Impact Cams*  
+7) **“He Wasn't Scared of the Monsters, But..😳”** — **14,777,875 views** (228,849/hr) — **0:17** — *Shorts Render*  
+8) **(Gaming-adjacent relevance)** “Ruby or Rey FOR FREE?! #Brawlidays” — **2,727,019 views** (101,157/hr) — **2:52** — *Brawl Stars*  
+
+**What they have in common (actionable for MotionVault):**
+- **Title style:** short, emotional, “moment-based” phrasing with emojis / stakes (“GF,” “Auntie,” “Bro,” “Wasn’t Scared…”). For big franchises, it’s **“Film Title | Teaser/Final Trailer | In Theaters Date”**.
+- **Hook is immediate:** most clips in the fastest set are **10–21 seconds**.
+- **Topic:** either (a) **reaction/comedy micro-story** or (b) **major IP trailer beats** (Star Wars / Marvel).
+- **Length:** for Shorts targets, the winners here overwhelmingly land around **~0:10–0:21** (plus the trailer-format outliers).
 
 ---
 
-### **🔥 What’s Working Right Now (Fastest-Rising Shorts)**
-#### **Common Traits:**
-✅ **Hook in 0–2 sec** (shock, humor, or high-stakes moment).
-✅ **Ultra-short length** (10–20 sec for max rewatches).
-✅ **Strong final beat** (punchline, twist, or emotional payoff).
-✅ **Text overlays + emojis** (e.g., "😱", "💀", "😭").
-✅ **Trend-jacking** (New Year’s Eve, holiday memes, or viral sounds).
-✅ **High-energy edits** (montages, POV cuts, or rapid zooms).
+## What to clip for YouTube Shorts (movie / game / anime) — based on what’s spiking + what Shorts winners look like
+
+### Movie (clip movie moments like the “trailer beat” winners)
+**Priorities (global interest signals + relevance):**
+- **Avengers: Doomsday** (Wikipedia trending reads “Avengers: Doomsday”)
+- **Star Wars: Starfighter** (YouTube fastest-rising includes the Star Wars Starfighter teaser; Wikipedia also has “Star Wars: Starfighter”)
+
+**Clip recipes (do these as transformative montages, not full trailer slices):**
+- **Doomsday-style montage:**  
+  - Build around **one “final trailer” style reveal moment**: open with the *bigest* face-shot / formation / power-up.  
+  - Structure: **Hook (0:00–0:02)** → 2–3 short unbroken stretches (0:02–0:20) → **one final beat** that re-contextualizes the threat (so viewers rewatch for clues).
+  - Title overlay pattern: **“AVENGERS: DOOMSDAY — [ONE-LINE STAKE] 💔/😳”**
+- **Star Wars: Starfighter-style montage:**  
+  - Open with a **ship/weapon ignition** or **close-quarters moment** (fastest to land).  
+  - Then quick story order: **approach → conflict → “oh no” beat**.
+  - Title overlay pattern: **“STAR WARS: [CHARACTER/SHIP] DIDN’T HAVE TO GO THAT HARD”**
+
+### Gaming (focus on “FREE / INSANE / 12 HOURS / challenge” style hooks)
+From the live data, the gaming winner that’s clearly “clip-friendly” is:
+- **“Ruby or Rey FOR FREE?! #Brawlidays” — 2,727,019 views**  
+This suggests the current winning formula is **deal/claim + caps + #event**.
+
+**Clip recipes:**
+- For whichever game your audience is likely to know (Brawl Stars style):  
+  - Hook: **UI text + reward reveal** (or the moment the “perk” appears)  
+  - Middle: **attempt/fail → attempt/succeed**  
+  - End: **the reward screen / inventory change** (final beat for rewatch)
+- Title pattern to copy: **“[ITEM] OR [CHARACTER] FOR FREE?! #Event”**
+
+### Anime (no “anime fastest-rising YouTube Shorts” provided in the chart data)
+Your chart data’s *fastest-rising* list is dominated by Film/Animation and generic comedy shorts; it **does not include specific anime Shorts fastest-rising titles**.
+
+So we should choose anime based on the provided trend sources instead:
+- **AniList trending:** **Overgeared**, **One Piece**, **The Apothecary Diaries Season 3**, **Blue Box Season 2**, **Black Clover**, etc.
+- **MyAnimeList (airing now):** **One Piece**, **Black Clover Season 2**, **The Apothecary Diaries S3**, **Firefly Wedding**, **Overgeared**, **JoJo (Steel Ball Run)**
+
+**Clip recipes (anime-specific):**
+- **One Piece:** clip a **dramatic entrance / “captain moment”** (use close-ups + reaction faces).  
+  - Title overlay: **“ONE PIECE — WHEN THEY REALIZE IT’S OVER 😳💀”**
+- **Black Clover Season 2:** clip **spell reveal / transformation** into a 2-beat montage (ignite → impact).  
+  - Title overlay: **“BLACK CLOVER — THIS MOVE IS ILLEGAL 🔥”**
+- **Apothecary Diaries S3:** clip **mystery deduction + reaction** (the “wait… it’s THAT” moment).  
+  - Title overlay: **“APOTHECARY DIARIES — SHE CLOCKED IT FIRST 😳”**
+- **JoJo (Steel Ball Run):** clip **Stand/ability moment** with a **name card / explanation beat**, end on a face-shot.  
+  - Title overlay: **“JOJO — THE SETUP WAS THE ATTACK 🥶”**
 
 ---
 
-### **🎬 Movie Clips (Top Performers)**
-| **Title** | **Views** | **Length** | **Key Moment** | **Why It Worked** |
-|-----------|----------|------------|----------------|-------------------|
-| **[He Fell Into the COUCH… and Found a SECRET WORLD! 😱](https://youtu.be/Gpn3lwE3rJo)** | **112M** | 29 sec | Surreal reveal (couch → fantasy world) | **Hook:** "SECRET WORLD" text + emoji. **Beat:** Final jump-scare twist. |
-| **[Avengers: Doomsday | Final Trailer](https://youtu.be/Wb8Tq_HD4E8)** | **80M** | 3:16 (but Shorts cut to **20–30 sec**) | **Hook:** "FINAL TRAILER" text + epic music. **Beat:** Last shot (Thanos’ hand crushing Earth). |
-| **[Star Wars: Starfighter Teaser](https://youtu.be/-2--8j4JRcI)** | **13.6M** | 1:35 (cut to **15–20 sec**) | Lightsaber duel + "IN THEATERS MAY 2027" | **Hook:** "STARFIGHTER" text + SFX. **Beat:** Final shot (ship explosion). |
+## Title patterns to copy (from what’s clearly working in the live data)
+Use these exact structures:
 
-#### **🎯 Clipping Opportunities (Movies):**
-- **Avengers: Doomsday**
-  - **Clip:** Thanos’ "I am inevitable" monologue → **Earth shattering** (0:45–1:00).
-  - **Title:** *"THANOS FINALLY FINISHES THE JOB 😱 #AvengersDoomsday"*
-  - **Hook:** Text overlay: **"TOOK 10 YEARS…"** + sound effect.
+### 1) 1-line emotional reaction (works for non-IP and “movie beat” reactions)
+- **“[Person/Subject] was just tryna help 🙏”**
+- **“Teaching my GF how to [danger skill] 🤣😭”**
+- **“He Wasn't Scared of the Monsters, But..😳”**
+**Template:**  
+**“[Who] + was / didn’t + [unexpected emotion] + emoji”**
 
-- **Star Wars: Starfighter**
-  - **Clip:** Lightsaber duel in cockpit (first 10 sec of trailer).
-  - **Title:** *"STAR WARS GETS A SPEED RUNNER 🚀 #Starfighter"*
-  - **Hook:** **"IN THEATERS 2027"** + zoom-in on pilot’s face.
+### 2) “Bro / Auntie / GF” meme-casting (fast comprehension)
+- **“Bro Picked His Own Method 💀”**
+- **“Auntie was just tryna help 🙏”**
+**Template:**  
+**“Bro/Auntie/GF + [action] + emoji”**
 
-- **Hexed (2026 Film)** *(Wikipedia spike)*
-  - **Clip:** Witch transformation scene (if leaked legally).
-  - **Title:** *"WITCH TRANSFORMATION TOO REAL 👻 #HexedMovie"*
+### 3) Big-IP trailer formatting (pulls established search intent)
+- **“STAR WARS: STARFIGHTER | Teaser Trailer | In Theaters [Date]”**
+- **“AVENGERS: DOOMSDAY | Final Trailer | In Theaters [Date]”**
+**Template:**  
+**“[Franchise] | [Teaser/Final Trailer] | In Theaters [Date]”**  
+(For Shorts, you don’t need to match the full length—just steal the *naming vibe*.)
 
----
-
-### **🎮 Game Clips (Top Performers)**
-| **Title** | **Views** | **Length** | **Key Moment** | **Why It Worked** |
-|-----------|----------|------------|----------------|-------------------|
-| **[I N J U R Y (VERIFIED) // TOP 20](https://youtu.be/vV_IzkpM58w)** | **421K** | 1:19 | Gameplay montage (fast cuts, deaths) | **Hook:** "INJURY" text + dramatic music. **Beat:** Last death (slow-mo). |
-| **[Everything Changed in the NEW GTA 6 Update](https://youtu.be/OLVzsIdJkGs)** | **1.7M** | 8:36 (cut to **20 sec**) | New weapons/vehicles reveal | **Hook:** **"GTA 6 UPDATE"** + zoom on new car. |
-
-#### **🎯 Clipping Opportunities (Games):**
-- **GTA 6**
-  - **Clip:** New open-world reveal (first 15 sec of update trailer).
-  - **Title:** *"GTA 6’S NEW WORLD IS INSANE 😳 #GTA6"*
-  - **Hook:** **"LEAKED?!"** text + fast cuts.
-
-- **Overgeared (Anime × Game Crossover)**
-  - **Clip:** Boss fight montage (if gameplay exists).
-  - **Title:** *"OVERGEARED GAMEPLAY IS TOO STRONG 💥 #Gaming"*
-
-- **Cyberpunk 2077 (Steam Top Seller)**
-  - **Clip:** Nightcity rain scene (iconic shot).
-  - **Title:** *"CYBERPUNK’S RAIN SCENE IS STILL UNREAL 🌧️ #Gaming"*
+### 4) Gaming “claim hook” (deal/event urgency)
+- **“Ruby or Rey FOR FREE?! #Brawlidays”**
+**Template:**  
+**“[Reward] or [Alt] FOR FREE?! #Event”**
 
 ---
 
-### **🎭 Anime Clips (Top Trending)**
-#### **🔥 Trending Anime (AniList/MyAnimeList):**
-1. **Overgeared** (Ep 11 drops Dec 6) → **Boss rush montage**.
-2. **Black Clover S2** (Ep 10 drops Dec 5) → **Asta’s power-up fight**.
-3. **Firefly Wedding** (Ep 9 drops Dec 4) → **Romantic/chaotic scenes**.
+## Immediate studio action list (what MotionVault should actually build next)
+**Make 6 Shorts this week:**
+1) **Star Wars Starfighter**: ship ignition / dogfight ignition → end on the “impact” close-up  
+2) **Avengers Doomsday**: reveal of the threat → end on a stunned reaction beat (force rewatch)  
+3) **One Piece**: dramatic entrance → final “realization” face-shot  
+4) **Black Clover**: spell/transformation ignite → impact finish  
+5) **Apothecary Diaries S3**: deduction moment → reaction close-up  
+6) **Brawl Stars-style (game clip)**: reward/UI reveal → end on inventory/reward screen
 
-#### **🎯 Clipping Opportunities (Anime):**
-- **Overgeared**
-  - **Clip:** Party members’ "ultimate" attacks (Ep 10).
-  - **Title:** *"OVERGEARED TEAM’S ULTIMATE IS BROKEN 💥 #Anime"*
-  - **Hook:** **"TOO OP?"** text + speed-up effects.
-
-- **Black Clover**
-  - **Clip:** Asta vs. new villain (hype music + slow-mo).
-  - **Title:** *"ASTA’S NEW POWER IS NEXT LEVEL 🔥 #BlackClover"*
-
-- **One Piece (Ep 1181 – Jan 2027)**
-  - **Prep:** Save clips for **Luffy’s next arc** (hype builds now).
+**Caption/overlay format for all 6:**  
+- Put the title on screen in the **first 0.5–1.0s**  
+- Use **1–3 emojis max**  
+- Make the last frame the **strongest single beat** (the one people will rewind to catch)
 
 ---
 
-### **📈 Title Patterns to Copy**
-| **Style** | **Example** | **Why It Works** |
-|-----------|------------|------------------|
-| **Shock Hook** | *"He Fell Into the COUCH… and Found a SECRET WORLD! 😱"* | Mystery + emoji. |
-| **Hype Teaser** | *"GTA 6’S NEW WORLD IS INSANE 😳"* | Question + visual hook. |
-| **Power Fantasy** | *"OVERGEARED TEAM’S ULTIMATE IS BROKEN 💥"* | "Broken" = viral appeal. |
-| **Nostalgia Bait** | *"CYBERPUNK’S RAIN SCENE IS STILL UNREAL 🌧️"* | Iconic reference. |
-| **Trailer Cut** | *"AVENGERS: DOOMSDAY FINAL TRAILER (CUT)"* | "Cut" = exclusivity. |
-
----
-### **📌 Action Items for Claude (Editor)**
-1. **Prioritize:**
-   - **Avengers: Doomsday** (Thanos’ final scene).
-   - **Star Wars: Starfighter** (lightsaber duel).
-   - **Overgeared** (boss fight montage).
-   - **GTA 6** (update reveal clip).
-
-2. **Avoid:**
-   - Long trailers (cut to **15–30 sec**).
-   - Copyright risks (no leaked footage).
-
-3. **Thumbnail Hooks:**
-   - **Text:** "TOOK 10 YEARS…", "LEAKED?!", "BROKEN".
-   - **Emojis:** 😱, 💥, 🚀.
-   - **Faces:** Close-up of character in key moment.
-
-4. **Posting Strategy:**
-   - **Anime:** Drop clips **2–3 days before episode air** (hype).
-   - **Movies/Games:** Post **trailer drops** or **update leaks**.
+If you want, paste your current MotionVault clip candidates (scene timestamps + which franchise/game/anime). I’ll convert them into **Shorts cut plans (0:00–0:30 beats + exact overlay title ideas)** tailored to these winning patterns.

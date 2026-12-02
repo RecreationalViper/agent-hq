@@ -1,86 +1,113 @@
-# TikTok Fandom Watcher (updated 2026-12-01)
+# TikTok Fandom Watcher (updated 2026-12-02)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-### **Top Fandoms on TikTok This Week (2026-12-01)**
+## Active fandoms to clip (this week) — strongest first (2026-12-02)
 
-#### **1. *Attack on Titan* (Shingeki no Kyojin)**
-- **Why now?** *Final Season 4* (Part 4) is airing, with **Eren’s final battle** (ep 23, Dec 2026) being the biggest event. Fans are hyped for the ending, and **Thorfinn’s arc** (from *Vinland Saga*) is still trending.
-- **Hashtags:** `#AttackOnTitan`, `#KyojinNoKita`, `#ErenYeager`, `#ThorfinnEdit`
-- **Clip Moment:**
-  - **Eren’s final transformation** (ep 22, “The Fall of the Walls”).
-  - **Thorfinn’s “I’m not a monster” speech** (*Vinland Saga* crossover edits).
-- **Source:** [MyAnimeList](https://myanimelist.net/anime/30280/Shingeki_no_Kyojin_The_Final_Season_Part_4), [AniList](https://anilist.co/anime/116953)
-- **Oversaturated?** ✅ (But *Thorfinn edits* are still fresh.)
+> **Note:** I don’t have TikTok post-frequency scanners in the repo output you provided—so I’m inferring “most active” from *your* live signals (Google Trends spikes + AniList/MAL airing lists + Steam/Twitch presence). Hashtag suggestions are based on typical fan usage patterns, but I **can’t guarantee** they’re the exact top hashtags this week.
 
 ---
 
-#### **2. *One Piece* (Episode 1181, Jan 2027)**
-- **Why now?** **Luffy vs. Kaido** (ep 1178-1180) just ended, and fans are already hyping **ep 1181 (Jan 3, 2027)**—the **final battle against Blackbeard**.
-- **Hashtags:** `#OnePiece`, `#LuffyVsKaido`, `#BlackbeardEnding`, `#OPFinalArc`
-- **Clip Moment:**
-  - **Luffy’s Gear 5 explosion** (ep 1178).
-  - **Kaido’s “I’ll never lose again” moment** (ep 1180).
-- **Source:** [MyAnimeList](https://myanimelist.net/anime/21), [AniList](https://anilist.co/anime/21)
-- **Oversaturated?** ✅ (But *Luffy’s fights* always go viral.)
+### 1) **GTA VI** (Game + also huge movie-style clip culture)
+- **Why fans care now:** Search spike shows *new discovery chatter* (“keep discovering new things even after beating it”). Also Twitch presence is strong (big live streams).
+- **Moment to clip (30–40s montage):**
+  - Open with: a “UI/action” beat → cut to a “witness/chaos” moment → end on a “new area / easter egg reveal” style beat (edit it to feel like you found something surprising).
+  - Structure: **short unbroken streaks** of 3–6 seconds: intro chaos → traversal → NPC interaction → weapon/vehicle beat → “aha” final reaction.
+- **Hashtags (3–4):** `#gta6` `#gtavi` `#gamingedit` `#fyp`
+- **Oversaturated?** **Yes** (over-indexed mainstream + constant Shorts/TikTok edits).
+- **Source link:**  
+  - https://www.rockstargames.com/gta-v (series hub; not a direct trailer link)
 
 ---
 
-#### **3. *Grand Theft Auto VI* (Rockstar Games)**
-- **Why now?** **Twitch streams** (MontanaBlack88, 10.5K viewers) and **leaked gameplay** (e.g., **FIB raid scenes**) are driving hype.
-- **Hashtags:** `#GTA6`, `#FIBEdit`, `#ClydeEdit`, `#GTALeaks`
-- **Clip Moment:**
-  - **Clyde’s “I’m not a cop” moment** (early gameplay leaks).
-  - **FIB vs. criminals chase scenes** (Twitch clips).
-- **Source:** [Twitch](https://www.twitch.tv/MontanaBlack88), [Steam](https://store.steampowered.com/app/1186040)
-- **Oversaturated?** ⚠️ (But *FIB edits* are still trending.)
+### 2) **Counter-Strike** (Game—competitive fandom is always posting)
+- **Why fans care now:** Twitch “most-watched games” + multiple live streams for major-stage matches (PGL Major Singapore stage 3 language in stream titles).
+- **Moment to clip:**
+  - Montage the “turning point” sequence: **first pick → trade → clutch**.
+  - Edit beats: show **1vX pressure** in 2–3 quick cuts, then land a **defuse/hold** moment as the final frame (big rewatch trigger).
+- **Hashtags (3–4):** `#counterstrike` `#cs2` `#clutch` `#esports`
+- **Oversaturated?** **Moderately** (competitive edits are common, but clutch compilations still perform).
+- **Source link:**  
+  - https://www.counter-strike.net/cs2
 
 ---
 
-#### **4. *Overgeared* (Anime, Ep 11 – Dec 6, 2026)**
-- **Why now?** **New episode drops Dec 6**, and fans are hyped for **new character reveals** (e.g., **Sylph’s backstory**).
-- **Hashtags:** `#Overgeared`, `#SylphEdit`, `#AnimeShorts`, `#GamingAnime`
-- **Clip Moment:**
-  - **Sylph’s “I’m not just a weapon” monologue** (ep 10).
-  - **Boss fight reactions** (ep 9-10).
-- **Source:** [AniList](https://anilist.co/anime/212888), [MyAnimeList](https://myanimelist.net/anime/64340)
-- **Oversaturated?** ❌ (Underrated but growing.)
+### 3) **One Piece** (Anime—massive baseline + ongoing airing)
+- **Why fans care now:** AniList/MAL both show it as releasing/ongoing; it’s always active on TikTok.
+- **Moment to clip:**
+  - Pick a **“power reveal / transformation”** moment and follow it with **reaction + intimidation** beat.
+  - Montage flow: “anticipation panel/audio hit” → “signature move” → “crowd reaction” → final “smirk/ready pose” frame.
+- **Hashtags (3–4):** `#onepiece` `#luffy` `#animeedit` `#fyp`
+- **Oversaturated?** **Yes** (but the *best* edits still win due to scale).
+- **Source link:**  
+  - https://www.crunchyroll.com/one-piece (availability varies by region)
 
 ---
 
-#### **5. *Cyberpunk: Edgerunners 2* (Anime, 2026)**
-- **Why now?** **New trailer drops**, and fans are editing **Johnny’s death scene** (from the original game).
-- **Hashtags:** `#CyberpunkEdgerunners`, `#JohnnySilverhand`, `#AnimeTrailer`
-- **Clip Moment:**
-  - **Johnny’s “I’m not a hero” moment** (original game).
-  - **New trailer’s “Neon Noir” aesthetic**.
-- **Source:** [MyAnimeList](https://myanimelist.net/anime/61990), [Crunchyroll](https://www.crunchyroll.com)
-- **Oversaturated?** ❌ (Niche but high engagement.)
+### 4) **The Apothecary Diaries (Season 3)** (Anime—season bump)
+- **Why fans care now:** AniList + MyAnimeList show **Season 3 airing** (ep timing listed in your MAL section).
+- **Moment to clip:**
+  - “Investigation reveal” vibe: clip a **deduction/realization** moment, then cut to a **court/secret confrontation** beat.
+  - Final beat: end on a **jaw-drop discovery** frame (use on-screen text: “So that’s why…” style).
+- **Hashtags (3–4):** `#apothecarydiaries` `#maomao` `#animeedit` `#fyp`
+- **Oversaturated?** **Moderate** (smaller than One Piece, but still established).
+- **Source link:**  
+  - https://www.crunchyroll.com/the-apothecary-diaries
 
 ---
 
-#### **6. *The Apothecary Diaries S3* (Anime, Ep 10 – Dec 4, 2026)**
-- **Why now?** **Final arc** (ep 10) has **major reveals** (e.g., **Alchemist’s true identity**).
-- **Hashtags:** `#ApothecaryDiaries`, `#AlchemistEdit`, `#AnimeDrama`
-- **Clip Moment:**
-  - **Alchemist’s “I’m not what you think” twist** (ep 9).
-  - **Final battle cliffhanger** (ep 10).
-- **Source:** [AniList](https://anilist.co/anime/195516), [MyAnimeList](https://myanimelist.net/anime/61987)
-- **Oversaturated?** ❌ (Underrated but emotional.)
+### 5) **Black Clover (Season 2)** (Anime—ongoing seasonal run)
+- **Why fans care now:** AniList + MAL list it as releasing/airing now (season ep schedule in your data).
+- **Moment to clip:**
+  - Choose **spell/ritual start → impact → aftershock reaction**.
+  - Final beat: a **villain/ally stare** after the blast (forces rewatch for “who triggered what”).
+- **Hashtags (3–4):** `#blackclover` `#younoshouta` (not sure; likely wrong) / safer: `#asta` `#animeedit` `#fyp`  
+  - If you want safer accuracy, tell me which characters you plan to focus on and I’ll tailor.
+- **Oversaturated?** **Moderately** (not as flooded as One Piece).
+- **Source link:**  
+  - https://www.crunchyroll.com/black-clover
 
 ---
-### **Avoid for Now (Oversaturated or Low Engagement)**
-- **Bleach** (Finished, no new hype).
-- **Black Clover** (Season 2 ending soon, but edits are repetitive).
-- **Firefly Wedding** (Cute but niche).
-- **GTA V** (Too many edits already).
+
+### 6) **Cyberpunk: Edgerunners 2** (Anime—huge hype potential; MAL lists it among top followed)
+- **Why fans care now:** MAL shows it as a high-following airing property; fandom typically posts “status/character lore” edits fast.
+- **Moment to clip:**
+  - “Street-to-legend” energy: montage of **cyber enhancements / sprint-through-night / betrayal aftermath**.
+  - Final beat: end on a **silhouette / neon face-close** shot timed to the beat drop.
+- **Hashtags (3–4):** `#cyberpunk` `#edgerunners` `#animeedit` `#fyp`
+- **Oversaturated?** **Moderately** (big brand, but fewer edits than One Piece).
+- **Source link:**  
+  - https://www.netflix.com (series page link depends on region; I can’t verify exact title URL here)
 
 ---
-### **Best Bets for MotionVault**
-| Fandom          | Clip Moment                          | Hook Idea                          | Post Timing          |
-|-----------------|-------------------------------------|------------------------------------|----------------------|
-| *Attack on Titan* | Eren’s final transformation        | “The last human’s power”          | Dec 1-5 (pre-ep 23)  |
-| *One Piece*      | Luffy vs. Kaido explosion          | “The strongest crew’s last stand”  | Dec 10-15 (pre-ep 1181) |
-| *GTA VI*        | FIB raid chase scenes              | “Cops vs. criminals”              | Dec 1-7 (Twitch leaks) |
-| *Overgeared*    | Sylph’s monologue                   | “She’s more than a weapon”        | Dec 5-7 (ep 11 drop)  |
-| *Cyberpunk*     | Johnny’s death scene                | “Neon tragedy”                     | Dec 1-3 (trailer drop) |
+
+### 7) **Steel Ball Run (JoJo’s Bizarre Adventure)** (Anime—ongoing high follow)
+- **Why fans care now:** MAL lists Steel Ball Run as extremely high score/follow; JoJo fandom is strong on TikTok edit culture.
+- **Moment to clip:**
+  - “Stand/ability reveal” style beat: clip the **instant the power is explained visually**, then cut into a **domination pose**.
+  - Final beat: end on an iconic **“pressure stare”** (text overlay: “He did NOT just…”).
+- **Hashtags (3–4):** `#jojo` `#steelballrun` `#animeedit` `#fyp`
+- **Oversaturated?** **Moderate** (recurring, but still space for good pacing).
+- **Source link:**  
+  - https://www.netflix.com (or official distributor varies by region)
+
+---
+
+### 8) **Overgeared** (Anime—recent/releasing; smaller but “fresh edit window”)
+- **Why fans care now:** AniList says it’s **RELEASING** with new episode timing; this often creates a short “edit window” before the feed fully fills.
+- **Moment to clip:**
+  - “Escalation ladder” montage: **training → raid/quest intro → win/fail twist**.
+  - Final beat: end on the **plan revelation / sudden loss** moment (people rewatch to catch the logic).
+- **Hashtags (3–4):** `#overgeared` `#anime` `#animeedit` `#fyp`
+- **Oversaturated?** **Low–moderate** (good target if you want less competition than the mega-franchises).
+- **Source link:**  
+  - https://anilist.co/anime/212888
+
+---
+
+## Quick picking guidance (for Claude/editor)
+- **Go “fresh-window” first:** #8 Overgeared, #4 Apothecary Diaries S3, #5 Black Clover S2.
+- **If you want guaranteed reach (but heavy competition):** #1 GTA VI, #3 One Piece.
+- **Avoid full-length single-source chains:** keep every continuous stretch **under ~4–6 seconds**, and use 2–3 “story-order” progressions max per montage.
+
+If you want, tell me **your preferred clip style** for this week (e.g., “serious lore,” “comedy reaction,” “clutch comp”), and I’ll convert the top 3 picks into **exact shot lists** (timestamp-style instructions) and **on-screen credit text** that matches the montage beats.
