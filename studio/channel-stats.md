@@ -7,7 +7,7 @@
 ## Latest uploads
 - [Saber Alter vs Rider 🔥⚔️ Heaven's Feel Finale](https://youtu.be/WhgznpzVBKs) · 2026-12-02 · 0 views · 0 likes · 0 comments · 60s
 - [Could Berserker Survive Excalibur Morgan? 🔥⚔](https://youtu.be/wqdRJyn3jSs) · 2026-12-02 · 3 views · 0 likes · 0 comments · 33s
-- [Kirito Hid This Skill The Whole Time? 🤯⚔️ #shortsfeed](https://youtu.be/aitvzm9981M) · 2026-12-01 · 1 views · 0 likes · 0 comments · 31s
+- [Kirito Hid This Skill The Whole Time? 🤯⚔️ #shortsfeed](https://youtu.be/aitvzm9981M) · 2026-12-01 · 2 views · 0 likes · 0 comments · 31s
 - [Ichigo went all out on this one 😳🔥 #shortsvideo](https://youtu.be/rS4F9iX3aWc) · 2026-12-01 · 1 views · 0 likes · 0 comments · 23s
 - [Once a spider, alway a spider | Miles is the best there is 🕷️⚡️](https://youtu.be/rI1dpPdu1vM) · 2026-11-30 · 2 views · 0 likes · 0 comments · 30s
 - [Miles Morales vs Miguel O'Hara Chase 🔥 | Across the Spider-Verse](https://youtu.be/fMlebOevK6U) · 2026-11-30 · 2 views · 0 likes · 0 comments · 36s

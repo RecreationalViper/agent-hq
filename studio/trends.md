@@ -2,65 +2,95 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Best 5 clip opportunities for 2026-12-02 (strongest first)
-*(I can only “confirm” things using the data you provided. For anything that needs a specific trailer/episode/game-release timestamp or an exact source URL for the clip, I’m either giving you a safe “series moment” with an official title page link, or I’m skipping it.)*
+## Today’s top 5 clip opportunities (2026-12-02) — strongest first  
+*(I’m only using items I can point to from the provided live-data/anilist/MAL/Steam/Twitch/YouTube sections. If you want, I can refine scene “timestamps” once Claude tells us which specific cut we have in our clip library.)*
 
 ---
 
-### 1) **The Apothecary Diaries Season 3** — hook on the “daily life + sudden danger” vibe
-**Why it’ll get views now:** It’s listed as **airing this season** and highly followed, and it’s currently in the “people are tuning in” window. Your niche audience tends to share *pretty + tense* moments and “what happens next” beats.  
-**Exact scene/moment worth clipping (edit plan):**
-- Clip a **1st-seconds hook**: the moment **Maomao notices a clue/changes her mind mid-scene** (the “she realizes it” look).
-- Then cut 2–3 short story stretches: **she goes from being underestimated → demonstrating knowledge**.
-- Final beat: **a sudden cut to the consequence** (someone gets hurt / the case escalates / an abrupt reveal).
-**Source link:** https://myanimelist.net/anime/61987
+### 1) **Grand Theft Auto VI** (GTA 6) — “AI race to clone the world’s biggest video game” chatter
+**Why it’ll get views now**
+- Google search is spiking in the last 24h (US): **“take-two gta 6 github dmca” (500+)**.
+- GTA VI is also continuously discussed on Shorts/TikTok, and this specific DMCA/“AI cloning” angle is clicky and rewatchable.
+
+**Exact moment to clip (high value beat)**
+- Clip a **“mission starts / objective pop-up” + immediate first contact/action** moment (the early hook is what tends to win).
+- Editorial approach: start with a 0.5–1.0s “objective appears” frame → hard cut to the player reacting/engaging → end on a **failed/alert/state change** beat (to force rewatch).
+
+**Source link (confirmable)**
+- Google Trends snippet source (from your live-data scan):  
+  https://www.google.com/search?q=take-two+gta+6+github+dmca
 
 ---
 
-### 2) **Cyberpunk: Edgerunners 2** — “therapy-level sadness” + brutal power fantasy hits Shorts
-**Why it’ll get views now:** It’s specifically showing in your **most followed / trending airing list** right now, meaning lots of first-time watchers are arriving and rewatching standout scenes.  
-**Exact scene/moment worth clipping (edit plan):**
-- Hook: **the first time a character commits to a betrayal/decision** (voiceover or internal monologue moment).
-- Middle: **a fast montage of upgrades/gear acquisition** (hands, weapons, cybernetics—1–2 seconds per beat).
-- Final beat: **a “too late” moment** (small action → immediate catastrophic result). This format rewatch-loops well.
-**Source link:** https://myanimelist.net/anime/61990
+### 2) **One Piece** (anime) — massive ongoing audience + “today” binge behavior
+**Why it’ll get views now**
+- Anilist shows **ONE PIECE trending score 175** and **massive fanbase**, with it listed as **RELEASING** (ep 1181 airs 2027-01-03 in your feed; exact “today” episode not confirmable from your data).
+- MAL shows it as **top followed** with **airs Sunday 23:15 JST** (also not guaranteeing “today’s” episode lands today, but the franchise momentum is constant).
+
+**Exact moment to clip (high value beat)**
+- Clip a **gear/power reveal** or **instant consequence beat** (the exact “oh… it’s real” moment).
+- If you’re unsure which episode content you’ll have access to today, use a “universal” format:
+  - Start on a **close-up of determination** → cut to the **impact/panel-style strike** frame → end on a **reaction shot from the rival/crew**.
+
+**Source link (confirmable)**
+- AniList: https://anilist.co/anime/21  
+- MAL (airs info): https://myanimelist.net/anime/21
 
 ---
 
-### 3) **Overgeared** — grind-game fantasy + “main character finally lands it” payoff
-**Why it’ll get views now:** It’s in your **AniList trending** and is marked **RELEASING** with an upcoming episode date (so hype is building even if the exact episode isn’t known to me from your data).  
-**Exact scene/moment worth clipping (edit plan):**
-- Hook: the moment **the MC’s plan is about to fail** (UI/indicator flicker, tense stare, countdown).
-- Then: **a clean “combo” montage** (3 short hits in story order).
-- Final beat: **the instant he succeeds**—use a hard beat (sound cut) on the victory frame.
-**Source link:** https://anilist.co/anime/212888
+### 3) **The Apothecary Diaries Season 3** (anime) — season heat + weekly drop pattern
+**Why it’ll get views now**
+- MAL: **The Apothecary Diaries Season 3** is explicitly in the “this season most followed” list and has **airs Friday 23:00 JST**.
+- AniList also lists it as **RELEASING** with **ep 10 airs 2026-12-04** (close enough to drive “countdown” interest even if the exact episode isn’t today).
+
+**Exact moment to clip (high value beat)**
+- Clip a **solution reveal** moment: when Jinshi/maids explain “this is why it happened” or a deduction lands.
+- Editorial formula:
+  - Hook: start on **dramatic accusation / suspicious symptom**
+  - Mid: quick cuts of **clues (objects, notes, expressions)**
+  - Payoff: the **final “therefore…” reveal** + character reaction.
+
+**Source link (confirmable)**
+- AniList: https://anilist.co/anime/195516  
+- MAL: https://myanimelist.net/anime/61987
 
 ---
 
-### 4) **Blue Box Season 2** — sports romance + “one swing/one sprint” moments
-**Why it’ll get views now:** It’s listed as a **RELEASING** anime with a solid following; Shorts audiences love sports + emotion when you end on a “wait—what did they just say/do?” beat.  
-**Exact scene/moment worth clipping (edit plan):**
-- Hook: **a near-miss or hesitation** right before the play (camera on face + tension).
-- Middle: **1 continuous play sequence cut into 3 micro-stretches** (don’t overcut; keep it readable).
-- Final beat: **the romantic/emotional callback** (reaction shot immediately after the sports beat).
-**Source link:** https://anilist.co/anime/189123
+### 4) **Cyberpunk: Edgerunners 2** (anime) — still riding the “Edgerunners” gravity
+**Why it’ll get views now**
+- MAL: **Cyberpunk: Edgerunners 2** appears in “this season, most followed” with **score 8.12** and big member counts (**233,405** in your feed).
+- Even without “episode today” confirmation, this kind of title gets consistent engagement from people watching release/recaps.
+
+**Exact moment to clip (high value beat)**
+- Clip a **character betrayal / contract / irreversible choice** moment (Edgerunner arcs are built for “one decision = instant consequence” storytelling).
+- End the montage on a **silent stare + notification/error/label** beat (it’s extremely rewatch-friendly).
+
+**Source link (confirmable)**
+- MAL list entry (from your provided feed):  
+  https://myanimelist.net/anime/61990
 
 ---
 
-### 5) **GTA VI** — “still trending” but your clip must be *story-beat*, not generic gameplay
-**Why it’ll get views now:** Your live data shows **search spiking for “Grand Theft Auto VI”** and it’s also appearing in your **Twitch most-watched** list, which means people are still actively browsing related content.  
-**Exact scene/moment worth clipping (edit plan):**
-- Hook (very important): pick a moment where the scene **turns on a twist** (betrayal, unexpected contact, “mission changed”).
-- Middle: **one short unbroken story stretch**: setup → action (keep each source stretch short per your copyright preference).
-- Final beat: **a mic-drop / reaction** (character realization + cut to aftermath).
-**Source link (safe reference):** https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI  
-*(I cannot confirm an exact in-game timestamp or trailer/mission scene from your dataset—so your editor should identify the best “twist/reaction” moment from the owner’s available GTA VI footage.)*
+### 5) **Overgeared** (anime) — trending + “episode coming” window
+**Why it’ll get views now**
+- AniList: **Overgeared trending score 187** and **RELEASING** with **ep 11 airs 2026-12-06**.
+- MAL also lists it as airing this season (and it’s in the top airing now section). Even if today isn’t drop day, it’s close enough for “what to expect” clips.
+
+**Exact moment to clip (high value beat)**
+- Clip a **power-up + immediate intimidation** sequence:
+  - Start at the “I’m not backing down” line/frame
+  - Cut to **level/skill activation animation**
+  - Finish on the **enemy/party realizing the new threat** (the reaction is the rewatch trigger).
+
+**Source link (confirmable)**
+- AniList: https://anilist.co/anime/212888  
+- MAL: https://myanimelist.net/anime/64340
 
 ---
 
-## Quick question (so I can tighten these to “exact timestamps” next run)
-Do you want these built as:
-1) **Single-scene edits** (one continuous stretch, 20–30s), or  
-2) **Montage arcs** (3–5 micro-stretches, still 30–40s total)?
+## Quick notes for Claude/editor (so these actually land)
+- Keep each montage **30–40s**, with **2–3 long unbroken story stretches** max.
+- Always include a **title on-screen** (your standard) and end with a **“final beat”** that implies a bigger story payoff (so people rewatch for context).
+- For GTA 6: the **DMCA/AI cloning framing** is the hook—don’t rely on generic gameplay-only edits.
 
-If you answer, I’ll rewrite the 5 plans with a stricter beat map (Hook / Build / Payoff / Rewatch) tuned to your preferred pacing.
+If you share what *specific episodes/trailers/chapters* Claude has access to in our clip library right now (or which anime episode files you have), I’ll tighten #2–#5 into exact episode+minute cuts that we can confirm.

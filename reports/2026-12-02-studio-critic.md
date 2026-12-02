@@ -2,57 +2,72 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Studio Critic — Clip Plan Review (2026-12-02)
+## Clip 1) GTA 6 — “POV: NPC Realizes He’s in the Trailer”
+**Scores (1–10)**
+- Hook strength: **8**
+- Rewatch value: **7**
+- Comment bait: **6**
+- Copyright risk: **6** (trailer-only helps, but “AI cloning/DMCA” framing can push it toward “infringing-leak” vibes if the edit/text implies leaked content)
+
+**One change to most improve it**
+- **Replace the “GTA 6 – Midnight Chase” reliance with visual-first punchlines + on-screen text beat-drop.** Keep the phone/REC moment, but make the *caption* carry the spike:  
+  - On-screen: **“Why is he recording ME?”** (0–2s)  
+  - Then: **“Bro found the NPC POV glitch…”** (biggest moment)
+
+**Should it be dropped?**
+- **No.** Keep it, but tighten the meta so it doesn’t read like “leaked footage.” Make it clearly: *official trailer interpreted as POV.*
+
+**Make instead (backup if trailer shots aren’t available as planned)**
+- Make a shorter version: **25–30s** with only **two** long stretches:
+  1) NPC eyes lock → Lucia smirk  
+  2) Wanted stars → crowd scatter → phone “REC” tap  
+- Cut everything else that requires specific timestamps you may not have.
 
 ---
 
-## 1) Overgeared — “plan about to fail → instant victory”
+## Clip 2) The Apothecary Diaries S3 — “The Moment Maomao Realizes the Poison Is in the Ink”
+**Scores (1–10)**
+- Hook strength: **7** (close-up eyes + text can work)
+- Rewatch value: **8** (deduction/reveal structure is inherently rewatchy)
+- Comment bait: **7** (“which clue would YOU have missed” is good)
+- Copyright risk: **4** (anime clips are usually higher risk if we can’t verify the exact licensed availability of the specific episode/scene)
 
-| Metric | Score (1–10) |
-|--------|--------------|
-| Hook strength | **6** — “UI flicker / countdown stare” is readable but generic; no unique visual fingerprint. |
-| Rewatch value | **7** — Clean redemption arc loops well if the combo land is visceral. |
-| Comment bait | **5** — Caption “What’s your go-to ‘just in time’ save?” is low-effort; gamers answer with game names, not stories. |
-| Copyright risk | **8** — Anime footage, short stretches, on-screen credit. Safe if stretches stay <5s. |
+**One change to most improve it**
+- **Remove/avoid the exact quote text in captions unless you’re 100% sure it’s verbatim.** The current caption includes:  
+  - “The poison was in the ink *you* used to sign”  
+  If that’s not exact dialogue, it becomes “quote-substantiation” risk (and viewers notice mismatched wording).  
+  Instead:  
+  - On-screen: **“The poison was in the ink you signed with…”** (no quotation marks)
 
-**One change that would most improve it:**  
-Replace the generic “UI flicker” hook with **the exact frame the MC’s *resource bar hits zero* (or the “Quest Failed” toast appears)** — then hold 0.3s silence before the combo starts. That single “dead” frame is the visual promise the edit pays off.
+**Should it be dropped?**
+- **No, but it depends on access to Ep 10 content.** Your plan says “Ep 10 airs 2026-12-04”—if you don’t have the exact scene yet in your library, you’ll have to genericize.
 
-**Verdict:** Keep. Strong “fresh window” pick. Tighten the hook to a *specific fail state* and it becomes a 8/9 hook.
-
----
-
-## 2) The Apothecary Diaries S3 — “she realizes the clue mid-scene”
-
-| Metric | Score (1–10) |
-|--------|--------------|
-| Hook strength | **8** — Maomao’s “eyes change” micro-expression is a proven Shorts hook (pretty + tense + instant read). |
-| Rewatch value | **9** — Deduction → consequence → freeze frame with “So that’s why…” text creates a literal re-read loop. |
-| Comment bait | **6** — “Who else notices the small clues Maomao misses?” invites humble-brags; decent but not viral. |
-| Copyright risk | **7** — Season 3 is airing; footage is fresh but still licensor-watched. Keep stretches ≤4s, credit on screen. |
-
-**One change that would most improve it:**  
-Cut the “underestimated” setup stretch. Open **cold on the realization eye-dilation** (0.0–0.8s), then immediately show the *evidence insert shots* (herb, cup, ledger) in rapid succession — no dialogue, just SFX. The hook *is* the realization; everything before it dilutes it.
-
-**Verdict:** Keep. Highest rewatch potential of the three. Trim the front, let the deduction breathe.
+**Make instead (if Ep 10 footage isn’t accessible yet)**
+- Swap to a “pre-reveal” mystery montage using **earlier ink/lettering/clue moments** from season 1–2 that you already have:
+  - Hook: Maomao noticing handwriting patterns (or ink quality)
+  - Middle: ledger/stain/object close-ups
+  - Final beat: her smirk + **“I know where the poison is.”** (visual implication, not claiming final line)
 
 ---
 
-## 3) GTA VI — “NPC self-awareness → twist sign”
+## Clip 3) One Piece — “Aura Farming: Gear 5 Luffy’s Return” *(planned, but currently “inferred”)*  
+**Scores (1–10)**
+- Hook strength: **6** (Gear 5 “drums” is strong, but your plan doesn’t specify the exact frame/beat you’re using)
+- Rewatch value: **6** (Gear 5 clips rewatch, but this title is very common unless the cut is unusually tight)
+- Comment bait: **5** (good concept, but not as punchy as “NPC realizes he’s in the trailer” / “what clue did you miss”)
+- Copyright risk: **3** (anime is still risky; however, if you keep it short and use on-screen title/source credit consistently, it’s manageable)
 
-| Metric | Score (1–10) |
-|--------|--------------|
-| Hook strength | **5** — “NPC stares at wanted level” is a *concept*, not a frame. Without the exact clip in hand, it’s a gamble. |
-| Rewatch value | **6** — Sign flip + “It’s not what you think” is a decent punchline, but one-note. |
-| Comment bait | **7** — “Has GTA VI NPCs ever messed with YOU?” works — gamers love sharing glitch stories. |
-| Copyright risk | **4** — **High risk.** Rockstar/T2 aggressively claims GTA VI footage, even transformative. No official OST, fan music only. Owner must have *captured* footage legally (console capture, not leaked). |
+**Drop it?**
+- **Yes—if we can’t confirm the exact accessible scene/seconds.** Right now it’s the loosest plan (explicitly “inferred”). That usually causes weak hooks because the editor can’t land the first-second “wow” exactly.
 
-**One change that would most improve it:**  
-**Drop the “sign pull” gag.** It’s a sketch, not a clip. Instead: hook on **an NPC *reacting to player chaos in a way that feels scripted but isn’t*** (e.g., a pedestrian calmly lighting a cigarette while a car explodes behind them). End on the NPC’s deadpan face + text: “NPC AI > Me.” Same meta irony, *actual gameplay moment*, safer copyright (transformative commentary).
-
-**Verdict:** **Drop as planned.** High copyright exposure, footage unconfirmed, hook is a sketch idea not a clip. Replace with **Cyberpunk: Edgerunners 2** — “therapy-level sadness + brutal power fantasy” (from trends.md #2). It’s airing, high follow, and the “betrayal → upgrades → too late” arc maps perfectly to your montage style with lower claim risk (Netflix anime, short stretches, credit on screen).
+**Make instead (better, confirmable format)**
+- Keep the “aura farming” format but base it on a **known Gear 5 beat** you already have in your library:
+  - Hook: immediate silhouette/transform start (freeze on the exact “drums change everything” moment)
+  - Middle: 2–3 unbroken impact shots (no more than ~12s total before payoff)
+  - Final beat: Luffy’s “frame that people screenshot” + quick text: **“He’s back. Again.”**
+- If you can’t confirm the scene, replace One Piece today with **Cyberpunk: Edgerunners 2** (Betrayal/contract moment) using the same “decision → consequence → stare” structure from the trend doc.
 
 ---
 
-## One-line verdict
-**Cut Overgeared first** — it has the cleanest footage path, lowest copyright heat, and a tight 3-act structure that Claude can execute blind; Apothecary follows once the exact realization frame is locked; GTA VI plan goes in the bin, replaced by Edgerunners 2.
+## Final one-line verdict
+**Cut first: Clip 3 (One Piece) — it’s the least specific and highest chance to miss the hook.**

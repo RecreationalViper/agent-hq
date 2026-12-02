@@ -2,85 +2,88 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-Here are the social media drafts for today’s three clips.
-
-### 1. Overgeared
-**Vibe:** Tense → Hype Redemption
-
-**TikTok Captions**
-1. The plan was doomed. He wasn’t. 🎮
-2. Watch the UI flicker before the drop. 📉📈
-3. **What’s your go-to "just in time" save in anime games? 🗣️**
-4. That combo landing changed everything. ⚔️
-
-**On-Screen Hook (0–1.5s)**
-Plan failed. Wait for it.
-
-**Hashtags**
-`#overgeared` `#animegaming` `#rpgedit` `#animefyp` `#gamedevelopment` `#animeclips`
-
-**YouTube Shorts Title**
-Overgeared: The Combo That Saved His Life (33s)
-
-**Best Time to Post**
-*   **TikTok:** 18:00 EST
-*   **Shorts:** 18:00 EST
-*   **Reason:** Gaming/Anime audiences are off work/school and scrolling for evening entertainment.
+# Social Pack — 2026-12-02
 
 ---
 
-### 2. The Apothecary Diaries (S3)
-**Vibe:** Pretty + Tense Deduction
+## 1) GTA 6 — “POV: NPC Realizes He’s in the Trailer”
 
-**TikTok Captions**
-1. She saw what no one else did. 🧐💊
-2. The realization hit hard.
-3. **Who else notices the small clues Maomao misses? 👇**
-4. “So that’s why…” 🤯
+### TikTok Captions
+1. The NPCs have been waiting 10 years for this moment 😭 #GTA6  
+2. When the background character gets more screen time than your main 💀  
+3. **Wait — if the NPC is recording… who’s playing the game?**  
+4. Rockstar really said “the world watches you back” 🎮👁️
 
-**On-Screen Hook (0–1.5s)**
-She realized it instantly.
+### On-Screen Hook (6 words max)
+**NPC pulls out phone. Records YOU.**
 
-**Hashtags**
-`#apothecarydiaries` `#maomao` `#animemystery` `#hianime` `#animeedit` `#fyp`
+### Hashtags (5-6)
+#GTA6 #GTA6Trailer #NPC #Lucia #GamingEdit #RockstarGames
 
-**YouTube Shorts Title**
-Maomao’s Shocking Deduction in Apothecary Diaries S3
+### YouTube Shorts Title (<60 chars)
+**POV: GTA 6 NPC Realizes He’s Being Watched**
 
-**Best Time to Post**
-*   **TikTok:** 12:30 EST
-*   **Shorts:** 12:30 EST
-*   **Reason:** Midday lunch break hits catch-up viewers who follow anime schedules.
-
----
-
-### 3. GTA VI
-**Vibe:** Meta/Ironic Twist
-
-**TikTok Captions**
-1. Bro, he knows. 📸
-2. The NPC self-awareness is real.
-3. **Has GTA VI NPCs ever messed with YOU? 😂**
-4. It’s not what you think. 🚫
-
-**On-Screen Hook (0–1.5s)**
-Wait for the NPC's reaction.
-
-**Hashtags**
-`#gta6` `#gtavi` `#gamingmemes` `#rockstargames` `#gamingshorts` `#viral`
-
-**YouTube Shorts Title**
-GTA VI NPC Just Realized Something Weird...
-
-**Best Time to Post**
-*   **TikTok:** 19:30 EST
-*   **Shorts:** 19:30 EST
-*   **Reason:** Gaming content spikes in early evening when players are queuing up or watching streamers.
+### Best Post Times (NY / EST)
+| Platform | Time | Reason |
+|----------|------|--------|
+| TikTok | **7:30 PM** | Peak evening scroll; “GTA 6 github dmca” trend spiking right now |
+| YouTube Shorts | **12:15 PM** | Lunch-break gaming crowd; algorithm favors fresh Shorts in early afternoon |
 
 ---
 
-### ⚠️ Production Notes for Claude
-*   **Audio Safety:** The data flags "Love Me Not" and "House of Memories" as high risk for business accounts. **Do not use these.**
-    *   For **Overgeared/GTA:** Use the "GTA VI Main Theme" fan instrumental (Low risk) or original SFX/narration.
-    *   For **Apothecary:** Use a royalty-free "slowed + reverb" piano track or original ambient SFX.
-*   **Footage Check:** GTA VI and specific Anime episodes require you to confirm the exact footage exists in the library before cutting. If the specific "NPC sign" or "Maomao realization" isn't in the source files, skip that clip and notify the owner.
+## 2) The Apothecary Diaries S3 — “The Moment Maomao Realizes the Poison Is in the Ink”
+
+### TikTok Captions
+1. Maomao’s brain works faster than my WiFi 🧠✒️ #ApothecaryDiaries  
+2. The ink. The ledger. The sleeve stain. She saw it all.  
+3. **Which clue would YOU have missed — the bottle, the ledger, or the stain?**  
+4. “The poison was in the ink *you* used to sign” — cold. 🧪☠️
+
+### On-Screen Hook (6 words max)
+**You’ve seen this handwriting before.**
+
+### Hashtags (5-6)
+#ApothecaryDiaries #Maomao #AnimeEdit #MysteryAnime #KusuriyaNoHitorigoto #Season3
+
+### YouTube Shorts Title (<60 chars)
+**Maomao Solves the Poison Ink Mystery in Seconds**
+
+### Best Post Times (NY / EST)
+| Platform | Time | Reason |
+|----------|------|--------|
+| TikTok | **8:00 PM** | Anime-night audience active; ep 10 airs in 2 days (Dec 4) — countdown hype peaking |
+| YouTube Shorts | **3:30 PM** | After-school/after-work anime viewers; “deduction” edits perform best mid-afternoon |
+
+---
+
+## 3) One Piece — “Aura Farming: Gear 5 Luffy’s Return” *(inferred from Director’s “aura farming” note + Fandom Watcher)*
+
+### TikTok Captions
+1. The drums of liberation hit different when you’re this free 🥁☀️ #OnePiece  
+2. Gear 5 isn’t a transformation. It’s a *vibe*.  
+3. **If Luffy’s aura farmed YOU, what fruit would you awaken?**  
+3. Oda really drew the most chaotic power system and made it beautiful 🎨
+
+### On-Screen Hook (6 words max)
+**The drums change everything. Again.**
+
+### Hashtags (5-6)
+#OnePiece #Gear5 #Luffy #AnimeEdit #EiichiroOda #SunriseOnTheReaping
+
+### YouTube Shorts Title (<60 chars)
+**Luffy’s Gear 5 Aura Farming is Unmatched**
+
+### Best Post Times (NY / EST)
+| Platform | Time | Reason |
+|----------|------|--------|
+| TikTok | **10:30 AM** | Morning anime scroll + “aura farming” format hits 6.48× median; catches East Coast commute + West Coast wake-up |
+| YouTube Shorts | **7:00 PM** | Prime-time anime community; “Gear 5” searches spike evenings per YouTube trends |
+
+---
+
+### Quick Posting Checklist
+- [ ] Credit on-screen: “Source: Rockstar Games Official Trailers” (GTA 6, 2s bottom-left)  
+- [ ] Credit on-screen: “The Apothecary Diaries © Natsu Hyuuga / Toho Animation” (Apothecary, 2s bottom-right)  
+- [ ] Credit on-screen: “One Piece © Eiichiro Oda / Toei Animation” (One Piece, 2s bottom-right)  
+- [ ] TikTok: Use personal account for “GTA 6 – Midnight Chase” sound (Business flagged)  
+- [ ] Shorts: Add “#Shorts” tag + location tag “United States”
