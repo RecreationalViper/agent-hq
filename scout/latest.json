@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T05:56:02.041Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T03:06:54.181Z",
+  "date": "2026-12-02",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,159 +9,15 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 21,
-  "rateRemaining": 6,
-  "newItems": 8,
+  "apiCalls": 18,
+  "rateRemaining": 4994,
+  "newItems": 0,
   "blockedToday": 0,
-  "shortlist": [
-    {
-      "name": "garrytan/gstack",
-      "url": "https://github.com/garrytan/gstack",
-      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-      "stars": 143128,
-      "forks": 21108,
-      "language": "TypeScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-01T05:55:18Z",
-      "category": "skills",
-      "score": 84,
-      "tier": "adopt",
-      "reasons": [
-        "143,128 stars",
-        "updated this week",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "shortlist": [],
   "watched": [],
-  "newborn": [
-    {
-      "name": "blotato/contentskills",
-      "url": "https://github.com/blotato/contentskills",
-      "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 100+ themes & effects, post to social media, and create DM automations to turn views into sales.",
-      "stars": 360,
-      "forks": 86,
-      "language": "JavaScript",
-      "license": "AGPL-3.0",
-      "pushedAt": "2026-12-01T04:49:13Z",
-      "category": "skills",
-      "score": 84,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "360 stars",
-        "updated this week",
-        "AGPL-3.0 license",
-        "new repo, 10 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "shifulegend/claude-ready",
-      "url": "https://github.com/shifulegend/claude-ready",
-      "description": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-      "stars": 116,
-      "forks": 15,
-      "language": "Shell",
-      "license": "MIT",
-      "pushedAt": "2026-11-29T19:41:03Z",
-      "category": "skills",
-      "score": 77,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "116 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "skillland-io/skills",
-      "url": "https://github.com/skillland-io/skills",
-      "description": "Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude Code, Codex and Cursor.",
-      "stars": 157,
-      "forks": 4,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-11-30T20:31:26Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "157 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 5 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": false,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "newborn": [],
   "byCategory": {
-    "skills": [
-      {
-        "name": "garrytan/gstack",
-        "url": "https://github.com/garrytan/gstack",
-        "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
-        "stars": 143128,
-        "forks": 21108,
-        "language": "TypeScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-01T05:55:18Z",
-        "category": "skills",
-        "score": 84,
-        "tier": "adopt",
-        "reasons": [
-          "143,128 stars",
-          "updated this week",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
-        ],
-        "flags": [],
-        "skillFiles": true,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
