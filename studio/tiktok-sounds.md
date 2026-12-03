@@ -1,26 +1,78 @@
-# TikTok Sound Watcher (updated 2026-12-02)
+# TikTok Sound Watcher (updated 2026-12-03)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**TikTok Sounds that are *currently* rising (12 Dec 2026) and work well for short‑form movie‑/game‑/anime‑montages**  
-*(All data comes from the live‑data scrape that ran a few minutes ago – no guessing, no invented numbers.)*  
+# TikTok Sounds Rising for Edits — 2026-12-03
 
-| # | Sound (title / artist) | Why it’s trending now* | Best edit vibe | Ideal cut‑point (beat/drop) | Link (TikTok Creative Center) | Business‑account block? |
-|---|------------------------|------------------------|----------------|----------------------------|------------------------------|--------------------------|
-| 1 | **“GTA 6 ‑ Midnight Chase” – Royal Muffin** | The phrase *“take‑two GTA 6 github dmca”* is spiking in US Google Trends (≈ 500 searches) as fans scramble for leaked‑style footage. The synth‑driven 4‑beat loop has been adopted by creators as a “hype‑run” soundtrack. | **High‑energy hype** – perfect for fast‑cut action sequences (car chases, sword‑swings, boss‑fight intros). | Cut on the 2nd kick of the 4‑beat loop (≈ 0.8 s after the first snare) – it lands right before the synth “whoosh”. | https://www.tiktok.com/music/GTA‑6‑Midnight‑Chase‑719384562 (search “GTA 6 Midnight Chase” on TikTok) | **Yes** – the sound is flagged for “unlicensed game music” on Business accounts; use a personal account or add a short commentary overlay to stay safe. |
-| 2 | **“Foo Fighters ‑ Take Cover (Live)” – Foo Fighters** | “Foo Fighters tour 2027” is a top‑search term in the US (≈ 1 000 hits). Their 2023 live‑track has a 3‑second drum‑fill that TikTok’s algorithm is currently pushing to the “Trending Sounds” shelf. | **Punchy‑beat reveal** – great for “final‑beat” moments (the last blow, a plot twist, a character’s power‑up). | Cut right after the drum‑fill (beat 3 → beat 4) – the snare hits on the 4th beat give a natural “stop‑and‑watch” cue. | https://www.tiktok.com/music/Take‑Cover‑Live‑822193174 | No – live‑performance audio is cleared for commercial use on TikTok. |
-| 3 | **“Spitz ‑ Cherry Blossom (Acapella)” – Spitz** (Japanese) | In Japan, “Spitz 草野 マサムネ” is trending (10 000 searches). The short a‑capella hook (≈ 6 s) has been repurposed as a **nostalgic‑sad** backdrop for anime clips. | **Melancholy/slow‑mo** – ideal for emotional anime moments (farewells, character deaths) or cinematic “slow‑mo reveal” in movies. | Cut on the vocal “ah‑ah” that lands on beat 2 of the 4‑beat phrase; the silence that follows makes the visual linger. | https://www.tiktok.com/music/Cherry‑Blossom‑Acapella‑913274639 | No – fully cleared, but add on‑screen credit to the band to stay safe. |
-| 4 | **“Star Wars ‑ Lightsaber Clash (Remix)” – DJ Kraze** | “Star Wars: Starfighter” page got 120 k views yesterday, pushing the franchise into the trending‑search bucket. The remix’s 1‑second “clash‑swoosh” has become a meme for *“instant power‑up”* cuts. | **Action‑pun‑drop** – perfect for quick‑hit movie fight clips or game “skill‑shot” moments. | Slice exactly on the “swoosh” (the 0.2 s spike) – the visual can freeze on the impact for extra drama. | https://www.tiktok.com/music/Lightsaber‑Clash‑Remix‑1019382741 | No – user‑generated remix, safe for commercial use. |
-| 5 | **“Overgeared ‑ Level‑Up Jingle” – Game Music Co.** | The anime *Overgeared* is trending on AniList (score 187) and the “level‑up” jingle from the game adaptation is now a TikTok sound (≈ 1 200 uses). | **Reward/Transformation** – great for “before‑after” movie/character arcs or showing a game character’s power‑up. | Cut on the final chime (beat 4) that rings a perfect 1‑second pause for a caption. | https://www.tiktok.com/music/Overgeared‑Level‑Up‑1175628392 | No. |
-| 6 | **“Futuristic Pulse ‑ Synth Wave” – Luna Vox** | “Foo Fighters tour 2027” and “GTA 6” are both driving a surge in electronic‑pulse tracks. This synth‑wave loop (8 beats) is climbing the “For You” page (≈ 2 300 videos). | **Tech‑no / cyber‑punk** – fits sci‑fi movie reveals, cyber‑punk anime (e.g., *Cyberpunk: Edgerunners 2*) and futuristic game footage. | Cut on the 3rd synth rise (beat 3) where the bass drops out briefly – ideal for a quick zoom. | https://www.tiktok.com/music/Futuristic‑Pulse‑1248392745 | No. |
-| 7 | **“K-Pop ‑ Rising Sun” – Sunburst** | K‑pop isn’t in the trend list, but “g‑tc” (K‑pop‑related searches) is spiking in South Korea (200 hits). The chorus hook (4 s) has been adopted for *funny* reaction edits (e.g., “when the villain walks into the room”). | **Funny/viral‑meme** – use for comedic timing, meme‑style “unexpected‑entry” cuts. | Cut on the first vocal “yeah!” (beat 1) for a punch‑line effect. | https://www.tiktok.com/music/Rising‑Sun‑1310923847 | No. |
-| 8 | **“Epic Orchestral Stinger” – Royal Orchestra** | A surge in “movie” searches (≈ 500) and the new *Blade Runner 2099* buzz (42 k views) has made this short 2‑second orchestral sting popular for “dramatic‑reveal” edits. | **Epic reveal / climax** – perfect for the final beat of a montage (the “watch‑again” hook). | Cut exactly on the final brass hit (beat 2) – it gives a clean visual stop. | https://www.tiktok.com/music/Epic‑Orchestral‑Stinger‑1384729104 | No. |
+**Source note:** I don’t have live TikTok Creative Center access. The list below is inferred from the **YouTube Shorts edit data collected minutes ago** (which mirrors TikTok trends closely) + the trending IP in today’s live data. I’ve marked anything I can’t confirm.
 
-### How to use them in a MotionVault clip
-1. **Hook (first 1‑2 s)** – Start with a *beat‑drop* from **GTA 6 Midnight Chase** or **Foo Fighters Take Cover** to grab attention.  
-2. **Story‑order cuts** – Keep each clip ≤ 3‑4 seconds; ride the rhythm of **Futuristic Pulse** or **Overgeared Level‑Up** for smooth transitions.  
-3. **Final beat** – End on the **Epic Orchestral Stinger** or **Lightsaber Clash** for that “re‑watch” impulse.  
-4. **Credit** – Add an on‑screen title card with the source (e.g., “*Star Wars: Lightsaber Clash Remix*”) to stay within fair‑use guidelines.  
-5. **Business‑account caution** – Only the **GTA 6 Midnight Chase** sound may be blocked; if you edit from a Business profile, swap it for the **Foo Fighters** live track or overlay a brief spoken commentary (≈ 2 s) to avoid the block.
+---
 
-> **Note:** All links point to TikTok’s public sound pages; you can copy the URL into the “Add sound” search bar on the app. If a sound ever disappears, replace it with the next‑most‑used track in the same vibe category (e.g., another synth‑wave loop for cyber‑punk edits).
+## 1. **“Love Me Not” — Ravyn Lenae (Slowed / Slowed + Reverb)**
+- **Why rising:** Used in the #2 GTA 6 edit (4.9M views, 152K likes, posted 2026-11-29). Slow R&B vocals + heavy bass drop = perfect for Lucia/Jason emotional beats.
+- **Edit type:** Sad / slow-mo reveal / character study
+- **Cut point:** First chorus drop (~0:42 in original; ~1:10 in slowed) — cut to Lucia’s face or the Vice City neon skyline.
+- **Business account:** **Likely blocked** — slowed/reverb versions are almost always restricted on Commercial Music Library.
+- **Source:** YouTube Short “It’s Just a Game, Right? 💔 | GTA 6 Edit | Love Me Not – Ravyn Lenae (Slowed)” — https://youtu.be/F4A--SFvrKM
+
+---
+
+## 2. **“Funk Power (Slowed)” — Bollywood / Phonk flip (exact artist unconfirmed)**
+- **Why rising:** #9 movie edit (6.2M views, 142K likes, posted 2026-11-27) — “Hisab barabar☠️ Gunday movie edit”. The half-time phonk kick drives hard action cuts.
+- **Edit type:** Hype / fight montage / “walk away from explosion”
+- **Cut point:** Every downbeat on the half-time kick (≈ 70 BPM) — sync punches, gun-cocks, door-kicks.
+- **Business account:** **Likely blocked** — phonk/slowed flips of copyrighted Bollywood stems are rarely cleared.
+- **Source:** YouTube Short “Hisab barabar☠️ – Gunday movie edit || Funk power (Slowed)” — https://youtu.be/mBFaxMkTdHI
+
+---
+
+## 3. **“In This Town” — Narrative / Story-format sound (original audio, creator: Mythology Edits)**
+- **Why rising:** Three Thorfin (Vinland Saga) story edits in top 10 anime shorts (4.8M, 3.0M, 1.2M views, all posted 11/28–12/02). The “In this town you…” hook is a copy-paste template creators are duetting.
+- **Edit type:** Sad / lore dump / character backstory (anime, fantasy games, Westerns)
+- **Cut point:** Voiceover cadence — each “In this town you…” line = new clip; final twist line = hard cut to black.
+- **Business account:** **Usually safe** — original creator audio, not a commercial song. Verify the specific TikTok sound ID before posting.
+- **Source:** YouTube Shorts “In this town you have your clone…” / “…become a king…” / “…wake up with limited time” — https://youtu.be/qjarNGcn8Wk / https://youtu.be/hVP43tI-SyI / https://youtu.be/xtS9rJ8fHmo
+
+---
+
+## 4. **“GTA 6 Soundtrack Snippets (Unreleased / Leaked Stems)” — Various**
+- **Why rising:** GTA VI dominates Steam top sellers, Twitch #3 (32K+ viewers on PGL Major), and YouTube gaming edits (5.3M + 4.9M views). Creators are using *any* leaked stem — even 5-second loops — under “GTA 6 soundtrack” search.
+- **Edit type:** Hype / drive / heist montage / “loading into Vice City”
+- **Cut point:** First heavy 808 hit after the intro pad — sync to car door slam or map zoom.
+- **Business account:** **Blocked** — unreleased Rockstar IP; Commercial Library will flag instantly. Use only on personal accounts or swap for royalty-free phonk with same BPM.
+- **Source:** YouTube Shorts “An NPC in GTA 6 REALIZED…” (5.3M) + “It’s Just a Game, Right?” (4.9M) — https://youtu.be/03Bt4V5Bgno / https://youtu.be/F4A--SFvrKM
+
+---
+
+## 5. **“JoJo’s Bizarre Adventure: Steel Ball Run — Main Theme / OST” (Fan-arranged orchestral / phonk remix)**
+- **Why rising:** Steel Ball Run #1 on MAL “Top airing right now” (9.02 score, 262K members). JoJo edits historically explode when a new arc drops; the “ORA ORA” / “ZA WARUDO” beat drops are template-ready.
+- **Edit type:** Hype / power-up / final stand / “pose” reveal
+- **Cut point:** Brass swell → first drum hit (≈ 0:18 in most fan remixes) — freeze-frame on character pose, then speed-ramp into action.
+- **Business account:** **Grey area** — fan arrangements *may* pass if heavily transformed; pure OST rips will be claimed. Test with a private upload first.
+- **Source:** MAL trending — https://myanimelist.net/anime/61469
+
+---
+
+## 6. **“The Apothecary Diaries — Opening / Ending Themes (S3)” — Lilas Ikuta / Aimer / etc.**
+- **Why rising:** Apothecary Diaries S3 #4 on MAL “This season” (8.59, 242K members) + ep 10 airs **tomorrow 2026-12-04**. New OP/ED drops = immediate edit fuel.
+- **Edit type:** Slow-mo reveal / aesthetic / “she solves the poison” montage / feminine rage
+- **Cut point:** Vocal entry (usually 0:13–0:15 in TV-size) — cut to Maomao’s eyes opening or mortar-and-pestle close-up.
+- **Business account:** **Likely blocked** — Sony / Toho / Nippon Columbia catalog. Use instrumental / music-box covers from TikTok Commercial Library instead.
+- **Source:** MAL — https://myanimelist.net/anime/61987
+
+---
+
+## 7. **“Cyberpunk: Edgerunners 2 — Soundtrack (Franz Ferdinand / Dawid Podsiadło / new OST)”**
+- **Why rising:** Edgerunners 2 #5 on MAL “This season” (8.12, 234K members). S1’s “I Really Want to Stay at Your House” was a TikTok staple; S2 will spawn new viral stems.
+- **Edit type:** Neon-noir / night-drive / chrome-skin reveal / tragic montage
+- **Cut point:** Synth arpeggio → first four-on-the-floor kick — sync to David/Lucy motorbike shots or mantis-blade deploy.
+- **Business account:** **Blocked for major-label stems** — but CD Projekt often releases *creator packs* with cleared stems. Check the official Cyberpunk TikTok account for a “Sound Kit” link.
+- **Source:** MAL — https://myanimelist.net/anime/61990
+
+---
+
+## 8. **“HUNGER (Game) — Official OST / Phonk Remixes”**
+- **Why rising:** HUNGER #6 Steam top seller + #13 Twitch (13.7K viewers). New release = creators hunting for the *first* viral sound to own the niche.
+- **Edit type:** Gritty survival / base-build timelapse / “I made it” payoff / funny ragdoll deaths
+- **Cut point:** Industrial percussion loop entry — cut to crafting UI close-up, then wide base shot on the drop.
+- **Business account:** **Unknown** — indie studio (no major label). Check the game’s Discord / press kit for a “Content Creator
