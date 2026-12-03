@@ -1,6 +1,50 @@
 {
-  "realizedUsd": 0,
+  "realizedUsd": -0.04,
   "log": [
+    {
+      "date": "2026-12-03",
+      "side": "buy",
+      "symbol": "QQQ",
+      "usd": 5,
+      "stopPct": 10,
+      "invalidation": "5‑day momentum turns negative and RSI >70",
+      "reason": "top‑ranked Index with strong short‑term upside, adds Index exposure",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-03-QQQ-buy-3-mx7tvd24"
+    },
+    {
+      "date": "2026-12-03",
+      "side": "buy",
+      "symbol": "IEF",
+      "usd": 5,
+      "stopPct": 10,
+      "invalidation": "yields rise > 100 bps, price drops below 20‑day SMA",
+      "reason": "mid‑duration Treasury fund for stable carry, fits Treasuries allocation",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-03-IEF-buy-2-mx7tvanv"
+    },
+    {
+      "date": "2026-12-03",
+      "side": "buy",
+      "symbol": "GLD",
+      "usd": 5,
+      "stopPct": 10,
+      "invalidation": "price falls below its 50‑day SMA",
+      "reason": "safe‑haven gold with positive momentum, adds Commodities exposure",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-03-GLD-buy-1-mx7tv87l"
+    },
+    {
+      "date": "2026-12-03",
+      "side": "sell",
+      "symbol": "AMZN",
+      "usd": 5,
+      "stopPct": null,
+      "invalidation": null,
+      "reason": "trim losing position to free cash and stay under 40% stock cap",
+      "resultPct": -0.0087,
+      "client_order_id": "ahq-2026-12-03-AMZN-sell-0-mx7tv5rf"
+    },
     {
       "date": "2026-11-06",
       "side": "buy",
@@ -27,6 +71,24 @@
       "price": 974.6,
       "invalidation": "default 8% stop (bought before stops existed)",
       "set": "2026-11-09"
+    },
+    "GLD": {
+      "stopPct": 10,
+      "price": 308.55,
+      "invalidation": "price falls below its 50‑day SMA",
+      "set": "2026-12-03"
+    },
+    "IEF": {
+      "stopPct": 10,
+      "price": 81.3,
+      "invalidation": "yields rise > 100 bps, price drops below 20‑day SMA",
+      "set": "2026-12-03"
+    },
+    "QQQ": {
+      "stopPct": 10,
+      "price": 606.45,
+      "invalidation": "5‑day momentum turns negative and RSI >70",
+      "set": "2026-12-03"
     }
   }
 }

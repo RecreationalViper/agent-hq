@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-03-trading-desk.md",
+    "agent": "trading-desk",
+    "name": "Trading Desk",
+    "date": "2026-12-03"
+  },
+  {
     "file": "2026-12-03-product-builder.md",
     "agent": "product-builder",
     "name": "Product Builder",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-13-studio-writer.md",
     "agent": "studio-writer",
     "name": "Social Strategist",
-    "date": "2026-11-13"
-  },
-  {
-    "file": "2026-11-13-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
     "date": "2026-11-13"
   }
 ]
