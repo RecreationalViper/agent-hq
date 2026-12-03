@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T03:06:54.181Z",
-  "date": "2026-12-02",
+  "generatedAt": "2026-12-03T02:44:29.543Z",
+  "date": "2026-12-03",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,20 +9,134 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 18,
-  "rateRemaining": 4994,
-  "newItems": 0,
-  "blockedToday": 0,
-  "shortlist": [],
-  "watched": [],
+  "apiCalls": 25,
+  "rateRemaining": 9,
+  "newItems": 3,
+  "blockedToday": 1,
+  "shortlist": [
+    {
+      "name": "aattaran/deepclaude",
+      "url": "https://github.com/aattaran/deepclaude",
+      "description": "Use Claude Code's autonomous agent loop with DeepSeek V4 Pro, OpenRouter, or any Anthropic-compatible backend. Same UX, 17x cheaper.",
+      "stars": 2286,
+      "forks": 162,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-02T18:35:20Z",
+      "category": "skills",
+      "score": 58,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "2,286 stars",
+        "updated this week",
+        "MIT license"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
+  "watched": [
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25489,
+      "forks": 2107,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-03T00:03:29Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
+        "25,489 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/603dd1798b94a7baab1c7b65cd214d9857ed6498"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25489,
+      "forks": 2107,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-03T00:03:29Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/secops-logging-best-practices/SKILL.md",
+        "25,489 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/secops-logging-best-practices/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/603dd1798b94a7baab1c7b65cd214d9857ed6498"
+    }
+  ],
   "newborn": [],
   "byCategory": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "aattaran/deepclaude",
+        "url": "https://github.com/aattaran/deepclaude",
+        "description": "Use Claude Code's autonomous agent loop with DeepSeek V4 Pro, OpenRouter, or any Anthropic-compatible backend. Same UX, 17x cheaper.",
+        "stars": 2286,
+        "forks": 162,
+        "language": "JavaScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-02T18:35:20Z",
+        "category": "skills",
+        "score": 58,
+        "tier": "watch",
+        "reasons": [
+          "filed under skills",
+          "2,286 stars",
+          "updated this week",
+          "MIT license"
+        ],
+        "flags": [],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
-  "blocked": [],
+  "blocked": [
+    {
+      "name": "herdclerktube/Generator-AI-api-key",
+      "why": "matched the scam / key-generator filter",
+      "stars": 6
+    }
+  ],
   "watching": [
     {
       "name": "anthropics/claude-plugins-official",
@@ -46,13 +160,6 @@
       "first": "2026-11-06"
     },
     {
-      "name": "google/skills",
-      "score": 94,
-      "tier": "adopt",
-      "category": "skills",
-      "first": "2026-11-06"
-    },
-    {
       "name": "agentes-chat/agentes-chat",
       "score": 90,
       "tier": "watch",
@@ -65,10 +172,17 @@
       "tier": "watch",
       "category": "skills",
       "first": "2026-11-18"
+    },
+    {
+      "name": "DIYgod/pinky",
+      "score": 88,
+      "tier": "watch",
+      "category": "skills",
+      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 2
   }
 }
