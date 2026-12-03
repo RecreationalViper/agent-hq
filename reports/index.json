@@ -1,29 +1,5 @@
 [
   {
-    "file": "2026-12-03-webdev.md",
-    "agent": "webdev",
-    "name": "Web Developer",
-    "date": "2026-12-03"
-  },
-  {
-    "file": "2026-12-03-trading-desk.md",
-    "agent": "trading-desk",
-    "name": "Trading Desk",
-    "date": "2026-12-03"
-  },
-  {
-    "file": "2026-12-03-product-builder.md",
-    "agent": "product-builder",
-    "name": "Product Builder",
-    "date": "2026-12-03"
-  },
-  {
-    "file": "2026-12-03-competitor-radar.md",
-    "agent": "competitor-radar",
-    "name": "Competitor Radar",
-    "date": "2026-12-03"
-  },
-  {
     "file": "2026-12-03-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -75,6 +51,30 @@
     "file": "2026-12-03-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
+    "date": "2026-12-03"
+  },
+  {
+    "file": "2026-12-03-webdev.md",
+    "agent": "webdev",
+    "name": "Web Developer",
+    "date": "2026-12-03"
+  },
+  {
+    "file": "2026-12-03-trading-desk.md",
+    "agent": "trading-desk",
+    "name": "Trading Desk",
+    "date": "2026-12-03"
+  },
+  {
+    "file": "2026-12-03-product-builder.md",
+    "agent": "product-builder",
+    "name": "Product Builder",
+    "date": "2026-12-03"
+  },
+  {
+    "file": "2026-12-03-competitor-radar.md",
+    "agent": "competitor-radar",
+    "name": "Competitor Radar",
     "date": "2026-12-03"
   },
   {

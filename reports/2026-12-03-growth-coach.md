@@ -2,63 +2,106 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-### **Growth Coach Report (2026-12-03)**
+## 1) Where we stand vs the money goals (Shorts monetization)
+
+### YouTube Partner Program (Shorts route)
+**What you need to check in-app (requirements can change):**
+- Eligibility is tied to the **Shorts feed / YPP Shorts monetization** thresholds (typically **views + active channel/adhesion to policies**).
+- Since thresholds can change, confirm the exact current numbers inside **YouTube Studio → Monetization / YPP → Shorts**.
+
+**Our current state (from your scanner):**
+- Subscribers: **0**
+- Total views: **75**
+- Videos: **31**
+- Latest 31–33s uploads today: **0–4 views each** so far.
+
+➡️ **Gap:** We’re extremely early—**we’re not close** to any meaningful Shorts monetization thresholds yet (we need a lot more *watchable volume* and consistency).
+
+### TikTok Creator Rewards
+**Also confirm current thresholds inside TikTok (can change region/eligibility):**
+- Typically requires a combination of **video eligibility + follower count + views / watch time**, and that your account meets **Creative/Reward Program requirements**.
+
+**Our current state:**
+- TikTok followers: **37**
+- Videos: **55**
+- Latest views are generally low-to-mid (e.g., **251**, **389**, **516** on some posts; others much lower).
+
+➡️ **Gap / risk:** If your required threshold is higher than your current follower/view averages, you may not qualify yet. Also, if some videos are too short or flagged for reuse/audio issues, they won’t count.
+
+✅ **Action today for both platforms:** open:
+- YouTube Studio → **Monetization → YPP → Shorts eligibility**
+- TikTok → **Creator Rewards** page  
+…and write down the **exact numbers** you need (views, followers, and any “video length / originality” rules) so we can track progress accurately.
 
 ---
 
-### **1) Monetization Status**
-**YouTube Partner Program Shorts (YPP):**
-- **Current Requirement (2026):** 10M Shorts views in 90 days **OR** 1,000 subs + 4,000 watch hours (last 12 months).
-- **Your Stats:** 69 total views, 0 subs, 0 watch hours.
-- **Action:** Confirm current YPP rules in the YouTube Studio app (they update quarterly).
+## 2) Highest-impact actions for today (specific + what to test)
 
-**TikTok Creator Fund (TCF):**
-- **Current Requirement (2026):** 10,000+ followers, 100K+ views in 30 days (last 60 days).
-- **Your Stats:** 37 followers, 808 likes (views not tracked in this snapshot).
-- **Action:** Check TikTok Creator Tools dashboard for exact metrics.
+### Action 1 — Post Clip 1 (Witcher 4 Teaser) as a “Moment When…” loop
+- **Platform:** Both (YouTube Shorts + TikTok)
+- **Time to post:** **Local peak evening** (if you don’t know it yet: test **7–9pm** on one platform and **11am–1pm** on the other)
+- **Hook (0–2s):** Use the plan’s exact hook:  
+  **griffin eye → sudden sword slash → freeze blade gleam** + on-screen text **“THE MOMENT THE HUNT BEGINS”**
+- **Structure:** keep your 35–40s target
+- **What to test (single variable):**
+  - Version A: end screen **“WISHLIST NOW”** (as planned)
+  - Version B: end screen **“ONE MOMENT BEFORE CHAOS…”** (same footage, different CTA text)
+- **Why high-impact for you:** Game Awards pre-hype window + this is already “format-aligned” with your brand (cinematic hype + replayable final beat).
 
-**Risk:** Your current view counts are too low for either program. Focus on **TikTok first** (higher virality potential) and repurpose to YouTube.
+### Action 2 — Post Avengers: Doomsday using the “shock opening” + date slam
+- **Platform:** Both
+- **Time to post:** post **4–6 hours after** Clip 1 (so the second upload benefits from fresh feed)
+- **Hook (0–2s):** “silent black 0.5s → planet explosion fills frame” + text **“THE END STARTS HERE”**
+- **Final beat (last 3s):** **“DECEMBER 18”** date slam on impact
+- **What to test:**
+  - Version A: include **“Get tickets”** small text
+  - Version B: use **“ARE YOU READY?”** (no tickets line)
+- **Why:** Your recent YouTube uploads are all low views—Avengers’ “single visual shock” is the best chance to force early retention.
 
----
-
-### **2) Top 3 High-Impact Actions for Today**
-**A) Post *The Apothecary Diaries S3* (Ep 9 ending loop) to TikTok + YouTube Shorts**
-- **Why:** Low competition, high rewatch potential (loopable beat), and S3 hype peaks tomorrow (Ep 10).
-- **Hook:** Maomao’s eye close-up as she realizes the poison (silence dip).
-- **Test:** Post to TikTok at **7:00 PM PST** (peak anime engagement) and YouTube at **9:00 PM PST** (global reach).
-- **Sound:** Use TikTok’s “In This Town” narrative track (original audio, not slowed).
-
-**B) Edit *GTA VI NPC “realizes it’s a game”* for TikTok**
-- **Why:** GTA VI is #3 on Twitch; “fourth-wall breaks” are trending.
-- **Hook:** NPC turning to camera with a “glitch” visual cue.
-- **Test:** Post at **6:00 PM PST** (gaming peak) with the “Funk Power (Slowed)” sound (if safe) or a royalty-free phonk alternative.
-
-**C) Repurpose *Vinland Saga* “In this town” edit to Instagram Reels**
-- **Why:** Instagram Reels is testing anime edits harder now (0 followers = no algorithm bias).
-- **Hook:** Thorfinn’s deadpan close-up with “In this town…” text overlay.
-- **Test:** Post at **8:00 PM PST** with the same sound as TikTok/YouTube.
-
----
-
-### **3) Risk to Fix: Copyright Strikes**
-- **Issue:** Your latest YouTube Shorts (e.g., *Spider-Verse*, *Sonic 3*) risk claims for:
-  - **Music:** Sony/Disney/Marvel/IP holders aggressively claim short-form edits.
-  - **Clips:** Even transformative edits can trigger strikes if source material is “too recognizable.”
-- **Fix:**
-  - **Shorten source stretches:** Keep any single scene ≤3s (e.g., Spider-Verse’s Miles chase should be 3s max per clip).
-  - **Credit on-screen:** Add text like *“Spider-Verse © Sony Pictures”* in the first 2s.
-  - **Avoid dialogue:** Use subtitles only (e.g., *“Wait… that’s why it tasted wrong.”* instead of raw audio).
+### Action 3 — One TikTok-native “talking caption” edit from the same footage (no extra clipping cost)
+- **Platform:** TikTok only (save Shorts for the cinematic ones)
+- **Time to post:** **same day as Clip 2**, but at a different time slot (either morning or late night)
+- **Hook (0–2s):** bold text + facecam-style energy substitute (text-only is fine):
+  - “IRON MAN DOESN’T ‘RETURN’… HE REBUILDS.”
+- **Cut concept:** reuse the **Iron Man / suit-up beat** (from your plan pool) but edit it as:
+  - **hard cut on every audio transient** (suit lock-in moments)
+  - **keep any single-source stretch short** (your team’s rule)
+- **What to test:**
+  - Version A: longer pauses with text
+  - Version B: denser cuts (more motion every 0.3–0.7s)
+- **Why:** TikTok is already seeing some stronger-performing posts for you (e.g., **516** and **481** recently). We need more “native pacing,” not just cinematic montages.
 
 ---
 
-### **4) Metric to Watch This Week**
-**TikTok “Watch Time Ratio” (WTR):**
-- **What it is:** % of viewers who watch ≥50% of your video.
-- **Why it matters:** TikTok’s algorithm prioritizes videos with WTR >30%. Your current edits are short (23–37s), but **Apothecary Diaries** should hit 40s+ WTR if the hook lands.
-- **How to track:** Check TikTok Analytics > “Content” > “Watch Time.”
+## 3) One risk to fix (high priority)
+
+### Risk: Copyright / monetization eligibility due to audio/music + “Business account flag”
+Your trend scanner explicitly flags several popular sounds (and many anime/OST/music snippets) as **blocked/high risk for Business accounts**. Even if clips “upload fine,” they can:
+- get muted,
+- reduced distribution,
+- or fail monetization eligibility.
+
+**Fix today:**
+- For each upload, ensure the audio approach is one of:
+  - **Official trailer SFX/music from the source** (press kit / official uploads) *when verified as allowed*, or
+  - **No added music** (use the trailer’s own SFX only), or
+  - **Use TikTok’s in-app licensed sounds** (if you choose music—again, verify in Creative Center).
+- On your editor checklist: add a final QA step: **“Is this audio business-safe / source-cleared?”**
 
 ---
-**Next Steps:**
-1. **Prioritize Apothecary Diaries edit** (lowest risk, highest reward).
-2. **Confirm GTA VI footage** (Claude needs exact timestamps).
-3. **Set up YouTube Analytics** (go to YouTube Studio > “Revenue” > enable monetization tracking).
+
+## 4) One metric to watch this week
+
+### Watch **Average View Duration (AVD)** / **Retention on the first 2 seconds**
+Pick one:
+- **YouTube Shorts:** “Average view duration” and “Retention curve” (especially **0:00–0:03**)
+- **TikTok:** “Average watch time” + % watched at the first swipe-through point
+
+**Why this metric:** With your current low view counts, the fastest way to improve monetization readiness is to win early retention (hooks that cause replays and avoid quick bounces).
+
+---
+
+If you want, paste your **exact monetization target numbers** from:
+- YouTube Studio (YPP/Shorts eligibility)
+- TikTok Creator Rewards
+…and I’ll convert them into a simple “weekly pace calculator” for views/posts needed.

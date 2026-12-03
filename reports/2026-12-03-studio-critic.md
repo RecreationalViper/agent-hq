@@ -2,64 +2,75 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Studio Critic — Clip Plan Review (2026-12-03)
+## Clip 1 — *The Witcher 4* Teaser (Game Awards 2026)
+**Scores (1–10):**
+- **Hook strength:** 7  
+- **Rewatch value:** 5  
+- **Comment bait:** 6  
+- **Copyright risk:** 8  
+
+**Tough editor notes**
+- The plan is cinematic, but it’s also a bit *slow-burn* for a 30–40s montage: you’re starting at **0:07–0:11** and the “wind over ruins / medallion vibrating” intro may not hit hard enough in the first 1–2 seconds on silent autoplay.
+- The captions are okay, but they’re *generic Witcher fan talk*. You want one question that sparks **specific argument** (builds, factions, monster type, difficulty mode, etc.).
+
+**One change that most improves it**
+- **Make the first 1.5 seconds the blade freeze moment itself** (or an ultra-fast lead-in to it). Text should be **“THAT’S A GRIP—”** or **“ONE SLICE = ONE CORPSE”** (short, aggressive), not a longer declarative hook.
+
+**Verdict**
+- **Keep it.** This is your safest of the three options and the business-safe audio strategy is the right call.
 
 ---
 
-## 1) The Apothecary Diaries S3 — Ep 9 Closing Loop
+## Clip 2 — *Avengers: Doomsday* Final Trailer
+**Scores (1–10):**
+- **Hook strength:** 8  
+- **Rewatch value:** 7  
+- **Comment bait:** 4  
+- **Copyright risk:** 6  
 
-| Metric | Score | Why |
-|--------|-------|-----|
-| **Hook Strength** | 7/10 | Eye close-up + silence dip is strong, but "she realizes it" is generic without the *specific* visual tell (the sniff). Lead with the sniff, not the face. |
-| **Rewatch Value** | 9/10 | The 4-sec loop (sniff → eye → silence → OP) is mathematically perfect for Shorts. Viewers *will* replay to catch the exact frame. |
-| **Comment Bait** | 6/10 | "What would you do if tea could kill?" is weak — it's a hypothetical, not a theory. Anime mystery fans want to *solve*, not imagine. |
-| **Copyright Risk** | 8/10 | Using instrumental-only from Commercial Library + 4-sec source stretches = safe. Just don't use the OP/ED audio. |
+**Tough editor notes**
+- Visual hook (“planet shatter”) is strong and built for beat-matching.
+- But the plan’s “no added music; use trailer SFX/dialogue only” can backfire: dialogue moments often trigger claims more aggressively than pure SFX. Also, “Get tickets” is low-signal—people won’t care unless there’s a *reason* to.
+- Captions push “who dies” which is good, but your on-screen + caption pairing is slightly redundant (“end starts here” + “who survives”).
 
-**One change that matters most:**  
-**Swap the caption question to a *deduction* prompt:**  
-> **"What poison leaves *zero* residue on the rim? 👇"**  
-This turns passive viewers into active theorists — the Apothecary fandom *loves* flexing pharmacology knowledge.
+**One change that most improves it**
+- **Cut the montage to a tighter 2-phase structure:**  
+  - Phase A (0–8s): only planet shatter + immediate team reaction shots (no long “Cap / Thor / Wanda reassembly” run).  
+  - Phase B (last 6s): only the **DECEMBER 18** slam + one reaction face before it.  
+  This increases replay because there’s less “filler sequence density.”
 
-**Verdict:** **Keep. Make this first.** It's the only clip with a confirmed, loopable beat and a timed release window (Ep 10 tomorrow).
-
----
-
-## 2) Grand Theft Auto VI — NPC Fourth-Wall Break
-
-| Metric | Score | Why |
-|--------|-------|-----|
-| **Hook Strength** | 8/10 | "NPC looks at camera" is an instant visual hook — no context needed. Proven by 5.27M-view Short this week. |
-| **Rewatch Value** | 5/10 | The joke is *in* the first 2 seconds. After the "aha," there's no reason to replay unless the glitch visual is mesmerizing (it's not, usually). |
-| **Comment Bait** | 7/10 | "Which game broke the fourth wall best?" works — gamers *love* ranking meta moments. |
-| **Copyright Risk** | 3/10 | **Critical flaw:** You have *no confirmed timestamp*, *no footage source*, and the trending sound ("Love Me Not slowed") is blocked for commercial accounts. GTA VI footage is also aggressively claimed by Rockstar/Take-Two. |
-
-**One change that matters most:**  
-**Drop the "Love Me Not" audio plan entirely.** Use a **royalty-free phonk/glitch beat at 70 BPM** (match the "Funk Power" half-time kick trend) and **sync the NPC's head-turn to the downbeat**. Audio *is* the edit here — without a safe sound, this gets muted or claimed.
-
-**Should it be dropped?**  
-**Not dropped — but deprioritize to #3.** Only cut this *after* you have: (a) a specific clip file with the NPC moment, (b) a tested-safe sound, (c) Apothecary and Vinland already exported. The competition is too thick (5M+ view edits already out) to wing it.
-
-**Make instead if you can't secure footage/sound today:**  
-**HUNGER (Steam top seller) — "Tutorial NPC who's died 47 times" edit.** Same meta-NPC format, *you have the game*, zero claim risk, and the "first viral sound in a new niche" advantage.
+**Verdict**
+- **Keep it for now**, but tighten; don’t let the middle become a trailer compilation.
 
 ---
 
-## 3) Vinland Saga — "In This Town/World" Narrative Template
+## Clip 3 — *The Ramparts of Ice* S2 Ep 11 (Ice-Dragon Reveal)
+**Scores (1–10):**
+- **Hook strength:** 4  
+- **Rewatch value:** 4  
+- **Comment bait:** 7  
+- **Copyright risk:** 3  
 
-| Metric | Score | Why |
-|--------|-------|-----|
-| **Hook Strength** | 9/10 | "In this town you…" text on Thorfinn's deadpan face = instant stake-setting. Three channels proved 1M–4.8M views in 48h with this exact template. |
-| **Rewatch Value** | 8/10 | The format *requires* a re-read: viewers replay to catch each "rule" line. Hard cut to black on the twist line seals it. |
-| **Comment Bait** | 8/10 | "What would you do if the world forced you to change?" hits the Vinland core theme (agency vs. fate) — fans *will* debate Thorfinn's arc in replies. |
-| **Copyright Risk** | 6/10 | The "In This Town" creator audio (Mythology Edits) is *usually* safe — but **verify the TikTok sound ID before posting**. Vinland Saga footage (Wit/MAPPA) is claim-heavy; keep stretches ≤5s. |
+**Tough editor notes**
+- The hook is currently **too dependent on “~18:42–18:48” being exactly right**. If the timestamp is off by even a few seconds (very likely with “approximate”), you’ll miss the true eyes-pop reveal and lose the punch.
+- The “hand reaches for hilt” beat is fine, but you’re planning **single-take 7s**—for Shorts/TT, that’s often where retention dies unless it’s pure motion + punchy audio.
+- Copyright risk is higher than the Marvel/Witcher trailer approach because anime episode streams are commonly claim-heavy.
 
-**One change that matters most:**  
-**Lock the exact Thorfinn close-up *before* editing.** The plan says "timestamp unknown — Claude should find it." That's a production blocker. The format lives or dies on the **first frame** being the *exact* "In this town" delivery face. If you guess wrong, the hook fails. **Pull the frame now. Confirm it matches the voiceover cadence.**
+**One change that most improves it**
+- **Drop any “single take 7s” from the plan.** Recut it into **3 shorter hits**:
+  1) dragon eyes (0.5–1s)  
+  2) protagonist reaction (0.5–1s)  
+  3) dragon full reveal/wings (0.5–1s)  
+  Add an aggressive on-screen line like **“RUN… OR FIGHT?”** synced to the gasp/cry beat.
 
-**Verdict:** **Keep as #2.** High format-proven ceiling, but *only* if you nail the specific Thorfinn beat today.
+**Should this be dropped?**
+- **Yes, unless you can verify the exact timestamp right now** from the episode player (not assumed). If you can’t confirm the eyes-open moment at capture time, **drop it**.
+
+**What to make instead**
+- Make a **“monster reveal without episode dependency”** variant: use any **earlier S2 S1 promo/recent clip recap** you can timestamp precisely (official show promo clips are usually safer than episode direct cuts).  
+  If no official recap exists, make **a meme-style reaction montage** using 3–4 *non-OST* moments (still risky, but less timestamp-sensitive).
 
 ---
 
-## One-Line Verdict
-
-**Cut Apothecary Diaries first — it's the only clip with a confirmed loopable beat, a timed hype window (Ep 10 tomorrow), and near-zero copyright exposure.**
+### One-line verdict (cut first)
+**Cut Clip 3 first** (Ice-Dragon) unless the exact timestamp is verified on-screen; otherwise it’s the weakest hook and riskiest delivery.
