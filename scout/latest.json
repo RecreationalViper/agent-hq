@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:06:23.750Z",
+  "generatedAt": "2026-12-04T22:38:07.442Z",
   "date": "2026-12-04",
   "token": true,
   "searches": {
@@ -9,27 +9,53 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 17,
-  "rateRemaining": 4995,
-  "newItems": 1,
+  "apiCalls": 18,
+  "rateRemaining": 4994,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "desplega-ai/agent-swarm",
-      "url": "https://github.com/desplega-ai/agent-swarm",
-      "description": "Your Company Agentic Operating System",
-      "stars": 1164,
-      "forks": 198,
-      "language": "TypeScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-04T14:47:31Z",
-      "category": "enhancement",
-      "score": 57,
+      "name": "Michael-OvO/TokenMonitor",
+      "url": "https://github.com/Michael-OvO/TokenMonitor",
+      "description": "Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravity. Live spend, burn rate, rate limits and usage history on macOS, Windows and Linux. Built with Tauri, Rust and Svelte.",
+      "stars": 336,
+      "forks": 5,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-04T21:55:59Z",
+      "category": "efficiency",
+      "score": 60,
       "tier": "watch",
       "reasons": [
-        "1,164 stars",
+        "336 stars",
         "updated this week",
-        "MIT license"
+        "GPL-3.0 license",
+        "directly cuts AI spend"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "localixai/plugins",
+      "url": "https://github.com/localixai/plugins",
+      "description": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
+      "stars": 186,
+      "forks": 12,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-04T09:03:47Z",
+      "category": "efficiency",
+      "score": 55,
+      "tier": "watch",
+      "reasons": [
+        "186 stars",
+        "updated this week",
+        "MIT license",
+        "directly cuts AI spend"
       ],
       "flags": [],
       "skillFiles": null,
@@ -43,23 +69,51 @@
   "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": [
       {
-        "name": "desplega-ai/agent-swarm",
-        "url": "https://github.com/desplega-ai/agent-swarm",
-        "description": "Your Company Agentic Operating System",
-        "stars": 1164,
-        "forks": 198,
-        "language": "TypeScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-04T14:47:31Z",
-        "category": "enhancement",
-        "score": 57,
+        "name": "Michael-OvO/TokenMonitor",
+        "url": "https://github.com/Michael-OvO/TokenMonitor",
+        "description": "Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravity. Live spend, burn rate, rate limits and usage history on macOS, Windows and Linux. Built with Tauri, Rust and Svelte.",
+        "stars": 336,
+        "forks": 5,
+        "language": "Rust",
+        "license": "GPL-3.0",
+        "pushedAt": "2026-12-04T21:55:59Z",
+        "category": "efficiency",
+        "score": 60,
         "tier": "watch",
         "reasons": [
-          "1,164 stars",
+          "336 stars",
           "updated this week",
-          "MIT license"
+          "GPL-3.0 license",
+          "directly cuts AI spend"
+        ],
+        "flags": [],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      },
+      {
+        "name": "localixai/plugins",
+        "url": "https://github.com/localixai/plugins",
+        "description": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
+        "stars": 186,
+        "forks": 12,
+        "language": "TypeScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-04T09:03:47Z",
+        "category": "efficiency",
+        "score": 55,
+        "tier": "watch",
+        "reasons": [
+          "186 stars",
+          "updated this week",
+          "MIT license",
+          "directly cuts AI spend"
         ],
         "flags": [],
         "skillFiles": null,
@@ -68,9 +122,7 @@
         "skillPath": null,
         "commitUrl": null
       }
-    ],
-    "free-tokens": [],
-    "efficiency": []
+    ]
   },
   "blocked": [],
   "watching": [

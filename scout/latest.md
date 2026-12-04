@@ -1,12 +1,15 @@
 # GitHub Radar — 2026-12-04
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 17 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (2)
 
-- **[desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)** 🟡 WATCH · score 57/100 · ⭐ 1,164 · MIT · updated 0d ago
-  - Your Company Agentic Operating System
-  - Why: 1,164 stars; updated this week; MIT license
+- **[Michael-OvO/TokenMonitor](https://github.com/Michael-OvO/TokenMonitor)** 🟡 WATCH · score 60/100 · ⭐ 336 · GPL-3.0 · updated 0d ago
+  - Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravi…
+  - Why: 336 stars; updated this week; GPL-3.0 license; directly cuts AI spend
+- **[localixai/plugins](https://github.com/localixai/plugins)** 🟡 WATCH · score 55/100 · ⭐ 186 · MIT · updated 1d ago
+  - Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.
+  - Why: 186 stars; updated this week; MIT license; directly cuts AI spend
 
 ## Agent skills you could install (0)
 
