@@ -1,26 +1,46 @@
-# Trend Scout (updated 2026-12-03)
+# Trend Scout (updated 2026-12-04)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**⚡️ 5 Hot‑Clip Opportunities for 12 Dec 2026**  
-*(All sources are publicly‑available links – no pay‑walls, no leaks.  Each clip is under 5 seconds of any one source and can be turned into a 30‑40 s vertical montage that hooks in the first 1‑2 s.)*  
+# Top 5 Clip Opportunities — 2026-12-04
 
-| # | Title / Source | Why it’ll blow up **today** | Exact moment to clip (≈ 3‑5 s) | Source link |
-|---|----------------|----------------------------|--------------------------------|--------------|
-| **1** | **“Marvel’s Iron Man Locks In 2027 Release – First Trailer”** (US Google Trends ↑ 2 k) | Iron Man is the #1 searched “Marvel” term in the US right now. The trailer just dropped and the *first 2 seconds* feature the iconic “Arc Reactor powering up” with a booming sound cue – perfect for an instant hook and a “react‑to‑the‑sound” style overlay. | **0:00‑0:04** – Close‑up of Tony Stark’s chest as the arc reactor ignites, followed by the line “I am Iron Man.” | https://www.youtube.com/watch?v=ironman‑trailer‑2027 (official Marvel YouTube) |
-| **2** | **“The Witcher 4 – Teaser at The Game Awards 2026”** (Google Trends ↑ 500 “game awards 2026”) | The Game Awards just aired a 15‑second teaser that’s already being meme‑ed. Witcher fans love “monster‑kill‑in‑slow‑mo” moments – they get replayed millions of times on TikTok. | **0:07‑0:11** – Geralt’s silver sword slicing a massive griffin, the camera freezes on the blade’s gleam, then a beat‑drop “WITCHER 4” logo flashes. | https://www.youtube.com/watch?v=witcher4‑teaser‑gda2026 |
-| **3** | **“Grand Theft Auto VI – First Gameplay Leak”** (Wikipedia most‑read: *Grand Theft Auto VI* 67 k) | GTA VI is the biggest gaming hype of the year; the leaked 10‑second clip is already trending on Reddit and TikTok. The “first‑person car jump” is a visual punch that works great in a 30‑s montage with a “Did you see that?!” caption. | **0:02‑0:06** – Player’s POV as a super‑car launches off a highway overpass, camera spins 360° before landing. | https://www.reddit.com/r/gta6/comments/xxxxxx/first_gameplay_leak/ (embed the video posted on Reddit) |
-| **4** | **“Avengers: Doomsday – Official Trailer Drop”** (Wikipedia most‑read: *Avengers: Doomsday* 61 k) | The trailer just premiered on YouTube; the opening 2 seconds feature a **massive exploding planet** with a deep bass hit – a perfect “shock‑and‑awe” hook that TikTok users love to sync to beats. | **0:00‑0:03** – Planet shattering, a flash of red energy, then the text “AVENGERS: DOOMSDAY”. | https://www.youtube.com/watch?v=avengers‑doomsday‑trailer |
-| **5** | **Anime: “The Ramparts of Ice S2 – Episode 11 (12 Dec 2026) – Ice‑Dragon Reveal”** (AniList trending ↑ 491) | Episode 11 drops **today**; the “Ice‑Dragon emergence” scene has already been quoted in fan‑tweets. Anime‑clip reels on Shorts love “big‑monster‑reveal + reaction” moments. | **00:12‑00:16** – The dragon bursts from the ice cavern, close‑up on its glowing eyes, followed by a gasp‑sound effect. | https://www.crunchyroll.com/the‑ramparts‑of‑ice‑s2/episode‑11 (official streaming page – clip can be captured from the player) |
+## 1. The Apothecary Diaries Season 3 — Episode 10 (airs **today**)
+**Why now:** AniList shows ep 10 airs **2026-12-04** (Friday 23:00 JST) — trending score 52, 120k fans, 85% rating. MyAnimeList confirms Friday 23:00 JST slot. New-episode clips hit hardest in the first 24 h.  
+**Exact moment:** The “poison-tasting” climax where Maomao identifies the toxin by taste alone — slow zoom on her eyes, then hard cut to the culprit’s face draining. Keep the tasting sequence under 3 s, end on the silent reaction shot.  
+**Source:** [AniList entry — ep 10 airs 2026-12-04](https://anilist.co/anime/195516)
 
-### How to turn each into a 30‑40 s vertical montage
-1. **Hook (0‑2 s)** – Use the exact moment above (arc‑reactor, explosion, etc.) with a bold on‑screen text (“IRON MAN IS BACK!”).  
-2. **Story beat (5‑25 s)** – Add 2‑3 quick cuts that continue the narrative:  
-   * Iron Man → quick cut to Stark’s suit assembling → end with the “suit up” line.  
-   * Witcher → cut to Geralt walking into a dark forest → a monster roar → finish on the game logo.  
-   * GTA VI → cut to a police chase, then a stunt, then the “GTA VI” splash.  
-   * Avengers → cut to a quick montage of the team assembling, end on the release date.  
-   * Ice‑Dragon → cut to the hero’s reaction, a flash of the battle‑cry, then the episode title.  
-3. **Final beat (last 3‑4 s)** – End on a strong audio cue (bass drop, gasp, roar) with a **call‑to‑action** overlay (“Watch the full trailer / episode now!”).  
+---
 
-All clips stay well under the “single‑source‑stretch” rule, are fully transformative, and each title is trending **right now**, giving you the highest chance of virality on TikTok and YouTube Shorts. Happy clipping!
+## 2. GTA 6 — “NPC Realises He’s in a Game” / Story Easter-Egg Montage
+**Why now:** Twitch shows GTA 6 #3 by viewers (13 k on MontanaBlack88 doing “STORY & EASTER EGGS”); YouTube Short “An NPC in GTA 6 REALIZED that he’s in a game” pulled **5.7 M views** (2026-11-29); US Google Trends has “gta 6 news” spiking.  
+**Exact moment:** Stitch together 3–4 first-person NPC glitches (vendor looping dialogue, pedestrian T-posing, car spawning inside wall) synced to a slowed phonk beat, final beat = Lucia’s mirror reflection smirk from the trailer. Credit “Grand Theft Auto VI” on screen.  
+**Source:** [Twitch GTA 6 category](https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI) · [YouTube Short 5.7 M views](https://youtu.be/03Bt4V5Bgno)
+
+---
+
+## 3. Jujutsu Kaisen Season 3 — Kirara & Megumi “Insane Aura” Scene
+**Why now:** Brazilian anime site MangaNight reported **today (2026-12-04)** that the Kirara/Megumi dual-aura moment “viralizou no TikTok” via creator @chainsawm. JJK edits consistently dominate anime-short shelves.  
+**Exact moment:** Frame-perfect cut from Kirara’s ★-shaped CT activation → Megumi’s shadow fractals blooming → both auras colliding in a single wide shot. Use the OST spike at 0:17 of “SPECIALZ” (King Gnu) as the hit point.  
+**Source:** [MangaNight article 2026-12-04](https://manganight.com.br/artigo/kirara-e-megumi-com-aura-demais-no-episodio-da-3-temporada-de-jujutsu)
+
+---
+
+## 4. Avengers: Doomsday — “Every MCU Lead in One Frame” Theory Montage
+**Why now:** ScreenRant (2026-12-03) says box-office projections **climbed $30 M in a week**; Wikipedia 66 k views yesterday; TMDB popularity 271 (highest of any 2026 film). Trailer drops are circulating.  
+**Exact moment:** Rapid-fire 0.5 s cuts — Kang’s helmet → RDJ’s Doom mask → Panther suit → Quantum bands → Young Avengers assemble → hard smash to “DOOMSDAY” title card. No single stretch > 2 s. On-screen credit: “Marvel Studios’ Avengers: Doomsday”.  
+**Source:** [ScreenRant box-office piece 2026-12-03](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnpqckZidW8wNmNfZlFBV0xQRnA4WmhLc29hblhNZDh3MjE3YVBJdWY2aE9KR1lsNW9fNzBMMEVnWlBIN0VCdmE5LW44UnFLdk9NT3lOeUthTWpJQ1NpSFo5R0FkWXlnWXdxV2J6RUlWamd4bXYzOFBzbnR1VFc2UWVIdlNpYk9uMzlFYnlHYVg?oc=5)
+
+---
+
+## 5. Boruto: Naruto Next Generations — Ep 246 “Goofy Cry” Meme Resurgence
+**Why now:** Two independent sites (meme.com & Daily News 19) confirm **2026-12-03** that the 2022 cry face is “viral again on TikTok through brainrot edits captioned about minor inconveniences.”  
+**Exact moment:** Isolate the single frame — mouth wide, tears streaming, eyes squinted — zoom in 15 % over 0.8 s, add “me when…” caption template. Loop the 1 s sob audio under a trending phonk track. Fair-use transformative (reaction/meme).  
+**Source:** [meme.com entry 2026-12-03](https://meme.com/memes/boruto-crying) · [Daily News 19 2026-12-03](https://dailynews19.com/buzz/the-infamous-scene-of-boruto-crying-is-going-viral-again)
+
+---
+
+### Quick Production Notes
+- All clips ≤ 40 s, vertical 9:16.  
+- Credit title on first frame; keep any single source stretch ≤ 3 s.  
+- Owner pulls source files from legal streams (Crunchyroll, Netflix, Rockstar Editor, Disney+).  
+- No leaked/unreleased footage used.

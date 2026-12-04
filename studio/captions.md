@@ -1,66 +1,64 @@
-# Social Strategist (updated 2026-12-03)
+# Social Strategist (updated 2026-12-04)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Clip 1 — *The Witcher 4* Teaser (Game Awards 2026)
-**Captions (TikTok)**  
-1) THE MOMENT THE HUNT BEGINS… 🐺 You ready?  
-2) That griffin kill looked *personal*. Thoughts?  
-3) Who do you think Witcher 4 will focus on most—Geralt or the next monster-hunter?  
-4) Reply with your **most feared** monster vibe.
+## Clip #1 — *The Apothecary Diaries* S3E10 (“Poison-tasting climax”)
+**3–4 TikTok captions (pick 1 per post):**
+1. She knew the poison… just by tasting. 😳 How?  
+2. Maomao was QUIET and still everyone panicked.  
+3. This is the smartest “wait… no way” moment this season.  
+4. **Question:** If you had to guess—would you recognize the toxin by taste too?
 
 **On-screen hook text (≤6 words):**  
-- **THE MOMENT THE HUNT BEGINS**
+POISON… by taste alone
 
 **Hashtags (5–6):**  
-- #Witcher4 #TheWitcher #GameAwards #CDPR #MonsterHunter #GamingNews
+#TheApothecaryDiaries #Maomao #AnimeClips #Season3 #Toxin #Shorts
 
-**YouTube Shorts title (<60 chars):**  
-- *Witcher 4 Teaser: The Hunt Begins*
+**YouTube Shorts title (≤60 chars):**  
+Maomao Knew the Poison by Taste Alone
 
-**Best time to post (NYC, ET):**  
-- **6:10 PM** — Evening scroll window before late-night gaming news dips.  
-
+**Best posting time (NYC, ET):**  
+- **6:30 PM** — After-work peak; anime fans typically start scrolling in the evening.
 
 ---
 
-## Clip 2 — *Avengers: Doomsday* Final Trailer
-**Captions (TikTok)**  
-1) THE END STARTS HERE… who’s surviving?  
-2) Cap’s shield reassembling hit like a trailer *final boss*.  
-3) Are you a “team unity” fan… or “let it burn” chaos?  
-4) Drop your prediction: **who dies first**? 👇
+## Clip #2 — *Jujutsu Kaisen* S3 (Kirara ★ activation → Megumi aura collision)
+**3–4 TikTok captions (pick 1 per post):**
+1. When Kirara and Megumi collide… it’s over. 💥  
+2. That wide shot hits DIFFERENT.  
+3. Aura supremacy in 30 seconds. Don’t blink.  
+4. **Question:** Who’s aura do you think is stronger—Kirara or Megumi?
 
 **On-screen hook text (≤6 words):**  
-- **THE END STARTS HERE**
+★ Activation → Aura collision
 
 **Hashtags (5–6):**  
-- #AvengersDoomsday #MarvelStudios #MCU #MovieTrailer #Superheroes #PopCulture
+#JujutsuKaisen #Kirara #Megumi #AnimeEdit #Sorcery #Aura
 
-**YouTube Shorts title (<60 chars):**  
-- *Avengers Doomsday: The End Starts Here*
+**YouTube Shorts title (≤60 chars):**  
+Kirara & Megumi Aura Collision Was Brutal
 
-**Best time to post (NYC, ET):**  
-- **8:35 PM** — Prime viewing for blockbuster trailer reactions + comment activity.  
-
+**Best posting time (NYC, ET):**  
+- **8:00 PM** — Prime scrolling window for anime edit engagement and comments.
 
 ---
 
-## Clip 3 — *The Ramparts of Ice* S2 Ep 11 (Ice-Dragon Reveal)
-**Captions (TikTok)**  
-1) IT WOKE UP… and it’s *not* playing nice.  
-2) That eyes-open moment was ICE COLD 🥶  
-3) Would you run, fight, or negotiate?  
-4) What do you think the dragon wants—**power, revenge, or a deal**?
+## Clip #3 — *GTA 6* (NPC realizes it’s “in a game” via legal glitch moments montage)
+**3–4 TikTok captions (pick 1 per post):**
+1. The NPC just glitched like he noticed reality… 😭  
+2. “Bro I’m in a game” energy is REAL.  
+3. This is why you don’t stare at NPCs too long.  
+4. **Question:** What’s the MOST impossible glitch you’ve seen in GTA 6?
 
 **On-screen hook text (≤6 words):**  
-- **IT WOKE UP**
+NPC just realized… it’s scripted
 
 **Hashtags (5–6):**  
-- #RampartsOfIce #Anime #IceDragon #Season2 #Crunchyroll #AnimeEdit
+#gta6 #GrandTheftAutoVI #GamingClips #FunnyGlitches #Shorts #NPC
 
-**YouTube Shorts title (<60 chars):**  
-- *Ice-Dragon Revealed in Ramparts of Ice S2*
+**YouTube Shorts title (≤60 chars):**  
+NPC Notices GTA 6 Isn’t Real (Glitch Montage)
 
-**Best time to post (NYC, ET):**  
-- **5:45 PM** — Strong after-school/work anime scroll time; boosts early engagement.
+**Best posting time (NYC, ET):**  
+- **7:00 PM** — Gaming content tends to perform well right before late-evening sessions.
