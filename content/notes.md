@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-03
+# Content Creator notes - 2026-12-04
 
 Theme: Practical remembrance ideas for holiday and everyday services
-Headlines made: Set a welcome sign | Program front cover wording | Candle table sign wording | Memory ornament placement | Plan a Longest Night service | Lighting a candle at Christmas dinner | Gentle wording for a home memorial program
+Headlines made: Write a memory on a card | Fill in the program inside pages | Create a Christmas memory card | Place a candle table sign | Print candle-lighting cards | Hang the longest night sign | Assist a friend with program printing | Create a Christmas memory light
 
 ## For the Content Planner
-Used 5 pins for Soft Botanical (welcome sign, program cover) and holiday sets (table signs, ornament cards, program, service checklist).,Created 2 story videos: one for Evergreen candle sign at Christmas dinner, one for Soft Botanical program wording at home.,Avoided previously used headlines; each post highlights a single printable piece.,Included two 'tips' background pins as required (program cover wording and ornament placement).,Next week: develop pins that focus on share‑a‑memory cards and holiday table layout ideas.
+Produced 8 posts (6 pins, 2 stories) covering all required pieces and angles.,Used planner ideas: candle-lighting remembrance, Blue Christmas preparation, and home memorial program tips while avoiding repeated recent headlines.,Skipped previously used headlines such as "Set a welcome sign" and "Plan a Longest Night service" to keep the feed fresh.,Next step: schedule posts for early December to align with Hanukkah and Christmas planning windows.
 
 ## For the SEO Scout
-Provide search volume for 'blue christmas printable program' and related long‑tail phrases.,Identify seasonal keywords for 'holiday remembrance printable' in December.
+Search volume for "blue christmas printable program" and related long‑tail phrases.,Identify seasonal keywords for "holiday remembrance printable" in December.,Provide FAQ answers for "funeral program template" in our voice.
