@@ -1,0 +1,98 @@
+{
+  "_comment": "Tuning knobs; safety boundaries are in policy.json.",
+  "lookbackHours": 48,
+  "maxRunsPerCheck": 6,
+  "maxDiagnosesPerRun": 3,
+  "maxLogChars": 4000,
+  "ignoreWorkflows": [
+    "Repo Manager",
+    "Manager Worker"
+  ],
+  "heartbeat": {
+    "enabled": true,
+    "everyHours": 1,
+    "minGraceHours": 12
+  },
+  "autoFix": {
+    "enabled": false,
+    "minConfidence": "high",
+    "maxFiles": 3,
+    "maxFileBytes": 60000,
+    "allowExtensions": [
+      ".mjs",
+      ".js",
+      ".cjs",
+      ".json",
+      ".md",
+      ".html",
+      ".css",
+      ".py"
+    ]
+  },
+  "retryAdvice": {
+    "enabled": true,
+    "neverRerunAutomatically": true,
+    "categories": [
+      "flaky",
+      "network",
+      "quota"
+    ]
+  },
+  "merge": {
+    "maxPerRun": 3
+  },
+  "delegate": {
+    "enabled": true,
+    "maxIssuesPerRun": 3,
+    "readyCategories": [
+      "code-bug",
+      "dependency",
+      "docs"
+    ],
+    "labelPrefix": "agent:",
+    "byCategory": {
+      "config": "config-keeper",
+      "missing-secret": "config-keeper",
+      "permissions": "config-keeper",
+      "code-bug": "mechanic",
+      "dependency": "dependency-scout",
+      "docs": "docs-scribe",
+      "network": "mechanic",
+      "quota": "config-keeper",
+      "flaky": "mechanic"
+    }
+  },
+  "hire": {
+    "enabled": true,
+    "maxEmployees": 16,
+    "afterRepeatedFailures": 3,
+    "writesOnly": [
+      "content/",
+      "reports/",
+      "scout/",
+      "studio/",
+      "email/",
+      "pinterest/",
+      "products/",
+      "trading/",
+      "research/",
+      "tools/"
+    ]
+  },
+  "digest": {
+    "day": "sunday",
+    "path": "reports/repo-manager-digest.md",
+    "staleTaskDays": 7,
+    "stalePrDays": 7
+  },
+  "aiCallCapPerMonth": 200,
+  "reportPath": "reports/repo-manager.md",
+  "discord": {
+    "alerts": [
+      "alerts"
+    ],
+    "digest": [
+      "alerts"
+    ]
+  }
+}

@@ -1,0 +1,95 @@
+# Manager Worker — one employee picks up one brief.
+#
+# The Repo Manager files an issue and labels it agent:<employee>. When you add agent:ready,
+# this runs that employee's charter against the brief and opens a DRAFT pull request.
+#
+# The label is the approval. Nothing runs until you add it.
+name: Manager Worker
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      employee:
+        description: "Employee id (mechanic, config-keeper, dependency-scout, docs-scribe, quartermaster)"
+        required: true
+        type: string
+      issue:
+        description: "Issue number to work"
+        required: true
+        type: string
+      dry_run:
+        description: "Show the diff, write nothing"
+        type: boolean
+        default: false
+
+# contents: write covers only the bookkeeping commit at the end.
+# The worker's actual edits go through the App token, a branch, and a draft PR.
+permissions:
+  contents: write
+  pull-requests: read
+  issues: write
+  actions: read
+  checks: read
+
+concurrency:
+  group: manager-worker-${{ github.event.issue.number || inputs.issue }}
+  cancel-in-progress: false
+
+jobs:
+  work:
+    # Only fire on agent:ready, and never on the manager's own bot.
+    if: |
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.label.name == 'agent:ready' &&
+       github.event.issue.pull_request == null &&
+       github.event.sender.type != 'Bot')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Prove the charter still holds
+        run: node tools/manager-worker.mjs --selftest
+
+      - name: Supervise and work the brief
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MANAGER_APP_ID: ${{ secrets.MANAGER_APP_ID }}
+          MANAGER_APP_PRIVATE_KEY: ${{ secrets.MANAGER_APP_PRIVATE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          LABELS_JSON: ${{ toJSON(github.event.issue.labels.*.name) }}
+          EVENT_NAME: ${{ github.event_name }}
+          IN_EMPLOYEE: ${{ inputs.employee }}
+          IN_ISSUE: ${{ github.event.issue.number || inputs.issue }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            EMPLOYEE="$IN_EMPLOYEE"
+            DRY="$IN_DRY"
+          else
+            EMPLOYEE=$(printf '%s' "$LABELS_JSON" | tr -d ' "' | tr ',' '\n' | sed -n 's/^agent://p' | grep -vx 'ready' | head -1)
+            DRY="false"
+          fi
+          if [ -z "$EMPLOYEE" ]; then echo "no agent:<id> label on this issue"; exit 0; fi
+          ARGS=""
+          [ "$DRY" = "true" ] && ARGS="--dry-run"
+          node tools/manager-worker.mjs --employee "$EMPLOYEE" --issue "$IN_ISSUE" $ARGS
+
+      - name: Save anything the worker wrote
+        if: always()
+        run: |
+          bash tools/save.sh "Manager Worker run for issue #${{ github.event.issue.number || inputs.issue }}" reports manager || true
+
+      - name: Tell Discord if a worker broke
+        if: failure()
+        run: node tools/discord-alert.mjs "Manager Worker failed on issue #${{ github.event.issue.number || inputs.issue }}" || true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}

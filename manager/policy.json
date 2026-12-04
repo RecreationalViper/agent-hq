@@ -1,0 +1,79 @@
+{
+  "version": 3,
+  "_comment": "The manager's constitution. Code enforces it; no AI may change it. Every edit to this file needs a human-merged pull request.",
+  "never": [
+    "push application code to the default branch",
+    "push anything to the default branch except manager/state.json and reports/",
+    "edit .github/",
+    "edit workers/",
+    "edit manager/policy.json, manager/config.json or manager/employees.json",
+    "edit its own tools (tools/repo-manager.mjs, tools/manager-worker.mjs, tools/manager-app-auth.mjs, tools/save.sh)",
+    "merge a pull request without the manager:merge label",
+    "run an employee whose brief a human has not marked agent:ready",
+    "print, store, rotate or create secrets",
+    "spend money or start a paid plan",
+    "send email, publish listings or contact customers"
+  ],
+  "protectedPaths": [
+    ".github/",
+    "workers/",
+    "manager/policy.json",
+    "manager/config.json",
+    "manager/employees.json",
+    "tools/save.sh",
+    "tools/repo-manager.mjs",
+    "tools/manager-worker.mjs",
+    "tools/manager-app-auth.mjs"
+  ],
+  "defaultBranchWrites": {
+    "allowed": [
+      "manager/state.json",
+      "reports/"
+    ],
+    "note": "Bookkeeping only. Everything else goes branch -> pull request -> your merge."
+  },
+  "merge": {
+    "requiredLabel": "manager:merge",
+    "holdLabel": "manager:hold",
+    "acceptedConclusions": [
+      "success",
+      "neutral",
+      "skipped"
+    ],
+    "mergeMethod": "squash",
+    "deleteBranch": true,
+    "allowForks": false,
+    "requireAtLeastOneCheck": true,
+    "_approval": "the manager:merge label IS the approval; a human adds it"
+  },
+  "hiring": {
+    "requiresApproval": true,
+    "note": "A hire edits manager/employees.json, which is protected, so the manager can open the pull request but never merge it."
+  },
+  "token": {
+    "preferred": "github-app",
+    "requestedPermissions": {
+      "actions": "read",
+      "checks": "read",
+      "contents": "write",
+      "issues": "write",
+      "pull_requests": "write",
+      "metadata": "read"
+    },
+    "forbiddenPermissions": [
+      "workflows",
+      "administration",
+      "secrets",
+      "organization_administration",
+      "members",
+      "packages",
+      "deployments"
+    ]
+  },
+  "pause": {
+    "env": "MANAGER_PAUSED",
+    "files": [
+      "manager/PAUSED"
+    ]
+  }
+}

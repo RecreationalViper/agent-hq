@@ -1,0 +1,94 @@
+# Repo Manager — the agent that runs the repo.
+#
+# Every 30 minutes: find failed runs, read only the failing log tail, diagnose with the
+# shared AI (ai-ask.mjs), file a brief at the right employee, retry nothing on its own,
+# and merge only pull requests that are green, labeled and unprotected.
+#
+# Authenticates as a GitHub App (MANAGER_APP_ID / MANAGER_APP_PRIVATE_KEY) so that:
+#   - it can read the Checks API (a fine-grained PAT cannot)
+#   - pull requests it opens start CI without you approving each run
+#   - the token lives one hour and carries only the permissions in manager/policy.json
+name: Repo Manager
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      fix:
+        description: "Open draft PRs for high-confidence fixes"
+        type: boolean
+        default: false
+      prs_only:
+        description: "Pull requests only, skip the failure scan"
+        type: boolean
+        default: false
+      digest:
+        description: "Force the weekly digest"
+        type: boolean
+        default: false
+      dry_run:
+        description: "Decide everything, change nothing"
+        type: boolean
+        default: false
+
+# contents: write is only for the bookkeeping commit at the end (reports + state).
+# Every code change goes through the App token, a branch, and a pull request.
+permissions:
+  contents: write
+  pull-requests: read
+  issues: write
+  actions: read
+  checks: read
+
+# Its own group. The manager must never queue behind a 75-minute studio run.
+concurrency:
+  group: repo-manager
+  cancel-in-progress: false
+
+jobs:
+  manage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      # A gate that stopped saying no is worse than no gate at all.
+      - name: Prove the gates still hold
+        run: |
+          node tools/repo-manager.mjs --selftest
+          node tools/manager-worker.mjs --selftest
+
+      - name: Look after the repo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MANAGER_APP_ID: ${{ secrets.MANAGER_APP_ID }}
+          MANAGER_APP_PRIVATE_KEY: ${{ secrets.MANAGER_APP_PRIVATE_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLAUDE_API_KEY: ${{ secrets.CLAUDE_API_KEY }}
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+          STUDIO_DISCORD_BOT_TOKEN: ${{ secrets.STUDIO_DISCORD_BOT_TOKEN }}
+        run: |
+          ARGS=""
+          [ "${{ inputs.fix }}" = "true" ] && ARGS="$ARGS --fix"
+          [ "${{ inputs.prs_only }}" = "true" ] && ARGS="$ARGS --prs"
+          [ "${{ inputs.digest }}" = "true" ] && ARGS="$ARGS --digest"
+          [ "${{ inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
+          node tools/repo-manager.mjs $ARGS
+
+      # Reports and state go back like every other agent saves. Code never does:
+      # policy.json allows default-branch writes only under reports/ and manager/.
+      - name: Save the report
+        if: always()
+        run: bash tools/save.sh "Repo Manager check" reports/repo-manager.md reports/repo-manager-digest.md manager/state.json
+
+      - name: Tell Discord if the manager itself broke
+        if: failure()
+        run: node tools/discord-alert.mjs "Repo Manager run failed" || true
+        env:
+          DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
