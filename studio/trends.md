@@ -2,45 +2,34 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Top 5 Clip Opportunities — 2026-12-04
+## Clip Plan: 2026-12-04
 
-## 1. The Apothecary Diaries Season 3 — Episode 10 (airs **today**)
-**Why now:** AniList shows ep 10 airs **2026-12-04** (Friday 23:00 JST) — trending score 52, 120k fans, 85% rating. MyAnimeList confirms Friday 23:00 JST slot. New-episode clips hit hardest in the first 24 h.  
-**Exact moment:** The “poison-tasting” climax where Maomao identifies the toxin by taste alone — slow zoom on her eyes, then hard cut to the culprit’s face draining. Keep the tasting sequence under 3 s, end on the silent reaction shot.  
-**Source:** [AniList entry — ep 10 airs 2026-12-04](https://anilist.co/anime/195516)
+### 1. Grand Theft Auto VI (Gaming)
+*   **Why now:** Massive cross-platform spike. It's #2 on Twitch, high Wikipedia volume (61k+), and multiple YouTube Shorts are hitting 5M+ views focusing on "NPC realism" and Lucia.
+*   **The Moment:** Focus on the **Lucia and Jason dynamic**. Clip a high-tension dialogue sequence or a seamless transition from a quiet moment to a chaotic crime. 
+*   **The Beat:** Start with a 1-second close-up of Lucia's face (Hook), a 15-second stretch of a heist/chase in story order, and end on a sharp "cut to black" right as a police siren hits or a weapon is drawn.
+*   **Source:** [Twitch - zackrawrr/GTA 6 PC Game Show](https://www.twitch.tv/zackrawrr)
 
----
+### 2. Steel Ball Run: JoJo's Bizarre Adventure (Anime)
+*   **Why now:** Absolute peak hype. Trending score 429 on AniList and a 9.02 on MAL. The community is currently obsessed with the transition to the SBR universe.
+*   **The Moment:** **Gyro Zeppeli’s introduction** or the first high-speed horse race sequence. 
+*   **The Beat:** Hook with a "Spin" visual effect. Use a long, unbroken stretch of the race to build momentum, ending with a dramatic character pose or a "To Be Continued" style freeze-frame.
+*   **Source:** [AniList - Steel Ball Run](https://anilist.co/anime/210482)
 
-## 2. GTA 6 — “NPC Realises He’s in a Game” / Story Easter-Egg Montage
-**Why now:** Twitch shows GTA 6 #3 by viewers (13 k on MontanaBlack88 doing “STORY & EASTER EGGS”); YouTube Short “An NPC in GTA 6 REALIZED that he’s in a game” pulled **5.7 M views** (2026-11-29); US Google Trends has “gta 6 news” spiking.  
-**Exact moment:** Stitch together 3–4 first-person NPC glitches (vendor looping dialogue, pedestrian T-posing, car spawning inside wall) synced to a slowed phonk beat, final beat = Lucia’s mirror reflection smirk from the trailer. Credit “Grand Theft Auto VI” on screen.  
-**Source:** [Twitch GTA 6 category](https://www.twitch.tv/directory/game/Grand%20Theft%20Auto%20VI) · [YouTube Short 5.7 M views](https://youtu.be/03Bt4V5Bgno)
+### 3. Avengers: Doomsday (Movie)
+*   **Why now:** High curiosity spike on Wikipedia (66k+ views). People are analyzing every frame of the RDJ/Doctor Doom connection.
+*   **The Moment:** The **Doctor Doom mask reveal** or the first line of dialogue spoken by the character.
+*   **The Beat:** Fast-cut montage of previous RDJ (Iron Man) moments contrasting with the cold, menacing presence of Doom. End on the most shocking frame of the mask.
+*   **Source:** [Wikipedia - Avengers: Doomsday](https://en.wikipedia.org/wiki/Avengers:_Doomsday) (Reference for footage search)
 
----
+### 4. The Hunger Games: Sunrise on the Reaping (Movie)
+*   **Why now:** Strong trend on YouTube Shorts (multiple edits hitting 4M+ views) specifically focusing on the Coriolanus Snow/Lucy Gray dynamic.
+*   **The Moment:** A moment of **psychological tension between young Snow and Lucy Gray**, where the power dynamic shifts.
+*   **The Beat:** Start with a "POV: You're being manipulated" text overlay. Keep the dialogue unbroken for 20 seconds to build the mood, ending on a cold look from Snow.
+*   **Source:** [YouTube - ronny.mp4 Hunger Games edits](https://youtu.be/bB7-cpanYUc) (Reference for format)
 
-## 3. Jujutsu Kaisen Season 3 — Kirara & Megumi “Insane Aura” Scene
-**Why now:** Brazilian anime site MangaNight reported **today (2026-12-04)** that the Kirara/Megumi dual-aura moment “viralizou no TikTok” via creator @chainsawm. JJK edits consistently dominate anime-short shelves.  
-**Exact moment:** Frame-perfect cut from Kirara’s ★-shaped CT activation → Megumi’s shadow fractals blooming → both auras colliding in a single wide shot. Use the OST spike at 0:17 of “SPECIALZ” (King Gnu) as the hit point.  
-**Source:** [MangaNight article 2026-12-04](https://manganight.com.br/artigo/kirara-e-megumi-com-aura-demais-no-episodio-da-3-temporada-de-jujutsu)
-
----
-
-## 4. Avengers: Doomsday — “Every MCU Lead in One Frame” Theory Montage
-**Why now:** ScreenRant (2026-12-03) says box-office projections **climbed $30 M in a week**; Wikipedia 66 k views yesterday; TMDB popularity 271 (highest of any 2026 film). Trailer drops are circulating.  
-**Exact moment:** Rapid-fire 0.5 s cuts — Kang’s helmet → RDJ’s Doom mask → Panther suit → Quantum bands → Young Avengers assemble → hard smash to “DOOMSDAY” title card. No single stretch > 2 s. On-screen credit: “Marvel Studios’ Avengers: Doomsday”.  
-**Source:** [ScreenRant box-office piece 2026-12-03](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSnpqckZidW8wNmNfZlFBV0xQRnA4WmhLc29hblhNZDh3MjE3YVBJdWY2aE9KR1lsNW9fNzBMMEVnWlBIN0VCdmE5LW44UnFLdk9NT3lOeUthTWpJQ1NpSFo5R0FkWXlnWXdxV2J6RUlWamd4bXYzOFBzbnR1VFc2UWVIdlNpYk9uMzlFYnlHYVg?oc=5)
-
----
-
-## 5. Boruto: Naruto Next Generations — Ep 246 “Goofy Cry” Meme Resurgence
-**Why now:** Two independent sites (meme.com & Daily News 19) confirm **2026-12-03** that the 2022 cry face is “viral again on TikTok through brainrot edits captioned about minor inconveniences.”  
-**Exact moment:** Isolate the single frame — mouth wide, tears streaming, eyes squinted — zoom in 15 % over 0.8 s, add “me when…” caption template. Loop the 1 s sob audio under a trending phonk track. Fair-use transformative (reaction/meme).  
-**Source:** [meme.com entry 2026-12-03](https://meme.com/memes/boruto-crying) · [Daily News 19 2026-12-03](https://dailynews19.com/buzz/the-infamous-scene-of-boruto-crying-is-going-viral-again)
-
----
-
-### Quick Production Notes
-- All clips ≤ 40 s, vertical 9:16.  
-- Credit title on first frame; keep any single source stretch ≤ 3 s.  
-- Owner pulls source files from legal streams (Crunchyroll, Netflix, Rockstar Editor, Disney+).  
-- No leaked/unreleased footage used.
+### 5. Black Clover Season 2 (Anime)
+*   **Why now:** Episode 10 airs tomorrow (2026-12-05). It's currently trending on both AniList and MAL with high member counts.
+*   **The Moment:** **Asta’s latest power-up or a massive team attack** from the most recent episode.
+*   **The Beat:** Hook with the sound of Asta's sword clashing. Use a "slow-mo to fast-motion" ramp during the attack sequence, ending on the impact frame.
+*   **Source:** [MyAnimeList - Black Clover Season 2](https://myanimelist.net/anime/61967)

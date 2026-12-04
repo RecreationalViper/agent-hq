@@ -2,72 +2,75 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**MotionVault – Daily Growth & Monetisation Snapshot**  
-*Date: 2024‑12‑04*  
+# MotionVault Growth & Monetization Check — 2026-12-04
 
 ---
 
-## 1️⃣ Where we stand vs. the money goals  
+## 1. Where we stand vs. money goals
 
-| Platform | Current status (as of 2026‑12‑04) | Minimum requirement for **organic** payouts* | What you need to **confirm** in‑app |
-|----------|----------------------------------|-----------------------------------------------|------------------------------------|
-| **YouTube Shorts (Partner Program)** | 0 subscribers, 83 total views, 32 Shorts uploaded | • 1 000 subscribers **or** 4 000 watch‑hours (any videos) **and** 1 000 views on Shorts in the last 90 days.  <br>• Must be in the **YouTube Partner Program** (YPP) to earn ad‑revenue on Shorts. | Open **YouTube Studio → Monetisation** to see the exact “eligible for Shorts revenue” banner. Requirements change (e.g., YouTube sometimes lowers the Shorts‑views threshold). |
-| **TikTok Creator Rewards** | 39 followers, 2 300 + views on the last 7 days (≈ 1 200 views on the two best videos) | • 10 000 followers **or** 100 000 + video views in the last 30 days **and** a minimum of 1 000 likes on a video (varies by region). <br>• Must have a **TikTok Pro**/Creator account and have the “Creator Fund” enabled. | In the **TikTok app → Settings → Creator Tools → TikTok Creator Fund** you’ll see the exact eligibility bar for your region. |
-| **Instagram Reels (Bonus pool)** | 0 followers, negligible Reel reach | Instagram’s Reels Play bonus currently needs **10 000 followers** *or* 100 000 views on Reels in the past 30 days (varies by market). | Check **Professional Dashboard → Reels Play** for the current thresholds. |
+| Program | Current | Requirement* | Gap |
+|---------|---------|--------------|-----|
+| **YouTube Partner Program (Shorts route)** | 0 subs, 84 total views (all-time) | 1,000 subs **AND** 10M valid public Shorts views in last 90 days | **Subs: 1,000** • **Views: ~10M/90d** |
+| **TikTok Creator Rewards** | 39 followers, ~2.6K views last 4 days | 10,000 followers **AND** 100K views in last 30 days **AND** videos ≥ 60 seconds | **Followers: 9,961** • **Views: ~97K/30d** • **Length: most clips < 60s** |
 
-\*All platforms can change thresholds at any time; treat these as the *last‑known* baselines and verify before planning payouts.
+*Requirements change — confirm in each app’s monetization tab before you plan.
 
-**Bottom line:** We are **far** from any payout thresholds. The immediate goal is to build a **steady view‑engine** (≥ 1 000 views/day on Shorts/TikTok) and grow the follower base (≥ 1 000 followers on TikTok) while keeping the content **copyright‑safe**.
-
----
-
-## 2️⃣ Three highest‑impact actions for **today**  
-
-| Action | Why it matters | How to execute (phone‑friendly) |
-|--------|----------------|---------------------------------|
-| **Post a fresh “Apothecary Diaries S3 Ep 10 – Poison‑tasting climax” Short** (30‑38 s) | *First‑hour* spikes are strongest for brand‑new anime episodes. The trend report shows a **trend score 52** and a huge fanbase (120 k). A tight 4‑beat montage fits the TikTok/YouTube Shorts algorithm (hook → story → rewatch beat). | 1. Open the episode (legal stream) and locate the **poison‑tasting** moment (≈ 00:12‑00:22 of the climax).  <br>2. Clip **4 beats** as in the plan (hook: Maomao’s eyes, tasting, culprit reveal, silent reaction).  <br>3. Add a **text overlay** “🧪 She knows the poison in 3 seconds!” and credit “The Apothecary Diaries S3”.  <br>4. Use a **trending audio snippet** (e.g., “Love Me Not” slowed) – only the first 8 s of the track to stay under the “fair‑use” safe‑harbor.  <br>5. Publish **TikTok at 12:30 PM EST** (peak US afternoon) and **YouTube Shorts immediately after** (same title). |
-| **Test a “Hook‑First” format on TikTok with a 1‑second shock** | TikTok’s “first‑second hook” boost is documented in the Creator Academy; our best‑performing video (Saitama vs Genos) got 312 views with a 2‑second hook. Trying an even tighter hook can lift CPM & engagement. | 1. Take the **first 0.8 s** of the **GTA 6 NPC glitch** (e.g., a NPC freezes mid‑walk).  <br>2. Add a bold on‑screen caption: “When the game glitches you 🤯”.  <br>3. Keep the total length **15 s** (shorter than average) to qualify for TikTok’s “short‑form reward” tier (≥ 15 s).  <br>4. Post **right now** (≈ 4 PM EST) when our follower base is most active (see TikTok Insights).  <br>5. Pin the video to the top of the profile for the next 24 h. |
-| **Cross‑post the best‑performing TikTok to YouTube Shorts with a custom thumbnail** | Re‑using high‑performing TikTok clips on Shorts can double reach without extra editing. A custom thumbnail improves click‑through on YouTube (CTR ≈ 3 % vs 0.5 % for auto‑generated). | 1. Choose the **“Saitama vs Genos”** TikTok (312 views).  <br>2. Export the video (30 s) to your iPhone’s camera roll.  <br>3. Create a thumbnail: a split‑screen of Saitama’s clenched fist + Genos’ shocked face, overlay “ONE‑PUNCH SHOWDOWN”.  <br>4. Upload to YouTube Shorts **immediately** (keep the same title + “#shorts”).  <br>5. Add the same description and hashtags used on TikTok (e.g., #onepunchman #animeedit). |
+**Bottom line:** You’re pre-revenue on both. TikTok is closer on views velocity (≈650 views/day → ~19.5K/30d if sustained), but the **60-second minimum** for Creator Rewards is a hard block right now. YouTube needs subscriber momentum first.
 
 ---
 
-## 3️⃣ One risk to fix **right now**  
+## 2. Three highest-impact actions for today
 
-**Risk:** **Potential copyright reuse of long, untransformed clips** (e.g., the 60‑second “Saber Alter vs Rider” video). YouTube’s Shorts algorithm flags any single source stretch > 3 seconds that isn’t heavily transformed, which can lead to **Content ID claims** or **strike risk**.  
+### ① Post the **GTA VI** clip on **TikTok first at 11 AM–1 PM local** (peak gaming scroll), then YouTube Shorts 2 hrs later
+- **Hook (0–2s):** Extreme close-up Lucia’s face, sweat, text: “POV: The job was supposed to be easy…”
+- **Structure:** 5s calm walk → 5s trigger (sirens/tires) → **35s unbroken chase/heist stretch** → 5s cut-to-black on weapon draw. **Total ≈ 50s** — still short of 60s. **Add a 10s “aftermath” beat** (Lucia breathing, rear-view mirror glance, fade) to hit **≥ 60s** for Creator Rewards eligibility.
+- **Sound:** TikTok Commercial Library → search “phonk drift” → pick “Drift Phonk (KSLV Noh)” or similar **Commercial Use Allowed** track. Sync drop to chase start.
+- **Caption:** “Lucia didn’t sign up for this 😤 #GTA6 #GTAVI #Lucia #gamingedit”
+- **On-screen credit:** “Source: GTA VI” bottom-left, persistent.
 
-**Fix:**  
+### ② Post the **Steel Ball Run “Spin”** clip on **TikTok at 7–9 PM** (anime fandom prime)
+- **Hook (0–2s):** Gyro mid-spin, motion blur, text: “The most aggressive cardio in anime history.”
+- **Structure:** 5s intro → **25s continuous spin/race stretch (no cuts)** → 5s impact → 5s freeze-frame pose → **10s “To Be Continued” hold** = **≈ 50s**. Extend the freeze-frame hold to **15s** with subtle zoom + caption “Wait for it…” to clear **60s**.
+- **Sound:** Commercial Library → “meme sound effects pack” → fast drum hit on each spin rotation, or royalty-free “Epic Orchestral” hit on pose.
+- **Caption:** “Gyro’s Spin > your gym routine 💀 #JoJo #SteelBallRun #GyroZeppeli #animeedit”
+- **Credit:** “Source: Steel Ball Run: JoJo’s Bizarre Adventure”
 
-1. **Audit every existing Short** (32 total).  
-2. For any video where a single source clip > 3 seconds appears, **add at least one of the following**:  
-   * a rapid zoom/pan,  
-   * a caption overlay with commentary,  
-   * a sync‑to‑beat audio cut that masks the original soundtrack.  
-3. Re‑upload the edited version **as a “replace”** (YouTube lets you swap the file while keeping stats).  
-4. Keep a **log** in `studio/notes.md` of which episodes/episodes have been “fair‑use‑enhanced” to avoid future repeats.  
+### ③ Post the **Hunger Games “Manipulation”** clip on **YouTube Shorts at 12–2 PM** (movie-edit audience)
+- **Hook (0–2s):** Young Snow cold stare, text: “POV: You’re being manipulated.”
+- **Structure:** 5s polite Snow → **20s unbroken dialogue stretch (zoom slowly into eyes)** → 10s Lucy Gray reaction → 10s Snow dead stare → **5s hold on face** = **50s**. Add **10s silent black screen with white text** “He always wins.” → cut. **≈ 60s.**
+- **Sound:** YouTube Audio Library / TikTok Commercial Library → “lo-fi emotional piano” → “Rainy Night (Lofi Girl)” or similar cleared track.
+- **Title:** “Snow’s coldest scene 🧊 #HungerGames #SunriseOnTheReaping #CoriolanusSnow #shorts”
+- **Credit:** “Source: The Hunger Games” on screen.
+
+> **Cross-post rule:** TikTok first (algorithm favors native), then Shorts 2+ hrs later with native caption/hashtags. Don’t auto-repost watermarked.
 
 ---
 
-## 4️⃣ One metric to watch this week  
+## 3. One risk to fix — **TikTok videos under 60 seconds block Creator Rewards**
 
-**Metric:** **Average Views per Short (30‑day rolling)**  
+Every clip in your last 10 TikToks is 19–36s. The program **requires ≥ 60s**.  
+**Fix today:** Extend *each* of the three new clips to **60–65s** using the “aftermath/hold” beats above. Going forward, **plan every edit for 60–75s** — use longer unbroken stretches, not filler.
 
-- **Why:** This is the fastest indicator that the algorithm is surfacing your content. A rise from ~5 views to > 30 views per Short usually precedes a follower surge and gets you into the TikTok Creator Rewards “view‑threshold” faster.  
-- **How to track:** In **TikTok Analytics → Content → Views** set the date range to the last 30 days and note the *average* column. Do the same in **YouTube Studio → Analytics → Shorts → Views**.  
-- **Target for the next 7 days:** **≥ 20 average views per new Short** (≈ 140 total views across 7 uploads).  
-
-If the average stalls, double‑down on the “hook‑first” test (Action #2) and consider posting **two Shorts per day** on the day an episode drops (e.g., a 15‑s teaser + a full 30‑s montage).  
+Secondary risk: **Reused-content flags** — you’re clipping official trailers/movies. Keep every single-source stretch **≤ 5s**, add transformative editing (zoom, text, sound design, commentary), and always burn in “Source: [Title]” on screen. If a clip gets limited, delete and re-cut shorter stretches.
 
 ---
 
-### Quick “Next‑Step” Checklist (copy‑paste into your notes)
+## 4. One metric to watch this week
 
-```
-- [ ] Clip & post Apothecary Diaries S3E10 Short (TikTok @12:30 PM, YT Shorts after)
-- [ ] Create 15‑s GTA glitch hook video, post TikTok now, pin to profile
-- [ ] Export best TikTok (Saitama vs Genos) → upload to YT Shorts with custom thumbnail
-- [ ] Audit existing Shorts >3 s single source → add zoom/text/audio mask, replace file
-- [ ] Log changes in studio/notes.md (date, video ID, fix applied)
-- [ ] Check TikTok & YT average views per Short each evening
-```
+**TikTok follower velocity** — you need **~330 followers/day** to hit 10K in 30 days.  
+- Current: +16 in 7 days (≈2.3/day).  
+- Target: **≥ 50/day** by end of week (shows content is breaking out of niche).  
+- Check daily in TikTok Analytics → Followers → “New followers” graph. If flat after 3 posts, pivot hook style or source IP.
 
-Good luck! 🚀 Remember to **double‑check the platform’s current payout thresholds** before you start counting any earnings.
+---
+
+## If you haven’t set up yet (first-time checklist)
+
+- [ ] **YouTube Studio → Monetization** — verify YPP requirements card, set “Notify me when eligible.”
+- [ ] **TikTok → Creator Tools → Creator Rewards** — check eligibility banner, note exact follower/view counters.
+- [ ] **TikTok Commercial Library** — bookmark 3–5 “phonk drift,” “epic orchestral,” “lo-fi emotional” tracks you’ve confirmed *Commercial Use Allowed*.
+- [ ] **Clip template** — build a 60s timeline preset in CapCut/your editor: Hook (2s) → Stretch A (15s) → Stretch B (20s) → Payoff (10s) → Hold/Aftermath (13s) = 60s. Reuse daily.
+
+---
+
+**Next run:** I’ll check follower velocity, which clip drove the most follows, and whether any hit 60s+ watch-time retention. Keep the notes.md updated with what worked.

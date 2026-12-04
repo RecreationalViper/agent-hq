@@ -3,56 +3,55 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Avengers: Doomsday | Final Trailer | In Theaters December 18](https://youtu.be/Wb8Tq_HD4E8) · Marvel Entertainment · 85,867,517 views · 329,437/hr · 1,789,499 likes · 101,741 comments · 3:16
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 42,811,363 views · 327,709/hr · 436,286 likes · 2,931 comments · 0:21
-- [How'd he do that bro...💀🥀](https://youtu.be/aIl5WuY911Q) · MainStream Media · 15,395,191 views · 281,742/hr · 132,852 likes · 4,410 comments · 0:14
-- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 20,741,962 views · 231,368/hr · 309,002 likes · 24,624 comments · 1:35
-- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 15,298,599 views · 227,508/hr · 103,183 likes · 177 comments · 0:19
-- [Bro didn’t have to add that 😭 #like](https://youtu.be/oXAuQOTszlc) · tdm · 12,298,748 views · 217,256/hr · 460,391 likes · 1,667 comments · 0:40
-- [Bro Unlocked His Villain Arc 💀🥀 #funny #memes](https://youtu.be/qyT8O7CihjQ) · Mivzo · 33,396,372 views · 196,904/hr · 682,659 likes · 5,072 comments · 0:14
-- ["The Society Of Uncompromising" 😭🥀](https://youtu.be/S5EGde18XGc) · SERGEANT · 10,936,232 views · 179,130/hr · 224,822 likes · 763 comments · 0:17
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 20,217,870 views · 907,258/hr · 393,725 likes · 563 comments · 0:10
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 46,826,139 views · 332,286/hr · 464,312 likes · 3,238 comments · 0:21
+- [He will face the one who saved the universe #marvel #avengersdoomsday #mcu](https://youtu.be/xxfsC4RUkts) · Parkeredit · 9,897,343 views · 322,852/hr · 167,542 likes · 1,611 comments · 0:18
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 13,741,141 views · 295,932/hr · 355,602 likes · 3,169 comments · 0:25
+- [Bro got security crawling on the bathroom floor 💀🥀 #usa](https://youtu.be/6GWXzbz8ixs) · Raven Ranks · 7,040,406 views · 270,948/hr · 127,968 likes · 1,306 comments · 0:19
+- [How'd he do that bro...💀🥀](https://youtu.be/aIl5WuY911Q) · MainStream Media · 16,650,380 views · 256,454/hr · 145,996 likes · 4,776 comments · 0:14
+- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 21,074,437 views · 210,888/hr · 311,561 likes · 24,775 comments · 1:35
+- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 15,979,268 views · 206,113/hr · 107,213 likes · 181 comments · 0:19
 
 ## Film & Animation: short videos (3 min or less)
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 42,811,363 views · 327,709/hr · 436,286 likes · 2,931 comments · 0:21
-- [How'd he do that bro...💀🥀](https://youtu.be/aIl5WuY911Q) · MainStream Media · 15,395,191 views · 281,742/hr · 132,852 likes · 4,410 comments · 0:14
-- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 20,741,962 views · 231,368/hr · 309,002 likes · 24,624 comments · 1:35
-- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 15,298,599 views · 227,508/hr · 103,183 likes · 177 comments · 0:19
-- [Bro didn’t have to add that 😭 #like](https://youtu.be/oXAuQOTszlc) · tdm · 12,298,748 views · 217,256/hr · 460,391 likes · 1,667 comments · 0:40
-- [Bro Unlocked His Villain Arc 💀🥀 #funny #memes](https://youtu.be/qyT8O7CihjQ) · Mivzo · 33,396,372 views · 196,904/hr · 682,659 likes · 5,072 comments · 0:14
-- ["The Society Of Uncompromising" 😭🥀](https://youtu.be/S5EGde18XGc) · SERGEANT · 10,936,232 views · 179,130/hr · 224,822 likes · 763 comments · 0:17
-- [Their COUCH Went Through a DRIVE-THRU… Then a CAR WASH! 😂](https://youtu.be/_HtPTgdfi_4) · Finn and Poppy · 12,583,789 views · 173,273/hr · 47,618 likes · 49 comments · 0:31
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 20,217,870 views · 907,258/hr · 393,725 likes · 563 comments · 0:10
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 46,826,139 views · 332,286/hr · 464,312 likes · 3,238 comments · 0:21
+- [He will face the one who saved the universe #marvel #avengersdoomsday #mcu](https://youtu.be/xxfsC4RUkts) · Parkeredit · 9,897,343 views · 322,852/hr · 167,542 likes · 1,611 comments · 0:18
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 13,741,141 views · 295,932/hr · 355,602 likes · 3,169 comments · 0:25
+- [Bro got security crawling on the bathroom floor 💀🥀 #usa](https://youtu.be/6GWXzbz8ixs) · Raven Ranks · 7,040,406 views · 270,948/hr · 127,968 likes · 1,306 comments · 0:19
+- [How'd he do that bro...💀🥀](https://youtu.be/aIl5WuY911Q) · MainStream Media · 16,650,380 views · 256,454/hr · 145,996 likes · 4,776 comments · 0:14
+- [Star Wars: Starfighter | Teaser Trailer | In Theaters May 28, 2027](https://youtu.be/-2--8j4JRcI) · Star Wars · 21,074,437 views · 210,888/hr · 311,561 likes · 24,775 comments · 1:35
+- [🎥 YouTube: Togi](https://youtu.be/ykZJ8ES2LMc) · Togi Animated · 15,979,268 views · 206,113/hr · 107,213 likes · 181 comments · 0:19
 
 ## Gaming: fastest-rising
-- [Marvel’s Iron Man | Official Reveal Trailer](https://youtu.be/qb2ngsLuFd8) · Marvel Entertainment · 13,564,450 views · 727,484/hr · 415,932 likes · 32,461 comments · 3:04
-- [🔴LIVE | ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE](https://youtu.be/Buy_twFMaSA) · TheBurntPeanut · 1,076,948 views · 409,076/hr · 9,197 likes · 36 comments · 502:01
-- [Suzy Says](https://youtu.be/tTdyWAuHonw) · CoryxKenshin · 5,179,377 views · 136,793/hr · 331,527 likes · 28,253 comments · 19:45
-- [Roblox Stories LIVE 🔴New Story Every Few Minutes! #shorts #shortslive #roblox](https://youtu.be/Y42YPnhy_c4) · Twilight · 862,344 views · 77,251/hr · 1,205 likes · 4 comments · 70:56
-- [Shot in the Dark | Hudson Hero Trailer | Overwatch](https://youtu.be/hFZrXAc_dJA) · PlayOverwatch · 1,200,622 views · 68,037/hr · 50,044 likes · 4,221 comments · 2:39
-- [SIDECRAFT RETURNS EP.1](https://youtu.be/EVBXe9Gxczo) · MoreSidemen · 1,184,800 views · 67,151/hr · 41,563 likes · 1,886 comments · 46:42
-- [THINKING SPACE II 68% (29-100%, 46-100x2) 🔴 TOP 4](https://youtu.be/srT0Zh6s__c) · Doggie · 292,833 views · 66,842/hr · 5,203 likes · 132 comments · 163:47
-- [Marvel's Iron Man - Official Reveal Teaser Trailer](https://youtu.be/sUSTvtIm3Tk) · IGN · 2,322,753 views · 56,194/hr · 32,757 likes · 2,204 comments · 0:11
+- [[A] PGL Major Singapore 2026 - Stage 3 - Day 3](https://youtu.be/CQk4I9M1Fiw) · PGL · 2,786,232 views · 722,673/hr · 16,847 likes · 24 comments · 715:01
+- [Marvel’s Iron Man | Official Reveal Trailer](https://youtu.be/qb2ngsLuFd8) · Marvel Entertainment · 16,791,431 views · 580,451/hr · 450,262 likes · 34,468 comments · 3:04
+- [skibidi toilet 83 (part 3)](https://youtu.be/e07HktRsbKk) · skibidi · 2,666,820 views · 449,766/hr · 161,545 likes · 35,279 comments · 3:47
+- [Genshin Impact Version 7.3 Special Program #GenshinImpact #SpecialProgram](https://youtu.be/Zi0amxcAoqs) · Genshin Impact · 1,206,401 views · 135,105/hr · 50,373 likes · 4,192 comments · 48:45
+- [Suzy Says](https://youtu.be/tTdyWAuHonw) · CoryxKenshin · 5,608,227 views · 116,485/hr · 344,965 likes · 28,904 comments · 19:45
+- [🔴LIVE | ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE](https://youtu.be/Buy_twFMaSA) · TheBurntPeanut · 1,253,519 views · 97,058/hr · 9,551 likes · 91 comments · 502:01
+- [SIDECRAFT RETURNS EP.1](https://youtu.be/EVBXe9Gxczo) · MoreSidemen · 1,800,107 views · 64,459/hr · 51,676 likes · 2,169 comments · 46:42
+- [GTA 3: The "Definitive" Review - Angry Video Game Nerd (AVGN)](https://youtu.be/XTH_JPd8rD0) · Cinemassacre · 252,544 views · 64,371/hr · 21,337 likes · 2,750 comments · 19:07
 
 ## Gaming: short videos (3 min or less)
-- [Shot in the Dark | Hudson Hero Trailer | Overwatch](https://youtu.be/hFZrXAc_dJA) · PlayOverwatch · 1,200,622 views · 68,037/hr · 50,044 likes · 4,221 comments · 2:39
-- [Marvel's Iron Man - Official Reveal Teaser Trailer](https://youtu.be/sUSTvtIm3Tk) · IGN · 2,322,753 views · 56,194/hr · 32,757 likes · 2,204 comments · 0:11
-- [Fortnite x Avengers Doomsday Gameplay | Official Trailer ](https://youtu.be/JLVGIFVIVZA) · FortniteBRFeed · 436,653 views · 38,130/hr · 9,086 likes · 316 comments · 1:55
+- [Shot in the Dark | Hudson Hero Trailer | Overwatch](https://youtu.be/hFZrXAc_dJA) · PlayOverwatch · 1,542,294 views · 55,222/hr · 55,562 likes · 4,622 comments · 2:39
+- [Fortnite x Avengers Doomsday Gameplay | Official Trailer ](https://youtu.be/JLVGIFVIVZA) · FortniteBRFeed · 936,234 views · 43,076/hr · 13,446 likes · 410 comments · 1:55
 
 ## Entertainment: fastest-rising
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 76,301,300 views · 1,814,063/hr · 1,128,522 likes · 17,407 comments · 0:57
-- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 90,681,617 views · 540,931/hr · 536,123 likes · 4,382 comments · 0:12
-- [The comeback was genuinely strong 😭🙏](https://youtu.be/3uOPXzF27VU) · ᴄᴀᴘ...ʜᴏᴏᴅ · 17,404,251 views · 488,310/hr · 207,275 likes · 994 comments · 0:12
-- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 25,599,795 views · 348,438/hr · 550,765 likes · 2,676 comments · 0:17
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 42,811,363 views · 327,709/hr · 436,286 likes · 2,931 comments · 0:21
-- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 62,276,078 views · 303,081/hr · 843,236 likes · 4,946 comments · 0:17
-- [I Don't Think That's A Crocodile's Ear 😭🙏](https://youtu.be/cEFmDhMQGDM) · TopFuelTV · 9,459,156 views · 289,722/hr · 117,267 likes · 398 comments · 0:19
-- [Haircut Prank Gone Wrong 😂❤️](https://youtu.be/ASgeaFy2ctI) · Marcus Kell · 7,525,622 views · 287,211/hr · 47,077 likes · 149 comments · 0:23
+- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 82,595,438 views · 1,577,949/hr · 1,193,259 likes · 18,249 comments · 0:57
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 20,217,870 views · 907,255/hr · 393,725 likes · 563 comments · 0:10
+- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 93,697,564 views · 526,620/hr · 548,766 likes · 4,469 comments · 0:12
+- [The comeback was genuinely strong 😭🙏](https://youtu.be/3uOPXzF27VU) · ᴄᴀᴘ...ʜᴏᴏᴅ · 17,832,350 views · 388,298/hr · 211,935 likes · 1,013 comments · 0:12
+- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 29,462,388 views · 351,778/hr · 624,419 likes · 2,970 comments · 0:17
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 46,826,139 views · 332,286/hr · 464,312 likes · 3,238 comments · 0:21
+- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 62,747,352 views · 290,821/hr · 848,366 likes · 4,951 comments · 0:17
+- [Bro got security crawling on the bathroom floor 💀🥀 #usa](https://youtu.be/6GWXzbz8ixs) · Raven Ranks · 7,040,406 views · 270,948/hr · 127,968 likes · 1,306 comments · 0:19
 
 ## Entertainment: short videos (3 min or less)
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 76,301,300 views · 1,814,063/hr · 1,128,522 likes · 17,407 comments · 0:57
-- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 90,681,617 views · 540,931/hr · 536,123 likes · 4,382 comments · 0:12
-- [The comeback was genuinely strong 😭🙏](https://youtu.be/3uOPXzF27VU) · ᴄᴀᴘ...ʜᴏᴏᴅ · 17,404,251 views · 488,310/hr · 207,275 likes · 994 comments · 0:12
-- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 25,599,795 views · 348,438/hr · 550,765 likes · 2,676 comments · 0:17
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 42,811,363 views · 327,709/hr · 436,286 likes · 2,931 comments · 0:21
-- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 62,276,078 views · 303,081/hr · 843,236 likes · 4,946 comments · 0:17
-- [I Don't Think That's A Crocodile's Ear 😭🙏](https://youtu.be/cEFmDhMQGDM) · TopFuelTV · 9,459,156 views · 289,722/hr · 117,267 likes · 398 comments · 0:19
-- [Haircut Prank Gone Wrong 😂❤️](https://youtu.be/ASgeaFy2ctI) · Marcus Kell · 7,525,622 views · 287,211/hr · 47,077 likes · 149 comments · 0:23
+- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 82,595,438 views · 1,577,949/hr · 1,193,259 likes · 18,249 comments · 0:57
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 20,217,870 views · 907,255/hr · 393,725 likes · 563 comments · 0:10
+- [This Boy Was Raised Right ❤️](https://youtu.be/yqR1JxNPTWg) · Mindova · 93,697,564 views · 526,620/hr · 548,766 likes · 4,469 comments · 0:12
+- [The comeback was genuinely strong 😭🙏](https://youtu.be/3uOPXzF27VU) · ᴄᴀᴘ...ʜᴏᴏᴅ · 17,832,350 views · 388,298/hr · 211,935 likes · 1,013 comments · 0:12
+- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 29,462,388 views · 351,778/hr · 624,419 likes · 2,970 comments · 0:17
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 46,826,139 views · 332,286/hr · 464,312 likes · 3,238 comments · 0:21
+- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 62,747,352 views · 290,821/hr · 848,366 likes · 4,951 comments · 0:17
+- [Bro got security crawling on the bathroom floor 💀🥀 #usa](https://youtu.be/6GWXzbz8ixs) · Raven Ranks · 7,040,406 views · 270,948/hr · 127,968 likes · 1,306 comments · 0:19

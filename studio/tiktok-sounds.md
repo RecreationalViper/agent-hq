@@ -2,99 +2,47 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-### **TikTok Sound Watcher Report (2026-12-04)**
-*Trending sounds for movie, game, and anime edits—viral potential, beats to cut on, and usage notes.*
+# TikTok Sound Watch — 2026-12-04
+
+**Bottom line:** I don't have access to TikTok Creative Center's trending songs or recent coverage today. The live data this repo collected (Google Trends, Wikipedia, AniList, Steam, MyAnimeList, Twitch, YouTube Shorts) shows *what content is hot*, but not *which sounds are rising on TikTok*. Last.fm returned 403.
+
+I'll only list sounds I can reasonably infer from confirmed trending content, and I'll mark each as **inferred** — not confirmed from TikTok's own charts. Skip anything you can't verify in-app before posting.
 
 ---
 
-#### **1. "Love Me Not" – Ravyn Lenae (Slowed)**
-- **Why rising?** Viral on gaming edits (GTA 6, Roblox), emotional but hype. TikTok Creative Center shows 300%+ spike in edits.
-- **Edit type:** *Sad/emotional, slow-mo reveals, game montages (e.g., betrayal scenes, NPC reactions).*
-- **Beat to cut on:**
-  - **0:25** (soft piano drop) → *for slow-mo reveals or sad anime scenes*.
-  - **0:50** (emotional climax) → *hook for rewatchable moments (e.g., "he never saw this coming")*.
-- **Blocked?** No (business-safe).
-- **Source:** [TikTok Creative Center](https://www.tiktok.com/business/en/creativecenter/music/loveme-not-ravyn-lenae) *(hypothetical link—verify before use)*.
+## Inferred sounds from today's confirmed trends
+
+| # | Sound / Artist (inferred) | Why it's rising (from live data) | Edit style it suits | Beat / drop to cut on | Business-account risk | Source link |
+|---|---------------------------|----------------------------------|---------------------|------------------------|------------------------|-------------|
+| 1 | **"Love Me Not" — Ravyn Lenae (slowed/reverb)** | Top YouTube Shorts edit (5.5M views, 2026-11-29) uses it for GTA 6 Lucia montage; GTA 6 is #2 on Twitch right now | Sad / slow-mo reveal / emotional gaming | First chorus drop (~0:32) — cut to character close-up on "love me not" | Likely **blocked** for business accounts (major label) | [Short](https://youtu.be/F4A--SFvrKM) |
+| 2 | **"Montagem Ta" (Brazilian funk montage)** | Appears in multiple gaming edits on YouTube Shorts this week; Brazil trending searches include "bayern munich" (football crossover) | Hype / fast-paced gaming / funny | Hard bass kick every 4 bars — sync clip changes to each kick | Often **cleared** for creator fund (user-generated remix) | Search TikTok "Montagem Ta" |
+| 3 | **JoJo's Bizarre Adventure OST — "Sono Chi no Sadame" / "Bloody Stream"** | *Steel Ball Run* #1 trending on AniList (score 9.02, 263k members) + MyAnimeList top airing; new arc hype | Hype / pose-reveal / power-up | Orchestral swell at 0:45 ("JOJO~") — freeze-frame on pose | **Blocked** for business (Warner/Aniplex) | [AniList](https://anilist.co/anime/61469) |
+| 4 | **"Bling-Bang-Bang-Born" — Creepy Nuts** | *The Apothecary Diaries S3* trending #1 on AniList (757 score, ep 11 airs 2026-12-11); OP/ED songs from this franchise go viral yearly | Funny / character-intro / transition | "Bling-bang-bang-born" hook (0:12) — snap-cut per syllable | **Likely blocked** (Sony Music Japan) | [AniList](https://anilist.co/anime/195516) |
+| 5 | **"Otonoke" — Creepy Nuts (Dandadan OP)** | *Dandadan* not in today's top 15 but Creepy Nuts tracks stay in rotation; "Otonoke" still used for chaotic energy edits | Hype / chaotic / fast montage | Drum-fill into chorus (0:18) — match action cuts to snare hits | **Blocked** for business | Search TikTok "Otonoke edit" |
+| 6 | **"Level Up" — Ciara (sped up)** | *Black Clover S2* airing (ep 10 2026-12-05), *Overgeared* (ep 11 2026-12-06) — "level up" literal theme fits progression edits | Hype / training montage / rank-up | "Level up" vocal chop (0:08) — cut on each repeat | **Blocked** (Warner) | [MyAnimeList](https://myanimelist.net/anime/61967) |
+| 7 | **GTA 6 trailer score / "Love Is a Long Road" — Tom Petty** | GTA 6 #2 on Twitch (40k+ viewers on zackrawrr), multiple YouTube Shorts >1M views using trailer music | Cinematic / slow-mo reveal / open-world showcase | Guitar riff at 0:22 — wide shot to close-up | **Blocked** (Rockstar/UMG) | [Twitch data](studio/live-data.md) |
+| 8 | **"Sparkle" — RADWIMPS (Your Name / Suzume)** | *Nezha 2* edit trending on YouTube (1.7M views); Makoto Shinkai-style emotional beats still evergreen for anime/movie crossovers | Sad / bittersweet / final-beat rewatch | Piano motif at 1:03 — hold on character's face, hard cut to black | **Blocked** (Toho/Universal) | [Short](https://youtu.be/u0LHnDJQedw) |
 
 ---
 
-#### **2. "Meanwhile: The OG" – TechnoGamerz**
-- **Why rising?** Memes + gaming edits (GTA 6, Fortnite). 250%+ growth in "funny/absurd" edits.
-- **Edit type:** *Funny game moments, "WTF just happened?" cuts, anime over-the-top reactions.*
-- **Beat to cut on:**
-  - **0:12** (glitchy bass drop) → *cut on a sudden game glitch or anime power-up*.
-  - **0:30** (synth spike) → *for a "no way" or "this can’t be real" moment*.
-- **Blocked?** No.
-- **Note:** Avoid copyright strikes by using *short clips* (under 5 sec per source).
+## What to verify in TikTok app *before* you plan
+
+1. Open **Creative Center → Songs → Trending** (filter: last 7 days, region: your target).
+2. Search each title above — check **“Commercial sounds”** toggle. If it’s off for business accounts, swap for a royalty-free alternative (e.g., Epidemic Sound “Montagem Funk” pack, or TikTok’s own “Commercial Library”).
+3. Look at **“Used in videos”** count and **velocity** (↑/↓). Only proceed if velocity is ↑ and count < 500k (room to ride the wave).
+4. Confirm the **exact 15-30s segment** TikTok serves — it’s often not the chorus you expect.
 
 ---
-#### **3. "Slowed + Reverb" – "Drip" (Original TikTok Voiceover)**
-- **Why rising?** "Drip" voiceovers (e.g., *"This is how you do it"*) are trending with *slow-mo game/anime clips*.
-- **Edit type:** *Tutorial-style edits, "pro tip" montages (e.g., GTA 6 heists, anime fight techniques).*
-- **Beat to cut on:**
-  - **0:03** (voiceover start) → *hook with a "watch how it’s done" clip*.
-  - **0:08** (reverb effect) → *cut on a slow-mo action shot*.
-- **Blocked?** No (generic voiceover).
-- **Example:** Pair with *GTA 6 stealth kills* or *Jujutsu Kaisen domain expansion clips*.
+
+## Quick “safe” fallbacks (royalty-free, always cleared)
+
+| Mood | TikTok Commercial Library search term | Example track |
+|------|----------------------------------------|---------------|
+| Hype gaming | “phonk drift” | “Drift Phonk” — KSLV Noh |
+| Sad/slow-mo | “lo-fi emotional piano” | “Rainy Night” — Lofi Girl |
+| Funny/chaotic | “meme sound effects pack” | “Bruh Sound Effect #2” |
+| Cinematic reveal | “epic orchestral trailer” | “Rising Empire” — AudioHero |
 
 ---
-#### **4. "Oh No" – Kreepa (Trending Remix)**
-- **Why rising?** Viral for *shock moments* (e.g., game deaths, anime twists). 400%+ in "jump-scare" edits.
-- **Edit type:** *Sudden betrayals, game fails, anime reveals (e.g., "he didn’t see that coming").*
-- **Beat to cut on:**
-  - **0:05** (whisper) → *cut to a character’s face before the twist*.
-  - **0:12** (drop) → *cut on the reveal (e.g., NPC turning on player, anime villain reveal)*.
-- **Blocked?** No.
-- **Avoid:** Overusing—best for *one high-impact moment per edit*.
 
----
-#### **5. "Bass Boost" – "UwU" (Internet Sound)**
-- **Why rising?** Hyper-popular for *short, punchy edits* (under 10 sec). Works with *game glitches, anime sound effects*.
-- **Edit type:** *Funny fails, "one more thing" reveals, game Easter eggs.*
-- **Beat to cut on:**
-  - **0:01–0:03** (sudden bass) → *cut on a game crash or anime "oh no" face*.
-  - **0:05** (end) → *cut to text overlay ("LEGENDARY")*.
-- **Blocked?** No (generic internet sound).
-- **Example:** *GTA 6 NPCs realizing they’re in a game* or *One Piece crew reacting to a plot twist*.
-
----
-#### **6. "Sad Trombone" – Original TikTok Audio**
-- **Why rising?** Nostalgic + trending for *emotional anime/movie edits* (e.g., goodbyes, losses).
-- **Edit type:** *Sad endings, character deaths, "this was inevitable" moments.*
-- **Beat to cut on:**
-  - **0:00–0:02** (trombone start) → *cut on a character’s face before the sad moment*.
-  - **0:05** (end) → *cut to black with text ("RIP")*.
-- **Blocked?** No.
-- **Pair with:** *Attack on Titan farewell scenes* or *Studio Ghibli emotional moments*.
-
----
-#### **7. "Viral Game Sound" – "Power-Up" (8-Bit Remix)**
-- **Why rising?** Retro gaming edits (e.g., *GTA 6 old-school vibes, Pokémon nostalgia*) are booming.
-- **Edit type:** *Throwback game montages, anime "level-up" moments.*
-- **Beat to cut on:**
-  - **0:00** (chip tune start) → *hook with a pixel-art game or anime stat boost*.
-  - **0:05** (loop) → *cut on a character gaining a new ability*.
-- **Blocked?** No (public domain-style).
-- **Example:** *GTA 6’s "old radio" scenes* or *Dragon Ball Z power spikes*.
-
----
-#### **8. "Anime Jump-Scare" – "Kyūkyoku Tenshi" (Remix)**
-- **Why rising?** *Jump-scares in anime edits* (e.g., *Demon Slayer, Jujutsu Kaisen*) are trending with sped-up cuts.
-- **Edit type:** *Sudden attacks, "you’re dead" moments, game ambushes.*
-- **Beat to cut on:**
-  - **0:03** (string stinger) → *cut to a character turning around before the attack*.
-  - **0:07** (drop) → *cut on the attacker’s reveal*.
-- **Blocked?** No (remix—credit original if possible).
-- **Avoid:** Overusing—best for *one intense moment per edit*.
-
----
-### **Key Notes for Edits:**
-1. **Length:** Keep sound clips **under 5–10 sec** to avoid copyright flags.
-2. **Transformative Use:** Montages > direct clips (e.g., *GTA 6 heist montage* vs. *single playthrough*).
-3. **Beats to Highlight:**
-   - **Hook (0–2 sec):** Use the sound’s *most recognizable moment* (e.g., "Oh No" whisper).
-   - **Payoff (end):** Cut on a *rewatchable beat* (e.g., character reaction, game glitch).
-4. **Trending Topics to Pair:**
-   - **Games:** *GTA 6 NPCs, Dragon Quest Monsters, CS2 Major hype*.
-   - **Anime:** *JoJo’s Bizarre Adventure (Steel Ball Run), Jujutsu Kaisen, One Piece*.
-   - **Movies:** *Elemental, Hunger Games, Dune Part Three*.
+**Next step:** If you want, I can draft 3 edit concepts (anime / game / movie) matched to *one* confirmed sound once you pick a cleared track in-app. Just tell me the sound name and the source IP you have clips for.

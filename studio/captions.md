@@ -2,63 +2,85 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Clip #1 — *The Apothecary Diaries* S3E10 (“Poison-tasting climax”)
-**3–4 TikTok captions (pick 1 per post):**
-1. She knew the poison… just by tasting. 😳 How?  
-2. Maomao was QUIET and still everyone panicked.  
-3. This is the smartest “wait… no way” moment this season.  
-4. **Question:** If you had to guess—would you recognize the toxin by taste too?
-
-**On-screen hook text (≤6 words):**  
-POISON… by taste alone
-
-**Hashtags (5–6):**  
-#TheApothecaryDiaries #Maomao #AnimeClips #Season3 #Toxin #Shorts
-
-**YouTube Shorts title (≤60 chars):**  
-Maomao Knew the Poison by Taste Alone
-
-**Best posting time (NYC, ET):**  
-- **6:30 PM** — After-work peak; anime fans typically start scrolling in the evening.
+# Social Pack — 2026-12-04
 
 ---
 
-## Clip #2 — *Jujutsu Kaisen* S3 (Kirara ★ activation → Megumi aura collision)
-**3–4 TikTok captions (pick 1 per post):**
-1. When Kirara and Megumi collide… it’s over. 💥  
-2. That wide shot hits DIFFERENT.  
-3. Aura supremacy in 30 seconds. Don’t blink.  
-4. **Question:** Who’s aura do you think is stronger—Kirara or Megumi?
+## 1. GTA VI: "The Job Goes Wrong"  
+**Platforms:** TikTok & YouTube Shorts  
+**Audio:** "Drift Phonk" (KSLV Noh) — Commercial Library  
+**Source credit on screen:** Source: GTA VI
 
-**On-screen hook text (≤6 words):**  
-★ Activation → Aura collision
+### TikTok Captions
+1. Lucia’s face when the plan falls apart 😭 #GTA6  
+2. That silence before the sirens… you know what’s coming.  
+3. **What’s the first thing YOU do when a heist goes sideways?** 👇  
+4. Jason didn’t sign up for this chaos 💀
 
-**Hashtags (5–6):**  
-#JujutsuKaisen #Kirara #Megumi #AnimeEdit #Sorcery #Aura
+### On-Screen Hook (≤6 words)
+**POV: The job was easy…**
 
-**YouTube Shorts title (≤60 chars):**  
-Kirara & Megumi Aura Collision Was Brutal
+### Hashtags (5–6)
+#GTA6 #GTAVI #gamingclips #heistgonewrong #phonk #fyp
 
-**Best posting time (NYC, ET):**  
-- **8:00 PM** — Prime scrolling window for anime edit engagement and comments.
+### YouTube Shorts Title (≤60 chars)
+**GTA 6: When the Perfect Heist Collapses 💀**
+
+### Best Post Times (NY time)
+- **TikTok:** 7:00 PM — Evening scroll peak; gaming audience active after work/school.  
+- **YouTube Shorts:** 6:30 PM — Shorts feed refresh aligns with East Coast dinner browse.
 
 ---
 
-## Clip #3 — *GTA 6* (NPC realizes it’s “in a game” via legal glitch moments montage)
-**3–4 TikTok captions (pick 1 per post):**
-1. The NPC just glitched like he noticed reality… 😭  
-2. “Bro I’m in a game” energy is REAL.  
-3. This is why you don’t stare at NPCs too long.  
-4. **Question:** What’s the MOST impossible glitch you’ve seen in GTA 6?
+## 2. Steel Ball Run: "The Spin"  
+**Platform:** TikTok only  
+**Audio:** "Meme Sound Effects Pack" (fast drum hit) or "Epic Orchestral" — Commercial Library  
+**Source credit on screen:** Source: Steel Ball Run: JoJo's Bizarre Adventure
 
-**On-screen hook text (≤6 words):**  
-NPC just realized… it’s scripted
+### TikTok Captions
+1. Gyro’s cardio routine is literally lethal 💀 #JoJo  
+2. The Spin animation is unfair — that motion blur though.  
+3. **Which Stand ability would you actually want in real life?** 👇  
+4. "To Be Continued" hit different in 1890 🤌
 
-**Hashtags (5–6):**  
-#gta6 #GrandTheftAutoVI #GamingClips #FunnyGlitches #Shorts #NPC
+### On-Screen Hook (≤6 words)
+**Most aggressive cardio in anime**
 
-**YouTube Shorts title (≤60 chars):**  
-NPC Notices GTA 6 Isn’t Real (Glitch Montage)
+### Hashtags (5–6)
+#SteelBallRun #JoJosBizarreAdventure #animeedit #GyroZeppeli #TheSpin #animefyp
 
-**Best posting time (NYC, ET):**  
-- **7:00 PM** — Gaming content tends to perform well right before late-evening sessions.
+### YouTube Shorts Title
+*N/A — TikTok only per plan*
+
+### Best Post Time (NY time)
+- **TikTok:** 8:00 PM — Anime fandom peaks late evening; high share/comment velocity on niche edits.
+
+---
+
+## 3. The Hunger Games: "The Manipulation"  
+**Platform:** YouTube Shorts only  
+**Audio:** "Rainy Night" (Lofi Girl) or slow ominous piano — Commercial Library  
+**Source credit on screen:** Source: The Hunger Games
+
+### TikTok Captions
+*N/A — YouTube Shorts only per plan*
+
+### On-Screen Hook (≤6 words)
+**POV: You’re being manipulated**
+
+### Hashtags (5–6)
+#HungerGames #SunriseOnTheReaping #CoriolanusSnow #movieedit #psychologicalthriller #Shorts
+
+### YouTube Shorts Title (≤60 chars)
+**Young Snow’s Cold Stare Will Haunt You 😳**
+
+### Best Post Time (NY time)
+- **YouTube Shorts:** 12:00 PM — Lunch-break browse; movie-analysis shorts get strong CTR midday.
+
+---
+
+## Quick Reminders for Owner
+- Verify each track in **TikTok Creative Center → Commercial Sounds** before posting.  
+- Keep source stretches **under 5 seconds** each (transformative).  
+- Add source credit text on screen (lower third, 2–3 sec).  
+- No leaked footage — only official trailer/repo clips.
