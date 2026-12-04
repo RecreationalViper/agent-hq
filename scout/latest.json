@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T02:44:29.543Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T04:36:26.479Z",
+  "date": "2026-12-04",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,31 +9,60 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 25,
-  "rateRemaining": 9,
-  "newItems": 3,
-  "blockedToday": 1,
+  "apiCalls": 28,
+  "rateRemaining": 6,
+  "newItems": 11,
+  "blockedToday": 0,
   "shortlist": [
     {
-      "name": "aattaran/deepclaude",
-      "url": "https://github.com/aattaran/deepclaude",
-      "description": "Use Claude Code's autonomous agent loop with DeepSeek V4 Pro, OpenRouter, or any Anthropic-compatible backend. Same UX, 17x cheaper.",
-      "stars": 2286,
-      "forks": 162,
-      "language": "JavaScript",
+      "name": "LibreChat-AI/LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+      "stars": 47813,
+      "forks": 9865,
+      "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-02T18:35:20Z",
+      "pushedAt": "2026-12-04T04:22:28Z",
       "category": "skills",
-      "score": 58,
-      "tier": "watch",
+      "score": 86,
+      "tier": "adopt",
       "reasons": [
-        "filed under skills",
-        "2,286 stars",
+        "47,813 stars",
         "updated this week",
-        "MIT license"
+        "MIT license",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "self-host-required"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+      "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+      "stars": 11109,
+      "forks": 411,
+      "language": "Shell",
+      "license": "MIT",
+      "pushedAt": "2026-12-03T00:16:30Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "adopt",
+      "reasons": [
+        "11,109 stars",
+        "updated this week",
+        "MIT license",
+        "well established",
+        "contains SKILL.md skill files"
       ],
       "flags": [],
-      "skillFiles": null,
+      "skillFiles": true,
       "source": "search",
       "newborn": false,
       "skillPath": null,
@@ -42,22 +71,22 @@
   ],
   "watched": [
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25489,
-      "forks": 2107,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-03T00:03:29Z",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41820,
+      "forks": 5493,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-04T03:42:53Z",
       "category": "skills",
-      "score": 92,
+      "score": 94,
       "tier": "adopt",
       "reasons": [
-        "new skill file: skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
-        "25,489 stars",
+        "new skill file: .github/skills/awesome-copilot-plugin-review/SKILL.md",
+        "41,820 stars",
         "updated this week",
-        "Apache-2.0 license",
+        "MIT license",
         "first-party / well-known maintainer",
         "well established"
       ],
@@ -65,61 +94,152 @@
       "skillFiles": null,
       "source": "watched",
       "newborn": false,
-      "skillPath": "skills/ads/google-publisher-tag-migrate-to-setconfig/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/603dd1798b94a7baab1c7b65cd214d9857ed6498"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25489,
-      "forks": 2107,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-03T00:03:29Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/secops-logging-best-practices/SKILL.md",
-        "25,489 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/secops-logging-best-practices/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/603dd1798b94a7baab1c7b65cd214d9857ed6498"
+      "skillPath": ".github/skills/awesome-copilot-plugin-review/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/43a11657b19afaa96568f4736a14f80583b8f583"
     }
   ],
-  "newborn": [],
+  "newborn": [
+    {
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 5645,
+      "forks": 456,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "pushedAt": "2026-12-04T04:33:22Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "5,645 stars",
+        "updated this week",
+        "GPL-3.0 license",
+        "new repo, 1 day old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "stars": 806,
+      "forks": 152,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-01T04:20:13Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "806 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "new repo, 7 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "stars": 389,
+      "forks": 26,
+      "language": "",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-11-30T05:22:03Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "389 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "new repo, 5 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "byCategory": {
     "skills": [
       {
-        "name": "aattaran/deepclaude",
-        "url": "https://github.com/aattaran/deepclaude",
-        "description": "Use Claude Code's autonomous agent loop with DeepSeek V4 Pro, OpenRouter, or any Anthropic-compatible backend. Same UX, 17x cheaper.",
-        "stars": 2286,
-        "forks": 162,
-        "language": "JavaScript",
+        "name": "LibreChat-AI/LibreChat",
+        "url": "https://github.com/LibreChat-AI/LibreChat",
+        "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+        "stars": 47813,
+        "forks": 9865,
+        "language": "TypeScript",
         "license": "MIT",
-        "pushedAt": "2026-12-02T18:35:20Z",
+        "pushedAt": "2026-12-04T04:22:28Z",
         "category": "skills",
-        "score": 58,
-        "tier": "watch",
+        "score": 86,
+        "tier": "adopt",
         "reasons": [
-          "filed under skills",
-          "2,286 stars",
+          "47,813 stars",
           "updated this week",
-          "MIT license"
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
+        ],
+        "flags": [
+          "self-host-required"
+        ],
+        "skillFiles": true,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      },
+      {
+        "name": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+        "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+        "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+        "stars": 11109,
+        "forks": 411,
+        "language": "Shell",
+        "license": "MIT",
+        "pushedAt": "2026-12-03T00:16:30Z",
+        "category": "skills",
+        "score": 82,
+        "tier": "adopt",
+        "reasons": [
+          "11,109 stars",
+          "updated this week",
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
         ],
         "flags": [],
-        "skillFiles": null,
+        "skillFiles": true,
         "source": "search",
         "newborn": false,
         "skillPath": null,
@@ -130,13 +250,7 @@
     "free-tokens": [],
     "efficiency": []
   },
-  "blocked": [
-    {
-      "name": "herdclerktube/Generator-AI-api-key",
-      "why": "matched the scam / key-generator filter",
-      "stars": 6
-    }
-  ],
+  "blocked": [],
   "watching": [
     {
       "name": "anthropics/claude-plugins-official",
@@ -160,6 +274,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "agentes-chat/agentes-chat",
       "score": 90,
       "tier": "watch",
@@ -172,17 +293,10 @@
       "tier": "watch",
       "category": "skills",
       "first": "2026-11-18"
-    },
-    {
-      "name": "DIYgod/pinky",
-      "score": 88,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 2
+    "newSkillFiles": 1
   }
 }
