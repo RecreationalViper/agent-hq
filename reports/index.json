@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-04-webdev.md",
+    "agent": "webdev",
+    "name": "Web Developer",
+    "date": "2026-12-04"
+  },
+  {
     "file": "2026-12-04-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-14-studio-writer.md",
     "agent": "studio-writer",
     "name": "Social Strategist",
-    "date": "2026-11-14"
-  },
-  {
-    "file": "2026-11-14-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
     "date": "2026-11-14"
   }
 ]
