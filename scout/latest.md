@@ -1,42 +1,12 @@
 # GitHub Radar — 2026-12-04
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 28 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 17 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (1)
 
-- **[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)** 🟢 ADOPT · score 86/100 · ⭐ 47,813 · MIT · updated 0d ago
-  - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP,…
-  - Why: 47,813 stars; updated this week; MIT license; well established; contains SKILL.md skill files
-  - Watch out: needs a machine running, not phone-only
-  - Confirmed: contains `SKILL.md` skill files
-- **[Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills)** 🟢 ADOPT · score 82/100 · ⭐ 11,109 · MIT · updated 1d ago
-  - Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.
-  - Why: 11,109 stars; updated this week; MIT license; well established; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
-
-## New inside repos you watch (1)
-
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,820 · MIT
-  - Added: [.github/skills/awesome-copilot-plugin-review/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/.github/skills/awesome-copilot-plugin-review/SKILL.md)
-
-## Just launched — new repos (3)
-
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** 🟡 WATCH · score 84/100 · ⭐ 5,645 · GPL-3.0 · updated 0d ago
-  - A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
-  - Why: filed under skills; 5,645 stars; updated this week; GPL-3.0 license; new repo, 1 day old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[sherwinvishesh/clara](https://github.com/sherwinvishesh/clara)** 🟡 WATCH · score 84/100 · ⭐ 806 · Apache-2.0 · updated 3d ago
-  - Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents us…
-  - Why: filed under skills; 806 stars; updated this week; Apache-2.0 license; new repo, 7 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
-- **[JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film)** 🟡 WATCH · score 82/100 · ⭐ 389 · Apache-2.0 · updated 4d ago
-  - Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief
-  - Why: filed under skills; 389 stars; updated this week; Apache-2.0 license; new repo, 5 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
+- **[desplega-ai/agent-swarm](https://github.com/desplega-ai/agent-swarm)** 🟡 WATCH · score 57/100 · ⭐ 1,164 · MIT · updated 0d ago
+  - Your Company Agentic Operating System
+  - Why: 1,164 stars; updated this week; MIT license
 
 ## Agent skills you could install (0)
 
