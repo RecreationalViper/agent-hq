@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+    "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+    "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+    "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+    "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "https://realpython.com/ai-news-weekly-2026-12-04/",
+    "https://vercel.com/changelog/vercel-cli-supports-oidc-token-exchange",
+    "https://devnews.news/news/languages/kotlin-2-5-0-wasm-stable-name-based-destructuring-unused-return-value-checker-java-28-swift-export-beta/",
+    "https://github.com/MiniMax-AI/MiniMax-M4",
+    "https://blog.cloudflare.com/project-quantum-leap/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://openai.com/business/customer-stories/intuit",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
     "https://www.aboutamazon.com/amazon-ergo",
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
     "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
@@ -259,6 +273,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-02",
-  "lastNotion": "2026-12-02"
+  "lastRun": "2026-12-04",
+  "lastNotion": "2026-12-04"
 }
