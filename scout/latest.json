@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T22:38:07.442Z",
-  "date": "2026-12-04",
+  "generatedAt": "2026-12-05T08:09:13.303Z",
+  "date": "2026-12-05",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,120 +9,183 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 18,
-  "rateRemaining": 4994,
-  "newItems": 2,
+  "apiCalls": 36,
+  "rateRemaining": 9,
+  "newItems": 6,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [
     {
-      "name": "Michael-OvO/TokenMonitor",
-      "url": "https://github.com/Michael-OvO/TokenMonitor",
-      "description": "Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravity. Live spend, burn rate, rate limits and usage history on macOS, Windows and Linux. Built with Tauri, Rust and Svelte.",
-      "stars": 336,
-      "forks": 5,
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "pushedAt": "2026-12-04T21:55:59Z",
-      "category": "efficiency",
-      "score": 60,
-      "tier": "watch",
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25598,
+      "forks": 2115,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-05T01:22:49Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
       "reasons": [
-        "336 stars",
+        "new skill file: skills/cloud/compute-log-troubleshooting/SKILL.md",
+        "25,598 stars",
         "updated this week",
-        "GPL-3.0 license",
-        "directly cuts AI spend"
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
       ],
       "flags": [],
       "skillFiles": null,
-      "source": "search",
+      "source": "watched",
       "newborn": false,
+      "skillPath": "skills/cloud/compute-log-troubleshooting/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/751b947a5749b27eb3d2b8bcd1aa4bdb6fa0f426"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25598,
+      "forks": 2115,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-05T01:22:49Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/google-cloud-solution-graph-ml/SKILL.md",
+        "25,598 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/google-cloud-solution-graph-ml/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/751b947a5749b27eb3d2b8bcd1aa4bdb6fa0f426"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25598,
+      "forks": 2115,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-05T01:22:49Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/google-cloud-solution-telco-dtwin-readiness/SKILL.md",
+        "25,598 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/google-cloud-solution-telco-dtwin-readiness/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/751b947a5749b27eb3d2b8bcd1aa4bdb6fa0f426"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25598,
+      "forks": 2115,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-05T01:22:49Z",
+      "category": "skills",
+      "score": 76,
+      "tier": "watch",
+      "reasons": [
+        "1 more new skill file(s) in this repo"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": "https://github.com/google/skills/commits/751b947a5749b27eb3d2b8bcd1aa4bdb6fa0f426"
+    }
+  ],
+  "newborn": [
+    {
+      "name": "oil-oil/oil-slide",
+      "url": "https://github.com/oil-oil/oil-slide",
+      "description": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+      "stars": 213,
+      "forks": 21,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-04T09:29:22Z",
+      "category": "skills",
+      "score": 79,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "213 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 8 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     },
     {
-      "name": "localixai/plugins",
-      "url": "https://github.com/localixai/plugins",
-      "description": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
-      "stars": 186,
-      "forks": 12,
-      "language": "TypeScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-04T09:03:47Z",
-      "category": "efficiency",
-      "score": 55,
+      "name": "openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "stars": 466,
+      "forks": 27,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-01T22:52:24Z",
+      "category": "skills",
+      "score": 78,
       "tier": "watch",
       "reasons": [
-        "186 stars",
+        "filed under skills",
+        "466 stars",
         "updated this week",
-        "MIT license",
-        "directly cuts AI spend"
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "new repo, 3 days old",
+        "early traction"
       ],
-      "flags": [],
+      "flags": [
+        "newborn"
+      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": false,
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
     "free-tokens": [],
-    "efficiency": [
-      {
-        "name": "Michael-OvO/TokenMonitor",
-        "url": "https://github.com/Michael-OvO/TokenMonitor",
-        "description": "Local-first desktop tray app to track AI coding token usage and cost for Claude Code, OpenAI Codex CLI, Cursor, Gemini CLI, Kimi Code and Antigravity. Live spend, burn rate, rate limits and usage history on macOS, Windows and Linux. Built with Tauri, Rust and Svelte.",
-        "stars": 336,
-        "forks": 5,
-        "language": "Rust",
-        "license": "GPL-3.0",
-        "pushedAt": "2026-12-04T21:55:59Z",
-        "category": "efficiency",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "336 stars",
-          "updated this week",
-          "GPL-3.0 license",
-          "directly cuts AI spend"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "localixai/plugins",
-        "url": "https://github.com/localixai/plugins",
-        "description": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
-        "stars": 186,
-        "forks": 12,
-        "language": "TypeScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-04T09:03:47Z",
-        "category": "efficiency",
-        "score": 55,
-        "tier": "watch",
-        "reasons": [
-          "186 stars",
-          "updated this week",
-          "MIT license",
-          "directly cuts AI spend"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ]
+    "efficiency": []
   },
   "blocked": [],
   "watching": [
@@ -148,13 +211,6 @@
       "first": "2026-11-06"
     },
     {
-      "name": "google/skills",
-      "score": 94,
-      "tier": "adopt",
-      "category": "skills",
-      "first": "2026-11-06"
-    },
-    {
       "name": "agentes-chat/agentes-chat",
       "score": 90,
       "tier": "watch",
@@ -167,10 +223,17 @@
       "tier": "watch",
       "category": "skills",
       "first": "2026-11-18"
+    },
+    {
+      "name": "DIYgod/pinky",
+      "score": 88,
+      "tier": "watch",
+      "category": "skills",
+      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 4
   }
 }
