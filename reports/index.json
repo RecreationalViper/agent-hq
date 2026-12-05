@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-05-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-05"
+  },
+  {
     "file": "2026-12-04-head-trader.md",
     "agent": "head-trader",
     "name": "Head Trader",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-15-webdev.md",
     "agent": "webdev",
     "name": "Web Developer",
-    "date": "2026-11-15"
-  },
-  {
-    "file": "2026-11-15-review.md",
-    "agent": "review",
-    "name": "Weekly Review (Manager)",
     "date": "2026-11-15"
   }
 ]
