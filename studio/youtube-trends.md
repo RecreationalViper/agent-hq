@@ -3,57 +3,55 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 25,606,590 views · 906,500/hr · 451,770 likes · 659 comments · 0:10
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 49,100,120 views · 334,278/hr · 482,609 likes · 3,407 comments · 0:21
-- [He will face the one who saved the universe #marvel #avengersdoomsday #mcu](https://youtu.be/xxfsC4RUkts) · Parkeredit · 11,312,611 views · 308,926/hr · 192,478 likes · 1,787 comments · 0:18
-- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 15,102,063 views · 288,226/hr · 390,916 likes · 3,430 comments · 0:25
-- [Bro got security crawling on the bathroom floor 💀🥀 #usa](https://youtu.be/6GWXzbz8ixs) · Raven Ranks · 7,711,242 views · 241,373/hr · 133,540 likes · 1,370 comments · 0:19
-- [How'd he do that bro...💀🥀](https://youtu.be/aIl5WuY911Q) · MainStream Media · 16,978,646 views · 239,512/hr · 149,179 likes · 4,913 comments · 0:14
-- [Bro Dropped The Nice Guy Act😔🥀](https://youtu.be/RjOtgK5oE0M) · Zynkster · 8,015,234 views · 215,991/hr · 261,264 likes · 1,193 comments · 0:20
-- [Why He Bent A Pipeline Into 1,000 Loops](https://youtu.be/njqfdJh7R5A) · Haze's Clips · 9,484,625 views · 207,420/hr · 232,231 likes · 664 comments · 2:04
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 22,670,127 views · 1,263,261/hr · 475,793 likes · 1,484 comments · 0:32
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 27,900,749 views · 607,097/hr · 503,149 likes · 727 comments · 0:10
+- [Save them from the volcano! #animation #funny #interactive #meme #cute ](https://youtu.be/FLHuQbD3hNI) · pio the platypus · 9,335,846 views · 355,281/hr · 282,959 likes · 3,862 comments · 0:25
+- [Be Careful With Wishes | CJ7 | Snowman - Sia #edit #shorts](https://youtu.be/qMM18LaZU0Y) · Maven-Edits · 7,521,743 views · 348,284/hr · 0 likes · 2,287 comments · 1:00
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 55,728,533 views · 338,582/hr · 530,019 likes · 3,834 comments · 0:21
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 18,542,097 views · 264,485/hr · 486,744 likes · 4,215 comments · 0:25
+- [He will face the one who saved the universe #marvel #avengersdoomsday #mcu](https://youtu.be/xxfsC4RUkts) · Parkeredit · 14,280,090 views · 262,844/hr · 229,689 likes · 2,025 comments · 0:18
+- [Why He Bent A Pipeline Into 1,000 Loops](https://youtu.be/njqfdJh7R5A) · Haze's Clips · 12,989,846 views · 204,769/hr · 308,150 likes · 817 comments · 2:04
 
 ## Film & Animation: short videos (3 min or less)
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 25,606,590 views · 906,500/hr · 451,770 likes · 659 comments · 0:10
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 49,100,120 views · 334,278/hr · 482,609 likes · 3,407 comments · 0:21
-- [He will face the one who saved the universe #marvel #avengersdoomsday #mcu](https://youtu.be/xxfsC4RUkts) · Parkeredit · 11,312,611 views · 308,926/hr · 192,478 likes · 1,787 comments · 0:18
-- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 15,102,063 views · 288,226/hr · 390,916 likes · 3,430 comments · 0:25
-- [Bro got security crawling on the bathroom floor 💀🥀 #usa](https://youtu.be/6GWXzbz8ixs) · Raven Ranks · 7,711,242 views · 241,373/hr · 133,540 likes · 1,370 comments · 0:19
-- [How'd he do that bro...💀🥀](https://youtu.be/aIl5WuY911Q) · MainStream Media · 16,978,646 views · 239,512/hr · 149,179 likes · 4,913 comments · 0:14
-- [Bro Dropped The Nice Guy Act😔🥀](https://youtu.be/RjOtgK5oE0M) · Zynkster · 8,015,234 views · 215,991/hr · 261,264 likes · 1,193 comments · 0:20
-- [Why He Bent A Pipeline Into 1,000 Loops](https://youtu.be/njqfdJh7R5A) · Haze's Clips · 9,484,625 views · 207,420/hr · 232,231 likes · 664 comments · 2:04
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 22,670,127 views · 1,263,261/hr · 475,793 likes · 1,484 comments · 0:32
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 27,900,749 views · 607,097/hr · 503,149 likes · 727 comments · 0:10
+- [Save them from the volcano! #animation #funny #interactive #meme #cute ](https://youtu.be/FLHuQbD3hNI) · pio the platypus · 9,335,846 views · 355,281/hr · 282,959 likes · 3,862 comments · 0:25
+- [Be Careful With Wishes | CJ7 | Snowman - Sia #edit #shorts](https://youtu.be/qMM18LaZU0Y) · Maven-Edits · 7,521,743 views · 348,284/hr · 0 likes · 2,287 comments · 1:00
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 55,728,533 views · 338,582/hr · 530,019 likes · 3,834 comments · 0:21
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 18,542,097 views · 264,485/hr · 486,744 likes · 4,215 comments · 0:25
+- [He will face the one who saved the universe #marvel #avengersdoomsday #mcu](https://youtu.be/xxfsC4RUkts) · Parkeredit · 14,280,090 views · 262,844/hr · 229,689 likes · 2,025 comments · 0:18
+- [Why He Bent A Pipeline Into 1,000 Loops](https://youtu.be/njqfdJh7R5A) · Haze's Clips · 12,989,846 views · 204,769/hr · 308,150 likes · 817 comments · 2:04
 
 ## Gaming: fastest-rising
-- [Marvel’s Iron Man | Official Reveal Trailer](https://youtu.be/qb2ngsLuFd8) · Marvel Entertainment · 17,593,990 views · 504,250/hr · 459,127 likes · 34,909 comments · 3:04
-- [skibidi toilet 83 (part 3)](https://youtu.be/e07HktRsbKk) · skibidi · 4,166,663 views · 350,360/hr · 196,901 likes · 39,095 comments · 3:47
-- [[A] PGL Major Singapore 2026 - Stage 3 - Day 3](https://youtu.be/CQk4I9M1Fiw) · PGL · 2,826,913 views · 287,914/hr · 16,946 likes · 38 comments · 715:01
-- [Salesforce FIDE World Championship 2026 Game 9: GUKESH v. SINDAROV! 6 Games Left, 1 Chess Crown!](https://youtu.be/pVTcnga1HDw) · Chess.com · 1,774,271 views · 225,750/hr · 7,692 likes · 29 comments · 312:20
-- [Suzy Says](https://youtu.be/tTdyWAuHonw) · CoryxKenshin · 5,903,556 views · 109,106/hr · 353,360 likes · 29,248 comments · 19:45
-- [Genshin Impact Version 7.3 Special Program #GenshinImpact #SpecialProgram](https://youtu.be/Zi0amxcAoqs) · Genshin Impact · 1,365,022 views · 91,658/hr · 53,395 likes · 4,369 comments · 48:45
-- [GTA 3: The "Definitive" Review - Angry Video Game Nerd (AVGN)](https://youtu.be/XTH_JPd8rD0) · Cinemassacre · 898,262 views · 90,858/hr · 38,892 likes · 4,359 comments · 19:07
-- [MOST INSANE GAME OF THE WORLD CHESS CHAMPIONSHIP](https://youtu.be/CWYRHB4MX-k) · GothamChess · 748,918 views · 86,977/hr · 20,939 likes · 2,097 comments · 33:14
+- [GTA 6 Without Breaking Any Laws!](https://youtu.be/YJ6MBae2ODE) · MrBeast Gaming · 2,502,757 views · 694,582/hr · 79,901 likes · 4,759 comments · 42:34
+- [Marvel’s Iron Man | Official Reveal Trailer](https://youtu.be/qb2ngsLuFd8) · Marvel Entertainment · 19,039,349 views · 361,956/hr · 475,701 likes · 35,792 comments · 3:04
+- [I Explored Beyond the Minecraft Nether](https://youtu.be/rRcSULCJcAI) · Wemmbu · 2,197,609 views · 350,842/hr · 223,963 likes · 51,410 comments · 239:51
+- [[B] PGL Major Singapore 2026 - Stage 3 - Day 4](https://youtu.be/x1WY7pld6QA) · PGL · 1,778,342 views · 348,131/hr · 9,792 likes · 68 comments · 566:45
+- [skibidi toilet 83 (part 3)](https://youtu.be/e07HktRsbKk) · skibidi · 6,353,526 views · 214,629/hr · 236,190 likes · 43,024 comments · 3:47
+- [Fortnite Infinite | Official Launch Trailer](https://youtu.be/pPCOSEjlSkg) · Fortnite · 717,279 views · 116,490/hr · 35,222 likes · 2,755 comments · 1:45
+- [🔴LIVE | ROB RUN | CLOAKZY X JOHN | FREAK A FAN FRIDAY | #BUNGULATE](https://youtu.be/1_5H-3HWkuw) · TheBurntPeanut · 1,122,093 views · 94,213/hr · 8,162 likes · 74 comments · 476:03
+- [We Pitched Offensive Video Games To Strangers 2](https://youtu.be/h6tsN614Ksw) · Family Friendly · 1,656,326 views · 83,241/hr · 51,791 likes · 3,277 comments · 71:23
 
 ## Gaming: short videos (3 min or less)
-- [Gaming Is Completely Cooked](https://youtu.be/QKo3uGvjlKY) · Dolan Darkest · 788,133 views · 65,746/hr · 17,939 likes · 2,570 comments · 2:54
-- [Shot in the Dark | Hudson Hero Trailer | Overwatch](https://youtu.be/hFZrXAc_dJA) · PlayOverwatch · 1,734,115 views · 51,166/hr · 57,616 likes · 4,731 comments · 2:39
-- [(First Victor) I N J U R Y 100%](https://youtu.be/Jrtnbp2x2B4) · ZoinkLIVE · 195,356 views · 40,342/hr · 11,554 likes · 1,836 comments · 1:08
-- [NO F***** WAY IT WORKS 😭](https://youtu.be/8s70HYLa9N8) · SinX6 · 188,380 views · 23,408/hr · 4,594 likes · 360 comments · 0:59
+- [Fortnite Infinite | Official Launch Trailer](https://youtu.be/pPCOSEjlSkg) · Fortnite · 717,279 views · 116,490/hr · 35,222 likes · 2,755 comments · 1:45
+- [The Arena's First DISS TRACK ft. Barbarian King & Archer Queen](https://youtu.be/caAwNkm_9jE) · Clash Royale · 297,133 views · 53,081/hr · 15,599 likes · 667 comments · 0:59
 
 ## Entertainment: fastest-rising
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 86,038,941 views · 1,475,627/hr · 1,247,552 likes · 18,982 comments · 0:57
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 25,606,590 views · 906,498/hr · 451,770 likes · 659 comments · 0:10
-- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 31,426,270 views · 350,287/hr · 660,966 likes · 3,104 comments · 0:17
-- [The comeback was genuinely strong 😭🙏](https://youtu.be/3uOPXzF27VU) · ᴄᴀᴘ...ʜᴏᴏᴅ · 18,060,588 views · 348,072/hr · 214,066 likes · 1,031 comments · 0:12
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 49,100,120 views · 334,278/hr · 482,609 likes · 3,407 comments · 0:21
-- [The Dog That Learned To Walk Upright 😢](https://youtu.be/KZ3jnVo_6cE) · Zack D. Films · 10,069,861 views · 331,375/hr · 316,011 likes · 6,908 comments · 0:33
-- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 62,951,036 views · 283,918/hr · 850,447 likes · 4,955 comments · 0:17
-- [What happened to the fish?  #funny #funnyvideos](https://youtu.be/x6IvAwLvBHw) · LATONEA · 7,813,092 views · 279,588/hr · 134,210 likes · 701 comments · 0:19
+- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 112,558,089 views · 1,480,704/hr · 1,544,334 likes · 22,496 comments · 0:57
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 22,670,127 views · 1,263,256/hr · 475,793 likes · 1,484 comments · 0:32
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 83,271,692 views · 686,909/hr · 516,176 likes · 0 comments · 0:21
+- [She Had Some Scores To Settle😔✌️](https://youtu.be/e8-wWDnP9Uk) · Zynkster · 16,936,879 views · 662,662/hr · 246,555 likes · 727 comments · 0:16
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 27,900,749 views · 607,096/hr · 503,149 likes · 727 comments · 0:10
+- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 10,078,347 views · 456,121/hr · 149,399 likes · 1,607 comments · 0:17
+- [Their Plan To Skip School Worked Perfectly Until The Car Ride](https://youtu.be/H4Y2ewOY4Rw) · Salo Mea · 9,196,032 views · 385,484/hr · 110,600 likes · 1,160 comments · 0:40
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 55,728,533 views · 338,582/hr · 530,019 likes · 3,834 comments · 0:21
 
 ## Entertainment: short videos (3 min or less)
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 86,038,941 views · 1,475,627/hr · 1,247,552 likes · 18,982 comments · 0:57
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 25,606,590 views · 906,498/hr · 451,770 likes · 659 comments · 0:10
-- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 31,426,270 views · 350,287/hr · 660,966 likes · 3,104 comments · 0:17
-- [The comeback was genuinely strong 😭🙏](https://youtu.be/3uOPXzF27VU) · ᴄᴀᴘ...ʜᴏᴏᴅ · 18,060,588 views · 348,072/hr · 214,066 likes · 1,031 comments · 0:12
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 49,100,120 views · 334,278/hr · 482,609 likes · 3,407 comments · 0:21
-- [The Dog That Learned To Walk Upright 😢](https://youtu.be/KZ3jnVo_6cE) · Zack D. Films · 10,069,861 views · 331,375/hr · 316,011 likes · 6,908 comments · 0:33
-- [This Man Is Incredibly Calm 😳](https://youtu.be/3cTdimJGm8w) · On Camera Motion · 62,951,036 views · 283,918/hr · 850,447 likes · 4,955 comments · 0:17
-- [What happened to the fish?  #funny #funnyvideos](https://youtu.be/x6IvAwLvBHw) · LATONEA · 7,813,092 views · 279,588/hr · 134,210 likes · 701 comments · 0:19
+- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 112,558,089 views · 1,480,704/hr · 1,544,334 likes · 22,496 comments · 0:57
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 22,670,127 views · 1,263,256/hr · 475,793 likes · 1,484 comments · 0:32
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 83,271,692 views · 686,909/hr · 516,176 likes · 0 comments · 0:21
+- [She Had Some Scores To Settle😔✌️](https://youtu.be/e8-wWDnP9Uk) · Zynkster · 16,936,879 views · 662,662/hr · 246,555 likes · 727 comments · 0:16
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 27,900,749 views · 607,096/hr · 503,149 likes · 727 comments · 0:10
+- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 10,078,347 views · 456,121/hr · 149,399 likes · 1,607 comments · 0:17
+- [Their Plan To Skip School Worked Perfectly Until The Car Ride](https://youtu.be/H4Y2ewOY4Rw) · Salo Mea · 9,196,032 views · 385,484/hr · 110,600 likes · 1,160 comments · 0:40
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 55,728,533 views · 338,582/hr · 530,019 likes · 3,834 comments · 0:21

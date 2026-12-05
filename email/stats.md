@@ -1,4 +1,4 @@
-# Email list (EmailOctopus, 2026-12-04)
+# Email list (EmailOctopus, 2026-12-05)
 
 - **Audience**: 1 subscribed, 0 pending, 0 unsubscribed
 

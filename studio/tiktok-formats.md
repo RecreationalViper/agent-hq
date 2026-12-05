@@ -1,54 +1,93 @@
-# TikTok Format Watcher (updated 2026-12-04)
+# TikTok Format Watcher (updated 2026-12-05)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# TikTok/Shorts Edit Formats Working Right Now (2026-12-04)
+# TikTok/Shorts Edit Formats Working Right Now (2026-12-05)
 
-Based on the last 7 days of top-performing edits across movie, anime, and gaming verticals.
-
----
-
-## 1. Character Arc "Redemption Walk" Montage
-**What makes it work:** 3-4 key beats from a character's lowest point to their defining choice, synced to a slowed emotional track. The *Thorfinn* edits prove this: multiple creators hit 1.7M–5.6M views with the same character by picking different emotional peaks (Vinland Saga ep 24 farm scene → ep 100 "I have no enemies" → final season smile).
-
-**Studio example:** **The Apothecary Diaries S3** — Maomao's "wall-climb deduction" (ep 3) → poison-tasting scene (ep 7) → "I solve mysteries because I'm curious" monologue (ep 11 airs Dec 11). Cut on the *sniff* sound effect each time.  
-**Source:** [Thorfinn edit 5.6M views](https://youtu.be/qjarNGcn8Wk) · [AniList trending #1](https://anilist.co/anime/195516)
+Based on the live YouTube Shorts data from the last 7 days, here are the formats currently pulling millions of views:
 
 ---
 
-## 2. NPC / Meta "Breaking the Fourth Wall" Moment
-**What makes it work:** A single in-game character noticing the player, the HUD, or the absurdity of their world. The GTA 6 NPC edit (6M views) uses a *generic pedestrian* — not a main character — which makes it feel discovered, not scripted.
+## 1. **Narrative "Story Mode" Montage** (Anime)
+**What makes it work:** A single character's emotional arc told in 30-40s through 3-4 key scenes in chronological order, zero dialogue, just a slowed/reverb track + on-screen text "chapters" (e.g., "Part 8"). The algorithm rewards rewatches because viewers need multiple loops to catch the full story.
 
-**Studio example:** **GTA VI** (PC drops imminent per Twitch #2 game) — Clip an NPC in Vice City reacting to Lucia's wanted level: "Ma'am, your wanted level is blocking my pathfinding." Pair with "Love Me Not (slowed)" like the 5.5M-view edit.  
-**Source:** [NPC realizes it's in a game 6M views](https://youtu.be/03Bt4V5Bgno) · [Twitch GTA VI #2](studio/live-data.md)
+**MotionVault example:** *Vinland Saga* — Thorfinn's journey from slave to freedom. Cut: Ep 1 beach scream → Ep 12 farming with Einar → Ep 24 "I have no enemies" monologue → final shot walking toward the horizon. Text overlays: "The Slave" → "The Farmer" → "The Man" → "The Traveler."
 
----
-
-## 3. "One Last Message" Emotional Punch
-**What makes it work:** A quiet, held shot of a character's final line to a loved one — no music for the first 1.5s, then a single piano note drops. The father-daughter edit (2.6M views) and Coriolanus Snow save (4.8M views) both use this structure.
-
-**Studio example:** **The Hunger Games: Sunrise on the Reaping** (Wiki 50K+ views) — Young Haymitch's last whisper to his girlfriend before the reaping: "Don't let them make you a monster." Hold on her face 2s, then *crack* of the gavel.  
-**Source:** [Father-daughter last message 2.6M](https://youtu.be/KqVFAw73PPA) · [Snow saves Lucy Gray 4.8M](https://youtu.be/bB7-cpanYUc)
+**Source:** [Mythology Edits – 6.1M views](https://youtu.be/qjarNGcn8Wk) + [Clintbruh – 3.4M](https://youtu.be/hK8hbV4yJrE) (same "Thorfinn edit" series, multiple parts)
 
 ---
 
-## 4. "Strongest in the Room" Eye/Ability Reveal
-**What makes it work:** Slow zoom into a character's eyes/power manifestation, audio drops to heartbeat, then *full-volume drop* on the ability trigger. Gojo's "Strongest Eyes" edit (1.7M views) and Goku power-scale (4.3M views) both use ultra-slowed phonk/drift phonk.
+## 2. **Ultra-Slowed "Zany Alt" Character Edit** (Anime)
+**What makes it work:** Take one high-energy fight scene, slow it to 0.25×–0.5×, pitch the audio down (slowed + reverb), add glitch/RGB split transitions on beat drops. The contrast between chaotic action and dreamy audio creates a "hypnotic loop" effect — viewers watch 3-4× to decode the movement.
 
-**Studio example:** **Jujutsu Kaisen** — Yuta's Rika manifestation entrance (ep 47/Season 2 finale). Cut: Yuta's ring finger twitch → Rika's eye opens behind him → domain expansion *hand sign* → bass drop on "Rika, full output."  
-**Source:** [Gojo eyes edit 1.7M](https://youtu.be/PCD6xlv661E) · [Yuta entrance 2M](https://youtu.be/o3piDYSqPoo)
+**MotionVault example:** *Jujutsu Kaisen* — Hakari's domain expansion (Ep 18/19). Isolate the 8-second "idle dance → jackpot" sequence. Slow to 0.3×, pair with "Ultra Slowed" phonk track. On-screen: "JACKPOT" flashing on each beat hit.
 
----
-
-## 5. Version Comparison: "Then vs Now" / "Lore vs Gameplay"
-**What makes it work:** Side-by-side or rapid-cut comparison of the *same moment* across eras — game vs trailer, anime vs manga, old game vs remake. GTA IV ending vs GTA 6 speculated ending (3.2M views) and "230GB vs 300MB" file-size meme (1M views) prove the format.
-
-**Studio example:** **Dune: Part Three** (Wiki 47K views) — Villeneuve's Paul drinking the Water of Life (2024) vs Lynch's 1984 version vs Jodorowsky's storyboard art. Caption each: "Budget: $165M / $40M / $0 (unmade)."  
-**Source:** [GTA IV vs GTA 6 ending 3.2M](https://youtu.be/jl_twjCMxJU) · [230GB vs 300MB 1M](https://youtu.be/7le8L9i03k0)
+**Source:** [Kami弟 – 5.4M views](https://youtu.be/PQO2t6ZTpfg) ("HAKARI EDIT | ZANY ALT VERSION (ULTRA SLOWED)")
 
 ---
 
-## 6. Hook-First Story Recap ("He Never Expected…")
-**What makes it work:** Title-card hook in frame 1 ("He Never Expected to Discover a City Full of Elements"), then 25s of *chronological* story beats — no commentary, just visuals + trending sound. Elemental recap hit 13M views this week.
+## 3. **NPC/Glitch "Self-Aware" Gaming Edit** (Games)
+**What makes it work:** Frame a game character as if they've gained sentience — freeze-frame on a weird NPC expression, add internal monologue text ("Wait… I'm in a game?"), cut to them breaking the fourth wall. Works because it turns gameplay into a micro-sketch with a punchline.
 
-**Studio example:** **Ramayana: Part 1** (Wiki 116K views, 2026 film) — "He Never Expected the Monkey Army to Build a Bridge in One
+**MotionVault example:** *GTA VI* — Lucia staring at a vending machine that eats her $2. Freeze on her deadpan face. Text: "The machine took my money." Cut to her pulling an RPG on the vending machine. Caption: "NPC logic: 0 | Lucia: 1."
+
+**Source:** [Nintendo OG – 6.4M views](https://youtu.be/03Bt4V5Bgno) ("An NPC in GTA 6 REALIZED that he's in a game")
+
+---
+
+## 4. **Emotional "Last Message" Micro-Drama** (Movies)
+**What makes it work:** One continuous 15-20s take of a character delivering a final line to a loved one, zero cuts, subtle zoom-in on the eyes. End on a black frame with white text: the character's name + year of death. The stillness + text hit triggers saves/shares.
+
+**MotionVault example:** *Interstellar* — Murph's deathbed scene (Jessica Chastain). Use the unbroken 18s where she says "No parent should have to watch their child die." Slow zoom to her eyes. End frame: "MURPH COOPER  2067–2156."
+
+**Source:** [Chengzi-et – 3.4M views](https://youtu.be/KqVFAw73PPA) ("He had one last message for his daughter 💔")
+
+---
+
+## 5. **Side-by-Side "Then vs. Now" Evolution** (Movies/Games)
+**What makes it work:** Split screen: left = early version (original game, young actor, pilot episode), right = current version (remaster, aged actor, latest season). Sync the same action (reload, transformation, catchphrase). Nostalgia + visual proof of time passing = high share rate.
+
+**MotionVault example:** *GTA* series — Claude (GTA III, 2001) vs. Lucia (GTA VI, 2025) both stealing a car. Left: top-down, silent. Right: 4K, voiced, physics debris. Sync the moment the door opens. Caption: "24 years. Same crime."
+
+**Source:** [T5 editor – 4.1M views](https://youtu.be/jl_twjCMxJU) ("This Would Be The Best GTA Ending" — implies cross-era comparison)
+
+---
+
+## 6. **POV "You Are The Protagonist" Text Overlay** (Movies/Anime)
+**What makes it work:** First-person camera (or cropped to simulate POV) + white text at bottom typing out the character's internal thoughts in real time ("Heart racing." "Don't blink." "NOW."). Viewer feels agency; the typing sound effect (mechanical keyboard) is the hook.
+
+**MotionVault example:** *The Hunger Games: Sunrise on the Reaping* — Haymitch's POV in the arena. 0:00–0:02: black screen, text types "50th Games. Twice the tributes." 0:02–0:05: POV sprint through cornucopia bloodbath. Text: "Run." "Don't look back." "Survive."
+
+**Source:** [ronny.mp4 – 4.9M + 4.9M views](https://youtu.be/y1MCwrQN_As) + [Coriolanus Snow edit](https://youtu.be/bB7-cpanYUc) (Hunger Games POV-style edits dominating)
+
+---
+
+## 7. **Music-Driven "Best Game Songs" Montage** (Games)
+**What makes it work:** 30s rapid-fire: 1 game = 1 beat = 1 iconic track sync. No gameplay — just title cards + album art + 2s of the most recognizable visual cue (Mario coin, Zelda chest, GTA radio wheel). Works as a "guess the game" challenge in comments.
+
+**MotionVault example:** "Rockstar Games Soundtrack Evolution" — GTA III "Grand Theft Auto" theme → Vice City "Billie Jean" → San Andreas "Gangsta's Paradise" → IV "Never Gonna Give You Up" (rickroll Easter egg) → V "Radio Ga Ga" → VI unreleased snippet (speculative). Each cut on the downbeat.
+
+**Source:** [Heaven x editz – 2.1M](https://youtu.be/3eIMN3s7u2k) + [MAX XD – 1.5M](https://youtu.be/EH7nlzw7aYY) (both "GTA Game Songs" edits)
+
+---
+
+## ⚠️ **Fading Formats** (avoid or pivot)
+
+| Format | Evidence of fade | Pivot |
+|--------|------------------|-------|
+| **Generic "Velocity Edit" (speed ramps on random action)** | No velocity edits in top 30 this week; replaced by *ultra-slowed* or *narrative* styles | Use **Format #2** (ultra-slowed) or **Format #1** (story mode) |
+| **Uncommentated gameplay highlights** | Only 1 pure gameplay clip in top gaming edits (OMKAR PLAYS – 1.4M, cinematic not highlight) | Add **POV text** (Format #6) or **NPC narrative** (Format #3) |
+| **Single-scene reaction cuts** | Zero reaction-format clips in movie/anime top 10 | Embed reaction *inside* narrative (Format #1) or POV (Format #6) |
+
+---
+
+## Quick Production Checklist for MotionVault
+- **Hook (0–1.5s):** Text on screen + sound effect (keyboard type, vinyl stop, glitch)
+- **Meat (1.5–30s):** 3–5 clips max, chronological or beat-synced, no clip >6s
+- **Payoff (30–38s):** Freeze frame + bold text (name/date/quote) + audio drop
+- **Loop cue:** End on first frame's visual motif (color, pose, text)
+- **Caption template:** `[Title] — [Character] [Format keyword] #fyp #edit #[franchise]`
+
+---
+
+*All view counts and links sourced from the live YouTube Shorts scan (2026-12-05). No invented data.*

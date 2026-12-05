@@ -1,112 +1,160 @@
-# YouTube Shorts Watcher (updated 2026-12-04)
+# YouTube Shorts Watcher (updated 2026-12-05)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## What’s working on YouTube Shorts right now (movie/game/anime clips)
-Based on the repo’s **live “fastest-rising” YouTube chart data (US)**, the fastest movers in the film/animation bucket are *reaction/meme-style* shorts with **extreme emotion in 1–2 seconds** and **very short runtimes**.
+## What’s working on YouTube right now (US, fastest-rising + short-form signals)
+Based on the live “fastest-rising” lists you provided (and **only** using those view numbers).
 
-### Fastest-rising (relevant) videos: 5–8 to study/copy format from
-From **Film & Animation: fastest-rising** (these are the only ones in the provided dataset that clearly map to “movie clips” content style):
+### Fastest-rising that match “movie/anime/game clip” vibes (5–8 picks)
+1) **“Send this to your love 🧡”** (0:32) — *CapiSean_CapiSara*  
+   - **22,670,127 views** · **475,793 likes** · **1,484 comments**  
+   - Topic/style: sentimental/“send to someone” emotion hook; very short edit (**32s**)
 
-1) **“Always That Hard Working Asian Guy” 😭🥀** — **25,606,590** views, **0:10**  
-   - Channel: SERGEANT  
-   - Hook/style: character-based / stereotype-meme framing, heavy emotion emoji, super fast payoff  
-2) **“Auntie was just tryna help 🙏”** — **49,100,120** views, **0:21**  
-   - Channel: TruthMemes  
-   - Hook/style: “innocent intent” setup → comedic turn, simple caption format  
-3) **“He will face the one who saved the universe #marvel #avengersdoomsday #mcu”** — **11,312,611** views, **0:18**  
-   - Channel: Parkeredit  
-   - Hook/style: franchise tags in-title, stakes line, quick beat  
-4) **“he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny”** — **15,102,063** views, **0:25**  
-   - Channel: NoobyYT  
-   - Hook/style: “gotcha” sentence, meme punctuation, emoji escalation  
-5) **“Bro got security crawling on the bathroom floor 💀🥀 #usa”** — **7,711,242** views, **0:19**  
-   - Channel: Raven Ranks  
-   - Hook/style: visual danger/comedy image phrased as a sentence, “#usa” tag  
-6) **“How'd he do that bro...💀🥀”** — **16,978,646** views, **0:14**  
-   - Channel: MainStream Media  
-   - Hook/style: pure curiosity hook (“how’d he do that”), quick reveal  
-7) **“Bro Dropped The Nice Guy Act😔🥀”** — **8,015,234** views, **0:20**  
-   - Channel: Zynkster  
-   - Hook/style: betrayal twist wording + emotional emoji  
-8) **“Why He Bent A Pipeline Into 1,000 Loops”** — **9,484,625** views, **2:04**  
-   - Channel: Haze's Clips  
-   - Hook/style: “why/how” question + mind-blow concept (longer than the rest)
+2) **“Always That Hard Working Asian Guy” 😭🥀** (0:10) — *SERGEANT*  
+   - **27,900,749 views** · **503,149 likes** · **727 comments**  
+   - Topic/style: ultra-fast gag/relatable meme framing; **10s** length
 
-> Note: Your dataset **does not include “anime clip” or “game clip” Shorts trends** in the top-rising lists—only **Film & Animation** and **Entertainment generic** show meme/short formats. The “Gaming fastest-rising” entries are mostly *trailers/long videos*, and I can’t safely infer clip-style patterns for gamer/movie/anime Shorts from that section.
+3) **“Auntie was just tryna help 🙏”** (0:21) — *TruthMemes*  
+   - **55,728,533 views** · **530,019 likes** · **3,834 comments**  
+   - Topic/style: “character doing something kind” emotional meme; **21s** length
 
----
+4) **“he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny”** (0:25) — *NoobyYT*  
+   - **18,542,097 views** · **486,744 likes** · **4,215 comments**  
+   - Topic/style: caption-led punchline; **25s** length; meme tagging in title
 
-## What these winning videos have in common
-### Title patterns
-- **1-sentence claim** (often starting with “Bro…/Auntie…/He…/Why…/How…”)  
-- **Emotion + emoji punctuation**: 😭🥀🙏💀😔
-- **Short curiosity or twist hooks**:  
-  - “How’d he do that bro…”  
-  - “Dropped the Nice Guy Act”  
-  - “was just tryna help”
-- **Franchise hashtag drop-ins** (when relevant): `#marvel #mcu ...`
+5) **“He will face the one who saved the universe #marvel #avengersdoomsday #mcu”** (0:18) — *Parkeredit*  
+   - **14,280,090 views** · **229,689 likes** · **2,025 comments**  
+   - Topic/style: superhero fandom + “beat you can’t ignore”; **18s** length
 
-### Thumbnail / hook (inferred from title + known Shorts behavior)
-- The titles suggest **instant-face/value moment** (betrayal, chaos, “how is this possible”), so thumbnails typically work when they mirror:
-  - a single character’s reaction
-  - a chaotic environment detail (security crawling / bathroom floor)
-  - an obvious “twist moment” expression
+6) **“Be Careful With Wishes | CJ7 | Snowman - Sia #edit #shorts”** (1:00) — *Maven-Edits*  
+   - **7,521,743 views** · **2,287 comments**  
+   - Topic/style: known IP + “warning” premise + music; **~60s** length
 
-### Length
-- Most are **10–25 seconds** in the dataset:
-  - 0:10, 0:14, 0:18, 0:19, 0:20, 0:21, 0:25  
-- This points to: **pick a moment that resolves fast** (set up in 0.5–1.5s, pay off by ~8–20s).
+7) **“Save them from the volcano! #animation #funny #interactive #meme #cute”** (0:25) — *pio the platypus*  
+   - **9,335,846 views** · **282,959 likes** · **3,862 comments**  
+   - Topic/style: disaster/mission wording + animation tags; **25s** length
+
+8) **“Why He Bent A Pipeline Into 1,000 Loops”** (2:04) — *Haze's Clips*  
+   - **12,989,846 views** · **308,150 likes** · **817 comments**  
+   - Topic/style: “specific curiosity/absurd engineering” title; longer than typical but still short (**~2:04**)
+
+### What they have in common (actionable for MotionVault)
+- **Title is basically the hook** (emotion/punchline/premise) — not descriptive plot.
+- **Very short runtimes** dominate: **10s–32s** (one clear outlier at ~2:04).
+- **Fandom tags appear** when relevant (**#marvel #mcu #avengersdoomsday** etc.).
+- **“Send/feel/sad/help” emotional framing** + a fast payoff.
+- **Caption-like punctuation**: emojis, quotes, all-caps, “😭🥀”, “🙏” (strong scannability on mobile).
 
 ---
 
-## Which titles/moments MotionVault should clip for YouTube Shorts (actionable)
-Because we *don’t* have scene-level metadata from the trending list (only titles/links), the best move is to target **the same narrative mechanics** and **franchise beats that match your niche**.
+## Anime/game focus: do we have enough “relevant fastest-rising clip” examples?
+From your provided dataset, **Gaming fastest-rising** is mostly **full trailers / long content** (e.g., “GTA 6…”, “Iron Man Official Reveal Trailer”, etc.), not Shorts-style clip edits—so I **can’t reliably extract short clip patterns for game-specific edits** from this particular fastest-rising list.
 
-### Clip targets by “mechanic” (use these as selection rules)
-1) **“Innocent intent → wrong outcome” (setup/payoff in <3s)**
-   - Examples to look for in movies/anime: a character hesitates to help → immediately becomes evidence/target/trap.
-   - Matching format to steal: **“X was just tryna help 🙏”** (but adapt to your fandom title text on-screen).
+However, the dataset does show one short-ish game video:
+- **“Fortnite Infinite | Official Launch Trailer”** (1:45) — *Fortnite*  
+  - **717,279 views** · **35,222 likes** · **2,755 comments**  
+  - This is still trailer-style, not montage/clip-edit style.
 
-2) **“How did he do that bro…💀” (instant impossible / power display)**
-   - Look for: one clean transformation, one sudden dodge/deflect, one “physics breaks” moment.
-   - Keep **single source stretches very short** (don’t run past the moment’s first reaction).
-
-3) **“Twist/betrayal line”**
-   - Matching format: **“Bro Dropped The Nice Guy Act😔”**
-   - Look for: masked reveal, villain monologue cut short, ally turns hostile.
-
-4) **“Franchise stakes line with hashtags”**
-   - Matching format: **“He will face the one who saved the universe #marvel … #mcu”**
-   - For Avengers/Marvel-adjacent movies: use *one* iconic line moment + tag 2–4 fandom terms.
-
-### Ani/game specific note (important)
-- Your provided live dataset contains **no “anime clips fastest-rising Shorts” list** and **no “game clip Shorts” list** with view/rise metrics.
-- However, your live search trend lists show general interest spikes like:
-  - **Avengers: Doomsday** appears in Wikipedia most-read (views list includes “Avengers: Doomsday”).
-  - Anime trend lists include **The Apothecary Diaries Season 3**, **Firefly Wedding**, **Tokyo Revengers: War of the Three Titans**, **One Piece**, **Overgeared**, etc.
-- Because I can’t verify which *specific episodes/moments* are driving Shorts, I’m not going to guess scene timestamps—your editor can instead pick the **most reactive moment** from current/near-current episodes and follow the mechanics above.
+**Bottom line:** For **game/anime clips**, we can lean on *title/hook* patterns from the Film & Animation winners above, and on anime “what people are following” from your AniList/MAL feeds (below), but we don’t have direct “game clip edits fastest-rising” examples in the provided view feed.
 
 ---
 
-## Title patterns to copy (ready-to-use templates)
-Use these exact structures with your own fandom/cast wording:
+## Anime to target (what’s trending right now in your feed)
+These are strong “people are actively following” candidates from AniList / MAL in your data:
+- **Black Clover Season 2** (RELEASING; ep 11 airs 2026-12-12)  
+- **The Apothecary Diaries Season 3** (RELEASING; ep 11 airs 2026-12-11)  
+- **Even the Student Council Has Its Holes!** (RELEASING)  
+- **ONE PIECE** (RELEASING; huge fan base / constant churn)  
+- **Cyberpunk: Edgerunners 2** (top airing right now in MAL list)
+- **Overgeared** (RELEASING)  
+(Also appearing: Tokyo Revengers arc, Firefly Wedding, etc.)
 
-1) **“[Character/Role] was just tryna [intent] 🙏”**
-2) **“How’d he do that bro…💀”** / **“He CLEARLY [statement] 😭”**
-3) **“Bro [did something shocking] 💀”**
-4) **“[He/They] dropped the [persona] act 😔”**
-5) **“He will face the one who [stated purpose] #fandom #tag”** (2–4 tags max)
-6) **“[Emotion reaction] + [what caused it]”** (short, punchy)
-
-**Length rule:** aim **10–25s** for first tests; if you need more, only go longer when there’s an unmistakable step-by-step payoff (like the “1,000 loops” example at 2:04).
+For Shorts: we’ll want **single-scene “beat” moments** (reveal, fight turn, emotional reversal), not long context.
 
 ---
 
-## Quick next step (so Claude can cut tomorrow’s Shorts)
-Send Claude a “clip brief” using:
-- **Pick 1 mechanic** from above (help→wrong outcome / impossible feat / betrayal twist / franchise stakes)
-- **Pick 1 fandom** (movie, one anime from AniList/MAL trending, or one game scene)
-- Provide: target **timecode window** you want to use (once you find it in your footage), and we’ll structure the cut to land the **final beat** for rewatch.
+## Titles / moments MotionVault should clip for YouTube Shorts (safe, general “beat” guidance)
+Because I don’t have scene-by-scene transcripts for those specific shows/games in your data, I’ll propose **clip targets by type of moment** that you can locate quickly in the source.
 
-If you want, tell me which 2–3 franchises MotionVault wants to prioritize this week (e.g., Marvel + One Piece + a specific game), and I’ll turn the templates into a shortlist of **exact “moment types”** to hunt for inside each.
+### 1) Black Clover S2 — clip types that usually win
+- **Fight power-up reveal** (the instant the transformation/ability locks in)
+- **One-liner + reaction shot combo** (character says something → cut to shocked face within 0.5–1.0s)
+- **Team-saving moment** (someone “just in time” hero beat)
+
+**Short edit structure:** 0.0–1.0s = on-screen claim (“He’s done.” / “This is over.” style), then 2–3 micro-stretches (each <4–6s), end on the impact.
+
+### 2) Apothecary Diaries S3 — emotional hook beats
+- **A mistaken assumption corrected** (the “wait… that’s not what it is” reveal)
+- **Clever observation moment** (someone pieces together what’s happening)
+- **A calm character moment that turns dangerous** (tone shift → reaction)
+
+### 3) Even the Student Council Has Its Holes! — comedic “gotcha”
+- **Absurd rule/plan reveal** (the premise lands)
+- **Instant escalation** (reaction + cutaway)
+- Keep it **10–25 seconds** like the fastest-rising Film & Animation examples.
+
+### 4) ONE PIECE (always) — use “fandom-recognizable beat”
+Without knowing the exact episode moment, prioritize:
+- **Signature stance / named attack start**
+- **Big reaction panel face close-up**
+- **Loss → comeback turn** (the “rewatch” moment is the comeback confirmation)
+
+### 5) Cyberpunk: Edgerunners 2 — high-emotion spikes
+- **Betrayal / trust break**
+- **“You’re not alone” rescue beat**
+- **Quick death/fate swing moment** (end the short on the confirmation frame)
+
+### 6) Game clips (general approach given missing “game clip edit” trend examples)
+Since your YouTube fastest-rising gaming list is mostly trailers/longform, the safest Shorts strategy is:
+- **Use official/trailer content only if it’s clearly permissible in your workflow** (you still must clip-transform, add narration, and keep it short).
+- Otherwise, pull from **your own recorded gameplay** (if available) or **publicly available gameplay footage you have rights to**.
+
+Clip types:
+- **Unexpected fail-to-win reversal** (people love “wait what?!”)
+- **Glitch/physics absurdity** (like the “1,000 loops” curiosity title style)
+- **Kill-confirm + reaction** (hit → face cam / subtitles)
+
+---
+
+## Title patterns to copy (from what’s winning in your data)
+Copy these structures closely:
+
+1) **“[Emotional directive] 🧡”**  
+   - Example: *Send this to your love 🧡*  
+   - Use for: heartfelt moments, loyalty, friendship beats.
+
+2) **“[Caption-like meme] 😭 / 🥀 / 🙏”**  
+   - Example: *Always That Hard Working Asian Guy 😭🥀*  
+   - Example: *Auntie was just tryna help 🙏*  
+   - Use for: character tropes + quick punchline.
+
+3) **All-caps + qualification:**  
+   - Example: *he CLEARLY speaks english…*  
+   - Use for: “obviousness” punchlines; makes people lean in.
+
+4) **“Be Careful With [X]” / warning format**  
+   - Example: *Be Careful With Wishes…*  
+   - Use for: cursed powers, risky decisions, high-stakes abilities.
+
+5) **Fandom + moment promise:**  
+   - Example: *He will face the one who saved the universe #marvel…*  
+   - Use for: prophecy/inevitable confrontation beats.
+
+6) **Mission/disaster premise:**  
+   - Example: *Save them from the volcano!*  
+   - Use for: rescues, escapes, “stop it!” moments in anime/action.
+
+---
+
+## Recommended MotionVault Shorts batch (ready-to-produce list)
+Target **6–8 Shorts** over the next posting window, prioritizing **10–30s**:
+
+- **Black Clover S2**: fight power-up reveal (end on the moment ability “activates”)
+- **Apothecary Diaries S3**: “mistaken belief → corrected by observation” (end on the face reaction)
+- **Even the Student Council Has Its Holes!**: comedic plan escalation (end on the instant “oh no”)
+- **ONE PIECE**: named attack start + shocked reaction close-up (end on the impact frame)
+- **Cyberpunk Edgerunners 2**: betrayal/trust break beat (end on the consequence)
+- **Game (if we can use owned footage)**: reversal fail-to-win moment (hook in first 1s with on-screen text)
+- **Game (if trailer footage is used permissibly)**: “absurd mechanic/physics curiosity” moment with a curiosity title like *Why he… 1,000 loops*-style
+
+If you want, paste 3–5 candidate movies/anime/game sources your editor is already working from this week (titles + which episodes/levels), and I’ll turn the above into **specific “clip windows”** (exact 0:00–0:32 structure) that match these winning patterns.

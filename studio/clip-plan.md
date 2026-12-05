@@ -1,76 +1,102 @@
-# Director (updated 2026-12-04)
+# Director (updated 2026-12-05)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Today’s 3 best clips (2026-12-04)
+## Today’s 3 best clip targets (2026-12-05)
 
-### Clip #1 — **GTA VI (Game)** *(make first: highest urgency + easiest “instant hook” + confirmed virality mechanics)*
-- **Platform:** **Both**
-- **Source:** *GTA VI* gameplay (NPC “game awareness” moment) — **episode/timestamp:** N/A (gameplay). *Rough timestamp:* **NPC freezes ~0:10–0:20** of the specific footage you have. **(Unsure until Claude selects a specific VOD/segment.)**
-- **Hook (0–2s):** **Extreme zoom** on an NPC’s sudden wide-eyed stare at “camera/HUD,” like they realized they’re in a game.
-- **2–4 unbroken stretches (story order):**
-  1. **0:02–0:11** NPC wide-eyed → slight model pause  
-  2. **0:11–0:18** Hard cut to a second NPC doing the same “freeze/reaction”  
-  3. **0:18–0:26** Third NPC reaction (bigger panic/phone/gesture)  
-  4. **0:26–0:33** NPC gets “glitchy” (fall/teleport/loop feel—whatever your footage supports)
-- **Biggest moment:** the **first NPC realizing it** (freeze + look-at-camera).
-- **Final beat (last ~4–6s):** **Quieter beat**: hold on NPC face for 1–2s, then **flash-text:** “NPCs figured it out…”
-- **Target length:** **32–38s**
-- **Mood:** meme-amused → glitch-uncanny
-- **Audio note:** **“Love Me Not” – Ravyn Lenae (slowed/reverb)** *if available* (high risk for business accounts, but it’s the dominant GTA edit sound).  
-  - If restricted: use a **similar slow R&B beat** (verify inside TikTok Creative Center first).
-- **On-screen text (minimal):**
-  - Start (frame 1): **“GTA 6 NPCs KNOW 😳”**
-  - End: **“This isn’t real…”** *(only if it matches the visible NPC behavior; don’t add dialogue cues if not present)*
+### Clip 1 (make **first**): Fortnite — “Out of Time” Chapter Finale live event (TODAY)
+**Platform:** both (TikTok + YouTube Shorts)  
+**Source title:** *Fortnite* (Chapter finale live event / “Infinite Season” reveal)  
+**Where in source (timestamp unsure):** ~final map flip / cinematic transition when the countdown hits 0 (pick exact in the event VOD within the last ~5–8 minutes). *Timestamp not provided in trends feed—Claude should locate by scrubbing.*
 
-**Why make first:** it’s the most **format-native** (instant reaction + “meta” edit), and we already have a clearly working trend mechanic + a specifically spotted sound candidate.
+**Hook (0–1.5s):**  
+- The **exact countdown hits zero** → **instant skybox/map flip** + first frame of the “new era” teaser.
 
----
+**2–4 unbroken stretches (story order, keep each stretch short):**  
+1) **Countdown-to-zero** (hold 2–3s max)  
+2) **Map/cinematic flip** (2–4s)  
+3) **Teaser reveal moment** (first-person / new era visual lock-in) (3–5s)  
+4) **Quick follow-up beat**: 1–2s of the new lobby/gameplay vibe (or the first iconic UI/skin tease frame)
 
-### Clip #2 — **One Piece (Anime)** *(transformation power reveal = “rewatch bait” evergreen)*
-- **Platform:** **Both**
-- **Source:** *One Piece* — **Ep 1181** (Trend Scout says upcoming Jan 2027; exact content may vary)  
-  - **Where in the story:** **Gear 5 activation / big transformation beat** (Trend Scout: ep 1180/1181).  
-  - **Timestamp:** **Unknown** (Claude should locate the exact transformation moment in the provided episode segment).  
-  - **(Unsure until the studio has the exact footage.)**
-- **Hook (0–2s):** **First frame of transformation**—Luffy’s “power spike” moment (face/eyes change or sudden aura shift).
-- **2–4 unbroken stretches (story order):**
-  1. **0:02–0:12** transformation animation (keep it tight: don’t drift before the eyes/aura peak)  
-  2. **0:12–0:22** instant montage within the same segment: quick-hit variations of the same transformation (eyes/aura/pose—still in sequence)  
-  3. **0:22–0:31** transition into the fight beat (first clean impact—avoid long continuous action stretches)
-- **Biggest moment:** the **peak transformation beat** (eyes/aura fully locked).
-- **Final beat:** **freeze-frame** on the peak + text **“ONE PIECE: The End is Nearer”** then **1-frame flash** of “1181” (or just “1181” if release date text is risky/incorrect).
-- **Target length:** **30–40s**
-- **Mood:** hyped, dramatic, “this is unreal”
-- **Audio note:** trending anime edit vibe—**choose a “slowed epic” track** only if it’s available in your sound library.  
-  - If you want to reuse the anime sound ecosystem from today: **piano/epic orchestral cue** (Sad/epic instrumental), *but verify in TikTok Creative Center first*.
+**Biggest moment:** the **skybox change + new era teaser first appearance** (the “new chapter starts now” visual).  
+**Final beat (last 3–4s):** freeze on the **new era frame** with bold text:  
+- “NEW SEASON STARTED ❄️➡️☀️” (text direction: match the actual visual change)  
+- Optional: quick “comment your main idea” caption text.
 
-**Note:** Because ep 1181 is “upcoming,” don’t force release-date claims unless the footage/metadata you have is confirmed.
+**Target length:** 30–40s  
+**Mood:** hype + “live right now” energy  
+**Audio note:**  
+- Use **Fortnite Infinite lobby music** if it’s available/cleared in TikTok Creative Center (rising signal, “official/loopable”).  
+- If not, use a **short, royalty-safe loop** with a similar punch (don’t use major-label songs suggested in the list).
+
+**Why make first:** live event pressure + “new season visual” is inherently rewatchable and creates immediate search intent; also Fortnite’s signals are strongest from today’s Trend Scout data.
 
 ---
 
-### Clip #3 — **The Apothecary Diaries S3 (Anime)** *(emotional “one last message / backstory reveal” format)*
-- **Platform:** **Both**
-- **Source:** *The Apothecary Diaries* — **Season 3 Ep 11** (Trend Scout says **drops Dec 11**, so today’s edit depends on whether you have access to Episode 11 footage—if not, use the closest available backstory-adjacent scene Claude can legally access)  
-  - **Where in the story:** **backstory reveal / trauma flashback** (Trend Scout: emotional payoff).  
-  - **Timestamp:** **Unknown**. Claude should pull the **single closest-to-backstory** emotional scene in available material. **(Unsure until verified footage.)**
-- **Hook (0–2s):** **silent close-up** (character tearful close face or mouth about to speak—no dialogue visible for the first beat).
-- **2–4 unbroken stretches (story order):**
-  1. **0:02–0:12** crying close-up → breath shake / eye gloss  
-  2. **0:12–0:22** backstory flashback sequence (keep each clip stretch short; but maintain *story order*)  
-  3. **0:22–0:31** resolution beat: character steadies / looks down then up
-- **Biggest moment:** the **backstory reveal** (the exact visual that “explains everything”).
-- **Final beat:** hold on the character’s face for **2s**, add **“Ep 11 drops Dec 11”** *only if you’re sure that’s correct from your actual source/episode page*.
-- **Target length:** **33–38s**
-- **Mood:** heartbreaking, quiet → catharsis
-- **Audio note:** **sad piano / lo-fi sad piano cover** (Trend Scout suggests this).  
-  - Use whatever is **business-account safe** in your sound library; don’t rely on blocked orchestral tracks.
+### Clip 2: The Apothecary Diaries Season 3 — Episode 11 (TODAY)
+**Platform:** both  
+**Source title:** *The Apothecary Diaries* (Season 3)  
+**Where in source (timestamp unsure):** **Episode 11**, Maomao’s **poison/puzzle deduction close-up** (exact timestamp not provided; Claude should locate the “solves it” face moment—usually 2–3 seconds with minimal dialogue).  
+*Notes:* Trends.md says the “deduction face” beat is the target.
+
+**Hook (0–1.5s):**  
+- Tight **close-up snap** on Maomao’s “I figured it out” face (start on the micro-expression, not the build-up).
+
+**2–4 unbroken stretches (in story order):**  
+1) **Deduction close-up** (2–4s) — let the expression land  
+2) **Her look shifts / realizes something** (2–4s) — keep it in one continuous take  
+3) **Cut to supporting proof visuals** (her hands / objects / poison context) (3–6s)  
+4) **End on the reaction-confirm** frame (the moment it becomes “solved”) (2–4s)
+
+**Biggest moment:** the **instant her deduction face registers** (emotion + clarity).  
+**Final beat (last 3–4s):**  
+- Freeze Maomao’s face + big text overlay:  
+  - “SHE GOT IT. 😳”  
+- Optional tiny “POISON? solved.” label (keep it minimal, readable).
+
+**Target length:** 30–40s  
+**Mood:** clever, calm-but-dangerous mystery  
+**Audio note:**  
+- Try the rising signal: **“Apothecary Diaries S3 ending theme” (music box / lo-fi)** *only if* it’s available in the TikTok Commercial Music Library / Creative Center.  
+- If not available, swap to a **royalty-free music box / lo-fi mystery** track with a gentle chime.
+
+**Why this one works today:** it’s a same-day episode opportunity and fits the Shorts “no dialogue needed” puzzle-beat format.
 
 ---
 
-## Production order & why
-1. **GTA VI NPC meta glitch (Clip #1)** — fastest to cut, most universally clickable, and already has a strong “meta reaction” editing structure + a likely cross-platform sound.
-2. **One Piece Gear 5 (Clip #2)** — massive evergreen fandom + transformation hooks; good for rewatch bait even if audio selection needs verification.
-3. **Apothecary Diaries Ep 11 backstory (Clip #3)** — high emotional share potential, but **only if the exact Episode 11 footage is accessible**; otherwise Claude should substitute with the nearest backstory moment you legally have.
+### Clip 3: Overgeared — Episode 11 (TODAY)
+**Platform:** both  
+**Source title:** *Overgeared*  
+**Where in source (timestamp unsure):** **Episode 11**, Grid’s **hammer-strike forge sequence** (timestamp not provided; Trend Scout cut target mentions “3–4 sec of sparks”—Claude should find the sparks/impact beat and start right on impact).  
 
-If you tell me what footage/segments Claude currently has on hand for **Ep 1181** and **Apothecary S3 Ep 11** (or what you can import today), I can tighten the “rough timestamp” parts from “unknown” to exact cut points.
+**Hook (0–1.5s):**  
+- The **first hammer strike / sparks burst**—start exactly on the flash so it feels instant.
+
+**2–4 unbroken stretches (in story order):**  
+1) **Hammer strike → first spark burst** (2–3s)  
+2) **Forge rhythm** (sequence of strikes; keep each segment <4–5s, but preserve continuity inside each) (6–10s total)  
+3) **Item “craft lock-in” moment** (UI glow / material stabilizing / transformation of the weapon) (5–8s)  
+4) **Grid’s close-up reaction** (the “it worked” confirmation) (2–4s)
+
+**Biggest moment:** the **forge impact + sparks escalation** that transitions into the **final “crafted item is ready” visual lock**.  
+**Final beat (last 3–4s):**  
+- Freeze on the finished item glow (or Grid’s eyes) + text:  
+  - “CRAFTED. ✅”  
+- Add one sharp sound effect pop right as the freeze hits.
+
+**Target length:** 30–40s  
+**Mood:** high-focus shonen crafting power-up  
+**Audio note:**  
+- Prioritize a **hype edit sound** that’s likely to be available/cleared (e.g., a royalty-free phonk-style if Creative Center has it).  
+- If “Montagem Taca Lanzo (alt/slowed)” is *not* cleared, use a **phonk instrumentals pack** (or any cleared beat) and match cuts to the kick.
+
+**Why this one works now:** it’s releasing today (anime/game fandom momentum) and the forge sequence naturally creates “hook → escalating beats → payoff freeze” without needing dialogue.
+
+---
+
+## Production order (what to cut first and why)
+1) **Fortnite finale** — live event timing + highest immediacy/search intent today.  
+2) **Apothecary Diaries** — solid “deduction face” beat; Shorts-friendly with minimal context.  
+3) **Overgeared** — strong action payoff; slightly more work to find the exact spark/finish transition, but still very cuttable.
+
+If you want, paste any exact episode timestamps Claude finds for (a) Maomao’s deduction face and (b) Grid’s sparks-to-item-finish transition, and I’ll tighten the plans to exact start/end frames.
