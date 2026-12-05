@@ -2,75 +2,80 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# MotionVault Growth & Monetization Check — 2026-12-04
+# MotionVault Growth & Monetization Coach — 2026-12-04
 
 ---
 
-## 1. Where we stand vs. money goals
+## 1. Where We Stand vs Money Goals
 
-| Program | Current | Requirement* | Gap |
-|---------|---------|--------------|-----|
-| **YouTube Partner Program (Shorts route)** | 0 subs, 84 total views (all-time) | 1,000 subs **AND** 10M valid public Shorts views in last 90 days | **Subs: 1,000** • **Views: ~10M/90d** |
-| **TikTok Creator Rewards** | 39 followers, ~2.6K views last 4 days | 10,000 followers **AND** 100K views in last 30 days **AND** videos ≥ 60 seconds | **Followers: 9,961** • **Views: ~97K/30d** • **Length: most clips < 60s** |
+| Platform | Current | Requirement* | Gap | Reality Check |
+|----------|---------|--------------|-----|---------------|
+| **YouTube Partner Program (Shorts)** | 0 subs · 84 total views | 1,000 subs **+** 10M Shorts views / 90 days | **1,000 subs · ~9.99M views** | At current pace (≈30 views/day), you'd hit 10M views in **~900 days**. Subs are the harder gate. |
+| **TikTok Creator Rewards** | 39 followers · ~2,400 views/30d (est. from last 10) | 10,000 followers **+** 100,000 views / 30 days | **9,961 followers · ~97,600 views** | Followers growing ~16/week → ~1.2 years at this rate. Views need 40× lift. |
 
-*Requirements change — confirm in each app’s monetization tab before you plan.
+\* **Requirements change** — confirm in-app today: YouTube Studio → Earn → Shorts monetization; TikTok Profile → Creator Tools → Creator Rewards.
 
-**Bottom line:** You’re pre-revenue on both. TikTok is closer on views velocity (≈650 views/day → ~19.5K/30d if sustained), but the **60-second minimum** for Creator Rewards is a hard block right now. YouTube needs subscriber momentum first.
-
----
-
-## 2. Three highest-impact actions for today
-
-### ① Post the **GTA VI** clip on **TikTok first at 11 AM–1 PM local** (peak gaming scroll), then YouTube Shorts 2 hrs later
-- **Hook (0–2s):** Extreme close-up Lucia’s face, sweat, text: “POV: The job was supposed to be easy…”
-- **Structure:** 5s calm walk → 5s trigger (sirens/tires) → **35s unbroken chase/heist stretch** → 5s cut-to-black on weapon draw. **Total ≈ 50s** — still short of 60s. **Add a 10s “aftermath” beat** (Lucia breathing, rear-view mirror glance, fade) to hit **≥ 60s** for Creator Rewards eligibility.
-- **Sound:** TikTok Commercial Library → search “phonk drift” → pick “Drift Phonk (KSLV Noh)” or similar **Commercial Use Allowed** track. Sync drop to chase start.
-- **Caption:** “Lucia didn’t sign up for this 😤 #GTA6 #GTAVI #Lucia #gamingedit”
-- **On-screen credit:** “Source: GTA VI” bottom-left, persistent.
-
-### ② Post the **Steel Ball Run “Spin”** clip on **TikTok at 7–9 PM** (anime fandom prime)
-- **Hook (0–2s):** Gyro mid-spin, motion blur, text: “The most aggressive cardio in anime history.”
-- **Structure:** 5s intro → **25s continuous spin/race stretch (no cuts)** → 5s impact → 5s freeze-frame pose → **10s “To Be Continued” hold** = **≈ 50s**. Extend the freeze-frame hold to **15s** with subtle zoom + caption “Wait for it…” to clear **60s**.
-- **Sound:** Commercial Library → “meme sound effects pack” → fast drum hit on each spin rotation, or royalty-free “Epic Orchestral” hit on pose.
-- **Caption:** “Gyro’s Spin > your gym routine 💀 #JoJo #SteelBallRun #GyroZeppeli #animeedit”
-- **Credit:** “Source: Steel Ball Run: JoJo’s Bizarre Adventure”
-
-### ③ Post the **Hunger Games “Manipulation”** clip on **YouTube Shorts at 12–2 PM** (movie-edit audience)
-- **Hook (0–2s):** Young Snow cold stare, text: “POV: You’re being manipulated.”
-- **Structure:** 5s polite Snow → **20s unbroken dialogue stretch (zoom slowly into eyes)** → 10s Lucy Gray reaction → 10s Snow dead stare → **5s hold on face** = **50s**. Add **10s silent black screen with white text** “He always wins.” → cut. **≈ 60s.**
-- **Sound:** YouTube Audio Library / TikTok Commercial Library → “lo-fi emotional piano” → “Rainy Night (Lofi Girl)” or similar cleared track.
-- **Title:** “Snow’s coldest scene 🧊 #HungerGames #SunriseOnTheReaping #CoriolanusSnow #shorts”
-- **Credit:** “Source: The Hunger Games” on screen.
-
-> **Cross-post rule:** TikTok first (algorithm favors native), then Shorts 2+ hrs later with native caption/hashtags. Don’t auto-repost watermarked.
+**Bottom line:** You're in the "prove the format works" phase, not the "scale to monetization" phase. Every upload must teach you what the algorithm rewards.
 
 ---
 
-## 3. One risk to fix — **TikTok videos under 60 seconds block Creator Rewards**
+## 2. Three Highest-Impact Actions for Today
 
-Every clip in your last 10 TikToks is 19–36s. The program **requires ≥ 60s**.  
-**Fix today:** Extend *each* of the three new clips to **60–65s** using the “aftermath/hold” beats above. Going forward, **plan every edit for 60–75s** — use longer unbroken stretches, not filler.
+### 🎯 Action 1 — Post the **GTA VI NPC Meta Glitch** (Clip #1) on **TikTok first, 11 AM–1 PM EST**
+- **Why:** Your best TikTok performer this week was *Saber Alter shattered Berserker* (550 views, 33 likes, 4 comments) — anime emotional beat. GTA VI NPC meta is the **only format-native gaming trend** with a proven sound (*Love Me Not* slowed) and a 6M-view reference clip.  
+- **Hook (frame 1):** Extreme zoom on NPC wide-eyed stare + text **"GTA 6 NPCs KNOW 😳"**  
+- **Structure:** 3 NPC reactions (0:02–0:26) → glitch fall (0:26–0:33) → hold face 1s → flash text **"This isn't real…"**  
+- **Sound:** Test *Love Me Not (slowed/reverb)* in TikTok Creative Center → Commercial Sounds. If greyed out, swap to **Montagem Taca Lanzo Alt (slowed)** — Brazilian funk remix, likely cleared.  
+- **Caption:** "NPCs just realized… 😭 #GTA6 #GTA6PC #ViceCity #NPC"  
+- **Post to YouTube Shorts 2 hrs later** (same file, different caption: "GTA 6 NPCs broke the fourth wall 🤯 #shorts #gta6")
 
-Secondary risk: **Reused-content flags** — you’re clipping official trailers/movies. Keep every single-source stretch **≤ 5s**, add transformative editing (zoom, text, sound design, commentary), and always burn in “Source: [Title]” on screen. If a clip gets limited, delete and re-cut shorter stretches.
+### 🎯 Action 2 — Post **One Piece Gear 5 Transformation** (Clip #2) on **YouTube Shorts at 4 PM EST**
+- **Why:** YouTube's fastest-rising Film & Animation shorts are **character power reveals** (Gojo eyes 1.7M, Luffy Gear 5 searches spiking). Your YouTube Shorts get 0 views — this format has the highest "rewatch bait" potential.  
+- **Hook (frame 1):** Luffy's eyes shift / aura spikes — **no lead-in, start ON the change**  
+- **Structure:** Transform (0:02–0:12) → rapid variation hits (0:12–0:22) → first clean impact (0:22–0:31) → freeze peak + text **"ONE PIECE: The End is Nearer"** → 1-frame "1181" flash  
+- **Sound:** Use **A-Wall – Credits (slowed)** piano intro for hook, drum entry at 0:13 for beats — verify in YouTube Audio Library or TikTok Creative Center first.  
+- **Caption:** "Luffy's power just got UNREAL 😤 #OnePiece #Gear5 #Luffy #animeedit"
+
+### 🎯 Action 3 — **A/B Test Hook Text** on the GTA VI Short (TikTok + YouTube)
+- **Test:** Duplicate the GTA VI edit, change **only the first-frame text**:
+  - Version A: **"GTA 6 NPCs KNOW 😳"** (meta humor)
+  - Version B: **"Wait… that NPC LOOKED AT ME 😨"** (POV horror)
+- **Post Version A now (Action 1).** Schedule Version B for **tomorrow 11 AM** same hashtags.  
+- **Measure:** 3-second retention rate + shares. Winner becomes your "hook template" for gaming clips.
 
 ---
 
-## 4. One metric to watch this week
+## 3. One Risk to Fix This Week
 
-**TikTok follower velocity** — you need **~330 followers/day** to hit 10K in 30 days.  
-- Current: +16 in 7 days (≈2.3/day).  
-- Target: **≥ 50/day** by end of week (shows content is breaking out of niche).  
-- Check daily in TikTok Analytics → Followers → “New followers” graph. If flat after 3 posts, pivot hook style or source IP.
-
----
-
-## If you haven’t set up yet (first-time checklist)
-
-- [ ] **YouTube Studio → Monetization** — verify YPP requirements card, set “Notify me when eligible.”
-- [ ] **TikTok → Creator Tools → Creator Rewards** — check eligibility banner, note exact follower/view counters.
-- [ ] **TikTok Commercial Library** — bookmark 3–5 “phonk drift,” “epic orchestral,” “lo-fi emotional” tracks you’ve confirmed *Commercial Use Allowed*.
-- [ ] **Clip template** — build a 60s timeline preset in CapCut/your editor: Hook (2s) → Stretch A (15s) → Stretch B (20s) → Payoff (10s) → Hold/Aftermath (13s) = 60s. Reuse daily.
+**YouTube Shorts reused-content / low-retention trap**  
+- **Evidence:** 32 Shorts in ~7 days, **84 total views**, most at **0 views**. Algorithm isn't distributing.  
+- **Likely causes:**  
+  1. Clips too long (29–60s) without retention spikes — Shorts needs **<35s** for higher loop rate.  
+  2. No transformative edit — straight scene uploads get flagged as "reused content."  
+  3. No on-screen text / hook in first 0.5s — viewers swipe before the beat.  
+- **Fix:**  
+  - **Cap every Short at 34s** (target 30–34s).  
+  - **Add 2–3 text overlays** (hook, beat label, rewatch cue) — proves transformative use.  
+  - **Cut on audio beats** — every transition must land on a downbeat.  
+  - **Check YouTube Studio → Content → Restrictions** for "Reused content" flags on any video.
 
 ---
 
-**Next run:** I’ll check follower velocity, which clip drove the most follows, and whether any hit 60s+ watch-time retention. Keep the notes.md updated with what worked.
+## 4. One Metric to Watch This Week
+
+**TikTok 3-second retention rate (per video)**  
+- **Where:** TikTok Creator Tools → Analytics → Video → "Average watch time" / "3-second video views"  
+- **Target:** **>30% 3-sec retention** on at least 2/3 new posts.  
+- **Why:** Your best TikToks (Saber Alter 550 views, Kirito 499 views) likely had 25–35% 3-sec retention. If GTA VI NPC edit hits **>40%**, double down on "NPC meta reaction" format. If <20%, hook failed — test Version B text tomorrow.
+
+---
+
+## Setup Checklist (if not done)
+- [ ] **TikTok Creative Center → Commercial Sounds** bookmarked on phone — verify every sound before Claude cuts.  
+- [ ] **YouTube Studio → Analytics → Advanced Mode** → filter "Shorts" → track "Average percentage viewed" per upload.  
+- [ ] **LinkMe / Linktree** on TikTok bio → points to YouTube channel (cross-pollinate the 39 followers).  
+- [ ] **Instagram Reels** — repost TikTok winners 24h later (same file, native caption). Currently 0 followers — free distribution.
+
+---
+
+**Next run:** Bring the 3-sec retention numbers for today's GTA VI post + YouTube Shorts avg % viewed. That's your compass.

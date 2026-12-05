@@ -2,85 +2,63 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Social Pack — 2026-12-04
+## Clip #1 — **GTA VI (Game)**
+**Captions (pick 1 per post)**
+1. NPCs just caught on… 😳 #GTA6  
+2. This is the moment it clicks for them.  
+3. Should NPCs “realize” they’re in a game?  
+4. The glitchy loop energy is unreal.
+
+**On-screen hook text (≤6 words)**
+- **“GTA 6 NPCs KNOW 😳”**
+
+**Hashtags (5–6)**
+- #GTA6 #GTA6PC #ViceCity #Lucia #GamingMemes #OpenWorld
+
+**YouTube Shorts title (≤60 chars)**
+- **GTA 6 NPCs Realized… 😳 (Game Awareness Moment)**
+
+**Best posting time (NYC, ET)**
+- **6:40 PM** — New York evenings usually catch peak scroll + gaming audience availability.
 
 ---
 
-## 1. GTA VI: "The Job Goes Wrong"  
-**Platforms:** TikTok & YouTube Shorts  
-**Audio:** "Drift Phonk" (KSLV Noh) — Commercial Library  
-**Source credit on screen:** Source: GTA VI
+## Clip #2 — **One Piece (Anime)**
+**Captions (pick 1 per post)**
+1. Gear 5 hit like a lightning strike ⚡️  
+2. Watch the eyes… that’s the real moment.  
+3. Is Gear 5 your favorite One Piece transformation? 👇  
+4. This transformation makes people rewatch instantly.
 
-### TikTok Captions
-1. Lucia’s face when the plan falls apart 😭 #GTA6  
-2. That silence before the sirens… you know what’s coming.  
-3. **What’s the first thing YOU do when a heist goes sideways?** 👇  
-4. Jason didn’t sign up for this chaos 💀
+**On-screen hook text (≤6 words)**
+- **“GEAR 5 ACTIVATED 😳⚡️”**
 
-### On-Screen Hook (≤6 words)
-**POV: The job was easy…**
+**Hashtags (5–6)**
+- #OnePiece #Gear5 #Luffy #Anime #Shonen #AnimeEdit
 
-### Hashtags (5–6)
-#GTA6 #GTAVI #gamingclips #heistgonewrong #phonk #fyp
+**YouTube Shorts title (≤60 chars)**
+- **Gear 5 Just Broke Reality… (One Piece)**
 
-### YouTube Shorts Title (≤60 chars)
-**GTA 6: When the Perfect Heist Collapses 💀**
-
-### Best Post Times (NY time)
-- **TikTok:** 7:00 PM — Evening scroll peak; gaming audience active after work/school.  
-- **YouTube Shorts:** 6:30 PM — Shorts feed refresh aligns with East Coast dinner browse.
+**Best posting time (NYC, ET)**
+- **5:15 PM** — Strong anime-fandom engagement window before late-night scroll.
 
 ---
 
-## 2. Steel Ball Run: "The Spin"  
-**Platform:** TikTok only  
-**Audio:** "Meme Sound Effects Pack" (fast drum hit) or "Epic Orchestral" — Commercial Library  
-**Source credit on screen:** Source: Steel Ball Run: JoJo's Bizarre Adventure
+## Clip #3 — **The Apothecary Diaries S3 (Anime)**
+**Captions (pick 1 per post)**
+1. That silence before the truth… 😔  
+2. The backstory hits DIFFERENT.  
+3. What scene made you feel the most in this arc?  
+4. One last message type of pain… 🥺
 
-### TikTok Captions
-1. Gyro’s cardio routine is literally lethal 💀 #JoJo  
-2. The Spin animation is unfair — that motion blur though.  
-3. **Which Stand ability would you actually want in real life?** 👇  
-4. "To Be Continued" hit different in 1890 🤌
+**On-screen hook text (≤6 words)**
+- **“Don’t say it… 😔”**
 
-### On-Screen Hook (≤6 words)
-**Most aggressive cardio in anime**
+**Hashtags (5–6)**
+- #ApothecaryDiaries #Anime #SadAnime #Emotional #LoFiSad #Otaku
 
-### Hashtags (5–6)
-#SteelBallRun #JoJosBizarreAdventure #animeedit #GyroZeppeli #TheSpin #animefyp
+**YouTube Shorts title (≤60 chars)**
+- **Apothecary Diaries Made Me Feel Everything…**
 
-### YouTube Shorts Title
-*N/A — TikTok only per plan*
-
-### Best Post Time (NY time)
-- **TikTok:** 8:00 PM — Anime fandom peaks late evening; high share/comment velocity on niche edits.
-
----
-
-## 3. The Hunger Games: "The Manipulation"  
-**Platform:** YouTube Shorts only  
-**Audio:** "Rainy Night" (Lofi Girl) or slow ominous piano — Commercial Library  
-**Source credit on screen:** Source: The Hunger Games
-
-### TikTok Captions
-*N/A — YouTube Shorts only per plan*
-
-### On-Screen Hook (≤6 words)
-**POV: You’re being manipulated**
-
-### Hashtags (5–6)
-#HungerGames #SunriseOnTheReaping #CoriolanusSnow #movieedit #psychologicalthriller #Shorts
-
-### YouTube Shorts Title (≤60 chars)
-**Young Snow’s Cold Stare Will Haunt You 😳**
-
-### Best Post Time (NY time)
-- **YouTube Shorts:** 12:00 PM — Lunch-break browse; movie-analysis shorts get strong CTR midday.
-
----
-
-## Quick Reminders for Owner
-- Verify each track in **TikTok Creative Center → Commercial Sounds** before posting.  
-- Keep source stretches **under 5 seconds** each (transformative).  
-- Add source credit text on screen (lower third, 2–3 sec).  
-- No leaked footage — only official trailer/repo clips.
+**Best posting time (NYC, ET)**
+- **7:25 PM** — Evening rewatch/share behavior tends to spike for emotional edits.
