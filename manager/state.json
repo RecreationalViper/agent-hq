@@ -1,1 +1,42 @@
-{}
+{
+ "handledRuns": {
+  "47120055459": {
+   "at": "2026-12-05T04:42:58.711Z",
+   "workflow": "Deep Researcher",
+   "category": "code-bug"
+  },
+  "47440636785": {
+   "at": "2026-12-05T04:42:56.229Z",
+   "workflow": "HQ Audit",
+   "category": "code-bug"
+  }
+ },
+ "prNotes": {},
+ "delegations": {
+  "424191771:code-bug": {
+   "count": 1,
+   "issue": 44,
+   "at": "2026-12-05T04:42:56.229Z",
+   "last": "2026-12-05T04:42:56.229Z"
+  },
+  "411181614:code-bug": {
+   "count": 1,
+   "issue": 45,
+   "at": "2026-12-05T04:42:58.711Z",
+   "last": "2026-12-05T04:42:58.711Z"
+  }
+ },
+ "hired": {},
+ "aiCalls": {
+  "2026-12": 2
+ },
+ "stats": {
+  "failures": 2,
+  "merged": 0,
+  "delegated": 2,
+  "hired": 0
+ },
+ "heartbeatSeen": {},
+ "heartbeatAt": "2026-12-05T04:43:07.421Z",
+ "lastRun": "2026-12-05T04:43:09.025Z"
+}
