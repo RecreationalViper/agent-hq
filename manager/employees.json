@@ -13,7 +13,16 @@
         "tools/",
         "scout/",
         "content/",
-        "reports/"
+        "reports/",
+        "researcher.mjs",
+        "run-agents.mjs",
+        "content-creator.mjs",
+        "trading-desk.mjs",
+        "ai-ask.mjs",
+        "ai-fallback.mjs",
+        "ai-gateway.mjs",
+        "ai-out.mjs",
+        "usage-log.mjs"
       ],
       "escalates": "any path outside the charter, any workflow/worker/manager edit, secrets, billing or external side effects"
     },
