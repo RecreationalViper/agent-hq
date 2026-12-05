@@ -88,17 +88,31 @@ export function looksLikeSecret(text) {
  }
 
 // ---------------------------------------------------------------- context for the AI
-async function candidateFiles(employee, policy, config) {
+async function candidateFiles(employee, policy, config, brief = "") {
   const tree = await gh(`/repos/${REPO}/git/trees/HEAD?recursive=1`).catch(() => null);
   const files = (tree?.tree || []).filter((t) => t.type === "blob").map((t) => t.path);
   const writable = files.filter((f) => mayWrite(f, employee, policy) && /\.(mjs|js|json|md|html|css|py)$/.test(f));
-  // Prefer small, recent, text-shaped files. Cap hard: this is a prompt, not a repo dump.
-  const picked = [];
-  for (const f of writable) {
-    if (picked.length >= (config.hire?.contextFiles || 6)) break;
-    if (f.startsWith("reports/") && f.endsWith(".md")) continue;
-    picked.push(f);
-  }
+  // Rank by relevance to the brief so the file the brief is about reaches the
+  // prompt. Tree order alone once buried tools/audit.mjs under unrelated files
+  // and the worker declined a brief it was chartered to fix.
+  const tokens = [...new Set(String(brief).toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 4))];
+  const score = (f) => {
+    const p = f.toLowerCase();
+    const stem = p.split("/").pop().replace(/\.[^.]+$/, "");
+    let s = 0;
+    for (const t of tokens) {
+      if (stem === t) s += 5;
+      else if (p.includes(t)) s += 2;
+    }
+    return s;
+  };
+  const ranked = writable
+    .filter((f) => !(f.startsWith("reports/") && f.endsWith(".md")))
+    .map((f, i) => ({ f, i, s: score(f) }))
+    .sort((a, b) => b.s - a.s || a.i - b.i)
+    .map((x) => x.f);
+  // Cap hard: this is a prompt, not a repo dump.
+  const picked = ranked.slice(0, config.hire?.contextFiles || 6);
   return { writable, picked };
 }
 
@@ -163,7 +177,7 @@ async function main() {
     }
   }
 
-  const { picked } = await candidateFiles(employee, policy, config);
+  const { picked } = await candidateFiles(employee, policy, config, brief);
   const context = [];
   for (const f of picked) {
     const text = await readFileText(f);
