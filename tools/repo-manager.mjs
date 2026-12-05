@@ -309,7 +309,7 @@ async function ensureLabel(name) {
   await gh(`/repos/${REPO}/labels`, { method: "POST", body: JSON.stringify({ name, color: "5319e7", description: "Filed by the Repo Manager" }) }).catch(() => null);
 }
 
-export function briefFor({ d, run, staff }) {
+export function briefFor({ d, run, staff, cfg }) {
   const who = staff.find((e) => e.id === d.employee) || staff[0];
   return [
     `**Filed by Repo Manager** after [run ${run.id}](${run.html_url}) failed.`,
@@ -328,7 +328,9 @@ export function briefFor({ d, run, staff }) {
     `- [ ] nothing under \`.github/\`, \`workers/\` or \`manager/\` is edited`,
     `- [ ] no secret appears in code, comments or the pull request`,
     ``,
-    `_Add \`agent:ready\` when this brief is good and a worker may start it._`
+    ((cfg?.delegate?.readyCategories || []).includes(d.category)
+      ? `_A worker starts on this brief automatically (category \`${d.category}\` is auto-ready). Remove \`agent:ready\` to pause it._`
+      : `_Add \`agent:ready\` when this brief is good and a worker may start it._`)
   ].join("\n");
 }
 
@@ -351,9 +353,18 @@ async function delegate(cfg, state, report, d, run, staff) {
   await ensureLabel(`${cfg.delegate.labelPrefix}ready`);
   const issue = await gh(`/repos/${REPO}/issues`, {
     method: "POST",
-    body: JSON.stringify({ title, body: briefFor({ d, run, staff }), labels: [label] })
+    body: JSON.stringify({ title, body: briefFor({ d, run, staff, cfg }), labels: [label] })
   }).catch(() => null);
   if (!issue) return null;
+  // Auto-ready categories (config delegate.readyCategories) start their worker
+  // immediately: the label is applied as its own call so the labeled event fires.
+  // Other categories still wait for the owner to add the label.
+  if ((cfg.delegate.readyCategories || []).includes(d.category)) {
+    await gh(`/repos/${REPO}/issues/${issue.number}/labels`, {
+      method: "POST",
+      body: JSON.stringify({ labels: [`${cfg.delegate.labelPrefix}ready`] })
+    }).catch(() => null);
+  }
   state.delegations[key] = { count: 1, issue: issue.number, at: new Date().toISOString(), last: new Date().toISOString() };
   report.delegated.push({ number: issue.number, url: issue.html_url, title, employee: who?.name || target });
   return issue;
