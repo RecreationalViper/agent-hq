@@ -15,7 +15,7 @@ export const hasGroqKey = () => Boolean(process.env.GROQ_API_KEY);
 export const hasCloudflare = () => Boolean(process.env.CLOUDFLARE_API_TOKEN && process.env.CLOUDFLARE_ACCOUNT_ID);
 // Any backup available? (Groq first, then Cloudflare Workers AI)
 export const hasOpenRouter = () => Boolean(process.env.OPENROUTER_API_KEY);
-export const hasGroq = () => ["POLLINATIONS_API_KEY", "MISTRAL_API_KEY", "SAMBANOVA_API_KEY", "CEREBRAS_API_KEY", "SILICONFLOW_API_KEY", "DEEPSEEK_API_KEY"].some((k) => process.env[k]?.trim()) || hasGroqKey() || hasCloudflare() || hasOpenRouter() || Boolean(process.env.NVIDIA_API_KEY?.trim()) || Boolean((process.env.REQUESTY_API_KEY || process.env.REQUESTY_KEY || "").trim());
+export const hasGroq = () => ["POLLINATIONS_API_KEY", "SAMBANOVA_API_KEY", "CEREBRAS_API_KEY", "SILICONFLOW_API_KEY", "DEEPSEEK_API_KEY"].some((k) => process.env[k]?.trim()) || hasGroqKey() || hasCloudflare() || hasOpenRouter() || Boolean(process.env.NVIDIA_API_KEY?.trim()) || Boolean((process.env.REQUESTY_API_KEY || process.env.REQUESTY_KEY || "").trim());
 
 async function call(path, init = {}) {
   const res = await gwFetch(BASE + path, { ...init, signal: AbortSignal.timeout(120000), headers: { Authorization: `Bearer ${process.env.GROQ_API_KEY}`, "Content-Type": "application/json" } });
@@ -249,10 +249,9 @@ export async function nvidiaChat(system, user, { json = false, temperature = 0.7
 
 
 // ---------- Extra free providers (each runs only if its key is set; all OpenAI-compatible) ----------
-// Mistral free plan, SambaNova free tier (keep no card linked), DeepSeek sign-up tokens, SiliconFlow free models,
+// SambaNova free tier (keep no card linked), DeepSeek sign-up tokens, SiliconFlow free models,
 // Cerebras (only if a key exists). Cohere's trial key is NOT used here: its terms forbid commercial use.
 const EXTRA = [
-  ["Mistral", "MISTRAL_API_KEY", "https://api.mistral.ai/v1", ["ministral-14b-latest", "ministral-8b-latest", "open-mistral-nemo"]],
   ["SambaNova", "SAMBANOVA_API_KEY", "https://api.sambanova.ai/v1", ["DeepSeek-V3.1", "gpt-oss-120b", "Meta-Llama-3.3-70B-Instruct"]],
   ["Cerebras", "CEREBRAS_API_KEY", "https://api.cerebras.ai/v1", ["gpt-oss-120b", "llama-3.3-70b"]],
   ["SiliconFlow", "SILICONFLOW_API_KEY", "https://api.siliconflow.com/v1", ["Qwen/Qwen3-8B", "Qwen/Qwen2.5-7B-Instruct", "Qwen/Qwen3-14B", "zai-org/GLM-4.5-Air", "openai/gpt-oss-20b"]],
@@ -284,12 +283,12 @@ function extraProvider([name, env, base, models]) {
 }
 export const extraProviders = EXTRA.map(extraProvider);
 
-// Backup chain used by every agent: Groq, NVIDIA, Mistral, SambaNova, Cerebras, Cloudflare, Requesty, OpenRouter (free models), SiliconFlow, DeepSeek.
+// Backup chain used by every agent: Groq, NVIDIA, SambaNova, Cerebras, Cloudflare, Requesty, OpenRouter (free models), SiliconFlow, DeepSeek.
 // A provider whose daily free allowance is used up is skipped for the rest of the run (allowances reset daily).
 const usedUp = new Set();
 const DAILY = /per day|daily|RPD|TPD|requests per day|tokens per day|quota|neurons|credits|insufficient/i;
 export async function groqChat(system, user, opts = {}) {
-  let chain = [["Groq", hasGroqKey, groqOnly], ["NVIDIA", hasNvidia, nvidiaChat], ...extraProviders.slice(0, 3), ["Cloudflare", hasCloudflare, cloudflareChat], ["Requesty", hasRequesty, requestyChat], ["OpenRouter", hasOpenRouter, openRouterChat], ...extraProviders.slice(3)].filter(([, has]) => has());
+  let chain = [["Groq", hasGroqKey, groqOnly], ["NVIDIA", hasNvidia, nvidiaChat], ...extraProviders.slice(0, 2), ["Cloudflare", hasCloudflare, cloudflareChat], ["Requesty", hasRequesty, requestyChat], ["OpenRouter", hasOpenRouter, openRouterChat], ...extraProviders.slice(2)].filter(([, has]) => has());
   // strong mode (Content Creator): NVIDIA's largest models before Groq's faster, smaller one
   if (opts.strong) chain = [...chain.filter(([n]) => n === "NVIDIA"), ...chain.filter(([n]) => n !== "NVIDIA")];
   // spread mode: each agent starts on a different provider (rotates daily), so every free allowance gets used
