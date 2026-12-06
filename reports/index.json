@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-06-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-06"
+  },
+  {
     "file": "2026-12-06-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-16-content.md",
     "agent": "content",
     "name": "Content Planner",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-seasonal.md",
-    "agent": "seasonal",
-    "name": "Seasonal Planner",
     "date": "2026-11-16"
   }
 ]

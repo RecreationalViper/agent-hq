@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
+    "https://dailysynapse.com/news/meta-releases-muse-spark-open-local-deployment/",
+    "https://www.tokenpost.com/news/technology/69631",
+    "https://dailysynapse.com/news/arcee-ai-400b-trinity-open-source-llm/",
+    "https://usethissi.beehiiv.com/p/steer-a-running-coding-agent-with-ai-sdk-7-1",
+    "https://devnews.news/news/languages/typescript-7-1-rc-import-attributes-in-ambient-modules-es2026-target-stable-in-two-weeks/",
+    "https://dailysynapse.com/news/microsoft-adds-fides-security-to-agent-framework/",
+    "https://mistral.ai/products/vibe/",
+    "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "https://www.int08h.com/post/how-cooked-are-your-keys/",
+    "https://theinference.org/article/together-ai-prices-stepfun-s-step-5-at-1-a-million-input-tokens-the-0-10-cache-line-is-the-margin",
+    "https://dailysynapse.com/news/open-weight-model-prices-fall-fastest-at-cheapest-endpoints/",
     "https://doitnews.cn/a/deepseek-v41-flash-open-source-inference-cost/",
     "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
     "https://imasters.com/front-end/vercel-releases-tinsel-alpha-free-stealth-model-for-coding-via-ai-gateway",
@@ -287,6 +301,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-05",
-  "lastNotion": "2026-12-05"
+  "lastRun": "2026-12-06",
+  "lastNotion": "2026-12-06"
 }
