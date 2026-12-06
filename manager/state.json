@@ -1,5 +1,15 @@
 {
  "handledRuns": {
+  "47577027788": {
+   "at": "2026-12-06T03:11:37.099Z",
+   "workflow": "HQ Audit",
+   "category": "code-bug"
+  },
+  "47577142528": {
+   "at": "2026-12-06T03:11:35.531Z",
+   "workflow": "Web Developer",
+   "category": "config"
+  },
   "47120055459": {
    "at": "2026-12-05T04:42:58.711Z",
    "workflow": "Deep Researcher",
@@ -14,29 +24,35 @@
  "prNotes": {},
  "delegations": {
   "424191771:code-bug": {
-   "count": 1,
+   "count": 2,
    "issue": 44,
    "at": "2026-12-05T04:42:56.229Z",
-   "last": "2026-12-05T04:42:56.229Z"
+   "last": "2026-12-06T03:11:37.099Z"
   },
   "411181614:code-bug": {
    "count": 1,
    "issue": 45,
    "at": "2026-12-05T04:42:58.711Z",
    "last": "2026-12-05T04:42:58.711Z"
+  },
+  "416469263:config": {
+   "count": 1,
+   "issue": 50,
+   "at": "2026-12-06T03:11:35.531Z",
+   "last": "2026-12-06T03:11:35.531Z"
   }
  },
  "hired": {},
  "aiCalls": {
-  "2026-12": 2
+  "2026-12": 4
  },
  "stats": {
-  "failures": 2,
+  "failures": 4,
   "merged": 0,
-  "delegated": 2,
+  "delegated": 3,
   "hired": 0
  },
  "heartbeatSeen": {},
- "heartbeatAt": "2026-12-05T21:59:58.810Z",
- "lastRun": "2026-12-05T22:00:01.657Z"
+ "heartbeatAt": "2026-12-06T03:11:44.906Z",
+ "lastRun": "2026-12-06T03:11:45.360Z"
 }
