@@ -100,7 +100,8 @@ for (const c of collections) {
 
   for (const dir of [c.files]) {
     if (!dir) continue;
-    if (!exists(dir.replace(/\/$/, ""))) bad("products", `${label} points at "${dir}" but that folder does not exist`);
+    // Finished paid PDFs are not kept in the public repo; a README in the folder is enough.
+    if (!exists(dir.replace(/\/$/, ""))) warn("products", `${label} points at "${dir}" but that folder does not exist — rebuild from products/fillable generators if you need to upload to Payhip`);
   }
   for (const img of [...(c.listingImages || []), c.previewUrl]) {
     if (!img) continue;
