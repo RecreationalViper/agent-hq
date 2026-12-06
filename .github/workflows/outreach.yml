@@ -19,6 +19,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      # Emails live in the private repo agent-hq-private. GH_DISPATCH_TOKEN is an
+      # existing secret (also used by the sales worker). A classic PAT with repo
+      # scope works as-is; a fine-grained PAT must also be granted access to agent-hq-private.
+      - name: Check out private contacts
+        uses: actions/checkout@v4
+        with:
+          repository: RecreationalViper/agent-hq-private
+          token: ${{ secrets.GH_DISPATCH_TOKEN }}
+          path: .private
+      - name: Require private contacts
+        run: |
+          if [ ! -f .private/churches.csv ]; then
+            echo "Missing .private/churches.csv. The Church Outreach workflow needs secret GH_DISPATCH_TOKEN to read RecreationalViper/agent-hq-private."
+            echo "If that token is a fine-grained PAT, grant it access to agent-hq-private. A classic PAT with repo scope already works."
+            exit 1
+          fi
       - name: Find church emails (Mondays also look for new churches)
         if: (github.event_name == 'schedule' && github.event.schedule == '17 14 * * 1-5') || inputs.mode == 'leads' || inputs.mode == 'discover'
         run: node tools/church-leads.mjs $( [ "$(TZ=America/New_York date +%u)" = "1" ] || [ "${{ inputs.mode }}" = "discover" ] && echo --discover )
@@ -46,6 +62,16 @@ jobs:
           GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
           GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
-      - name: Save
+      - name: Save public status list
         if: always()
         run: SAVE_STRATEGY="-X theirs" bash tools/save.sh "Church outreach update" outreach exa-usage.json
+      - name: Save private contacts
+        if: always()
+        run: |
+          if [ ! -d .private/.git ]; then echo "no private checkout; skipping"; exit 0; fi
+          git -C .private config user.name "${GIT_AUTHOR_NAME:-agent-hq-bot}"
+          git -C .private config user.email "${GIT_AUTHOR_EMAIL:-41898282+github-actions[bot]@users.noreply.github.com}"
+          git -C .private add -A
+          if git -C .private diff --cached --quiet; then echo "no private contact changes"; exit 0; fi
+          git -C .private commit -m "Church outreach contacts update"
+          git -C .private push
