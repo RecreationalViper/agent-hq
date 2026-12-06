@@ -2,7 +2,7 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Growth Coach — MotionVault (2026-12-05)
+# MotionVault Growth & Monetization Coach — 2026-12-05
 
 ---
 
@@ -10,67 +10,57 @@
 
 | Program | Current Requirements* | MotionVault Today | Gap |
 |---------|----------------------|-------------------|-----|
-| **YouTube Partner Program (Shorts route)** | 1,000 subs **AND** 10M valid public Shorts views in last 90 days | 0 subs · 94 total views (all-time) | **1,000 subs / 10M views** |
-| **TikTok Creator Rewards** | 10,000 followers **AND** 100K video views in last 30 days **AND** 18+ in eligible country | 39 followers · ~1,200 views last 7 days (est.) | **9,961 followers / ~98.8K views** |
+| **YouTube Partner Program (Shorts route)** | 1,000 subs **+** 10M valid public Shorts views in last 90 days | 0 subs, 94 total views (all-time) | **0% subs, ~0% views** |
+| **TikTok Creator Rewards Program** | 10K followers **+** 100K video views in last 30 days **+** videos ≥60s **+** 18+ & eligible region | 41 followers, ~3.5K views last 10 days (est.), most clips 23–61s | **0.4% followers, ~3.5% views, length risk** |
 
-\*Requirements change — **confirm in YouTube Studio → Earn and TikTok Creator Center → Rewards** before banking on them.
+\*Requirements change — **confirm in each app today** (YouTube Studio → Earn, TikTok Creator Center → Monetization).
 
-**Bottom line:** You’re pre-revenue on both. TikTok is closer on the *views* side (you’re getting 300–500/views per decent clip), but the follower gate is the real blocker. YouTube is essentially at zero.
+**Bottom line:** Neither program is close. The fastest path is TikTok followers → 10K unlocks Rewards *and* cross-posting to YouTube builds the Shorts view tally simultaneously.
 
 ---
 
 ## 2. Three Highest-Impact Actions for Today
 
-### 🎯 Action 1 — Post the **Fortnite “Out of Time” Finale** clip **first**, on **both platforms**, **before 18:00 local**
-- **Why:** Live event happened today → search intent peaks *now*. Fortnite lobby music is cleared (low copyright risk) and trending.
-- **Hook (0–1.5s):** Countdown hits **0 → instant skybox/map flip** (first frame of new era).
-- **Structure:** 4 unbroken stretches (countdown 2–3s → flip 2–4s → teaser reveal 3–5s → new lobby vibe 1–2s) = **30–40s**.
-- **Final beat (last 3–4s):** Freeze on new-era frame + bold text: **“NEW SEASON STARTED ❄️➡️☀️”**.
-- **Sound:** Fortnite “Infinite Season” lobby music (search in TikTok Creative Center → Commercial Library → Epic-approved).
-- **Post time:** TikTok **17:00–18:00**, YouTube Shorts **17:30** (stagger 30 min to catch both algorithm windows).
-- **Caption test:** “The map just flipped. 😱 What’s your drop spot new season? #Fortnite #ChapterFinale #OutOfTime”
+### 🎯 Action 1 — Post **Clip 1 (GTA 6 + Carly Rae Jepsen “Run Away With Me”)** FIRST, 11:00 AM EST
+- **Why:** Artist-reacting-to-own-song-in-game is a proven TikTok/Shorts viral loop (Consequence article dropped Dec 4). The hook is *already* trending.
+- **Hook (0–2s):** Hard smash to the exact chorus drop (“run away with me”) on the gear-shift → instant cut to Jepsen’s phone-screen reaction.
+- **Sound:** Use **“Love Me Not – Ravyn Lenae (Slowed)”** (rising sound #1 in `tiktok-sounds.md`) under the gameplay stretch; switch to the *actual* “Run Away With Me” chorus only for the 2-sec hook window (transformative, ≤2s).
+- **Caption:** “Carly Rae Jepsen just played her own song in GTA 6 😭🎮 #gta6 #carlyraejepsen #runawaywithme #gaming”
+- **Cross-post:** Same file to YouTube Shorts + Instagram Reels within 15 min.
 
-### 🎯 Action 2 — Cut & queue **Apothecary Diaries S3 Ep 11 “Deduction Face”** for **tonight 21:00** (TikTok) / **21:30** (Shorts)
-- **Why:** Episode airs 23:00 JST today → fans clip-hunt immediately. “Deduction face” = zero-dialogue, high-rewatch puzzle beat.
-- **Hook:** Tight close-up snap on Maomao’s **“I figured it out” micro-expression** (start *on* the face, not the buildup).
-- **Sound:** “Apothecary Diaries S3 ending theme (music box/lo-fi)” **if cleared** in Commercial Library; else royalty-free music-box loop.
-- **Final beat:** Freeze face + text **“SHE GOT IT. 😳”**.
-- **Length:** 30–40s. **Caption:** “Poison puzzle solved in 3 seconds. 🧪💀 #ApothecaryDiaries #Maomao”
+### 🎯 Action 2 — Post **Clip 2 (NPC Glitch + King For A Day frame-match)** at 7:00 PM EST
+- **Why:** Dual meta veins (NPC self-awareness + music-video recreation) both have 1M+ proof videos *this week* (`tiktok-formats.md` #3, `trends.md` #2).
+- **Hook (0–2s):** 1-sec NPC freeze-frame staring at camera → subtle glitch zoom.
+- **Sound:** Single **slowed phonk/glitch** track under both segments (avoids licensing flip). Sync the rooftop SMG fire to the loudest beat drop.
+- **Caption:** “NPC realized he’s in GTA 6… then Lucia recreated King For A Day 🤯 #gta6 #npc #kingforaday #piercetheveil”
 
-### 🎯 Action 3 — **A/B test two thumbnails/titles** on the Fortnite Short (YouTube only)
-- **Variant A (current):** “Welcome Back ANTHEM?! Iron Man Game Looks INSANE 🔥” — *generic, game-title first*.
-- **Variant B (test):** **“FORTNITE MAP FLIPPED LIVE 😱 New Season First Look”** — *event-specific, visual promise, caps on flip*.
-- **How:** Upload Short → wait 30 min → use YouTube Studio “Test & Compare” (if available) or delete/re-upload with Variant B at 18:30 if Variant A < 50 views. Track **CTR (impressions → views)** for first 2 hrs.
+### 🎯 Action 3 — **A/B test the hook frame** on Clip 1 via YouTube Shorts “Remix” feature
+- **How:** After Clip 1 goes live, use YouTube’s *Remix this Short* → “Cut” → make a 15s version that *starts* on the Jepsen reaction (no gameplay lead-in). Post as a second Short 2 hrs later.
+- **Metric to compare:** AVD (average view duration) & replay rate on the two versions. The winner tells you whether “reaction-first” or “song-drop-first” wins for this IP.
 
 ---
 
 ## 3. One Risk to Fix This Week
 
-**TikTok videos too short for Creator Rewards eligibility.**  
-- 7 of your last 10 TikToks are **23–34 seconds**. TikTok Creator Rewards *strongly prefers* **≥ 60 seconds** for RPM qualification (and the “watch time” signal that drives distribution).  
-- **Fix:** Extend **every clip to 50–60s** by adding:  
-  1. A 3–5s **context beat** before the hook (e.g., “POV: You load into the finale…”).  
-  2. A 5–8s **reaction/loop beat** at the end (freeze frame + text + sound pop + “Comment your main” CTA).  
-  3. Keep the *core montage* at 30–40s — just pad front/back.  
-- **Test:** Next 3 clips post at 55–60s; compare **avg. watch time** and **“For You” %** in TikTok Analytics after 48 hrs.
+**TikTok Creator Rewards requires videos ≥60 seconds.**  
+- 9 of your last 10 TikToks are 23–51s (per `social-stats.md` timestamps).  
+- **Fix:** Extend *every* new clip to **60–65s** — add a 3–5s “loop beat” (freeze on the most replayable frame + bass dip) and a 2s on-screen CTA (“Follow for Part 2 👇”). Keep the *story* at 30–40s; the extra seconds are pure loop/retention padding.
 
 ---
 
 ## 4. One Metric to Watch This Week
 
-**TikTok: “Average Watch Time per Video” (seconds) — target ≥ 25s on 55–60s clips.**  
-- Why: It’s the single strongest proxy for *algorithm push* and *Creator Rewards RPM*.  
-- Check: TikTok Creator Center → Analytics → Content → sort by “Avg. watch time” (last 7 days).  
-- If it’s < 15s on new clips → hook or pacing is failing; re-cut first 2 seconds.
+**TikTok 30-day rolling video views** (Creator Center → Analytics → Overview).  
+- **Target:** 10,000/week (puts you on pace for 100K/30d).  
+- **Why it matters:** It’s the *only* metric that gates Creator Rewards *and* correlates with follower growth. Check it every morning; if a single clip hits >5K in 24h, double-down on that IP/format next week.
 
 ---
 
-## Setup Checklist (if you haven’t already)
-- [ ] **YouTube Studio → Earn** — verify YPP requirements & set up 2FA (required for monetization).  
-- [ ] **TikTok Creator Center → Rewards** — confirm country eligibility & tax info.  
-- [ ] **TikTok Creative Center → Commercial Music Library** — save “Fortnite lobby music,” “A-Wall Credits (instrumental),” and any cleared phonk packs to a “MotionVault Safe Sounds” folder.  
-- [ ] **Linktree / link.me** — add “🔔 Turn on post notifications” CTA pointing to both TikTok & YouTube.
+## Quick Setup Checklist (if not done)
+- [ ] **YouTube Studio → Earn** → verify YPP progress bar is visible.  
+- [ ] **TikTok Creator Center → Monetization** → confirm “Creator Rewards” eligibility page loads (shows follower/view counters).  
+- [ ] **Link in bio** (`link.me/motionvaultclips`) points to a simple page with: “Best of GTA 6”, “Best of Anime”, “Best of Movies” playlists (YouTube) — drives session watch-time.
 
 ---
 
-**Next run:** Bring the Fortnite clip’s 2-hr CTR + avg. watch time, and the Apothecary clip’s first 4-hr views. We’ll double down on whichever format wins.
+**Next run:** I’ll compare the A/B hook test results and tell you which IP/format to triple-down on for the 10K follower sprint.

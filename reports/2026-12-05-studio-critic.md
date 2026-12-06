@@ -2,53 +2,36 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Studio Critic Review — 2026-12-05
+**Clip Review – Quick‑Score Sheet**
 
-## Clip 1: Fortnite "Out of Time" Chapter Finale
+| Clip | Hook Strength | Rewatch Value | Comment Bait | Copyright Risk* |
+|------|--------------|--------------|--------------|-----------------|
+| **1 – GTA 6 + Carly Rae Jepsen “Run Away With Me”** | **8** – song‑drop + real‑life reaction is an instant ear‑grab. | **7** – long drive montage is smooth but a single payoff; loop works. | **6** – asks “YES/NO?” but could use a stronger challenge (“Which line hit you hardest?”). | **9** – official gameplay + artist‑posted screen‑cap = safe. |
+| **2 – GTA 6 NPC glitch + “King For A Day” frame‑match** | **7** – 1‑sec NPC stare is punchy; the rooftop sync is a slower hook. | **8** – dual‑payoff (glitch + music‑beat) encourages rewatches to catch both moments. | **7** – question “Which payoff is better?” is good; could add a “Tag a friend who loves GTA memes.” | **9** – all from official gameplay; no copyrighted music if you use royalty‑free phonk. |
+| **3 – Violent Night 2 “Bad Santa” escalator stunt** | **6** – visual stunt is cool but hook is just a quick drop; no audio hook until later. | **6** – single 8‑sec stunt repeats; loop is okay but not as addictive as music‑driven edits. | **5** – CTA “Was this too much or perfect?” is weak; a “Drop a 🎅 if you’d love this in real life” would spark more comments. | **8** – theatrical footage is allowed for short, transformative use, but keep the clip < 10 s of any single shot to stay safe. |
 
-| Metric | Score | Notes |
-|--------|-------|-------|
-| **Hook strength** | **9/10** | Countdown-to-zero + instant skybox flip is a visual "now" moment nobody can scroll past. Live event = built-in urgency. |
-| **Rewatch value** | **8/10** | Viewers will loop to catch the exact frame the new season teaser appears. Freeze-frame text "NEW SEASON STARTED" gives a pause point. |
-| **Comment bait** | **7/10** | "Comment your main idea" is generic. Needs a specific, low-friction question. |
-| **Copyright risk** | **9/10** | Epic explicitly allows UGC use of lobby music. Gameplay footage from live event VOD is transformative montage. |
-
-**One change that matters most:**  
-Swap the final caption from *"comment your main idea"* to **"Drop your landing spot for the new map 👇"** — specific, game-relevant, answers in 2 seconds.
+\*Copyright risk is scored **10 = safest** (short, transformative, no full‑scene lifts).  
 
 ---
 
-## Clip 2: The Apothecary Diaries S3 Ep 11 — Maomao's Deduction
+### One‑Change Recommendations  
 
-| Metric | Score | Notes |
-|--------|-------|-------|
-| **Hook strength** | **6/10** | "Deduction face" close-up is strong *if* the expression actually changes. Risk: it's a static face hold. No movement = scroll risk. |
-| **Rewatch value** | **5/10** | Once you've seen the "aha" face, there's no visual puzzle to re-solve. No hidden detail to catch on loop. |
-| **Comment bait** | **6/10** | "Which clue did you spot?" assumes viewers caught clues in a 3-second clip. They didn't. |
-| **Copyright risk** | **5/10** | Toho/Netflix. Anime clips are high-risk. Music box ending theme = medium risk (check Commercial Library). 2–3 second stretches help but not enough. |
-
-**One change that matters most:**  
-**Add the poison visual BEFORE the face.** Structure: 0.5s poison vial/puzzle pieces → 1s Maomao's eyes snap to it → 1.5s deduction face. Now the viewer *solves it with her*. Rewatch to verify the clue.
-
-**Should this be dropped?**  
-**No, but it's the weakest of the three.** If Claude can't find a clear "clue → realization → face" sequence in the episode, **drop it** and make instead: **Black Clover S2 Ep 11 (airs Dec 12) — Asta's transformation lock-in moment.** Higher action, clearer visual payoff, stronger fandom momentum (AniList #2, score 809).
+| Clip | Change that will move the needle the most |
+|------|-------------------------------------------|
+| **1** | **Swap the 10‑12 s second gameplay stretch for a 4‑second close‑up of the lyric sync (gear‑shift + lyric on‑screen) and add a quick “text‑pop” “RUN AWAY!” overlay.** This tightens the hook, makes the loop more addictive, and boosts comment bait (people will type the lyric). |
+| **2** | **Add a split‑screen flash of the NPC glitch *and* the rooftop scream at the same beat (≈ 2 s before the end).** The visual coincidence creates a “wow” moment that forces viewers to replay to catch both sides. |
+| **3** | **Layer a short (≤ 2 s) royalty‑free “sleigh‑bell‑impact” sound on the escalator‑rail drop and end with a freeze‑frame of the axes + a bold text “❄️ HOLIDAY CHAOS ❄️”.** The audio punch turns the opening into a true hook and the text boosts comment bait. |
 
 ---
 
-## Clip 3: Overgeared Ep 11 — Forge Sequence
+### Drop / Replace Recommendation  
 
-| Metric | Score | Notes |
-|--------|-------|-------|
-| **Hook strength** | **8/10** | First hammer strike + spark burst on the downbeat = instant visual + audio sync. Phonk kick at 0:07 locks it. |
-| **Rewatch value** | **8/10** | Sparks escalation → item glow → Grid's eyes is a complete micro-arc. Viewers loop to track the craft progression. |
-| **Comment bait** | **7/10** | "What would you craft?" is okay. Better: **"Name the item before the glow hits ⚒️"** — gamifies the freeze frame. |
-| **Copyright risk** | **5/10** | Same anime risk as Clip 2. Phonk track "Montagem Taca Lanzo" = medium risk (check Commercial Library). |
+**Clip 3** is the weakest overall (lowest rewatch and comment scores, modest hook). It also competes with the very hot GTA 6 wave.  
 
-**One change that matters most:**  
-**Cut the "forge rhythm" middle stretch (6–10s) to 3 seconds max.** Current plan allows 6–10s of repetitive strikes — that's where retention dies. Keep: strike 1 → strike 2 (different angle) → item lock-in. Pace = hook.
+**Replace it with:** a **30‑second “Violent Night 2 – Santa vs Snowball Fight”** using the *opening snow‑ball barrage* (≈ 6 s) followed by a quick cut to a *reaction meme* (e.g., a TikTok “When you hear ‘Ho‑ho‑ho’ but it’s a gun”). This gives a stronger audio hook (the iconic “Ho‑ho‑ho” line) and a meme‑ready reaction, keeping the holiday‑action vibe but increasing rewatch value.
 
 ---
 
-## One-Line Verdict
+### One‑Line Verdict  
 
-**Cut Clip 1 (Fortnite) first — it's the only one with live-event urgency, lowest copyright risk, and a hook that demands immediate posting while the VOD is fresh.**
+**Cut Clip 3 first – replace it with a Santa‑voice meme edit – and push Clips 1 and 2 as the day’s main drops.**
