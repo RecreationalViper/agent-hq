@@ -1,12 +1,8 @@
 // Fills in missing websites and public office emails for outreach/churches.csv.
 // Website: Exa search (if missing). Email: the church's own site (home, contact, about pages), mailto links first.
 // Only emails on the church's own domain (or a clearly church-run address on its own site) are kept.
-import fs from "node:fs/promises";
 import { hasExa, search } from "../exa.mjs";
-
-const FILE = "outreach/churches.csv";
-const parse = (t) => { const [head, ...rows] = t.trim().split("\n"); const k = head.split(","); return rows.map((r) => { const v = r.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((x) => x.replace(/,$/, "").replace(/^"|"$/g, "").replace(/""/g, '"')); return Object.fromEntries(k.map((x, i) => [x, v[i] || ""])); }); };
-const csv = (rows) => { const k = [...new Set(rows.flatMap((r) => Object.keys(r)))]; return [k.join(","), ...rows.map((r) => k.map((x) => /[",]/.test(r[x] || "") ? `"${r[x].replace(/"/g, '""')}"` : (r[x] || "")).join(","))].join("\n") + "\n"; };
+import { load, save, hasEmails, maskEmail } from "./outreach-contacts.mjs";
 const SKIP = /directory|faithstreet|churchfinder|facebook|yelp|mapquest|guidestar|naicslist|churcheslist|learnofchrist|christianity\.com|patch\.com|wikipedia|youtube|instagram|linkedin|cvcc\.org|pewsearch|devout\.org|tripadvisor|findagrave/i;
 
 async function get(url) {
@@ -23,7 +19,11 @@ function emails(html, host) {
   return pool.sort((a, b) => rank(a) - rank(b));
 }
 
-const rows = parse(await fs.readFile(FILE, "utf8"));
+const { rows, source } = await load();
+if (!hasEmails(rows) && source === "outreach/churches.csv") {
+  console.log(`RESULT church leads: no private contact file (loaded ${source}). Check out RecreationalViper/agent-hq-private to .private/; nothing written`);
+  process.exit(1);
+}
 let filled = 0;
 
 // --discover (weekly): add Northeast Ohio churches whose own pages mention a Blue Christmas / Longest Night service.
@@ -63,7 +63,7 @@ for (const r of rows) {
     best = emails(await get(r.website.replace(/\/$/, "") + p), host);
     if (best.length) break;
   }
-  if (best[0]) { r.email = best[0]; filled++; console.log(`  ${r.name}: ${r.email}`); } else console.log(`  no email found: ${r.name} (${r.website})`);
+  if (best[0]) { r.email = best[0]; filled++; console.log(`  ${r.name}: ${maskEmail(r.email)}`); } else console.log(`  no email found: ${r.name} (${r.website})`);
 }
-await fs.writeFile(FILE, csv(rows));
+await save(rows);
 console.log(`RESULT church leads: ${filled} new emails, ${rows.filter((r) => r.email).length}/${rows.length} churches have one`);

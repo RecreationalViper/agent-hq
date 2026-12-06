@@ -5,20 +5,22 @@
 import fs from "node:fs/promises";
 import { accessToken, client } from "../gmail/sweep.mjs";
 import { report } from "../discord.mjs";
+import { load, save, hasEmails, maskEmail } from "./outreach-contacts.mjs";
 
-const FILE = "outreach/churches.csv";
 const PREVIEW = process.argv.includes("--preview");
 const ADDRESS = process.env.FUNNEL_MAILING_ADDRESS?.trim();
 const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());
-const parse = (t) => { const [head, ...rows] = t.trim().split("\n"); const k = head.split(","); return rows.map((r) => { const v = r.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((x) => x.replace(/,$/, "").replace(/^"|"$/g, "").replace(/""/g, '"')); return Object.fromEntries(k.map((x, i) => [x, v[i] || ""])); }); };
-const csv = (rows) => { const k = [...new Set(rows.flatMap((r) => Object.keys(r)))]; return [k.join(","), ...rows.map((r) => k.map((x) => /[",]/.test(r[x] || "") ? `"${r[x].replace(/"/g, '""')}"` : (r[x] || "")).join(","))].join("\n") + "\n"; };
 const b64url = (s) => Buffer.from(s, "utf8").toString("base64").replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 const encSubj = (s) => `=?UTF-8?B?${Buffer.from(s, "utf8").toString("base64")}?=`;
 
 const cfg = JSON.parse(await fs.readFile("outreach/config.json", "utf8"));
 const tpl = await fs.readFile("outreach/church-email.md", "utf8");
 const promos = (JSON.parse(await fs.readFile("products/collections.json", "utf8")).promos || []).filter((p) => p.until >= TODAY);
-const rows = parse(await fs.readFile(FILE, "utf8"));
+const { rows, source } = await load();
+if (!hasEmails(rows) && !PREVIEW) {
+  console.log(`RESULT outreach: no private contact file (loaded ${source}). Check out RecreationalViper/agent-hq-private to .private/; nothing sent`);
+  process.exit(1);
+}
 const queue = rows.filter((r) => r.status === "new" && /@/.test(r.email));
 
 function compose(r) {
@@ -35,7 +37,8 @@ function compose(r) {
 const day = new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" })).getDay();
 const batch = queue.slice(0, Number(cfg.perDay) || 5);
 if (PREVIEW || !cfg.approved) {
-  for (const r of batch.slice(0, PREVIEW ? 3 : 1)) { const m = compose(r); console.log(`--- To: ${r.email}\nSubject: ${m.subject}\n\n${m.body}\n`); }
+  const showEmail = process.stdout.isTTY && !process.env.GITHUB_ACTIONS;
+  for (const r of batch.slice(0, PREVIEW ? 3 : 1)) { const m = compose(r); console.log(`--- To: ${showEmail ? r.email : maskEmail(r.email)}\nSubject: ${m.subject}\n\n${m.body}\n`); }
   console.log(`RESULT outreach: ${cfg.approved ? "preview only" : "waiting for the owner's approval"}; ${queue.length} churches ready, ${rows.filter((r) => r.status === "sent").length} emailed so far`);
   process.exit(0);
 }
@@ -53,7 +56,7 @@ for (const r of batch) {
   await new Promise((res) => setTimeout(res, 40000 + Math.random() * 40000));
 }
 for (const r of rows) r.sent ??= "";
-await fs.writeFile(FILE, csv(rows));
+await save(rows);
 const left = rows.filter((r) => r.status === "new" && /@/.test(r.email)).length;
 console.log(`RESULT outreach: ${sent.length} sent (${sent.join(", ")}); ${left} left in the queue`);
 if (sent.length) await report("email-marketer", "⛪ Church outreach", `Emailed ${sent.length} church(es) about the Longest Night set: ${sent.join(", ")}. ${left} left. Replies land in the shop Gmail.`).catch(() => {});

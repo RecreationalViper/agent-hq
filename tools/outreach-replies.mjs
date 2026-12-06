@@ -3,10 +3,7 @@
 import fs from "node:fs/promises";
 import { accessToken, client } from "../gmail/sweep.mjs";
 import { report } from "../discord.mjs";
-
-const FILE = "outreach/churches.csv";
-const parse = (t) => { const [head, ...rows] = t.trim().split("\n"); const k = head.split(","); return rows.map((r) => { const v = r.match(/("([^"]|"")*"|[^,]*)(,|$)/g).map((x) => x.replace(/,$/, "").replace(/^"|"$/g, "").replace(/""/g, '"')); return Object.fromEntries(k.map((x, i) => [x, v[i] || ""])); }); };
-const csv = (rows) => { const k = [...new Set(rows.flatMap((r) => Object.keys(r)))]; return [k.join(","), ...rows.map((r) => k.map((x) => /[",]/.test(r[x] || "") ? `"${r[x].replace(/"/g, '""')}"` : (r[x] || "")).join(","))].join("\n") + "\n"; };
+import { load, save, hasEmails } from "./outreach-contacts.mjs";
 const decode = (d) => Buffer.from(d.replace(/-/g, "+").replace(/_/g, "/"), "base64").toString("utf8");
 function bodyText(part) {
   if (!part) return "";
@@ -16,7 +13,8 @@ function bodyText(part) {
   return "";
 }
 
-const rows = parse(await fs.readFile(FILE, "utf8"));
+const { rows, source } = await load();
+if (!hasEmails(rows)) { console.log(`RESULT outreach replies: no private contact file (loaded ${source}); cannot match replies to addresses`); process.exit(1); }
 const sent = rows.filter((r) => r.status === "sent" || r.status === "replied");
 if (!sent.length) { console.log("RESULT outreach replies: nothing sent yet"); process.exit(0); }
 const seen = JSON.parse(await fs.readFile("outreach/replies.json", "utf8").catch(() => "[]"));
@@ -46,5 +44,5 @@ for (const { id } of messages.reverse()) {
   seen.push(id); n++;
 }
 await fs.writeFile("outreach/replies.json", JSON.stringify(seen.slice(-500)) + "\n");
-await fs.writeFile(FILE, csv(rows));
+await save(rows);
 console.log(`RESULT outreach replies: ${n} new`);
