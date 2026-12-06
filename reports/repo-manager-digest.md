@@ -1,6 +1,6 @@
 # Repo Manager — weekly digest
 
-_2026-12-06 03:11 UTC_
+_2026-12-06 12:34 UTC_
 
 ## The week in the repo
 - Runs diagnosed: **4** · merged pull requests: **0**
@@ -15,9 +15,9 @@ _2026-12-06 03:11 UTC_
 - **Quartermaster** (`quartermaster`) — Review the org chart, stale employee tasks, stale PRs, repeated incidents and weekly metrics; suggest what to hire next. _(weekly:sun)_
 
 ## Open briefs
-- [#45](https://github.com/RecreationalViper/agent-hq/issues/45) [mechanic] Deep Researcher failed (code-bug) — 0d old
-- [#44](https://github.com/RecreationalViper/agent-hq/issues/44) [mechanic] Competitor Scout silent since 2026-11-24 (HQ Audit signal) — 0d old
+- [#45](https://github.com/RecreationalViper/agent-hq/issues/45) [mechanic] Deep Researcher failed (code-bug) — 1d old
+- [#44](https://github.com/RecreationalViper/agent-hq/issues/44) [mechanic] Competitor Scout silent since 2026-11-24 (HQ Audit signal) — 1d old
 
 ## Waiting on you
-- nothing
+- #51 Worker reads brief comments and excerpts oversized files — no "manager:merge" label
 
