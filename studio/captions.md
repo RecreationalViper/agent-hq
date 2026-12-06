@@ -1,67 +1,74 @@
-# Social Strategist (updated 2026-12-05)
+# Social Strategist (updated 2026-12-06)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Clip 1 — GTA 6 + Carly Rae Jepsen “Run Away With Me” reaction (sunset convertible + artist screen reaction)
-
-**TikTok Captions (pick 1)**
-1) “This song hitting in GTA 6 is unreal 😳💔”  
-2) “She reacted BEFORE the chaos… why is this perfect?”  
-3) “GTA 6 x ‘Run Away With Me’ = cinematic madness 🔥”  
-4) **Question:** “Would you drive away with the soundtrack too—YES or NO? 👇”
-
-**On-screen hook text (≤6 words)**
-- **“When the chorus hits in GTA”**
-
-**Hashtags (5–6)**
-- #gta6 #gtavi #carlyraejep sen #runawaywithme #edit #shorts
-
-**YouTube Shorts title (≤60 chars)**
-- **GTA 6 + Carly Rae Reaction: “Run Away With Me”**
-
-**Best time to post (NYC, New York time)**
-- **6:40 PM (local)** — evening commute + after-work scroll window.
+# Social Pack — 2026-12-06
 
 ---
 
-## Clip 2 — NPC breaks script + “King For A Day” rooftop frame-match (dual payoff)
+## 1️⃣ GTA VI – First Wanted-Level 5 Chase
 
-**TikTok Captions (pick 1)**
-1) “NPC glitched… then the frame-match went HARD 🔥”  
-2) “That stare moment felt like the game knew us 💀”  
-3) “Two different beats. Same energy. This is crazy.”  
-4) **Question:** “Which payoff is better: NPC glitch or rooftop scream? 👇”
+### TikTok Captions
+1. That spotlight hit different 🚁💥 #GTA6  
+2. First 5-star chase in early access and I’m not okay  
+3. **What would you do — ramp it or run it?** 👇  
+4. Vice City nights just got violent  
 
-**On-screen hook text (≤6 words)**
-- **“The NPC broke reality… wow”**
+### On-Screen Hook (6 words max)
+**SPOTLIGHT SLAMS. WANTED LEVEL 5.**
 
-**Hashtags (5–6)**
-- #gta6 #gtavi #gamingedit #edit #glitch #musicvideo
+### Hashtags
+#GTA6 #GTAVI #ViceCity #GamingClips #DriftPhonk #EarlyAccess
 
-**YouTube Shorts title (≤60 chars)**
-- **NPC Glitch + Rooftop Frame-Match (King For A Day)**
+### YouTube Shorts Title (≤60 chars)
+**GTA VI: First 5-Star Chase Ends in Mid-Air Flip**
 
-**Best time to post (NYC, New York time)**
-- **8:15 PM (local)** — later prime scroll tends to reward rewatch loops.
+### Best Post Time (NY / EST)
+- **TikTok: 9:30 AM** — Saturday morning scroll, gamers checking early-access clips before noon.  
+- **Shorts: 1:00 PM** — Weekend lunch-break peak for gaming Shorts; algorithm favors fresh uploads.
 
 ---
 
-## Clip 3 — Violent Night 2 “Bad Santa” escalator rail stunt (slide + dual candy-cane axes)
+## 2️⃣ Black Clover S2 – Asta’s Devil Union Activation
 
-**TikTok Captions (pick 1)**
-1) “Holiday chaos, but make it brutal 🎁🔥”  
-2) “This escalator rail slide is pure violence 😳”  
-3) “Axes up—this is the stunt you replay”  
-4) **Question:** “Was this too much or perfect? Be honest 👇”
+### TikTok Captions
+1. Asta said “hold my grimoire” 😤⚔️ #BlackClover  
+2. That Devil Union form is illegal  
+3. **Which power-up hit harder — this or Black Asta?** 👇  
+4. One swing. Entire battlefield gone.  
 
-**On-screen hook text (≤6 words)**
-- **“Escalator rail + double axes!”**
+### On-Screen Hook (6 words max)
+**GRIMOIRE BURSTS. DEVIL UNION AWAKENS.**
 
-**Hashtags (5–6)**
-- #violentnight2 #bad santa #holidaymovies #actionedit #stunt #shorts
+### Hashtags
+#BlackClover #BlackCloverAnime #Asta #DevilUnion #AnimeEdit #PowerUp
 
-**YouTube Shorts title (≤60 chars)**
-- **Violent Night 2: Escalator Rail Double Axes!**
+### YouTube Shorts Title (≤60 chars)
+**Black Clover S2: Asta’s Devil Union One-Shots the Field**
 
-**Best time to post (NYC, New York time)**
-- **5:30 PM (local)** — early evening for “movie hype” consumption before dinner.
+### Best Post Time (NY / EST)
+- **TikTok: 10:00 AM** — Anime Twitter/TikTok crowd active mid-morning Saturday; episode aired yesterday.  
+- **Shorts: 2:00 PM** — Post-lunch anime edit binge window; strong Shorts retention for power-up clips.
+
+---
+
+## 3️⃣ Overgeared – Tournament Clutch Finish
+
+### TikTok Captions
+1. 5 seconds left. Mesh said “watch this” 👑 #Overgeared  
+2. Rank 1 clutch finish. No notes.  
+3. **Seen a cleaner last-second counter? Drop the timestamp** 👇  
+4. Armor shattered. Crowd lost it.  
+
+### On-Screen Hook (6 words max)
+**0:05 LEFT. GOD-SKILL ACTIVATED.**
+
+### Hashtags
+#Overgeared #AnimeClutch #IsekaiAnime #TournamentArc #AnimeEdit #RankingEdit
+
+### YouTube Shorts Title (≤60 chars)
+**Overgeared Ep 12: Mesh’s 5-Second Clutch Win**
+
+### Best Post Time (NY / EST)
+- **TikTok: 7:30 PM** — Saturday night “one more episode” scroll; niche anime edits catch dedicated viewers.  
+- **Shorts: 8:00 PM** — Evening wind-down; ranking/clutch format loops well in Shorts feed.

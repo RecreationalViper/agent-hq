@@ -3,54 +3,54 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 32,550,642 views · 1,375,551/hr · 630,398 likes · 2,161 comments · 0:32
-- [Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran](https://youtu.be/3tayX5NRyxo) · xuezhenzhu · 11,468,771 views · 720,295/hr · 69,328 likes · 45 comments · 0:31
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 28,457,438 views · 550,693/hr · 516,594 likes · 748 comments · 0:10
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 57,585,058 views · 338,115/hr · 542,301 likes · 3,989 comments · 0:21
-- [I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts](https://youtu.be/sNcRBg6qbM0) · Nutshell Animations · 2,348,859 views · 332,342/hr · 52,109 likes · 528 comments · 0:20
-- [If Doom hurts his kid... #marvel #avengersdoomsday #mcu](https://youtu.be/W8LOGth5r4g) · Parkeredit · 11,583,950 views · 321,275/hr · 0 likes · 1,559 comments · 0:18
-- [Be Careful With Wishes | CJ7 | Snowman - Sia #edit #shorts](https://youtu.be/qMM18LaZU0Y) · Maven-Edits · 8,623,899 views · 315,726/hr · 0 likes · 2,449 comments · 1:00
-- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 19,618,053 views · 258,730/hr · 514,870 likes · 4,450 comments · 0:25
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 43,797,972 views · 1,043,598/hr · 749,578 likes · 2,510 comments · 0:32
+- [Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran](https://youtu.be/3tayX5NRyxo) · xuezhenzhu · 22,946,496 views · 670,423/hr · 111,507 likes · 77 comments · 0:31
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,062,595 views · 429,587/hr · 546,433 likes · 790 comments · 0:10
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 60,486,171 views · 320,683/hr · 563,498 likes · 4,226 comments · 0:21
+- [Dad knows his sons a little too well 😭🙏](https://youtu.be/00C1z8ioxSM) · ᴄᴀᴘ...ʜᴏᴏᴅ · 6,662,659 views · 308,180/hr · 57,719 likes · 86 comments · 0:19
+- [If Doom hurts his kid... #marvel #avengersdoomsday #mcu](https://youtu.be/W8LOGth5r4g) · Parkeredit · 14,411,028 views · 265,100/hr · 0 likes · 1,786 comments · 0:18
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 24,302,436 views · 258,182/hr · 630,248 likes · 5,345 comments · 0:25
+- [Senate Hearing Cold Open - SNL](https://youtu.be/D1G7MMopa0Y) · Saturday Night Live · 3,333,391 views · 218,644/hr · 70,301 likes · 3,176 comments · 7:35
 
 ## Film & Animation: short videos (3 min or less)
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 32,550,642 views · 1,375,551/hr · 630,398 likes · 2,161 comments · 0:32
-- [Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran](https://youtu.be/3tayX5NRyxo) · xuezhenzhu · 11,468,771 views · 720,295/hr · 69,328 likes · 45 comments · 0:31
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 28,457,438 views · 550,693/hr · 516,594 likes · 748 comments · 0:10
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 57,585,058 views · 338,115/hr · 542,301 likes · 3,989 comments · 0:21
-- [I Love You Mom 🥰 (Animation Meme) Anim: Mansurella #shorts](https://youtu.be/sNcRBg6qbM0) · Nutshell Animations · 2,348,859 views · 332,342/hr · 52,109 likes · 528 comments · 0:20
-- [If Doom hurts his kid... #marvel #avengersdoomsday #mcu](https://youtu.be/W8LOGth5r4g) · Parkeredit · 11,583,950 views · 321,275/hr · 0 likes · 1,559 comments · 0:18
-- [Be Careful With Wishes | CJ7 | Snowman - Sia #edit #shorts](https://youtu.be/qMM18LaZU0Y) · Maven-Edits · 8,623,899 views · 315,726/hr · 0 likes · 2,449 comments · 1:00
-- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 19,618,053 views · 258,730/hr · 514,870 likes · 4,450 comments · 0:25
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 43,797,972 views · 1,043,598/hr · 749,578 likes · 2,510 comments · 0:32
+- [Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran](https://youtu.be/3tayX5NRyxo) · xuezhenzhu · 22,946,496 views · 670,423/hr · 111,507 likes · 77 comments · 0:31
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,062,595 views · 429,587/hr · 546,433 likes · 790 comments · 0:10
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 60,486,171 views · 320,683/hr · 563,498 likes · 4,226 comments · 0:21
+- [Dad knows his sons a little too well 😭🙏](https://youtu.be/00C1z8ioxSM) · ᴄᴀᴘ...ʜᴏᴏᴅ · 6,662,659 views · 308,180/hr · 57,719 likes · 86 comments · 0:19
+- [If Doom hurts his kid... #marvel #avengersdoomsday #mcu](https://youtu.be/W8LOGth5r4g) · Parkeredit · 14,411,028 views · 265,100/hr · 0 likes · 1,786 comments · 0:18
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 24,302,436 views · 258,182/hr · 630,248 likes · 5,345 comments · 0:25
+- [He is so good.🔥#edit #shorts #foryou](https://youtu.be/4uILYOhadlI) · JJ_EditZ · 6,961,918 views · 215,037/hr · 307,522 likes · 663 comments · 2:44
 
 ## Gaming: fastest-rising
-- [GTA 6 Without Breaking Any Laws!](https://youtu.be/YJ6MBae2ODE) · MrBeast Gaming · 8,487,921 views · 910,599/hr · 144,723 likes · 6,970 comments · 42:34
-- [*NEW* FORTNITE OUT OF TIME LIVE EVENT RIGHT NOW!! INFINITE SEASON EVENT, NEW MAP, & MORE! (LIVE)](https://youtu.be/VY0wrNp9gEs) · Grxnt · 1,677,187 views · 486,553/hr · 6,834 likes · 3 comments · 528:31
-- [🔴LIVE! - *NEW* FORTNITE INFINITE SEASON OUT NOW!! NEW BATTLE PASS,  INFINITE SEASON & MORE!](https://youtu.be/7GbTq5P2-OE) · Pack A Puncher · 969,249 views · 392,123/hr · 5,741 likes · 6 comments · 326:02
-- [I Explored Beyond the Minecraft Nether](https://youtu.be/rRcSULCJcAI) · Wemmbu · 4,035,559 views · 336,807/hr · 275,678 likes · 54,159 comments · 239:51
-- [Marvel’s Iron Man | Official Reveal Trailer](https://youtu.be/qb2ngsLuFd8) · Marvel Entertainment · 19,256,131 views · 330,185/hr · 477,772 likes · 35,917 comments · 3:04
-- [BEAUTIFUL SATURDAY🎄😍](https://youtu.be/G_49RbExpBU) · Kai Cenat Live · 1,402,873 views · 242,287/hr · 12,399 likes · 173 comments · 142:20
-- [skibidi toilet 83 (part 3)](https://youtu.be/e07HktRsbKk) · skibidi · 6,610,528 views · 187,159/hr · 240,940 likes · 43,424 comments · 3:47
-- [[B] PGL Major Singapore 2026 - Stage 3 - Day 4](https://youtu.be/x1WY7pld6QA) · PGL · 1,796,975 views · 165,983/hr · 9,853 likes · 88 comments · 566:45
+- [Catching Hackers on BalSMP](https://youtu.be/fGMRSMuCawk) · KlingKlong · 3,456,786 views · 3,456,786/hr · 3,213 likes · 2 comments · 126:16
+- [GTA 6 Without Breaking Any Laws!](https://youtu.be/YJ6MBae2ODE) · MrBeast Gaming · 29,002,845 views · 1,049,846/hr · 341,825 likes · 12,923 comments · 42:34
+- [PGL Major Singapore 2026 - Stage 3 - Day 5](https://youtu.be/Rca6vZG6coc) · PGL · 2,350,451 views · 577,787/hr · 14,213 likes · 45 comments · 609:57
+- [I Explored Beyond the Minecraft Nether](https://youtu.be/rRcSULCJcAI) · Wemmbu · 7,817,462 views · 258,118/hr · 347,473 likes · 54,794 comments · 239:51
+- [🔴 LIVE! - FREE GOLD JONESY SKIN in FORTNITE! (Type !drops for info)](https://youtu.be/rhyyhCcujGs) · Typical Gamer · 3,623,767 views · 237,456/hr · 26,057 likes · 46 comments · 715:00
+- [GTA 6 Meme Olympics](https://youtu.be/ixIaF7JbsOw) · LazarBeam · 2,076,040 views · 123,313/hr · 41,645 likes · 810 comments · 19:23
+- [A puppet man controlled my DAD!](https://youtu.be/RZ9HlLsw-ds) · Xenost  · 808,634 views · 122,790/hr · 10,954 likes · 1,844 comments · 14:47
+- [Yeah, things are just looking really bad now.](https://youtu.be/QBuTt4yQbPk) · Phoenix SC · 566,142 views · 88,819/hr · 15,621 likes · 1,869 comments · 9:02
 
 ## Gaming: short videos (3 min or less)
-- [The Arena's First DISS TRACK ft. Barbarian King & Archer Queen](https://youtu.be/caAwNkm_9jE) · Clash Royale · 495,875 views · 43,822/hr · 20,868 likes · 791 comments · 0:59
+- [Hudson | New Hero Gameplay Trailer | Overwatch](https://youtu.be/XfKANGcZTtw) · PlayOverwatch · 1,330,703 views · 82,563/hr · 41,324 likes · 3,342 comments · 2:25
 
 ## Entertainment: fastest-rising
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 118,563,546 views · 1,450,592/hr · 1,621,734 likes · 23,431 comments · 0:57
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 32,550,642 views · 1,375,548/hr · 630,398 likes · 2,161 comments · 0:32
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 92,762,393 views · 730,731/hr · 579,915 likes · 0 comments · 0:21
-- [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 | Cadel and Mia #funny #couple #shorts](https://youtu.be/m53wd81ZskM) · Cadel and Mia · 11,294,601 views · 685,091/hr · 143,480 likes · 12,177 comments · 0:11
-- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 16,631,673 views · 597,965/hr · 181,108 likes · 2,059 comments · 0:17
-- [She Had Some Scores To Settle😔✌️](https://youtu.be/e8-wWDnP9Uk) · Zynkster · 18,462,669 views · 590,299/hr · 257,232 likes · 760 comments · 0:16
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 28,457,438 views · 550,693/hr · 516,594 likes · 748 comments · 0:10
-- [You can NEVER predict your next scroll 🫩](https://youtu.be/LtlSG6FJ_7k) · Patrack · 4,611,688 views · 407,497/hr · 144,402 likes · 2,067 comments · 0:11
+- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 141,311,017 views · 1,412,557/hr · 1,852,562 likes · 25,875 comments · 0:57
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 43,797,972 views · 1,043,595/hr · 749,578 likes · 2,510 comments · 0:32
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 138,855,367 views · 955,980/hr · 822,578 likes · 0 comments · 0:21
+- [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 | Cadel and Mia #funny #couple #shorts](https://youtu.be/m53wd81ZskM) · Cadel and Mia · 18,192,822 views · 522,920/hr · 224,579 likes · 20,121 comments · 0:11
+- [She Had Some Scores To Settle😔✌️](https://youtu.be/e8-wWDnP9Uk) · Zynkster · 22,185,852 views · 447,463/hr · 284,091 likes · 869 comments · 0:16
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,062,595 views · 429,587/hr · 546,433 likes · 790 comments · 0:10
+- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 18,256,161 views · 395,855/hr · 195,117 likes · 2,205 comments · 0:17
+- [You can NEVER predict your next scroll 🫩](https://youtu.be/LtlSG6FJ_7k) · Patrack · 9,557,688 views · 322,659/hr · 231,244 likes · 3,444 comments · 0:11
 
 ## Entertainment: short videos (3 min or less)
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 118,563,546 views · 1,450,592/hr · 1,621,734 likes · 23,431 comments · 0:57
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 32,550,642 views · 1,375,548/hr · 630,398 likes · 2,161 comments · 0:32
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 92,762,393 views · 730,731/hr · 579,915 likes · 0 comments · 0:21
-- [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 | Cadel and Mia #funny #couple #shorts](https://youtu.be/m53wd81ZskM) · Cadel and Mia · 11,294,601 views · 685,091/hr · 143,480 likes · 12,177 comments · 0:11
-- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 16,631,673 views · 597,965/hr · 181,108 likes · 2,059 comments · 0:17
-- [She Had Some Scores To Settle😔✌️](https://youtu.be/e8-wWDnP9Uk) · Zynkster · 18,462,669 views · 590,299/hr · 257,232 likes · 760 comments · 0:16
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 28,457,438 views · 550,693/hr · 516,594 likes · 748 comments · 0:10
-- [You can NEVER predict your next scroll 🫩](https://youtu.be/LtlSG6FJ_7k) · Patrack · 4,611,688 views · 407,497/hr · 144,402 likes · 2,067 comments · 0:11
+- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 141,311,017 views · 1,412,557/hr · 1,852,562 likes · 25,875 comments · 0:57
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 43,797,972 views · 1,043,595/hr · 749,578 likes · 2,510 comments · 0:32
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 138,855,367 views · 955,980/hr · 822,578 likes · 0 comments · 0:21
+- [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 | Cadel and Mia #funny #couple #shorts](https://youtu.be/m53wd81ZskM) · Cadel and Mia · 18,192,822 views · 522,920/hr · 224,579 likes · 20,121 comments · 0:11
+- [She Had Some Scores To Settle😔✌️](https://youtu.be/e8-wWDnP9Uk) · Zynkster · 22,185,852 views · 447,463/hr · 284,091 likes · 869 comments · 0:16
+- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,062,595 views · 429,587/hr · 546,433 likes · 790 comments · 0:10
+- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 18,256,161 views · 395,855/hr · 195,117 likes · 2,205 comments · 0:17
+- [You can NEVER predict your next scroll 🫩](https://youtu.be/LtlSG6FJ_7k) · Patrack · 9,557,688 views · 322,659/hr · 231,244 likes · 3,444 comments · 0:11

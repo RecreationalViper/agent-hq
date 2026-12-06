@@ -1,66 +1,105 @@
-# TikTok Format Watcher (updated 2026-12-05)
+# TikTok Format Watcher (updated 2026-12-06)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Edit Formats Working Right Now (2026-12-05)
+## TikTok/Shorts Edit Formats That Look Like They’re Working (Dec 2026)
 
-Based on live scanner data from the last 24–48 hours. Each format includes: **what makes it work**, **a MotionVault-ready example with a specific title**, and **the source video proving traction**.
-
----
-
-## 1. Serialised “In This World…” Lore Edits
-**What makes it work**  
-A single creator (Mythology Edits) drops *episode-style* 30–40 s edits that each reveal one surreal rule of the setting (“In this town the moon kills people”, “In this town love makes you taller”). Viewers binge the series; each Short ends on a hook that demands the next part.  
-**MotionVault example**  
-**Vinland Saga / Thorfinn** – “In this world, a warrior’s tears turn to steel” → cut to Thorfinn’s silent weeping after Arnheid’s death (ep 22), slow zoom, ultra-slowed “Love Me Not” instrumental. Title card: *Part 1/5*.  
-**Source**  
-Mythology Edits – [“In this town you have your clone”](https://youtu.be/qjarNGcn8Wk) 6.2 M views · [“moon kills people”](https://youtu.be/t-L7vbJ-KeM) 2.8 M · [“love makes you taller”](https://youtu.be/nM2QqraAKng) 1.8 M (all 1–2 Dec)
+> Notes: I’m basing “working” mostly on recurring Shorts edit patterns + what’s already getting traction on YouTube Shorts from the provided last-7-days list (no extra trend claims beyond that). I can’t verify live TikTok trends from here.
 
 ---
 
-## 2. “ZANY ALT VERSION (ULTRA SLOWED)” Velocity Edits
-**What makes it work**  
-Take a high-energy fight, re-time every hit to a *slowed + pitch-shifted* phonk/alt track, add motion-blur velocity ramps on impact frames. The “ALT VERSION” label signals a deliberate remix, not just a slow-mo. JJK Hakari’s domain expansion is perfect—repetitive hand signs become rhythmic.  
-**MotionVault example**  
-**Jujutsu Kaisen S2 – Hakari vs Kashimo** – re-cut domain expansion hand-signs to **Kami弟’s “ZANY ALT VERSION” sound** (or similar slowed phonk), 3 velocity ramps, final frame freezes on “IDLE DEATH GAMBLE” kanji.  
-**Source**  
-Kami弟 – [HAKARI EDIT | ZANY ALT VERSION (ULTRA SLOWED)](https://youtu.be/PQO2t6ZTpfg) 5.6 M views (1 Dec)
+### 1) **“The moment when…” story-beat caption (single-scene unbroken stretch)**
+- **What makes it work:** Hook text tells viewers *exactly* what payoff they’ll get; edits follow story order in a mostly continuous beat so the audience stays through the punchline.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *Black Clover Season 2*  
+  **Edit idea:** Use a continuous escalation moment (fight starts → near-loss → sudden turn). Overlay:
+  - “THE MOMENT WHEN he stops playing”
+  - then “and the room changes.”
+  End on the hit/realization face reaction.
+- **Source link (example from provided data):**  
+  YouTube Shorts “movie edit” examples show this pacing style; closest match in the list:  
+  https://youtu.be/y1MCwrQN_As
 
 ---
 
-## 3. NPC / Character Self-Awareness Meta Twist
-**What makes it work**  
-A background character or NPC *breaks the fourth wall* realising they’re in a game/movie. The edit builds a mini-narrative in 30 s: normal gameplay → glitch → character looks at camera → existential line. Works because GTA 6 hype is peaking (UK + Brazil trends).  
-**MotionVault example**  
-**GTA 6 (trailer/leaked gameplay clips)** – Lucia’s diner NPC drops a tray, freezes, whispers “We’re just content for them,” camera pushes into her eye, smash cut to “GTA VI” logo. Use only official trailer footage + Rockstar’s submitted archive clips (National Library drop).  
-**Source**  
-Nintendo OG – [“An NPC in GTA 6 REALIZED that he's in a game”](https://youtu.be/03Bt4V5Bgno) 6.4 M views (29 Nov)
+### 2) **Ranking edits (“Top 5 / Number 1…”) with fast cut-to-confirmation**
+- **What makes it work:** Viewers rewatch to catch where “their” pick ranks; text scoreboard framing makes it feel like a game.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *Overgeared* (anime)  
+  **Edit idea:** “RANKING: 5 times the MC was DONE.”  
+  For each rank: 0.3–0.8s clip → big on-screen rank (“#5”, “#4”…). Final beat: “#1” lands on the most emotional/quiet-to-hype transition.
+- **Source link (example from provided data):**  
+  Ranking format example in the list:  
+  https://youtu.be/WcKSvM_HZ-I
 
 ---
 
-## 4. “Bro Thought X Was Weak” Power-Reveal Beats
-**What makes it work**  
-Set up underestimation (“Bro thought Goku was just a weak mortal”) → hard cut to the *exact frame* the power flips (aura burst, eye change, music drop). The caption *is* the hook; the edit delivers the payoff in <2 s.  
-**MotionVault example**  
-**Dragon Ball Daima (ep 10–11)** – “Bro thought Mini-Goku couldn’t go Ultra Instinct” → cut to Daima ep 10 UI sign glow, bass drop on *new* Daima OST.  
-**Source**  
-Zx Anime World – [“Bro Thought Goku Is Just A Weak Mortal!”](https://youtu.be/1Uv0Ig80BaE) 5.3 M views (1 Dec)  
-*Also:* kenrey Ke – [“Robin Hood possesses the power of a protagonist!”](https://youtu.be/VanN-grvbt0) 5.6 M views (1 Dec)
+### 3) **Side-by-side comparison (“Before/After” transformation)**
+- **What makes it work:** Visual contrast is instant—no explanation needed. Works great with costume/stance/power-up changes.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *One Piece*  
+  **Edit idea:** “BEFORE VS AFTER that decision.”  
+  Left: hesitant/losing panel mood. Right: power-up / resolve moment. Keep each side to short unbroken chunks, then sync them on the final “turn.”
+- **Source link (example from provided data):**  
+  Comparison-style is common across many “edit” channels, but the provided list didn’t include an explicit before/after label. If you want, I can propose a template script without a source link.
 
 ---
 
-## 5. Emotional Character Beat + Slowed Sad Song (One-Stretch Rule)
-**What makes it work**  
-One unbroken 8–12 s clip of a quiet character moment (no jump cuts), paired with a *slowed female vocal* (Ravyn Lenae “Love Me Not”, A-Wall “Credits”). The stillness makes viewers rewatch to catch micro-expressions.  
-**MotionVault example**  
-**The Apothecary Diaries S3 – Maomao tasting poison for Jinshi** (ep 11 airs 11 Dec) – single wide shot, her face cycles fear → resolve → smirk, slowed “Love Me Not” chorus. Title on screen: *Kindness Costs Nothing*.  
-**Source**  
-Rusher – [“It's Just a Game, Right? 💔 | GTA 6 Edit | Love Me Not”](https://youtu.be/F4A--SFvrKM) 5.8 M views (29 Nov)  
-DA3X-9 – [“Yuji UG Edit ❤️ Kindness Costs Nothing”](https://youtu.be/sQqWVVUnQrc) 3.9 M views (30 Nov)  
-Clintbruh – [“THORFINN Edit 😭💔 | A-Wall Credits”](https://youtu.be/O0kpY0IrKlU) 1.8 M views (1 Dec)
+### 4) **POV text overlays (“POV: you thought it was over…”) + micro-reactions**
+- **What makes it work:** POV captions create personal identification; pairing POV lines with quick character face/impact reactions boosts retention.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *Dragon Ball Super: Beerus*  
+  **Edit idea:** Use a “power reveal / silence” build. Overlay:
+  - “POV: you said ‘he won’t do it’”
+  - “(he does it)”
+  End on a stunned reaction shot.
+- **Source link (example from provided data):**  
+  A Shorts pattern that matches POV/relationship captions:  
+  https://youtu.be/botSPXWQXUg
 
 ---
 
-## 6. “Looks Like a Hollywood Movie” Cinematic Game Showcases
-**What makes it work**  
-Pure eye-candy: 4K gameplay framed like a trailer—letterbox, color grade, zero HUD, slow dolly moves. Caption
+### 5) **Phonk / “cinematic slowed” beat edits with an end-rewatch hook**
+- **What makes it work:** Slowed + bass-heavy audio makes impacts feel bigger; the last 1–1.5 seconds are treated like the “payoff trailer,” increasing replays.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *Cyberpunk: Edgerunners 2* (or any high-emotion sci-fi anime moment you have licensed access to)  
+  **Edit idea:** Build with low energy → speed up text overlays during the escalation → final slowed hit on the most devastating line delivery (no need to show dialogue—just expression + impact).
+- **Source link (example from provided data):**  
+  “Super Slowed” movie edit example:  
+  https://youtu.be/Y8U7W9uA-wo
+
+---
+
+### 6) **“Possessed by the protagonist” / “He took it personally” meme-story framing**
+- **What makes it work:** It’s a punchy personality description that viewers immediately get; it turns plot events into a meme identity.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *The Hunger Games: Sunrise on the Reaping*  
+  **Edit idea:** Caption timeline:
+  - “HE TAKES IT PERSONALLY 💀”
+  - show the moment someone crosses the line
+  - end with the decision/action beat.
+- **Source link (example from provided data):**  
+  https://youtu.be/Y8U7W9uA-wo
+
+---
+
+### 7) **Side-scrolling “case rebuild” style (mini-narrative captions across multiple short clips) — *FADING?***
+- **What makes it work:** It resembles a recap documentary; the caption-driven pacing can keep people reading.
+- **Why it may be fading:** Overly “recap-y” voiceover/caption formats can lose steam if they don’t land a hard visual payoff in the final beat.
+- **How MotionVault could use it (specific title):**  
+  **Title:** *Black Clover Season 2*  
+  **Edit idea:** Only use the “case rebuild” style if you keep it ultra-short:
+  - “WHAT HAPPENED IN 20 SECONDS”
+  - 3 bullets max on-screen
+  - last beat is the decisive finishing move.
+- **Source link (example from provided data):**  
+  Not clearly represented as “case rebuild” in the provided list, so I can’t responsibly cite one.
+
+---
+
+## Quick recommendation for MotionVault (what to test first)
+1) **“The moment when…”** (fastest to produce, strong retention)  
+2) **Ranking (#1/#2) with scoreboard text** (easy rewatch incentive)  
+3) **POV overlay + reaction end-beat** (best for characters/fights)
+
+If you want, tell me which 2–3 current titles you want to prioritize this week (pick from the trending anime list you have), and I’ll draft 2–3 exact 30–40s storyboard scripts (timestamps + overlay text + final rewatch beat) in TikTok-friendly format.

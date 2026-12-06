@@ -1,5 +1,77 @@
 [
   {
+    "file": "2026-12-06-review.md",
+    "agent": "review",
+    "name": "Weekly Review (Manager)",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-growth-coach.md",
+    "agent": "growth-coach",
+    "name": "Growth Coach",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-studio-critic.md",
+    "agent": "studio-critic",
+    "name": "Studio Critic",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-studio-writer.md",
+    "agent": "studio-writer",
+    "name": "Social Strategist",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-studio-director.md",
+    "agent": "studio-director",
+    "name": "Director",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-youtube-watcher.md",
+    "agent": "youtube-watcher",
+    "name": "YouTube Shorts Watcher",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-tiktok-fandoms.md",
+    "agent": "tiktok-fandoms",
+    "name": "TikTok Fandom Watcher",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-tiktok-formats.md",
+    "agent": "tiktok-formats",
+    "name": "TikTok Format Watcher",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-tiktok-sounds.md",
+    "agent": "tiktok-sounds",
+    "name": "TikTok Sound Watcher",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-studio-scout.md",
+    "agent": "studio-scout",
+    "name": "Trend Scout",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-12-06"
+  },
+  {
+    "file": "2026-12-06-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-12-06"
+  },
+  {
     "file": "2026-12-06-researcher.md",
     "agent": "researcher",
     "name": "Deep Researcher",
@@ -1725,78 +1797,6 @@
     "file": "2026-11-16-studio-critic.md",
     "agent": "studio-critic",
     "name": "Studio Critic",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-studio-writer.md",
-    "agent": "studio-writer",
-    "name": "Social Strategist",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-youtube-watcher.md",
-    "agent": "youtube-watcher",
-    "name": "YouTube Shorts Watcher",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-tiktok-fandoms.md",
-    "agent": "tiktok-fandoms",
-    "name": "TikTok Fandom Watcher",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-tiktok-formats.md",
-    "agent": "tiktok-formats",
-    "name": "TikTok Format Watcher",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-tiktok-sounds.md",
-    "agent": "tiktok-sounds",
-    "name": "TikTok Sound Watcher",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-studio-scout.md",
-    "agent": "studio-scout",
-    "name": "Trend Scout",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-backtest.md",
-    "agent": "backtest",
-    "name": "Backtest Analyst",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-studio-producer.md",
-    "agent": "studio-producer",
-    "name": "Producer",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-credit-scout.md",
-    "agent": "credit-scout",
-    "name": "Credit Scout",
-    "date": "2026-11-16"
-  },
-  {
-    "file": "2026-11-16-content.md",
-    "agent": "content",
-    "name": "Content Planner",
     "date": "2026-11-16"
   }
 ]
