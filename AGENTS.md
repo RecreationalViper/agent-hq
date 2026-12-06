@@ -30,6 +30,8 @@ collaborate without stepping on each other. Read it before your first change.
 ## Ground rules (non-negotiable)
 - **$0 budget.** Free tiers only. Never add anything that bills the owner without his approval.
 - **No secrets in files.** Keys live in GitHub Actions secrets only. The repo is public.
+- **Paid product PDFs** are not kept in this repo (buyers get them from Payhip). Rebuild from `products/fillable/` generators if you need to upload a kit. The free planning checklist in `products/freebie/out/` stays public.
+- **Church emails** are not stored here. `outreach/churches.csv` is a public status list only; the addresses live in the private repo `RecreationalViper/agent-hq-private`. See `outreach/README.md`.
 - **Public store copy:** never mention AI, AI tools, agents or automation; no invented reviews, testimonials, statistics or customer stories.
 - **Product facts:** buyers fill in PDFs in the free Adobe Acrobat Reader app and print at home or a print shop. Never say buyers need Canva.
 - **Customers and money:** nothing that contacts customers, sends emails, changes prices or places real-money trades without a human approval step.

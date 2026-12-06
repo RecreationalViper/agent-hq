@@ -5,3 +5,11 @@ content/*/_*.html
 __pycache__/
 video-toolkit/
 .claude/skills/editing-videos/library/
+
+# Paid product PDFs — rebuild from generators; buyers download them from Payhip only
+products/fillable/out/**/*.pdf
+products/fillable/bg/*.pdf
+
+# Private church contacts (CI checks RecreationalViper/agent-hq-private out to .private/)
+.private/
+outreach/churches.private.csv
