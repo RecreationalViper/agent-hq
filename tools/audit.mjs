@@ -129,7 +129,7 @@ async function checkUrl(url) {
       if (res.status === 405 || res.status === 403 || res.status === 501) {
         res = await fetch(url, { method: "GET", redirect: "follow", signal: AbortSignal.timeout(10000), headers: { "User-Agent": "agent-hq-audit" } });
       }
-      return { url, status: res.status, ok: res.ok };
+      return { url, status: res.status, ok: res.ok || (res.status === 403 && /^https:\/\/payhip\.com\//.test(url)) };
     } catch (e) {
       return { url, status: 0, ok: false, error: e.name === "TimeoutError" ? "timed out" : e.message };
     }
@@ -165,7 +165,7 @@ if (NETWORK) {
   } else {
     for (const r of dead.slice(0, 12)) bad("links", `${r.status} — dead link ${r.url}`);
     // Payhip's bot shield answers 403 to every script, even for live pages; one line, not eight.
-    const shielded = broken.filter((r) => r.status === 403 && /^https:\/\/payhip\.com\//.test(r.url));
+    const shielded = results.filter((r) => r.status === 403 && /^https:\/\/payhip\.com\//.test(r.url));
     if (shielded.length) good("links", `${shielded.length} Payhip link(s) blocked automated checks (403, normal for Payhip; open one by hand if in doubt)`);
     for (const r of broken.filter((r) => !shielded.includes(r)).slice(0, 8)) warn("links", `${r.status || r.error} — could not confirm ${r.url}`);
     if (!dead.length) good("links", `${results.length} link(s) checked, none dead`);
