@@ -1,5 +1,15 @@
 {
  "handledRuns": {
+  "47710303683": {
+   "at": "2026-12-07T02:32:53.079Z",
+   "workflow": "HQ Audit",
+   "category": "code-bug"
+  },
+  "47710359025": {
+   "at": "2026-12-07T02:32:51.339Z",
+   "workflow": "Web Developer",
+   "category": "code-bug"
+  },
   "47577027788": {
    "at": "2026-12-06T03:11:37.099Z",
    "workflow": "HQ Audit",
@@ -24,10 +34,10 @@
  "prNotes": {},
  "delegations": {
   "424191771:code-bug": {
-   "count": 2,
+   "count": 3,
    "issue": 44,
    "at": "2026-12-05T04:42:56.229Z",
-   "last": "2026-12-06T03:11:37.099Z"
+   "last": "2026-12-07T02:32:53.079Z"
   },
   "411181614:code-bug": {
    "count": 1,
@@ -40,19 +50,27 @@
    "issue": 50,
    "at": "2026-12-06T03:11:35.531Z",
    "last": "2026-12-06T03:11:35.531Z"
+  },
+  "416469263:code-bug": {
+   "count": 1,
+   "issue": 52,
+   "at": "2026-12-07T02:32:51.339Z",
+   "last": "2026-12-07T02:32:51.339Z"
   }
  },
- "hired": {},
+ "hired": {
+  "424191771:code-bug": 53
+ },
  "aiCalls": {
-  "2026-12": 4
+  "2026-12": 6
  },
  "stats": {
-  "failures": 4,
+  "failures": 6,
   "merged": 0,
-  "delegated": 3,
-  "hired": 0
+  "delegated": 4,
+  "hired": 1
  },
  "heartbeatSeen": {},
- "heartbeatAt": "2026-12-06T12:34:54.038Z",
- "lastRun": "2026-12-06T12:34:55.737Z"
+ "heartbeatAt": "2026-12-07T02:33:01.882Z",
+ "lastRun": "2026-12-07T02:33:08.813Z"
 }
