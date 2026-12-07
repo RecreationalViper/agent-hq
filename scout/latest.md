@@ -1,31 +1,16 @@
 # GitHub Radar — 2026-12-07
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 26 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 19 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (2)
 
-- **[simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)** 🟡 WATCH · score 60/100 · ⭐ 2,138 · MIT · updated 0d ago
-  - Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma…
-  - Why: 2,138 stars; updated this week; MIT license
-  - Watch out: needs a machine running, not phone-only
-
-## Just launched — new repos (3)
-
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** 🟡 WATCH · score 76/100 · ⭐ 672 · MIT · updated 1d ago
-  - Game-Anything: Play Games. Learn Anything
-  - Why: filed under skills; 672 stars; updated this week; MIT license; new repo, 1 day old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[sidharthrajaram/walle](https://github.com/sidharthrajaram/walle)** 🟡 WATCH · score 74/100 · ⭐ 308 · MIT · updated 2d ago
-  - Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.
-  - Why: filed under skills; 308 stars; updated this week; MIT license; new repo, 5 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[asteroidai/headless-ops](https://github.com/asteroidai/headless-ops)** 🟡 WATCH · score 73/100 · ⭐ 41 · MIT · updated 6d ago
-  - Run your ops on Claude Code: webhooks, crons and skills
-  - Why: filed under skills; updated this week; MIT license; new repo, 6 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
+- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** 🟢 ADOPT · score 73/100 · ⭐ 30,713 · MIT · updated 50d ago
+  - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with …
+  - Why: 30,713 stars; MIT license; well established; contains SKILL.md skill files
   - Confirmed: contains `SKILL.md` skill files
+- **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste)** 🟡 WATCH · score 60/100 · ⭐ 1,124 · MIT · updated 2d ago
+  - Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more cod…
+  - Why: 1,124 stars; updated this week; MIT license
 
 ## Agent skills you could install (0)
 

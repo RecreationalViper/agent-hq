@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T00:29:40.273Z",
+  "generatedAt": "2026-12-07T13:52:31.672Z",
   "date": "2026-12-07",
   "token": true,
   "searches": {
@@ -9,31 +9,54 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 26,
+  "apiCalls": 19,
   "rateRemaining": 9,
-  "newItems": 5,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "simplexai-labs/PolyStrata",
-      "url": "https://github.com/simplexai-labs/PolyStrata",
-      "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
-      "stars": 2138,
-      "forks": 293,
-      "language": "C++",
+      "name": "wheresryan22/anatomy",
+      "url": "https://github.com/wheresryan22/anatomy",
+      "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+      "stars": 30713,
+      "forks": 2637,
+      "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-06T18:55:26Z",
-      "category": "efficiency",
+      "pushedAt": "2026-10-18T20:20:24Z",
+      "category": "skills",
+      "score": 73,
+      "tier": "adopt",
+      "reasons": [
+        "30,713 stars",
+        "MIT license",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "NB-Corp/gpt-with-taste",
+      "url": "https://github.com/NB-Corp/gpt-with-taste",
+      "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
+      "stars": 1124,
+      "forks": 59,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-05T04:57:29Z",
+      "category": "enhancement",
       "score": 60,
       "tier": "watch",
       "reasons": [
-        "2,138 stars",
+        "1,124 stars",
         "updated this week",
         "MIT license"
       ],
-      "flags": [
-        "self-host-required"
-      ],
+      "flags": [],
       "skillFiles": null,
       "source": "search",
       "newborn": false,
@@ -42,127 +65,63 @@
     }
   ],
   "watched": [],
-  "newborn": [
-    {
-      "name": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "stars": 672,
-      "forks": 68,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-06T07:56:10Z",
-      "category": "skills",
-      "score": 76,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "672 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 1 day old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "sidharthrajaram/walle",
-      "url": "https://github.com/sidharthrajaram/walle",
-      "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
-      "stars": 308,
-      "forks": 35,
-      "language": "Swift",
-      "license": "MIT",
-      "pushedAt": "2026-12-04T21:41:55Z",
-      "category": "skills",
-      "score": 74,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "308 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 5 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "asteroidai/headless-ops",
-      "url": "https://github.com/asteroidai/headless-ops",
-      "description": "Run your ops on Claude Code: webhooks, crons and skills",
-      "stars": 41,
-      "forks": 34,
-      "language": "TypeScript",
-      "license": "MIT",
-      "pushedAt": "2026-11-30T19:42:54Z",
-      "category": "skills",
-      "score": 73,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "updated this week",
-        "MIT license",
-        "new repo, 6 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "newborn": [],
   "byCategory": {
-    "skills": [],
-    "enhancement": [],
-    "free-tokens": [],
-    "efficiency": [
+    "skills": [
       {
-        "name": "simplexai-labs/PolyStrata",
-        "url": "https://github.com/simplexai-labs/PolyStrata",
-        "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
-        "stars": 2138,
-        "forks": 293,
-        "language": "C++",
+        "name": "wheresryan22/anatomy",
+        "url": "https://github.com/wheresryan22/anatomy",
+        "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
+        "stars": 30713,
+        "forks": 2637,
+        "language": "JavaScript",
         "license": "MIT",
-        "pushedAt": "2026-12-06T18:55:26Z",
-        "category": "efficiency",
+        "pushedAt": "2026-10-18T20:20:24Z",
+        "category": "skills",
+        "score": 73,
+        "tier": "adopt",
+        "reasons": [
+          "30,713 stars",
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
+        ],
+        "flags": [],
+        "skillFiles": true,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
+    "enhancement": [
+      {
+        "name": "NB-Corp/gpt-with-taste",
+        "url": "https://github.com/NB-Corp/gpt-with-taste",
+        "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
+        "stars": 1124,
+        "forks": 59,
+        "language": "JavaScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-05T04:57:29Z",
+        "category": "enhancement",
         "score": 60,
         "tier": "watch",
         "reasons": [
-          "2,138 stars",
+          "1,124 stars",
           "updated this week",
           "MIT license"
         ],
-        "flags": [
-          "self-host-required"
-        ],
+        "flags": [],
         "skillFiles": null,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
-    ]
+    ],
+    "free-tokens": [],
+    "efficiency": []
   },
   "blocked": [],
   "watching": [
