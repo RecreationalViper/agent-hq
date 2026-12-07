@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T00:22:36.596Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-07T00:29:40.273Z",
+  "date": "2026-12-07",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,28 +9,112 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 31,
-  "rateRemaining": 10,
-  "newItems": 7,
+  "apiCalls": 26,
+  "rateRemaining": 9,
+  "newItems": 5,
   "blockedToday": 0,
-  "shortlist": [],
+  "shortlist": [
+    {
+      "name": "simplexai-labs/PolyStrata",
+      "url": "https://github.com/simplexai-labs/PolyStrata",
+      "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+      "stars": 2138,
+      "forks": 293,
+      "language": "C++",
+      "license": "MIT",
+      "pushedAt": "2026-12-06T18:55:26Z",
+      "category": "efficiency",
+      "score": 60,
+      "tier": "watch",
+      "reasons": [
+        "2,138 stars",
+        "updated this week",
+        "MIT license"
+      ],
+      "flags": [
+        "self-host-required"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "watched": [],
   "newborn": [
     {
-      "name": "mocasus/unprompted",
-      "url": "https://github.com/mocasus/unprompted",
-      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-      "stars": 682,
-      "forks": 21,
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 672,
+      "forks": 68,
       "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-05T14:11:12Z",
+      "pushedAt": "2026-12-06T07:56:10Z",
       "category": "skills",
-      "score": 84,
+      "score": 76,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "682 stars",
+        "672 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 1 day old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "sidharthrajaram/walle",
+      "url": "https://github.com/sidharthrajaram/walle",
+      "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+      "stars": 308,
+      "forks": 35,
+      "language": "Swift",
+      "license": "MIT",
+      "pushedAt": "2026-12-04T21:41:55Z",
+      "category": "skills",
+      "score": 74,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "308 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 5 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "asteroidai/headless-ops",
+      "url": "https://github.com/asteroidai/headless-ops",
+      "description": "Run your ops on Claude Code: webhooks, crons and skills",
+      "stars": 41,
+      "forks": 34,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-11-30T19:42:54Z",
+      "category": "skills",
+      "score": 73,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
         "updated this week",
         "MIT license",
         "new repo, 6 days old",
@@ -45,72 +129,40 @@
       "newborn": true,
       "skillPath": null,
       "commitUrl": null
-    },
-    {
-      "name": "itsthecsguy/ratchet",
-      "url": "https://github.com/itsthecsguy/ratchet",
-      "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
-      "stars": 438,
-      "forks": 28,
-      "language": "Rust",
-      "license": "MIT",
-      "pushedAt": "2026-12-02T23:56:32Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "438 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 8 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "xikhar/pixelcore",
-      "url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "stars": 406,
-      "forks": 37,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-05T21:00:14Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "406 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
     }
   ],
   "byCategory": {
     "skills": [],
     "enhancement": [],
     "free-tokens": [],
-    "efficiency": []
+    "efficiency": [
+      {
+        "name": "simplexai-labs/PolyStrata",
+        "url": "https://github.com/simplexai-labs/PolyStrata",
+        "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+        "stars": 2138,
+        "forks": 293,
+        "language": "C++",
+        "license": "MIT",
+        "pushedAt": "2026-12-06T18:55:26Z",
+        "category": "efficiency",
+        "score": 60,
+        "tier": "watch",
+        "reasons": [
+          "2,138 stars",
+          "updated this week",
+          "MIT license"
+        ],
+        "flags": [
+          "self-host-required"
+        ],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ]
   },
   "blocked": [],
   "watching": [

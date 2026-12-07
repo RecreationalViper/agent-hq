@@ -1,29 +1,31 @@
-# GitHub Radar — 2026-12-06
+# GitHub Radar — 2026-12-07
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 31 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 26 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+- **[simplexai-labs/PolyStrata](https://github.com/simplexai-labs/PolyStrata)** 🟡 WATCH · score 60/100 · ⭐ 2,138 · MIT · updated 0d ago
+  - Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma…
+  - Why: 2,138 stars; updated this week; MIT license
+  - Watch out: needs a machine running, not phone-only
 
 ## Just launched — new repos (3)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[mocasus/unprompted](https://github.com/mocasus/unprompted)** 🟡 WATCH · score 84/100 · ⭐ 682 · MIT · updated 0d ago
-  - Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidenc…
-  - Why: filed under skills; 682 stars; updated this week; MIT license; new repo, 6 days old; early traction; contains SKILL.md skill files
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** 🟡 WATCH · score 76/100 · ⭐ 672 · MIT · updated 1d ago
+  - Game-Anything: Play Games. Learn Anything
+  - Why: filed under skills; 672 stars; updated this week; MIT license; new repo, 1 day old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[sidharthrajaram/walle](https://github.com/sidharthrajaram/walle)** 🟡 WATCH · score 74/100 · ⭐ 308 · MIT · updated 2d ago
+  - Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.
+  - Why: filed under skills; 308 stars; updated this week; MIT license; new repo, 5 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[asteroidai/headless-ops](https://github.com/asteroidai/headless-ops)** 🟡 WATCH · score 73/100 · ⭐ 41 · MIT · updated 6d ago
+  - Run your ops on Claude Code: webhooks, crons and skills
+  - Why: filed under skills; updated this week; MIT license; new repo, 6 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
-- **[itsthecsguy/ratchet](https://github.com/itsthecsguy/ratchet)** 🟡 WATCH · score 82/100 · ⭐ 438 · MIT · updated 3d ago
-  - Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.
-  - Why: filed under skills; 438 stars; updated this week; MIT license; new repo, 8 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
-- **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** 🟡 WATCH · score 71/100 · ⭐ 406 · MIT · updated 0d ago
-  - An Agent Skill for making pixel art games and animations
-  - Why: filed under skills; 406 stars; updated this week; MIT license; new repo, 2 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 
