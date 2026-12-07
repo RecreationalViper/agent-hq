@@ -4,50 +4,85 @@
 
 # Studio Critic Review — 2026-12-06
 
----
-
-## 1️⃣ GTA VI – First Wanted-Level 5 Chase
-
-| Metric | Score | Why |
-|--------|-------|-----|
-| Hook Strength | **9/10** | Spotlight slam on neon Vice City is visceral, instant, and *looks* like GTA VI. |
-| Rewatch Value | **7/10** | Freeze-frame flip + rewind hook works, but the 8-second unbroken chase stretch (2–10s) drags on phone screens. |
-| Comment Bait | **6/10** | “Ramp it or run it?” is functional but generic — no stakes, no personality. |
-| Copyright Risk | **4/10** | **Critical flaw.** Twitch VOD of a streamer (IlloJuan) playing *early-access* GTA VI = double exposure (Rockstar + streamer). 10s+ unbroken gameplay stretches are not transformative. Take-Two strikes fast. |
-
-**One change that fixes the most:**  
-**Swap the source to official Rockstar trailer/material + add commentary layer.** If you must use gameplay, keep *any* single stretch ≤3s, add voiceover/text analysis (“This AI driving is broken”), and credit “Gameplay captured via Rockstar Early Access” on screen.
+**Bottom line:** You’re planning six clips for a channel with **0 subscribers and 106 lifetime views**. One strike kills you. Two clips (GTA VI, One Piece) carry **extreme copyright risk** in oversaturated niches. Three clips (Black Clover, Apothecary Diaries, Overgeared) align with *current* airing windows and low-to-moderate competition. One clip (Blue Box) is fine but generic. **You’re also ignoring three higher-interest trends** (Steel Ball Run, Ramayana 2026, Hunger Games: Sunrise on the Reaping) that the trend scout flagged with hard Wikipedia numbers.
 
 ---
 
-## 2️⃣ Black Clover S2 – Asta’s Devil Union Activation
+## 1️⃣ GTA VI – “Final Mission Countdown”
+| Metric | Score (1–10) |
+|--------|--------------|
+| Hook strength | 5 — “Last seconds of GTA VI” is functional but generic; no visual promise. |
+| Rewatch value | 6 — Countdown structure loops okay. |
+| Comment bait | 7 — “Favorite ending?” works. |
+| **Copyright risk** | **2** — **Critical.** Source cited in trends is a Twitch stream (Cellbit), i.e. *unofficial gameplay*. Rockstar/Take-Two issues automated strikes on non-trailer footage. Your 0-sub channel has zero margin. |
 
-| Metric | Score | Why |
-|--------|-------|-----|
-| Hook Strength | **8/10** | Grimoire burst is strong, but anime power-up opens are a crowded pattern. |
-| Rewatch Value | **9/10** | One-shot swing (no cuts) + devil-eye close-up + 1s rewind to grimoire = perfect loop. |
-| Comment Bait | **8/10** | “This or Black Asta?” triggers faction debate — high reply rate. |
-| Copyright Risk | **6/10** | Legal stream source helps, but 7s transformation + 7s swing = too long unbroken. Crunchyroll/Hulu ToS still forbid re-upload. |
-
-**One change that fixes the most:**  
-**Break the two long stretches into 2–3s micro-cuts synced to phonk kicks**, insert 2–3 reaction/close-up inserts (Asta’s eyes, enemy feet leaving ground), and overlay “DEVIL UNION” kanji flash at the drop. Keeps the hype, makes it transformative.
-
----
-
-## 3️⃣ Overgeared – Tournament Clutch Finish
-
-| Metric | Score | Why |
-|--------|-------|-----|
-| Hook Strength | **5/10** | Scoreboard “0:05 left” is text, not visual. No character, no stakes, no punch. |
-| Rewatch Value | **5/10** | Clutch win lands, but rewind to *scoreboard text* is weak — nobody re-reads a timer. |
-| Comment Bait | **4/10** | “Drop the timestamp” asks for work; niche fandom won’t deliver volume. |
-| Copyright Risk | **5/10** | **Source logic broken.** Episode 12 airs 13 Dec — today is 6 Dec. “Preview clip released 13 Dec” is in the future. Official preview clips often have *stricter* reuse terms than aired episodes. |
-
-**Verdict: Drop this clip.**  
-**Make instead:** **Black Clover S2 Ep 10 – Yuno’s Spirit of Zephyr synchro** (wind vortex → clean slash → shock face). Same episode, second high-impact moment, distinct visual palette (blue/green vs. Asta’s black/red), same phonk template. Doubles your output from one legal source.
+**One change that matters:** **Drop it.** If you must run GTA, use *only* the two official trailers (Rockstar’s own uploads) and build a “trailer breakdown / frame-hunt” commentary edit — that’s transformative fair use.  
+**Better replacement:** **Steel Ball Run (JoJo)** — trend scout #2, 9.01 MAL score, visual style *made* for super-slowed/velocity edits. Hook: “In this race, the horse *is* the Stand.” Cut: close-up → Stand manifest (0.5× speed on phonk kick) → screen-shatter attack. Low oversaturation, high artistic ceiling.
 
 ---
 
-## One-Line Verdict
+## 2️⃣ ONE PIECE – “Luffy’s Gear 5 Power-Up”
+| Metric | Score |
+|--------|-------|
+| Hook strength | 4 — “Luffy’s ultimate Gear 5!” says nothing new; One Piece edits flood Shorts daily. |
+| Rewatch value | 7 — Gear 5 animation *is* rewatchable. |
+| Comment bait | 5 — “Favorite power-up?” is tired. |
+| **Copyright risk** | **3** — Toei’s Content ID is aggressive; even 2-sec clips get claimed. Oversaturated flag = **Yes**. |
 
-**Cut the GTA VI chase first — copyright risk alone makes it unpublishable; pivot to official assets or kill it.**
+**One change that matters:** **Drop it.** The fandom watcher explicitly calls One Piece “oversaturated — constant posting.”  
+**Better replacement:** **Ramayana 2026** — trend scout #3, **145k Wikipedia views** (yesterday), zero creator saturation. Hook: “India’s $100M epic just dropped this shot.” Cut: wide army shot → slow-mo combat strike → lead actor’s eyes. Credit on-screen: “Ramayana (2026 film).” Fresh IP, high curiosity, transformative window wide open.
+
+---
+
+## 3️⃣ BLACK CLOVER S2 – “Yuno’s Spell Reveal”
+| Metric | Score |
+|--------|-------|
+| Hook strength | 6 — “Yuno’s secret spell” builds curiosity. |
+| Rewatch value | 7 — Spell impact + squad reaction loops. |
+| Comment bait | 6 — “Did you see it coming?” decent. |
+| Copyright risk | 5 — Airing now (ep 11 Dec 12), moderate enforcement. |
+
+**One change that matters:** Reframe as **Power-Scaling / “Underestimation”** (format #3 in tiktok-formats.md). Open on enemies laughing at Yuno’s “weak” grimoire → silent beat → spell shatters the battlefield → Asta’s grin. Sync the *silence-to-bass* transition to **“ZANY ALT VERSION (Ultra Slowed)”** (Hakari theme) — 6.3M views on JJK edit, same energy.  
+**Verdict:** **Keep, restructure.**
+
+---
+
+## 4️⃣ THE APOTHECARY DIARIES S3 – “Potion-Solution Twist”
+| Metric | Score |
+|--------|-------|
+| Hook strength | 8 — “Mystery solved in 5 sec!” = curiosity gap + time promise. |
+| Rewatch value | 8 — “Aha!” moment + chemistry visuals = save/share. |
+| Comment bait | 7 — “What would you do with that potion?” invites creative replies. |
+| Copyright risk | 7 — Niche, airing (ep 11 Dec 11), lower historical enforcement. |
+
+**One change that matters:** Use **Narrative “In This Town…” Text-Story** (format #2). On-screen text chain:  
+1. “In this palace, poison is a love language.”  
+2. Maomao tasting → Jinshi watching → subtle smirk → locked diary → tea steam.  
+3. End card: “Watch her solve it.”  
+**Zero voiceover, pure visual + text.** Matches the 6.7M-view Thorfin template.  
+**Verdict:** **Strongest clip in the pack — cut this first.**
+
+---
+
+## 5️⃣ BLUE BOX S2 – “Practice → Victory Shot”
+| Metric | Score |
+|--------|-------|
+| Hook strength | 5 — “From practice to perfect!” generic sports-anime language. |
+| Rewatch value | 6 — Clutch hit loops okay. |
+| Comment bait | 7 — “Best sports anime clutch moment?” crosses fandoms. |
+| Copyright risk | 6 — Airing (ep 10 Dec 13), moderate. |
+
+**One change that matters:** Add the **two-shot ship beat** (eyes meet → blush → smile) as the *final* 1.5 sec, synced to a slowed piano→kick drop (“For The Weekend (Slowed)” — 2.1M views on Migi & Dali edit). Romance shippers *replay* for that micro-moment.  
+**Verdict:** **Keep, sharpen the hook.** Try: “He practiced 1,000 times. This one *mattered*.”
+
+---
+
+## 6️⃣ OVERGEARED – “Rank-Up UI Hype”
+| Metric | Score |
+|--------|-------|
+| Hook strength | 7 — “Rank-up! Level 99 unlocked!” hits gamer/isekai dopamine. |
+| Rewatch value | 8 — UI pop + party shock = satisfying loop. |
+| Comment bait | 7 — “Dream game rank?” relatable. |
+| Copyright risk | 6 — Airing (ep 12 Dec 13), trending score **637** (#1 on AniList), low oversaturation. |
+
+**One change that matters:** Build as **Super-Slowed / Velocity Edit** (format #1). Grid’s “Item Combination”
