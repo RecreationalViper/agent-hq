@@ -1,18 +1,32 @@
 # Repo Manager
 
-_2026-12-08 01:59 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-08 13:13 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Deep Researcher
+### Web Developer
 
-**What broke:** Backup AI response returned markdown-formatted text starting with asterisks ('**AI‑and‑S...') instead of raw valid JSON, causing JSON parsing to fail.
+**What broke:** Web developer output failed guide validation checks due to forbidden terms ('AI/automation', 'Canva'), inclusion of a statistic, and invalid description length.
 
-**Fix:** Sanitize and extract JSON from AI response strings (e.g. stripping markdown backticks/formatting) before parsing with JSON.parse, or update the prompt instructions to enforce strict raw JSON.
+**Fix:** Adjust the web developer prompt or validation logic to ensure generated guides strictly comply with content restrictions.
 
-_category `code-bug` · confidence `high` · you: Approve a PR that sanitizes markdown/text formatting out of AI JSON responses before parsing, or re-run the workflow._
+_category `code-bug` · confidence `high` · you: Review and adjust the prompt or content validation rules in the web developer agent workflow._
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/47956871512)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48009264222)
+
+### HQ Audit
+
+**What broke:** 8 Payhip link(s) returned HTTP 403 Forbidden during automated link checking, causing the audit step to exit with code 1.
+
+**Fix:** Update the link auditor script to handle or ignore HTTP 403 responses from Payhip domains rather than failing the audit step.
+
+_category `network` · confidence `high` · you: Approve code update to allow link audit script to ignore HTTP 403 status code from Payhip links._
+
+_Worth re-running once — this looks transient._
+
+Briefed to Mechanic: [#54](https://github.com/RecreationalViper/agent-hq/issues/54)
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/47987922982)
 
 ## Waiting on you
 
