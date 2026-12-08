@@ -1,16 +1,10 @@
-# GitHub Radar — 2026-12-07
+# GitHub Radar — 2026-12-08
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 19 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (0)
 
-- **[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)** 🟢 ADOPT · score 73/100 · ⭐ 30,713 · MIT · updated 50d ago
-  - An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with …
-  - Why: 30,713 stars; MIT license; well established; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
-- **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste)** 🟡 WATCH · score 60/100 · ⭐ 1,124 · MIT · updated 2d ago
-  - Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more cod…
-  - Why: 1,124 stars; updated this week; MIT license
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
 ## Agent skills you could install (0)
 

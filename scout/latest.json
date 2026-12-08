@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T13:52:31.672Z",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-08T04:30:29.221Z",
+  "date": "2026-12-08",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,117 +9,16 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 19,
-  "rateRemaining": 9,
-  "newItems": 2,
+  "apiCalls": 18,
+  "rateRemaining": 4984,
+  "newItems": 0,
   "blockedToday": 0,
-  "shortlist": [
-    {
-      "name": "wheresryan22/anatomy",
-      "url": "https://github.com/wheresryan22/anatomy",
-      "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-      "stars": 30713,
-      "forks": 2637,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-10-18T20:20:24Z",
-      "category": "skills",
-      "score": 73,
-      "tier": "adopt",
-      "reasons": [
-        "30,713 stars",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "NB-Corp/gpt-with-taste",
-      "url": "https://github.com/NB-Corp/gpt-with-taste",
-      "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
-      "stars": 1124,
-      "forks": 59,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-05T04:57:29Z",
-      "category": "enhancement",
-      "score": 60,
-      "tier": "watch",
-      "reasons": [
-        "1,124 stars",
-        "updated this week",
-        "MIT license"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "shortlist": [],
   "watched": [],
   "newborn": [],
   "byCategory": {
-    "skills": [
-      {
-        "name": "wheresryan22/anatomy",
-        "url": "https://github.com/wheresryan22/anatomy",
-        "description": "An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.",
-        "stars": 30713,
-        "forks": 2637,
-        "language": "JavaScript",
-        "license": "MIT",
-        "pushedAt": "2026-10-18T20:20:24Z",
-        "category": "skills",
-        "score": 73,
-        "tier": "adopt",
-        "reasons": [
-          "30,713 stars",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
-        ],
-        "flags": [],
-        "skillFiles": true,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
-    "enhancement": [
-      {
-        "name": "NB-Corp/gpt-with-taste",
-        "url": "https://github.com/NB-Corp/gpt-with-taste",
-        "description": "Open-source prompts & turn reminders that get a straight answer from GPT-6.2 — for Codex CLI, Cursor, Claude Code, Grok Build, Kiki, and 7 more coding tools.",
-        "stars": 1124,
-        "forks": 59,
-        "language": "JavaScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-05T04:57:29Z",
-        "category": "enhancement",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "1,124 stars",
-          "updated this week",
-          "MIT license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
