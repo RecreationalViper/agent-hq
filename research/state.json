@@ -1,5 +1,17 @@
 {
   "covered": [
+    "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "https://www.infoq.com/news/2026/12/amazon-ergo/",
+    "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+    "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://cohere.com/blog/transcribe-2",
+    "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/index.md",
+    "https://arxiv.org/abs/2612.11660v1",
+    "https://arxiv.org/abs/2612.11711v1",
+    "https://arxiv.org/abs/2612.11667v1",
     "https://mlq.ai/news/ai-models-shipped-this-week-qwen4-amazon-ergo-and-gemini-4-live/",
     "https://dailysynapse.com/news/meta-releases-muse-spark-open-local-deployment/",
     "https://www.tokenpost.com/news/technology/69631",
@@ -301,6 +313,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-06",
-  "lastNotion": "2026-12-06"
+  "lastRun": "2026-12-08",
+  "lastNotion": "2026-12-08"
 }
