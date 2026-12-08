@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
-  "spent": 0.917,
-  "calls": 131,
+  "spent": 0.973,
+  "calls": 139,
   "byAgent": {
     "content-creator": 0.098,
     "researcher": 0.147,
@@ -10,7 +10,7 @@
     "studio-scout": 0.196,
     "tiktok-formats": 0.098,
     "tiktok-fandoms": 0.098,
-    "outreach": 0.056,
+    "outreach": 0.112,
     "partner-finder": 0.021,
     "trading-desk": 0.014
   }
