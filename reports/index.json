@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-07-trading-desk.md",
+    "agent": "trading-desk",
+    "name": "Trading Desk",
+    "date": "2026-12-07"
+  },
+  {
     "file": "2026-12-07-backtest.md",
     "agent": "backtest",
     "name": "Backtest Analyst",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-18-partner-finder.md",
     "agent": "partner-finder",
     "name": "Partner Finder",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
     "date": "2026-11-18"
   }
 ]
