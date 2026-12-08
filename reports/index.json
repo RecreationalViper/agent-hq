@@ -1,5 +1,101 @@
 [
   {
+    "file": "2026-12-07-competitor-radar.md",
+    "agent": "competitor-radar",
+    "name": "Competitor Radar",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-studio-producer.md",
+    "agent": "studio-producer",
+    "name": "Producer",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-growth-coach.md",
+    "agent": "growth-coach",
+    "name": "Growth Coach",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-studio-critic.md",
+    "agent": "studio-critic",
+    "name": "Studio Critic",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-studio-writer.md",
+    "agent": "studio-writer",
+    "name": "Social Strategist",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-studio-director.md",
+    "agent": "studio-director",
+    "name": "Director",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-youtube-watcher.md",
+    "agent": "youtube-watcher",
+    "name": "YouTube Shorts Watcher",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-tiktok-fandoms.md",
+    "agent": "tiktok-fandoms",
+    "name": "TikTok Fandom Watcher",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-tiktok-formats.md",
+    "agent": "tiktok-formats",
+    "name": "TikTok Format Watcher",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-tiktok-sounds.md",
+    "agent": "tiktok-sounds",
+    "name": "TikTok Sound Watcher",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-studio-scout.md",
+    "agent": "studio-scout",
+    "name": "Trend Scout",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-credit-scout.md",
+    "agent": "credit-scout",
+    "name": "Credit Scout",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-content.md",
+    "agent": "content",
+    "name": "Content Planner",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-seasonal.md",
+    "agent": "seasonal",
+    "name": "Seasonal Planner",
+    "date": "2026-12-07"
+  },
+  {
+    "file": "2026-12-07-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-12-07"
+  },
+  {
     "file": "2026-12-07-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1702,101 +1798,5 @@
     "agent": "ideas",
     "name": "Product Ideas",
     "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-17-growth-coach.md",
-    "agent": "growth-coach",
-    "name": "Growth Coach",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-studio-critic.md",
-    "agent": "studio-critic",
-    "name": "Studio Critic",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-studio-writer.md",
-    "agent": "studio-writer",
-    "name": "Social Strategist",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-youtube-watcher.md",
-    "agent": "youtube-watcher",
-    "name": "YouTube Shorts Watcher",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-tiktok-fandoms.md",
-    "agent": "tiktok-fandoms",
-    "name": "TikTok Fandom Watcher",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-tiktok-formats.md",
-    "agent": "tiktok-formats",
-    "name": "TikTok Format Watcher",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-tiktok-sounds.md",
-    "agent": "tiktok-sounds",
-    "name": "TikTok Sound Watcher",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-studio-scout.md",
-    "agent": "studio-scout",
-    "name": "Trend Scout",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-competitor-scout.md",
-    "agent": "competitor-scout",
-    "name": "Competitor Scout",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-17-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-11-17"
-  },
-  {
-    "file": "2026-11-16-growth-coach.md",
-    "agent": "growth-coach",
-    "name": "Growth Coach",
-    "date": "2026-11-16"
   }
 ]

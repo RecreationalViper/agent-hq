@@ -1,107 +1,61 @@
-# TikTok Fandom Watcher (updated 2026-12-06)
+# TikTok Fandom Watcher (updated 2026-12-07)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 1) Grand Theft Auto VI (GTA 6) — **oversaturated**
-- **Why fans care now:** Live-stream/watchparty energy is still huge; plus fans keep chasing “endings/voice actors/secret” edit angles.
-- **Moments to clip (30–40s montage):**
-  - Use a **“final mission / last stretch”** style sequence (whatever you have licensed/legit access to in your source library), cut it into a tight **countdown → payoff** beat.
-  - Final beat: **switch to the “credits / aftermath” vibe** (slow pullback, music dip) to trigger rewatch.
-- **Fan hashtags (pick 3–4):** `#gta6` `#gta` `#gaming` `#shorts`
-- **Source link:** *Steam tag page for the title is the safest “source link” we can cite from your repo data, but your scanner data doesn’t include a direct GTA VI URL.*  
-  - If you want, paste your preferred GTA VI source link and I’ll format it cleanly.
-- **Oversaturation flag:** **Yes** (massive ongoing creator volume).
+## Fandom Watch: Dec 7, 2026
 
----
+### 1. Avengers: Doomsday (Movie)
+*   **Why now:** Massive global spike. London premiere just happened; $300M+ in global presales. Kai Cenat is hosting a movie marathon to build hype.
+*   **Hashtags:** #AvengersDoomsday #RDJ #MarvelStudios #DrDoom
+*   **The Moment:** Contrast the "classic" Iron Man footage with the new Robert Downey Jr. as Dr. Doom footage from the London premiere.
+*   **Source:** Google Trends / Wikipedia
+*   **Status:** High Buzz
 
-## 2) ONE PIECE (anime) — **oversaturated**
-- **Why fans care now:** Enormous always-on fanbase + seasonal momentum; scanners show it as **releasing** with ongoing episode cadence.
-- **Moments to clip:**
-  - Clip a **gear-up / power-up reaction** moment (stare → transformation cue → team reaction).
-  - Montage structure: **(1) anticipation panel/screen → (2) clash beat → (3) victory reaction** in one continuous “emotion arc.”
-- **Fan hashtags:** `#onepiece` `#anime` `#strawhats` `#luffy`
-- **Source link:** AniList entry (best from your data):
-  - https://anilist.co/anime/21
-- **Oversaturation flag:** **Yes** (it’s One Piece—constant posting).
+### 2. Grand Theft Auto VI (Game)
+*   **Why now:** #2 on Twitch. YouTube edits are hitting 23M+ views focusing on the transition from GTA V to VI.
+*   **Hashtags:** #GTA6 #GTAVI #RockstarGames #Gaming
+*   **The Moment:** A "farewell" montage of GTA V's best moments cutting sharply into the most realistic GTA VI trailer clips.
+*   **Source:** Twitch / YouTube / Wikipedia
+*   **Status:** **Oversaturated** (but still high volume)
 
----
+### 3. Steel Ball Run: JoJo's Bizarre Adventure (Anime)
+*   **Why now:** Dominating MAL with a 9.01 score. High trending score on AniList.
+*   **Hashtags:** #SteelBallRun #JoJo #SBR #AnimeEdit
+*   **The Moment:** The high-intensity horse racing sequences; focus on the "stand" reveals with heavy bass drops.
+*   **Source:** MyAnimeList / AniList
+*   **Status:** Trending
 
-## 3) Black Clover Season 2 — **strong this week**
-- **Why fans care now:** AniList shows **“RELEASING”** and episode airtime soon (**ep 11 airs 2026-12-12** in your data).
-- **Moments to clip:**
-  - **Spell reveal / dramatic chant interruption** moment (often fuels “this is peak” replies).
-  - Montage: **build-up (silence) → reveal (flash/impact) → squad reaction (laugh/cry face).**
-- **Fan hashtags:** `#blackclover` `#animeedit` `#spadearc` `#yuno`
-- **Source link:** AniList entry:
-  - https://anilist.co/anime/195604
-- **Oversaturation flag:** Medium (likely lower than One Piece/JJK, but still busy).
+### 4. Black Clover Season 2 (Anime)
+*   **Why now:** Strong MAL score (8.89) and trending on AniList with ep 11 airing Dec 12.
+*   **Hashtags:** #BlackClover #Asta #Anime2026 #Shonen
+*   **The Moment:** Asta’s latest power-up sequence—start with a quiet build-up, then a fast-cut montage of the attack impact.
+*   **Source:** MyAnimeList / AniList
+*   **Status:** Active
 
----
+### 5. Warhammer 40,000: Dawn of War IV (Game)
+*   **Why now:** Currently a top seller on Steam.
+*   **Hashtags:** #Warhammer40k #DawnOfWar #Grimdark #Strategy
+*   **The Moment:** Large-scale army clashes; use a "scale" edit starting with a single soldier and zooming out to a massive battlefield.
+*   **Source:** Steam
+*   **Status:** Rising
 
-## 4) The Apothecary Diaries Season 3 — **strong this week**
-- **Why fans care now:** Marked **RELEASING**, with airtime **2026-12-11** in your data; fans post “mystery solved / potion reveal” edits.
-- **Moments to clip:**
-  - Clip a **“medical/potion solution”** moment: close-up preparation → explanation beat → patient reaction.
-  - Final beat: **card-like on-screen text** (“SHE SAID WHAT!? / THAT’S WHY…”) + quick cut to the character’s face.
-- **Fan hashtags:** `#apothecarydiaries` `#anime` `#mystery` `#edit`
-- **Source link:** AniList entry:
-  - https://anilist.co/anime/195516
-- **Oversaturation flag:** Low–medium (niche compared to the giants).
+### 6. The Apothecary Diaries Season 3 (Anime)
+*   **Why now:** Strong MAL score (8.59) and trending; ep 11 airs Dec 11.
+*   **Hashtags:** #ApothecaryDiaries #Maomao #Anime #Mystery
+*   **The Moment:** Maomao’s "eureka" moments—clip her expression of curiosity/smugness when solving a puzzle.
+*   **Source:** MyAnimeList / AniList
+*   **Status:** Steady
 
----
+### 7. Path of Exile 2 (Game)
+*   **Why now:** Patch notes just released; high Twitch viewership for "prep" streams.
+*   **Hashtags:** #PoE2 #PathofExile #ARPG #GamingNews
+*   **The Moment:** Showcase the new skill effects/combat animations highlighted in the recent patch notes.
+*   **Source:** Twitch
+*   **Status:** Niche/Spiking
 
-## 5) Blue Box Season 2 — **strong this week**
-- **Why fans care now:** AniList shows **RELEASING** with **ep 10 airs 2026-12-13**; romance + sports = huge “ship” clip culture.
-- **Moments to clip:**
-  - Clip a **practice-to-acceleration** moment (committed look → wind-up → impact → teammate reaction).
-  - Final beat: **two-shot ship moment** (eyes meet / blush / smile) with a rewatch-trigger sound sync.
-- **Fan hashtags:** `#bluebox` `#anime` `#sportsanime` `#edit`
-- **Source link:** AniList entry:
-  - https://anilist.co/anime/189123
-- **Oversaturation flag:** Low–medium.
-
----
-
-## 6) Overgeared — **new/airing window (good “fresh buzz”)**
-- **Why fans care now:** AniList lists **RELEASING** with **ep 12 airs 2026-12-13** and very high fan count in your data.
-- **Moments to clip:**
-  - Clip a **“rank/status screen”** moment (menu UI + hype dialogue pacing).
-  - Montage: UI pop → character grin → party shock → final “achievement” reaction.
-- **Fan hashtags:** `#overgeared` `#anime` `#isekai` `#edit`
-- **Source link:** AniList entry:
-  - https://anilist.co/anime/212888
-- **Oversaturation flag:** Low (good opportunity vs evergreen series).
-
----
-
-## 7) Cyberpunk: Edgerunners (anime buzz via sequel/adjacent interest) — **maybe**, verify
-- **Why fans might care now:** Your “most-read anime” list mentions **Cyberpunk: Edgerunners 2** (but your repo data shows it as an anime listing item, not clear TikTok hashtag activity).
-- **Moments to clip (if you have licensed footage):**
-  - A **street-to-danger** montage: neon establishing shot → quick combat beat → aftermath look.
-- **Fan hashtags:** `#cyberpunk` `#anime` `#edgerunners` `#sciFi`
-- **Source link:** *Your repo excerpt includes only MAL listing lines; it does not include the exact Edgerunners 2 AniList/MAL URL.*  
-  - If you provide the link you want to cite, I’ll format it.
-- **Oversaturation flag:** Unknown (needs validation).
-
----
-
-## 8) Fortnite (game) — **oversaturated**
-- **Why fans care now:** Twitch scanner shows **Fortnite as #2 most-watched**, which usually correlates with short-form spikes (new modes/events, seasonal updates).
-- **Moments to clip:**
-  - Clip a **1vX comeback** segment (late-game clutch): low health → reload hesitation → headshot → immediate teammate reaction.
-  - Final beat: “ONE SHOT LEFT” style overlay + hard cut to victory screen.
-- **Fan hashtags:** `#fortnite` `#gaming` `#clutch` `#shorts`
-- **Source link:** *Your repo data doesn’t include a Fortnite-specific URL, just Twitch stream stats.*  
-  - If you want a stable source link, add the official Fortnite page you prefer and I’ll plug it in.
-- **Oversaturation flag:** **Yes** (constantly posted across TikTok).
-
----
-
-### Oversaturation summary (fast)
-- **Very oversaturated:** **GTA VI**, **One Piece**, **Fortnite**
-- **Moderate:** Black Clover, Apothecary Diaries, Blue Box
-- **Likely fresh/less crowded:** **Overgeared**
-
----
-
-If you want, tell me your **preferred target language/region** (US vs JP vs “global English”), and I’ll tighten the hashtag sets to match what usually performs for that audience—*without assuming any view-count/trend numbers beyond your repo data.*
+### 8. Spider-Man: Brand New Day (Movie)
+*   **Why now:** High Wikipedia curiosity (43k+ views).
+*   **Hashtags:** #SpiderMan #BrandNewDay #Marvel #PeterParker
+*   **The Moment:** Focus on the "New Day" theme—clips of Peter starting over or a new suit reveal.
+*   **Source:** Wikipedia
+*   **Status:** Growing curiosity

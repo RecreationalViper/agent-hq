@@ -1,216 +1,58 @@
-# Seasonal Planner (updated 2026-11-30)
+# Seasonal Planner (updated 2026-12-07)
 
-## 1) THIS WEEK (starting today, 2026-11-30)  
-**Primary holiday focus for pins/posts:** **Hanukkah begins 2026-12-04** (evening) + soft warm-up for **Longest Night 2026-12-21**
-
-### A) Content Creator (make now)
-**Deliverables (2 posts + 1 pin set to batch):**  
-1) **Short memorial candle/lighting remembrance post (Hanukkah, remembrance-only tone)**  
-- Reference: families lighting a candle and remembering someone loved  
-- Link to relevant existing holiday suite: **Longest Night** is more “service/remembrance” but you can still point to it now because it goes live for that season window.
-  - Forever Held storefront: https://foreverheld.pages.dev/  
-  - Longest Night checkout: https://payhip.com/b/xSfZG  
-
-2) **“What to print for a Blue Christmas / Longest Night remembrance” (teach-through, not salesy)**  
-- Products to mention (no coupon needed):  
-  - **Longest Night** table sign + program + candle-lighting cards  
-  - **A Life** (year-round magazine-style program suite)  
-    - https://payhip.com/b/V7xfI  
-  - **A Life Tonight Kit** (if service is soon)  
-    - https://payhip.com/b/GB9Kh  
-
-3) **Pin (carousel or 2-image) for candle-lighting / memory practice**
-
-**2–3 Pin headline ideas + keywords (Hanukkah / Longest Night):**  
-- Pin idea 1: **“A Candle for Remembering (Hanukkah Remembrance Ideas)”**  
-  - Keywords: Hanukkah in memory, candle lighting, remembrance candle, grief support, memorial ideas, empty chair, gentle ritual  
-- Pin idea 2: **“Blue Christmas / Longest Night: What to Prepare for a Service”**  
-  - Keywords: Blue Christmas, Longest Night service, remembrance program, candle-lighting cards, church grief, holiday grief  
-- Pin idea 3: **“Printable Candle Words & Memory Cards for the Longest Night”**  
-  - Keywords: printable memory cards, candle cards, grief during the holidays, remembrance table sign, service materials  
+# Holiday Calendar Plan — Next 90 Days (from 2026-12-07)
 
 ---
 
-### B) Content Planner (what to schedule this week)
-**Schedule (phone-friendly cadence):**  
-- **3 pins** (Hanukkah remembrance + Longest Night candle wording + “what to prepare”)  
-- **1 short caption post** that links to the **free lead magnet** (non-salesy):  
-  - Free checklist: https://payhip.com/b/eYJqS  
-- **1 email draft** (to go out later this week, gentle reminder to plan holiday remembrance materials)
+## 1. THIS WEEK (Dec 7–13)
 
-**Email list growth angle:**  
-- Subject ideas (gentle, not salesy):  
-  - “A simple checklist for remembering during the holidays”  
-  - “If you’re just starting—your planning checklist is here”  
+### Content Creator — make pins & graphics
+| Holiday | What to make | Pin headline ideas (2–3) | Keywords |
+|---|---|---|---|
+| **Christmas** (Dec 25, 18 days) | 3–4 pins for **Evergreen & Candlelight** suite: table sign, memory cards, ornament keepsake cards, suite flat-lay | • “A gentle way to include them at Christmas”<br>• “Christmas memory cards you fill in on your phone”<br>• “Remembrance ornament cards — print, punch, tie with ribbon” | Christmas remembrance, Christmas in heaven, memorial ornament, fill-in PDF, print at home |
+| **Longest Night / Blue Christmas** (Dec 21, 14 days) | 2–3 pins for **Longest Night** suite: table sign (dusk + ink-saver), service program, candle-lighting cards | • “For the longest night: a simple service program”<br>• “Candle-lighting cards for Blue Christmas services”<br>• “Faith-neutral remembrance for solstice & Hanukkah” | Blue Christmas, Longest Night service, solstice remembrance, candle lighting, grief support |
+| **Valentine’s Day** (Feb 14, 69 days) — *prep only* | 1–2 “coming soon” teaser pins for **Forever in My Heart** (not live yet — checkout empty) | • “Coming soon: a Valentine’s remembrance for the one you miss”<br>• “Love letter cards for a spouse in heaven” | Valentine’s remembrance, grief Valentine, love letter cards, spouse loss |
 
-**Email should primarily promote the free checklist first**, not a paid product.
+> **Note:** Forever in My Heart checkout is empty — do not link a purchase URL. Owner must upload to Payhip first. Flag for approval before any “shop now” language.
 
 ---
 
-### C) Email Marketer (draft now)
-**Email (for 2026-12-01 or 2026-12-02): “Planning Checklist: candles, programs, and memory cards”**  
-- Lead magnet CTA: **Free Funeral & Celebration of Life Planning Checklist**  
-  - https://payhip.com/b/eYJqS  
-- Mention (lightly, optional): “If you’re preparing a holiday remembrance service, we’ll share gentle printables to help.”
-
-**Do NOT push sales yet**—you can “invite” paid options later as Longest Night / Christmas approaches.
+### Content Planner — schedule & captions
+- Schedule Christmas pins **daily Dec 7–20** (peak save window).
+- Schedule Longest Night pins **Dec 7–20** (service is Dec 21).
+- Draft 2–3 Instagram/Threads captions for each suite — gentle, helpful, no urgency.
+- Prep Valentine’s teaser captions for **Dec 26+** (marketFrom date).
 
 ---
 
-## 2) COMING UP (next holidays in list) — plan + dates + product fit  
-**Today: 2026-11-30.**  
-Pinterest saves **30–60 days early**, so pins for **Christmas (12/25)** should already be running in early Dec and ideally start now (for people who plan early).
-
-### 2026-12-04 — Hanukkah begins (evening)  
-**Honor it (remembrance angle only, no sales/coupons):**  
-- Short ritual posts: “Lighting a candle in memory” / “Words for candle-lighting”  
-- Product fit:  
-  - **Longest Night** (closest in spirit for candle-lighting words & grief services)  
-    - https://payhip.com/b/xSfZG  
-  - **A Life** (year-round, can be used for any remembrance service)  
-    - https://payhip.com/b/V7xfI  
-  - **Soft Botanical bundle** (if someone wants a general program suite)  
-    - https://payhip.com/b/vqNSA  
-
-**When to start posting:**  
-- **Already now** through **12/04** (2–3 days).  
-- Keep it calm and supportive.
-
-**Coupon?**  
-- **Suggest only: no coupon.** (No holiday-specific coupon is currently known for Hanukkah.)
+### Email Marketer — newsletter
+- **Send this week** (one email): “Gentle ways to include them this Christmas” — feature Evergreen & Candlelight + Longest Night. Link to storefront holiday section: `https://foreverheld.pages.dev/#holiday`.
+- **Segment**: subscribers who downloaded the free checklist but haven’t purchased. Subject line: “A small thing that helped our Christmas”.
+- **Do not** mention coupons unless owner approves. (Current promo THANKFUL15 expired Nov 27.)
 
 ---
 
-### 2026-12-21 — Longest Night / Blue Christmas  
-**Honor it:**  
-- Remembrance-focused service prep: programs, table signs, candle-lighting cards  
-- Products that fit perfectly (all **approved** and in their market window):  
-  - **Longest Night** suite (table sign, service program, candle-lighting cards)  
-    - Live checkout: https://payhip.com/b/xSfZG  
-  - Optional add-on for variety (year-round): **A Life**  
-    - https://payhip.com/b/V7xfI  
+## 2. COMING UP — Holiday by Holiday
 
-**When to start posting (Pinterest lead time):**  
-- **Start now (12/01–12/07)** for people planning early.  
-- Intensify **12/10–12/21** (more pins + 1–2 emails).
+| Date | Holiday | Remembrance angle & product fit | When to start posting | Coupon? |
+|---|---|---|---|---|
+| **2026-12-21** (14 days) | **Longest Night / Blue Christmas** | Faith-neutral candle-lighting service. **Longest Night** suite fits exactly: table sign, 4-panel program, candle cards. | **Now** (already in marketFrom window). Post daily through Dec 21. | **No** — service-focused, gentle. Owner may offer 10% off Longest Night only if they wish (flag for approval). |
+| **2026-12-25** (18 days) | **Christmas** | “A light for you” — table sign, memory cards, **ornament keepsake cards** (unique to this suite). Also **A Life** year-round program + welcome sign for Christmas services. | **Now** (in marketFrom window). Peak pins Dec 7–20. Taper Dec 21–25. | **Maybe** — owner could approve 15% off Evergreen & Candlelight Dec 15–24. Flag for approval. |
+| **2026-12-31** (24 days) | **New Year’s Eve** | Reflection: “Carrying their memory into the new year.” Year-round **A Life** memory cards, bookmarks, thank-you cards. Free checklist still relevant for planning ahead. | Start **Dec 26** (after Christmas). 3–4 pins Dec 26–31. | **No** — reflective, not sales. |
+| **2027-01-01** (25 days) | **New Year’s Day** | “First new year without them.” Candle photo + one-line prompt. **A Life** phone announcement template works for “thinking of you” texts. | Same window as NYE (Dec 26–Jan 1). | **No**. |
+| **2027-01-18** (42 days) | **Martin Luther King Jr. Day** | Low relevance. Optional: share a quote about legacy/service. No product tie-in. | Optional, day-of only. | **No**. |
+| **2027-02-14** (69 days) | **Valentine’s Day** | Grieving a spouse/partner. **Forever in My Heart** (love letter cards, candle cards, table sign) — **marketFrom Dec 26**. Also **A Life** memory cards for “favorite things” prompts. | **Pinterest: Dec 15–Jan 15** (30–60 days early). Social/email: Dec 26–Feb 14. | **Maybe** — owner could approve 15% off Forever in My Heart Jan 15–Feb 14. Flag for approval. |
+| **2027-02-15** (70 days) | **Presidents’ Day** | Sale weekend. If owner wants a storewide sale, this is the conventional window. | Announce **Feb 10–15** if doing a sale. | **Only if owner approves** a storewide code (e.g., 15% off everything). |
 
-**Coupon?**  
-- **Suggest only:** decide after owner reviews.  
-- If the owner wants, you could propose a **small limited-time code**—but approval is required.  
-- (No new code is defined in the data for this event.)
+> **Remembrance-only days in this window:** None. (Pregnancy & Infant Loss Oct 15, 9/11 — both past.)
 
 ---
 
-### 2026-12-25 — Christmas (BIG)  
-**Honor it:**  
-- “Remembrance ornaments” / “A light for you” / empty chair / memorial table  
-- Products that fit (approved, in season window starting 11/20):  
-  - **Evergreen & Candlelight** (ornament keepsake cards + table sign + memory cards)  
-    - Checkout: https://payhip.com/b/rdhVQ  
-  - Optional year-round support: **A Life** (magazine-style story program)  
-    - https://payhip.com/b/V7xfI  
+## 3. PRODUCT IDEAS — For Product Builder
 
-**When to start posting:**  
-- **Already now and throughout early December** (12/01 onward).  
-- Strong push **12/10–12/25**.
-
-**Coupon?**  
-- **Suggest only:** Owner may want a December promotion.  
-- Note: there is currently only a **THANKFUL15** coupon shown, but it’s stated to end **2026-11-27**, so it likely won’t apply in December. Approval required for any new coupon.
-
----
-
-### 2026-12-31 — New Year’s Eve  
-**Honor it (gentle reflection; remembrance-only tone can be appropriate):**  
-- “A quiet year-end reflection for those missing someone”  
-- Product fit:  
-  - **A Life** (story + service materials)  
-  - **Soft Botanical bundle** for a simple printed suite  
-  - If owner creates a New Year-specific kit later, that’s optional—none exists yet in the approved list.  
-- (No salesy push—this is a grief-sensitive moment.)
-
-**When to start posting:**  
-- **12/05–12/20** for Pinterest, then a reminder **12/25–12/31**.
-
-**Coupon?**  
-- **Suggest only: no.** (Use helpful tone instead.)
-
----
-
-### 2027-01-01 — New Year’s Day  
-**Honor it:**  
-- “First new year without someone”  
-- Candle/light metaphors; empty chair feelings  
-- Product fit (optional):  
-  - **A Life Tonight Kit** if the service is very soon  
-    - https://payhip.com/b/GB9Kh  
-  - **A Life** for the longer story  
-    - https://payhip.com/b/V7xfI  
-
-**When to start posting:**  
-- **12/15–12/31** + **12/31–01/01** gentle bump.
-
-**Coupon?**  
-- **Suggest only: no.**
-
----
-
-### 2027-01-18 — Martin Luther King Jr. Day  
-**Relevance:** low for typical grieving-family search behavior.  
-**Honor it:**  
-- Optional: general “memory & reflection” content only.  
-**No coupon recommendation.**  
-**When to post:** if at all, keep it minimal (1 pin) near the date.
-
----
-
-### 2027-02-14 — Valentine’s Day (sensitive; remembrance angle)  
-**Honor it (this is a grief-sensitive day):**  
-- “Someone you love—kept close” / love letters in memory  
-- Product that fits exactly (approved, not yet with a Payhip checkout URL in data—so do not link checkout):  
-  - **Forever in My Heart** (approved; marketFrom **2026-12-26** to **2027-02-14**)  
-  - **Important:** checkout link is **empty in the repo data**, so **do not promote checkout/price** until owner uploads the Payhip URL.  
-  - Market window starts 12/26—so you can start teasing **after 12/26**.
-
-**When to start posting:**  
-- **12/26 onward** (2–3 weeks of ramp, then heavier 02/01–02/14).
-
-**Coupon?**  
-- **Suggest only:** ask owner. (If approved, keep it gentle and limited.)
-
----
-
-### 2027-02-15 — Presidents’ Day  
-**Honor it:**  
-- low relevance; could be used for “reflection” content, but not necessary.
-
-**Coupon?**  
-- no recommendation needed.
-
----
-
-## 3) PRODUCT IDEAS (for Product Builder) tied to upcoming holidays  
-(Owner approval required before any new build; these are only proposals.)
-
-### For Hanukkah (12/04)  
-- **“Candle in Memory” card set** (short candle words for families to write a name)  
-- **Template concept:** dark-to-light gradient with space for “In loving memory of ____”  
-- Tie-in: could complement **Longest Night** tone.
-
-### For Longest Night / Blue Christmas (12/21)  
-- **“Longest Night Candle Keepsake”**  
-  - A small card with a punch hole for ribbon (keepsake feel), matching the blue dusk palette  
-- **New product add-on:** “Prayer/Promise page” (faith-neutral prompts) for hospitality tables
-
-### For Christmas (12/25)  
-- **Memorial ornament card (bigger emphasis)**  
-  - “A light for you—In loving memory of ____” with ribbon hole  
-  - (Already fits the concept of **Evergreen & Candlelight ornament keepsake cards**, but you could propose an extra variant set for more personalization.)  
-- **“Empty Chair” printable tabletop set**  
-  - small sign + place card variant (extra layouts)
-
-### For New Year’s Eve / New Year’s Day (12/31–01/01)  
-- **“Memory & Hope” bookmark card**  
-  - short sections: “Remembered name / a moment I’ll hold / my hope for next year”  
-- **“Year-End Reflection” one-page program insert**  
-  - minimalist, printable in US
+| Holiday | Idea | Why it fits | Spec notes (match our format) |
+|---|---|---|---|
+| **Christmas** | **Remembrance ornament card set** (bonus add-on for Evergreen & Candlelight) | Ornament cards already exist (3.125×4.375″ arch, 4/sheet). Could add a **second design**: “First Christmas without you” + blank back for handwritten note. | Same size, same punch-hole. Ink-saver version. Fill-in PDF (name, year). |
+| **Christmas / New Year** | **“This year I’ll remember” journal card** (single 4.25×5.5″, 4/sheet) | Simple prompt card for NYE reflection. Fits A Life memory card size. | One editable line at top, rest lined. Ink-saver + full color. |
+| **Valentine’s** | **Spouse/partner photo bookmark** (2×7″, 4/sheet) | Forever in My Heart has no bookmark. A Life has one — reuse that template with Valentine look. | Same 2×7″, 4 per Letter sheet. Photo slot + “Forever in my heart” line. |
+| **Valentine’s** | **Empty-chair place card — Valentine edition** (3.5×2″ folded, 4/sheet) | Harvest Table has place

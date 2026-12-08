@@ -1,10 +1,12 @@
-# Our YouTube channel: Motion Vault ™ (2026-12-07)
+# Our YouTube channel: Motion Vault ™ (2026-12-08)
 
-- Subscribers: 0 (+0 since 2026-11-30)
-- Total views: 106 (+49 since 2026-11-30)
-- Videos: 38
+- Subscribers: 0 (+0 since 2026-12-01)
+- Total views: 109 (+45 since 2026-12-01)
+- Videos: 39
 
 ## Latest uploads
+- [Prowler Miles' Intro Is COLD 😳 | Beyond the Spider-Verse Trailer](https://youtu.be/iNk2lZna4yY) · 2026-12-07 · 0 views · 0 likes · 0 comments · 60s
+- [Levi Escaped an Entire Squad ALONE 😳⚔️](https://youtu.be/02eJ0Ygi9aw) · 2026-12-07 · 0 views · 0 likes · 0 comments · 37s
 - [Gundam vs Mechagodzilla — Ready Player One's CRAZIEST Fight 👊🔥](https://youtu.be/hPW0mRoQyj8) · 2026-12-07 · 0 views · 0 likes · 0 comments · 34s
 - [Gogeta Blue vs Broly — The Fight That BROKE Reality?! 🤯💥](https://youtu.be/73ttgUv_Ctw) · 2026-12-06 · 1 views · 0 likes · 0 comments · 60s
 - [Welcome Back ANTHEM?! Iron Man Game Looks INSANE 🔥](https://youtu.be/D9g6UwHkONs) · 2026-12-05 · 0 views · 0 likes · 0 comments · 55s
@@ -18,5 +20,3 @@
 - [Optimus Fought a Robot DINOSAUR?! 🤖🦖](https://youtu.be/TRlYqYROxKQ) · 2026-12-03 · 6 views · 0 likes · 0 comments · 29s
 - [Who’s better: Super Sonic or Super Shadow? 💎👀](https://youtu.be/MPueg5rargg) · 2026-12-02 · 1 views · 0 likes · 0 comments · 31s
 - [Could Boros Survive Saitama’s One Punch? 🤜💥](https://youtu.be/boLi2mSaGWE) · 2026-12-02 · 2 views · 0 likes · 0 comments · 37s
-- [Saber Alter vs Rider 🔥⚔️ Heaven's Feel Finale](https://youtu.be/WhgznpzVBKs) · 2026-12-02 · 3 views · 0 likes · 0 comments · 60s
-- [Could Berserker Survive Excalibur Morgan? 🔥⚔](https://youtu.be/wqdRJyn3jSs) · 2026-12-02 · 1 views · 0 likes · 0 comments · 33s

@@ -1,30 +1,65 @@
-# Trend Scout (updated 2026-12-06)
+# Trend Scout (updated 2026-12-07)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Trend Report: 2026-12-06
+Based on the live data collected on 2026-12-08, here are the 5 best clip opportunities for today.
 
-## 1. Grand Theft Auto VI (Gaming)
-*   **Why:** Massive cross-platform spike. #3 on Twitch, high Wikipedia views, and YouTube "ending" edits are currently hitting 5M+ views.
-*   **The Clip:** A "Chaos Montage." Start with a high-speed police chase (hook), cut to 3-4 quick shots of environmental destruction, and end on a "failed" or "unexpected" ending screen (mirroring the "Worst GTA6 Ending" trend).
-*   **Source:** [Twitch - Cellbit Stream](https://www.twitch.tv) (Referencing "The end has come" livestream).
+**Note on Dates:** The scanner data is dated Dec 8, but you requested clips for *today* (Dec 7). I have prioritized items spiking in search interest *right now* (Dec 7-8 window) or premiering/pre-releasing events that drive immediate engagement.
 
-## 2. Steel Ball Run: JoJo's Bizarre Adventure (Anime)
-*   **Why:** Highest rated airing anime (9.01 score). JoJo’s visual style is tailor-made for the "high-fashion/stylized" edit format currently dominating Shorts.
-*   **The Clip:** The "Stand Reveal." Hook with a close-up of a character's determined face, a long unbroken shot of the Stand manifesting, and a final beat of a powerful attack hitting the screen.
-*   **Source:** [MyAnimeList - Steel Ball Run](https://myanimelist.net/anime/61469)
+### 1. Avengers: Doomsday – London Premiere & "Doom" Footage
+*   **Why it works:** Massive global spike. UK searches for "Avengers Doomsday" hit 2,000+ with the London premiere. US searches for "doomsday cast" (Cillian Murphy/Dr. Doom) are spiking. Wikipedia views are steady at ~76k. This is the biggest movie event right now.
+*   **The Clip:**
+    *   **Hook:** Red carpet reaction or a quick cut to Cillian Murphy in the Dr. Doom suit (if available in promo footage).
+    *   **Body:** Quick montage of the "new footage" mentioned in the UK search trend ("James Marsden... Powers Up"). Use the "Inside Look" promo mentioned in US trends.
+    *   **Beat:** End on a suspenseful close-up of Doom or a character reaction.
+    *   **Text Overlay:** "DR DOOM IS BACK" or "It’s finally happening."
+*   **Source:** Search "Avengers Doomsday London Premiere" or "Avengers Doomsday New Footage" on YouTube. *Note: Verify specific clip timestamps yourself; do not use leaked full scenes.*
+*   **Link:** [Avengers: Doomsday (Wikipedia)](https://en.wikipedia.org/wiki/Avengers:_Doomsday)
 
-## 3. Ramayana 2026 (Movie)
-*   **Why:** Major search spike (145k+ Wikipedia views). High curiosity for the visual scale of the production.
-*   **The Clip:** "Epic Scale" edit. Hook with a wide shot of the landscape/army, followed by a slow-motion sequence of a key combat move, ending on a dramatic close-up of the lead actor.
-*   **Source:** [Wikipedia - Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_(2026_film))
+### 2. Overgeared – Season Finale Hype (Ep 12 Airing Soon)
+*   **Why it works:** #1 Trending on AniList with a score of 329 and 82k fans. Episode 12 (likely the finale or near-finale) airs Dec 13, but hype is building *now*. High engagement potential for "best moments" or "what to expect" edits.
+*   **The Clip:**
+    *   **Hook:** The most intense action sequence from the previous episode (Ep 11) where the main character unleashes a major skill.
+    *   **Body:** Quick cuts of the protagonist’s progression or key emotional beats.
+    *   **Beat:** End on a cliffhanger frame or a "To Be Continued" style freeze.
+    *   **Text Overlay:** "Overgeared Ep 12 is UP NEXT" or "The Level is MAX."
+*   **Source:** [AniList: Overgeared](https://anilist.co/anime/212888)
+*   **Link:** [AniList Page](https://anilist.co/anime/212888)
 
-## 4. The Hunger Games: Sunrise on the Reaping (Movie)
-*   **Why:** Strong Wikipedia interest (58k) and existing viral momentum (recent Katniss edit hit 5M views).
-*   **The Clip:** "The Contrast." Hook with the luxury of the Capitol, cut to the grit of the arena, and end with a shot of a tribute's expression of despair/defiance.
-*   **Source:** [Wikipedia - The Hunger Games: Sunrise on the Reaping](https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping)
+### 3. The Comeback King – Glen Powell Promo
+*   **Why it works:** US search spike of 1,000+ for "the comeback king." The "Inside Look Promo" is fresh. Glen Powell is a strong draw. This is a perfect "movie trailer reaction" or "best moments" clip.
+*   **The Clip:**
+    *   **Hook:** A high-energy moment from the "Inside Look Promo."
+    *   **Body:** 3-4 quick cuts of the protagonist (Glen Powell) in action or delivering a key line.
+    *   **Beat:** End on a punchline or a powerful pose.
+    *   **Text Overlay:** "Glen Powell’s New Movie is INSANE" or "Must Watch: The Comeback King."
+*   **Source:** Search "The Comeback King Inside Look Promo" on YouTube.
+*   **Link:** [The Comeback King (Wikipedia)](https://en.wikipedia.org/wiki/The_Comeback_King)
 
-## 5. Overgeared (Anime)
-*   **Why:** Explosive trending score (637) on AniList. It's hitting the "Power Fantasy/Level Up" niche that is currently working for Goku-style edits.
-*   **The Clip:** "The Power Spike." Hook with the character being underestimated, a stretch of them utilizing a new item/skill, and a final beat showing the shocked reaction of an opponent.
-*   **Source:** [AniList - Overgeared](https://anilist.co/anime/212888)
+### 4. Warhammer 40,000: Dawn of War IV / Darktide Updates
+*   **Why it works:** Steam’s top sellers are dominated by Warhammer 40k (Darktide, Dawn of War IV). This signals huge current interest in the franchise. "Dawn of War IV" is specifically listed in top sellers, indicating recent release or major update.
+*   **The Clip:**
+    *   **Hook:** The most visually stunning combat sequence from Dawn of War IV (e.g., a massive squad deployment or boss fight).
+    *   **Body:** Quick cuts of different units or classes showing off mechanics.
+    *   **Beat:** End on a "Victory" screen or a dramatic character close-up.
+    *   **Text Overlay:** "Dawn of War 4 is BANGER" or "Best RTS of 2026?"
+*   **Source:** Search "Warhammer 40k Dawn of War IV Gameplay" or "Darktide Sisters Novitiate Class" on YouTube.
+*   **Link:** [Steam: Warhammer 40,000: Dawn of War IV](https://store.steampowered.com/app/2133500/) (Verify exact app ID, but search Steam store for "Dawn of War IV")
+
+### 5. Black Clover Season 2 – Episode 11 Hype
+*   **Why it works:** Trending on AniList (#6) and MyAnimeList. Episode 11 airs Dec 12, but the hype cycle is active. High fanbase (118k fans on AniList).
+*   **The Clip:**
+    *   **Hook:** A powerful magic spell or battle moment from the previous episode.
+    *   **Body:** Quick cuts of the main trio (Asta, Yuno, Yakumo) in action.
+    *   **Beat:** End on a character transformation or a "Kiss of the Witch" moment.
+    *   **Text Overlay:** "Black Clover S2 is HEATING UP" or "Asta’s New Magic."
+*   **Source:** [AniList: Black Clover Season 2](https://anilist.co/anime/195604)
+*   **Link:** [AniList Page](https://anilist.co/anime/195604)
+
+---
+
+### ⚠️ Important Notes for Editing:
+*   **Copyright:** Always add commentary, reaction, or significant transformation (cuts, zooms, filters) to ensure it’s transformative. Credit the source on screen (e.g., "Source: Marvel Studios").
+*   **No Leaks:** Do not include any unreleased footage not in official promos. Stick to what’s on YouTube from official channels or reputable news outlets.
+*   **Tone:** Keep it fast-paced. Hook in 1 second. Use trending audio if applicable (check TikTok/Shorts audio trends for "Epic Movie" or "Anime Battle" sounds).
+*   **Verification:** I cannot confirm if specific "new footage" for Avengers is currently public or if Dawn of War IV is fully released. **Check the official YouTube channels before editing.** If a clip isn’t there, skip it and move to the next best option.

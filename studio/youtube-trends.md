@@ -1,57 +1,58 @@
-# YouTube trends, US (2026-12-07)
+# YouTube trends, US (2026-12-08)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 44,309,768 views · 925,576/hr · 755,391 likes · 2,473 comments · 0:32
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,225,488 views · 398,309/hr · 549,731 likes · 799 comments · 0:10
-- [He found Togi’s golden scoop in one of the tubs 😳](https://youtu.be/KxF15StrnMM) · Togi Animated · 4,584,934 views · 370,895/hr · 84,200 likes · 245 comments · 0:41
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 61,344,027 views · 315,359/hr · 569,291 likes · 4,308 comments · 0:21
-- [Dad knows his sons a little too well 😭🙏](https://youtu.be/00C1z8ioxSM) · ᴄᴀᴘ...ʜᴏᴏᴅ · 7,584,000 views · 275,544/hr · 61,950 likes · 96 comments · 0:19
-- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 25,139,789 views · 251,314/hr · 648,292 likes · 5,482 comments · 0:25
-- [If Doom hurts his kid... #marvel #avengersdoomsday #mcu](https://youtu.be/W8LOGth5r4g) · Parkeredit · 14,813,887 views · 245,812/hr · 0 likes · 1,818 comments · 0:18
-- [Senate Hearing Cold Open - SNL](https://youtu.be/D1G7MMopa0Y) · Saturday Night Live · 4,668,140 views · 220,714/hr · 84,824 likes · 3,672 comments · 7:35
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 28,818,679 views · 1,044,676/hr · 743,583 likes · 5,295 comments · 0:34
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 45,277,643 views · 633,066/hr · 778,266 likes · 2,506 comments · 0:32
+- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 6,289,729 views · 444,055/hr · 120,785 likes · 411 comments · 0:33
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 65,559,220 views · 300,497/hr · 598,964 likes · 4,848 comments · 0:21
+- [Lawsuit from the grave💀](https://youtu.be/qhn8VIRXnvg) · Mrshege · 2,487,394 views · 286,810/hr · 36,997 likes · 329 comments · 0:14
+- [He found Togi’s golden scoop in one of the tubs 😳](https://youtu.be/KxF15StrnMM) · Togi Animated · 9,200,279 views · 255,489/hr · 139,959 likes · 378 comments · 0:41
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 28,978,086 views · 234,295/hr · 738,260 likes · 6,120 comments · 0:25
+- [Home Alone 1 (1990) cast in 2026! #homealone](https://youtu.be/aAM_gqz-0rs) · Timeless Vibe · 11,661,190 views · 224,672/hr · 200,596 likes · 1,844 comments · 0:38
 
 ## Film & Animation: short videos (3 min or less)
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 44,309,768 views · 925,576/hr · 755,391 likes · 2,473 comments · 0:32
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,225,488 views · 398,309/hr · 549,731 likes · 799 comments · 0:10
-- [He found Togi’s golden scoop in one of the tubs 😳](https://youtu.be/KxF15StrnMM) · Togi Animated · 4,584,934 views · 370,895/hr · 84,200 likes · 245 comments · 0:41
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 61,344,027 views · 315,359/hr · 569,291 likes · 4,308 comments · 0:21
-- [Dad knows his sons a little too well 😭🙏](https://youtu.be/00C1z8ioxSM) · ᴄᴀᴘ...ʜᴏᴏᴅ · 7,584,000 views · 275,544/hr · 61,950 likes · 96 comments · 0:19
-- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 25,139,789 views · 251,314/hr · 648,292 likes · 5,482 comments · 0:25
-- [If Doom hurts his kid... #marvel #avengersdoomsday #mcu](https://youtu.be/W8LOGth5r4g) · Parkeredit · 14,813,887 views · 245,812/hr · 0 likes · 1,818 comments · 0:18
-- [He is so good.🔥#edit #shorts #foryou](https://youtu.be/4uILYOhadlI) · JJ_EditZ · 7,270,240 views · 189,923/hr · 321,187 likes · 684 comments · 2:44
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 28,818,679 views · 1,044,676/hr · 743,583 likes · 5,295 comments · 0:34
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 45,277,643 views · 633,066/hr · 778,266 likes · 2,506 comments · 0:32
+- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 6,289,729 views · 444,055/hr · 120,785 likes · 411 comments · 0:33
+- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 65,559,220 views · 300,497/hr · 598,964 likes · 4,848 comments · 0:21
+- [Lawsuit from the grave💀](https://youtu.be/qhn8VIRXnvg) · Mrshege · 2,487,394 views · 286,810/hr · 36,997 likes · 329 comments · 0:14
+- [He found Togi’s golden scoop in one of the tubs 😳](https://youtu.be/KxF15StrnMM) · Togi Animated · 9,200,279 views · 255,489/hr · 139,959 likes · 378 comments · 0:41
+- [he CLEARLY speaks english😭🥀 creds in sound btw #fyp #meme #funny](https://youtu.be/Shg774toVBA) · NoobyYT · 28,978,086 views · 234,295/hr · 738,260 likes · 6,120 comments · 0:25
+- [Home Alone 1 (1990) cast in 2026! #homealone](https://youtu.be/aAM_gqz-0rs) · Timeless Vibe · 11,661,190 views · 224,672/hr · 200,596 likes · 1,844 comments · 0:38
 
 ## Gaming: fastest-rising
-- [#AD INSANE LEVELS ALL DAYYyYyYyYy](https://youtu.be/HbgggfN3X_U) · Vampyro111 · 2,479,520 views · 1,423,281/hr · 2,921 likes · 0 comments · 122:11
-- [GTA 6 Without Breaking Any Laws!](https://youtu.be/YJ6MBae2ODE) · MrBeast Gaming · 32,919,630 views · 981,791/hr · 368,093 likes · 13,858 comments · 42:34
-- [Catching Hackers on BalSMP](https://youtu.be/fGMRSMuCawk) · KlingKlong · 3,483,994 views · 514,631/hr · 3,208 likes · 2 comments · 126:16
-- [I Explored Beyond the Minecraft Nether](https://youtu.be/rRcSULCJcAI) · Wemmbu · 8,409,231 views · 232,359/hr · 355,688 likes · 54,737 comments · 239:51
-- [♟ Chess | Salesforce FIDE World Championship 2026 | Game 10 | 🇮🇳 Gukesh D 🆚 Javokhir Sindarov  🇺🇿](https://youtu.be/rNsWm9EYMSQ) · FIDE chess · 1,201,914 views · 211,113/hr · 5,743 likes · 22 comments · 458:51
-- [🔴 LIVE! - FREE GOLD JONESY SKIN in FORTNITE! (Type !drops for info)](https://youtu.be/rhyyhCcujGs) · Typical Gamer · 3,633,662 views · 171,681/hr · 26,098 likes · 53 comments · 715:00
-- [HUNTSMEN vs. GENTLE MATES!! SCUMP WATCH PARTY - CDL KICKOFF PRO AM DAY 3](https://youtu.be/IQRTHWVJJr0) · Scump · 214,312 views · 120,257/hr · 1,704 likes · 1 comments · 348:03
-- [YAY RAT BOAT GAME](https://youtu.be/nfucXY6xSm4) · SMii7Y · 755,513 views · 119,698/hr · 30,046 likes · 1,532 comments · 37:30
+- [GTA 6 Without Breaking Any Laws!](https://youtu.be/YJ6MBae2ODE) · MrBeast Gaming · 43,701,151 views · 764,290/hr · 453,408 likes · 16,130 comments · 42:34
+- [Gukesh vs Sindarov | Game 11 | Salesforce FIDE World Championship 2026](https://youtu.be/X-EB_tYuEqI) · ChessBase India · 3,129,967 views · 548,486/hr · 38,006 likes · 138 comments · 421:06
+- [🔴 LIVE NOW ;IN THIS town/world](https://youtu.be/osS_iRBG9C0) · REAL FLEX · 801,981 views · 394,816/hr · 953 likes · 0 comments · 63:55
+- [♟ Chess | Salesforce FIDE World Championship 2026 | Game 11 | 🇺🇿 Javokhir Sindarov 🆚  Gukesh D 🇮🇳](https://youtu.be/M0q7Ut0mKX0) · FIDE chess · 1,508,768 views · 341,724/hr · 9,161 likes · 38 comments · 537:36
+- [🔴DR DISRESPECT - FORTNITE INFINITE - THEY'RE NOT READY](https://youtu.be/ofy_renaxdE) · DrDisRespect · 404,991 views · 235,285/hr · 5,428 likes · 37 comments · 392:39
+- [Protecting the Tomb of the Minecraft Mafia](https://youtu.be/XbNyc7Azh7A) · FlameFrags · 2,723,036 views · 223,619/hr · 129,586 likes · 32,409 comments · 239:59
+- [I Explored Beyond the Minecraft Nether](https://youtu.be/rRcSULCJcAI) · Wemmbu · 10,024,447 views · 167,523/hr · 375,433 likes · 58,124 comments · 239:51
+- [Grand Theft Auto VI 2](https://youtu.be/8_OUZMADYk4) · videogamedunkey · 813,106 views · 143,155/hr · 25,425 likes · 1,436 comments · 11:03
 
 ## Gaming: short videos (3 min or less)
-- [Hudson | New Hero Gameplay Trailer | Overwatch](https://youtu.be/XfKANGcZTtw) · PlayOverwatch · 1,448,802 views · 65,789/hr · 43,405 likes · 3,471 comments · 2:25
-- [CHRISTMAS PIRATE SHOP TOKEN FOR EVERYONE PLZ!! 😭](https://youtu.be/daNlXrRxdyw) · SinX6 · 116,792 views · 18,804/hr · 2,651 likes · 696 comments · 0:36
+- [The Death of Fortnite](https://youtu.be/x9V4SdVo5yA) · Dolan Darkest · 633,605 views · 67,342/hr · 16,486 likes · 2,627 comments · 2:20
+- [El Primo wants to SMASH! (Gift Shop TV)](https://youtu.be/4dcqjr5kO4g) · Brawl Stars · 1,175,432 views · 66,520/hr · 30,337 likes · 1,156 comments · 1:28
+- [Season 6: Chasing Shadows Launch Trailer | Overwatch](https://youtu.be/WJd4WJZ39gw) · PlayOverwatch · 456,484 views · 63,583/hr · 15,725 likes · 1,465 comments · 2:39
 
 ## Entertainment: fastest-rising
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 142,941,289 views · 1,349,221/hr · 1,873,663 likes · 26,135 comments · 0:57
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 146,355,735 views · 968,259/hr · 872,625 likes · 0 comments · 0:21
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 44,309,768 views · 925,574/hr · 755,391 likes · 2,473 comments · 0:32
-- [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 | Cadel and Mia #funny #couple #shorts](https://youtu.be/m53wd81ZskM) · Cadel and Mia · 18,447,198 views · 453,301/hr · 227,292 likes · 20,375 comments · 0:11
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,225,488 views · 398,308/hr · 549,731 likes · 799 comments · 0:10
-- [He found Togi’s golden scoop in one of the tubs 😳](https://youtu.be/KxF15StrnMM) · Togi Animated · 4,584,934 views · 370,893/hr · 84,200 likes · 245 comments · 0:41
-- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 18,395,439 views · 353,604/hr · 196,290 likes · 2,217 comments · 0:17
-- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 43,517,596 views · 316,831/hr · 912,996 likes · 3,979 comments · 0:17
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 186,233,729 views · 1,065,397/hr · 1,086,471 likes · 0 comments · 0:21
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 28,818,679 views · 1,044,673/hr · 743,583 likes · 5,295 comments · 0:34
+- [You married the fun dad😂 #mumlife #toddler #funnyvideos](https://youtu.be/FmxBZhwFY_k) · The Thorne Family · 30,653,975 views · 711,620/hr · 284,837 likes · 1,108 comments · 0:38
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 45,277,643 views · 633,065/hr · 778,266 likes · 2,506 comments · 0:32
+- [Grams long gone dawg 💀](https://youtu.be/ENb8KouVsPM) · Patrack · 17,333,398 views · 485,890/hr · 261,593 likes · 5,964 comments · 0:13
+- [The workers did them dirty 😭✌🏻](https://youtu.be/tH9nmu8Kpfw) · MajesticFeeds · 11,268,869 views · 431,272/hr · 303,423 likes · 2,427 comments · 0:27
+- [Bro is genuinely BEYOND COOKED 😭](https://youtu.be/0eLld1IlyR4) · ViralZone  · 8,495,250 views · 301,503/hr · 101,582 likes · 793 comments · 0:14
+- [He truly deserved to be a commando 😭](https://youtu.be/5pR3Cdp3tb8) · Zaiken · 31,576,561 views · 297,171/hr · 0 likes · 2,091 comments · 0:14
 
 ## Entertainment: short videos (3 min or less)
-- [Little girl uses her savings to rescue a mouse trapped in an arcade game](https://youtu.be/Hf7GJxZNo3c) · Kanshi Khunte · 142,941,289 views · 1,349,221/hr · 1,873,663 likes · 26,135 comments · 0:57
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 146,355,735 views · 968,259/hr · 872,625 likes · 0 comments · 0:21
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 44,309,768 views · 925,574/hr · 755,391 likes · 2,473 comments · 0:32
-- [SUBSCRIBE FOR 7 YEARS OF GOOD LUCK! 🍀😅 | Cadel and Mia #funny #couple #shorts](https://youtu.be/m53wd81ZskM) · Cadel and Mia · 18,447,198 views · 453,301/hr · 227,292 likes · 20,375 comments · 0:11
-- ["Always That Hard Working Asian Guy" 😭🥀](https://youtu.be/8rwMsqdeutg) · SERGEANT · 30,225,488 views · 398,308/hr · 549,731 likes · 799 comments · 0:10
-- [He found Togi’s golden scoop in one of the tubs 😳](https://youtu.be/KxF15StrnMM) · Togi Animated · 4,584,934 views · 370,893/hr · 84,200 likes · 245 comments · 0:41
-- [Humans might betray you, but never him #dogs  #emotional  #sad  #shorts](https://youtu.be/3ZUfIo9HXuI) · CooLMoew · 18,395,439 views · 353,604/hr · 196,290 likes · 2,217 comments · 0:17
-- [Unc Has Real Experience 💀🥀 #funny #memes](https://youtu.be/1__F1Kz4Nbo) · Mivzo · 43,517,596 views · 316,831/hr · 912,996 likes · 3,979 comments · 0:17
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 186,233,729 views · 1,065,397/hr · 1,086,471 likes · 0 comments · 0:21
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 28,818,679 views · 1,044,673/hr · 743,583 likes · 5,295 comments · 0:34
+- [You married the fun dad😂 #mumlife #toddler #funnyvideos](https://youtu.be/FmxBZhwFY_k) · The Thorne Family · 30,653,975 views · 711,620/hr · 284,837 likes · 1,108 comments · 0:38
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 45,277,643 views · 633,065/hr · 778,266 likes · 2,506 comments · 0:32
+- [Grams long gone dawg 💀](https://youtu.be/ENb8KouVsPM) · Patrack · 17,333,398 views · 485,890/hr · 261,593 likes · 5,964 comments · 0:13
+- [The workers did them dirty 😭✌🏻](https://youtu.be/tH9nmu8Kpfw) · MajesticFeeds · 11,268,869 views · 431,272/hr · 303,423 likes · 2,427 comments · 0:27
+- [Bro is genuinely BEYOND COOKED 😭](https://youtu.be/0eLld1IlyR4) · ViralZone  · 8,495,250 views · 301,503/hr · 101,582 likes · 793 comments · 0:14
+- [He truly deserved to be a commando 😭](https://youtu.be/5pR3Cdp3tb8) · Zaiken · 31,576,561 views · 297,171/hr · 0 likes · 2,091 comments · 0:14
