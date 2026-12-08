@@ -2,86 +2,57 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 🎬 3 Clips to Produce TODAY (12 Dec 2026)
+## Daily Clip Plan: 2026-12-08
 
-| # | Clip title | Platform(s) | Why it’s hot today |
-|---|------------|-------------|--------------------|
-| 1 | **“DLSS 5 Neural Rendering = 4K/60 on Console”** – GTA VI puddle‑mirror side‑by‑side | TikTok **&** YouTube Shorts | GTA VI is the #2 game on Twitch right now, PS5 Pro/RTX‑50 launch buzz + “neural rendering” trending on Google. Phonk‑type beats still dominate hype edits. |
-| 2 | **“HE’S BACK – Chris Evans as Cap”** – SDCC 2026 Hall H leak | TikTok **only** (fast‑react) | First‑look leak of the new “Avengers: Doomsday” teaser is circulating; Philippines & US searches for “Chris Evans” spiking. 0‑sec hook (“HE’S BACK”) drives instant clicks. |
-| 3 | **“Poisoned Teacup Deduction”** – The Apothecary Diaries S3 Ep 11 | YouTube Shorts **only** (anime‑fandom) | Episode 11 airs in 3 days; #apothecarydiaries is a massive TikTok/YouTube Shorts tag. Slow‑mo “deduction face” works great with an emotional “credits”‑style track. |
-
----
-
-## 1️⃣ Clip #1 – GTA VI Tech‑Flex (30‑40 s)  
-**Source** – Official Trailer 2 (YouTube) – *“Vice City neon puddle”* at **0:38‑0:44**. (If the exact time shifts, look for the first frame where a neon sign reflects on wet pavement; it’s the only fully‑ray‑traced puddle in the trailer.)
-
-### Shot‑by‑Shot Plan
-| Segment | Description | Length (s) | Notes |
-|--------|-------------|------------|-------|
-| **Hook** | Extreme close‑up of a single droplet hitting the puddle, **slow‑ramped 3×**. The droplet creates a bright glint that instantly screams “look at this detail”. | 1.5 | Add a quick **phonk kick** on the droplet impact (first heavy bass hit). |
-| **Stretch 1** | Pull back to reveal the full neon‑sign reflection across the wet street. Keep it **unbroken** (no cuts) for ~5 s. | 5 | On‑screen text: “Neural Rendering = per‑pixel GI”. |
-| **Stretch 2** | Split‑screen: left = PS5 Pro “Quality” mode, right = “Performance” mode. Both run the same 2‑second loop of the puddle. | 6 | Use a **hard cut** at the 2‑second mark to keep pacing tight. |
-| **Stretch 3** | Zoom into the pixel‑level detail (use a 2× digital zoom) while the **phonk bass** drops on each ripple. | 5 | Text overlay: “DLSS 5 Neural Rendering”. |
-| **Biggest Moment** | Freeze‑frame the puddle at the moment the reflection *shatters* (tiny spark). Add a **glitch flash** and a **whoosh** sound effect. | 2 | This is the visual payoff that makes viewers replay. |
-| **Final Beat** | Fade to the GTA VI logo + “Wishlist on PS Store” card (3 s). End on a **beat‑drop** of the same phonk track. | 3 | Keep the beat on the last frame for the “re‑watch” loop. |
-
-**Target length:** 30‑38 s  
-**Mood:** Futuristic hype, slick & tech‑savvy.  
-**Audio:** Use a **generic “Drift Phonk”** instrumental (search TikTok Commercial Library for a royalty‑free phonk loop – first heavy bass hit at 0:03). If none clear, fallback to a royalty‑free synth‑wave track you already have.  
-
-**Why make this first?**  
-- It’s the *safest* from a copyright perspective (official trailer footage, short 6‑second clips, heavy transformation).  
-- The tech‑angle is already trending, so the clip can ride the wave **right now** on both platforms, generating early traction for the day.  
+### Priority Order
+1. **Blue Eye Samurai S2** (Trailer dropped today; first-mover advantage is critical).
+2. **Godzilla x Kong: Supernova** (Teaser dropped today; high visual rewatch value).
+3. **GTA VI** (Using the fresh "PC Confirmed" angle to revive trailer footage).
 
 ---
 
-## 2️⃣ Clip #2 – Avengers : Doomsday “HE’S BACK” (30‑35 s)  
-**Source** – SDCC 2026 Hall H cam‑rip (X/Reddit). Clip runs **0:00‑0:12** (Evans walks out, says “Avengers… assemble”, crowd roar). Owner can download via the “Twitter video downloader” shortcut.
-
-### Shot‑by‑Shot Plan
-| Segment | Description | Length (s) |
-|--------|-------------|------------|
-| **Hook** | Black screen 0.3 s → big white IMPACT text **“HE’S BACK”** (quick flash). Instantly cuts to Evans stepping into the light. | 1.5 |
-| **Stretch 1** | Evans walking, camera tracking him (2 s). Speed up to **1.2×** for a subtle energy boost. |
-| **Stretch 2** | Close‑up on his face as he says **“Avengers… assemble”** (≈2 s). Add a **slow‑mo echo** on the last word. |
-| **Stretch 3** | Crowd roar (≈3 s). Sync the roar’s peak with a **bass hit** from the audio track. |
-| **Biggest Moment** | Quick cut to a **silhouette of the Avengers logo** flashing on the stage backdrop (1 s). |
-| **Final Beat** | Text card **“MAY 2027”** with the Marvel Studios logo, fade out on the final bass hit. | 3 |
-
-**Target length:** 30‑33 s  
-**Mood:** Epic, nostalgic, hype‑release.  
-**Audio:** Use a **slowed “Portals” theme** (Alan Silvestri) – only the first 5 seconds, transformed (speed‑altered, EQ‑cut) to stay within fair‑use (commentary/transformative). Verify it’s **clear** for a personal account; post on TikTok **only** (business accounts likely blocked).  
-
-**Why this second?**  
-- It’s a *time‑sensitive* leak; the buzz will peak in the next 12‑24 h. Posting after the GTA clip gives us a quick follow‑up while the audience is still engaged.  
+### Clip 1: Blue Eye Samurai S2 (The Arrival)
+*   **Platform:** Both
+*   **Format:** “The Moment When…” Countdown
+*   **Mood:** Cinematic / Cold
+*   **Target Length:** 32s
+*   **Source:** Season 2 Trailer (Released Dec 8)
+*   **Shot Plan:**
+    *   **Hook (0-2s):** Extreme close-up of Mizu’s eyes opening/focusing. Text overlay: “The moment when the revenge begins again...”
+    *   **Stretch 1 (2-10s):** 3-2-1 Countdown overlaying quick cuts of the new cast members (Jason Isaacs, Charlie Cox) as they appear in the trailer.
+    *   **Stretch 2 (10-22s):** Mizu walking through the snow, alternating between wide shots and close-ups of her footsteps.
+    *   **Biggest Moment (22-28s):** The shot of Mizu sheathing her sword in the snow (0:18–0:22 of trailer). Slow down the final "click" of the guard.
+    *   **Final Beat (28-32s):** Hard cut to black with bold white text: “JAN 19”. Credit: “Blue Eye Samurai S2” on screen.
+*   **Audio Note:** Original trailer audio; keep the atmospheric wind and the metallic "clink" of the sword.
 
 ---
 
-## 3️⃣ Clip #3 – The Apothecary Diaries “Poisoned Teacup” (35‑40 s)  
-**Source** – Crunchyroll simulcast, Episode 11, **≈14:22‑14:35** (Maomao’s deduction face, steam‑forming skull, cup flick). Owner can screen‑record on iPhone (Crunchyroll app).
-
-### Shot‑by‑Shot Plan
-| Segment | Description | Length (s) |
-|--------|-------------|------------|
-| **Hook** | Ultra‑slow‑mo (4×) of the **steam swirl forming a skull** (first 1 s). Add a subtle **glitch line** overlay. | 1.5 |
-| **Stretch 1** | Maomao’s eyes widen, zoom 2× on her face (3 s). |
-| **Stretch 2** | Full‑frame of the teacup as steam curls, **no cut** (4 s). |
-| **Stretch 3** | She flicks the cup, camera follows the motion in a smooth **speed‑ramp** (2 s). |
-| **Biggest Moment** | Cut to **black** with a **soft piano chord** as the cup lands, then a quick flash of the poison label. | 2 |
-| **Final Beat** | Overlay **“A‑Wall – Credits X (Slowed)”** (lo‑fi piano loop, safe for business). Fade to **“Episode 11 – 3 days away”** card. | 4 |
-
-**Target length:** 35‑38 s  
-**Mood:** Mysterious, analytical, slightly eerie.  
-**Audio:** Use the **“A‑Wall – Credits X (Slowed)”** lo‑fi track (cleared in TikTok Commercial Library). It gives an emotional wrap‑up that encourages re‑watch.  
-
-**Why last?**  
-- Anime edits perform best on YouTube Shorts where the audience expects a slower, story‑driven pace. Posting it after the two fast‑hype clips spaces out content and gives us a fresh audience segment (anime fans) later in the day.
+### Clip 2: Godzilla x Kong: Supernova (The Glow)
+*   **Platform:** Both
+*   **Format:** Velocity-Cut “Fast-Forward Fight”
+*   **Mood:** Aggressive / Epic
+*   **Target Length:** 30s
+*   **Source:** Teaser Trailer (Released Dec 8)
+*   **Shot Plan:**
+    *   **Hook (0-2s):** Freeze-frame of Godzilla’s silhouette underwater. Text: “Can you handle the Supernova? ⚡️”
+    *   **Stretch 1 (2-12s):** Fast-cut sequence of the dorsal fins lighting up. Speed up the intervals between pulses to build tension.
+    *   **Stretch 2 (12-20s):** Quick cuts of the new Titan "Supernova" reveal shots from the teaser.
+    *   **Biggest Moment (20-26s):** The primary Godzilla roar/attack shot. Use a slow-mo "impact" frame right as the energy peaks.
+    *   **Final Beat (26-30s):** Title card "Godzilla x Kong: Supernova". Credit: “Monsterverse Teaser” on screen.
+*   **Audio Note:** Trending Phonk bass. Sync the heavy bass hits exactly with each dorsal fin pulse and the final roar.
 
 ---
 
-## 📅 Production Order & Rationale
-1. **GTA VI Tech‑Flex** – Highest immediate search volume, safe copyright, works on both platforms. Sets a strong “tech‑hype” tone for the day.  
-2. **Avengers :Doomsday Leak** – Time‑critical; drop it while the leak is still circulating (≈12‑24 h window). TikTok‑only to avoid business‑account sound blocks.  
-3. **Apothecary Diaries Deduction** – Serves the anime/YouTube Shorts audience, scheduled later in the day when the hype‑clips have already saturated the feed.
-
-All three clips stay **30‑40 seconds**, use **transformative edits**, credit the source on‑screen, and pair with **trending‑safe audio**. Claude can pull the raw footage from the owner’s iPhone screen‑records, apply the speed‑ramps, text overlays, and audio swaps as outlined. Good luck! 🚀
+### Clip 3: GTA VI (PC Hype)
+*   **Platform:** TikTok
+*   **Format:** POV Text Overlay
+*   **Mood:** Hype / Smooth
+*   **Target Length:** 35s
+*   **Source:** Trailer 1 (Diner Scene 0:42–0:48)
+*   **Shot Plan:**
+    *   **Hook (0-2s):** Lucia flipping the coin in slow motion. Text: “If you’ve been waiting for the PC version...”
+    *   **Stretch 1 (2-12s):** Loop the coin flip and Jason’s micro-expression 2x. Kinetic text appears: “IT’S FINALLY HAPPENING.”
+    *   **Stretch 2 (12-25s):** Montage of the best scenery shots from Trailer 1 (neon lights, beach crowds), cut every 2 seconds to the beat.
+    *   **Biggest Moment (25-30s):** The shot of Lucia and Jason together. Text overlay: “PC CONFIRMED 🖥️🔥”
+    *   **Final Beat (30-35s):** Jason’s face. Text: “Who’s playing on Ultra settings?” Credit: “GTA VI Trailer 1” on screen.
+*   **Audio Note:** Smooth, looped Phonk beat. Low-pass filter the audio during the "PC Confirmed" text for a "drop" effect.

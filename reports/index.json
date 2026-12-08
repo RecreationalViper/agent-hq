@@ -1,17 +1,5 @@
 [
   {
-    "file": "2026-12-08-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-12-08"
-  },
-  {
-    "file": "2026-12-08-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
-    "date": "2026-12-08"
-  },
-  {
     "file": "2026-12-08-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -63,6 +51,36 @@
     "file": "2026-12-08-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-competitor-scout.md",
+    "agent": "competitor-scout",
+    "name": "Competitor Scout",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
     "date": "2026-12-08"
   },
   {
@@ -1779,24 +1797,6 @@
     "file": "2026-11-19-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
-    "date": "2026-11-19"
-  },
-  {
-    "file": "2026-11-19-trading-desk.md",
-    "agent": "trading-desk",
-    "name": "Trading Desk",
-    "date": "2026-11-19"
-  },
-  {
-    "file": "2026-11-19-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-11-19"
-  },
-  {
-    "file": "2026-11-19-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
     "date": "2026-11-19"
   }
 ]

@@ -2,68 +2,68 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Social Pack — 2026-12-08
-
----
-
-## Clip 1 — GTA VI Tech-Flex (TikTok + YouTube Shorts)
+## Clip 1: Blue Eye Samurai S2 (The Arrival)
 
 ### TikTok Captions
-1. PS5 Pro + DLSS 5 = this puddle reflection is 4K/60 🤯 #GTA6  
-2. Neural rendering doing per-pixel GI on a console… wtf Rockstar  
-3. **Which mode you picking — Quality or Performance?**  
-4. That droplet glint at 0:02 is the most expensive pixel in gaming rn
+1. The revenge begins again. JAN 19. 🥷❄️ #BlueEyeSamuraiS2
+2. That sword click in the snow? Cinema. 🎬
+3. **Which new cast member are you most hyped for — Isaacs, Cox, or Liu?**
+4. Mizu doesn't wait. Neither should you. ⚔️
 
-### On-Screen Hook (6 words max)
-**DLSS 5: 4K/60 on Console**
+### On-Screen Hook Text
+**The moment revenge begins again**
 
-### Hashtags (5-6)
-#GTA6 #PS5Pro #DLSS5 #NeuralRendering #GamingTech #ViceCity
-
-### YouTube Shorts Title (≤60 chars)
-**GTA VI DLSS 5 Neural Rendering = 4K/60 Console Puddle**
-
-### Best Post Times (NY)
-- **TikTok:** 11:00 AM — catches East Coast lunch scroll + West Coast morning commute  
-- **Shorts:** 12:30 PM — aligns with YouTube's midday Shorts shelf refresh for gaming
-
----
-
-## Clip 2 — Avengers: Doomsday "HE'S BACK" (TikTok only)
-
-### TikTok Captions
-1. HE'S BACK. Chris Evans just said the line. 🛡️ #AvengersDoomsday  
-2. SDCC Hall H leak — Evans walks out, crowd loses it.  
-3. **First thought when you saw the shield?**  
-4. May 2027 can't come fast enough. Avengers… assemble.
-
-### On-Screen Hook (6 words max)
-**HE'S BACK — Cap Returns**
-
-### Hashtags (5-6)
-#AvengersDoomsday #ChrisEvans #CaptainAmerica #MarvelLeaks #SDCC2026 #MCU
+### Hashtags
+#BlueEyeSamurai #BlueEyeSamuraiS2 #Mizu #NetflixAnime #AnimeEdit #JasonIsaacs
 
 ### YouTube Shorts Title
-*N/A — TikTok only*
+Mizu's Return: Blue Eye Samurai S2 Trailer Breakdown
 
-### Best Post Time (NY)
-- **TikTok:** 3:00 PM — leak buzz peaks mid-afternoon; Philippines/US overlap drives early velocity
+### Best Post Times (NY Time)
+- **TikTok:** 7:30 AM — catches morning scroll + East Coast anime commuters before work/school
+- **Shorts:** 12:00 PM — lunch-break algorithm push; trailer dropped today so search volume peaks midday
 
 ---
 
-## Clip 3 — Apothecary Diaries "Poisoned Teacup" (YouTube Shorts only)
+## Clip 2: Godzilla x Kong: Supernova (The Glow)
 
 ### TikTok Captions
-*N/A — YouTube Shorts only*
+1. Godzilla's fins just went Supernova. ⚡️🦖 #GodzillaXKong
+2. Phonk bass + dorsal fin pulses = rewatch loop. 🔁
+3. **New Titan "Supernova" design — threat level: catastrophic? 👇**
+4. The Monsterverse just turned the brightness up. 🌟
 
-### On-Screen Hook (6 words max)
-**Poisoned Teacup — Maomao's Deduction**
+### On-Screen Hook Text
+**Can you handle the Supernova?**
 
-### Hashtags (5-6)
-#ApothecaryDiaries #Maomao #AnimeEdit #Deduction #Crunchyroll #Spring2026Anime
+### Hashtags
+#GodzillaXKong #Supernova #Monsterverse #Kaiju #GodzillaEdit #PhonkEdit
 
-### YouTube Shorts Title (≤60 chars)
-**Apothecary Diaries S3 Ep 11: Poisoned Teacup Deduction**
+### YouTube Shorts Title
+Godzilla x Kong: Supernova Teaser — Dorsal Fin Pulse Edit
 
-### Best Post Time (NY)
-- **Shorts:** 7:00 PM — anime fandom watches after dinner; Ep 11 airs in 3 days, search intent rising
+### Best Post Times (NY Time)
+- **TikTok:** 8:00 PM — prime "lean-back" scroll window; kaiju/phonk edits overperform at night
+- **Shorts:** 7:00 PM — after-work/home audience; teaser dropped today so evening search spike
+
+---
+
+## Clip 3: GTA VI (PC Hype)
+
+### TikTok Captions
+1. PC CONFIRMED. That coin flip hits different now. 🖥️🔥 #GTA6PC
+2. Lucia flipping the coin on Ultra settings. 💰✨
+3. **Who's building a rig just for Vice City? Specs in comments 👇**
+4. The diner scene. The coin. The confirmation. 🎮
+
+### On-Screen Hook Text
+**If you've waited for PC version...**
+
+### Hashtags
+#GTA6 #GrandTheftAutoVI #GTA6PC #GTA6Leaks #GamingEdit #Phonk
+
+### YouTube Shorts Title
+*(Not posting to Shorts per plan — TikTok only)*
+
+### Best Post Time (NY Time)
+- **TikTok:** 3:00 PM — catches late-school/early-work break; "PC confirmed" news still fresh in gaming Discords/Twitter, drives shares
