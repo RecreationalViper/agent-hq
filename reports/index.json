@@ -1,5 +1,59 @@
 [
   {
+    "file": "2026-12-08-growth-coach.md",
+    "agent": "growth-coach",
+    "name": "Growth Coach",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-studio-critic.md",
+    "agent": "studio-critic",
+    "name": "Studio Critic",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-studio-writer.md",
+    "agent": "studio-writer",
+    "name": "Social Strategist",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-studio-director.md",
+    "agent": "studio-director",
+    "name": "Director",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-youtube-watcher.md",
+    "agent": "youtube-watcher",
+    "name": "YouTube Shorts Watcher",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-tiktok-fandoms.md",
+    "agent": "tiktok-fandoms",
+    "name": "TikTok Fandom Watcher",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-tiktok-formats.md",
+    "agent": "tiktok-formats",
+    "name": "TikTok Format Watcher",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-tiktok-sounds.md",
+    "agent": "tiktok-sounds",
+    "name": "TikTok Sound Watcher",
+    "date": "2026-12-08"
+  },
+  {
+    "file": "2026-12-08-studio-scout.md",
+    "agent": "studio-scout",
+    "name": "Trend Scout",
+    "date": "2026-12-08"
+  },
+  {
     "file": "2026-12-07-trading-desk.md",
     "agent": "trading-desk",
     "name": "Trading Desk",
@@ -1743,60 +1797,6 @@
     "file": "2026-11-18-studio-critic.md",
     "agent": "studio-critic",
     "name": "Studio Critic",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-studio-writer.md",
-    "agent": "studio-writer",
-    "name": "Social Strategist",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-youtube-watcher.md",
-    "agent": "youtube-watcher",
-    "name": "YouTube Shorts Watcher",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-tiktok-fandoms.md",
-    "agent": "tiktok-fandoms",
-    "name": "TikTok Fandom Watcher",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-tiktok-formats.md",
-    "agent": "tiktok-formats",
-    "name": "TikTok Format Watcher",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-tiktok-sounds.md",
-    "agent": "tiktok-sounds",
-    "name": "TikTok Sound Watcher",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-studio-scout.md",
-    "agent": "studio-scout",
-    "name": "Trend Scout",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
-    "date": "2026-11-18"
-  },
-  {
-    "file": "2026-11-18-partner-finder.md",
-    "agent": "partner-finder",
-    "name": "Partner Finder",
     "date": "2026-11-18"
   }
 ]
