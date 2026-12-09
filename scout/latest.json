@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T18:50:34.568Z",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-09T05:56:51.141Z",
+  "date": "2026-12-09",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,263 +9,175 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 30,
+  "apiCalls": 23,
   "rateRemaining": 6,
-  "newItems": 8,
+  "newItems": 6,
   "blockedToday": 0,
-  "shortlist": [
-    {
-      "name": "RinDig/icm-architect",
-      "url": "https://github.com/RinDig/icm-architect",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "stars": 9860,
-      "forks": 959,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-10-24T02:19:43Z",
-      "category": "skills",
-      "score": 56,
-      "tier": "watch",
-      "reasons": [
-        "9,860 stars",
-        "MIT license",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "shortlist": [],
   "watched": [
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25810,
-      "forks": 2131,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-08T18:35:42Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/integration-connectors-network-troubleshooting/SKILL.md",
-        "25,810 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/integration-connectors-network-troubleshooting/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/a7d165b0d1c11f0de1ed7cbc95443c586d40367c"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25810,
-      "forks": 2131,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-08T18:35:42Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/integration-connectors-troubleshooting/SKILL.md",
-        "25,810 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/integration-connectors-troubleshooting/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/a7d165b0d1c11f0de1ed7cbc95443c586d40367c"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25810,
-      "forks": 2131,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-08T18:35:42Z",
-      "category": "skills",
-      "score": 92,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/mldiagnostics-infra-setup/SKILL.md",
-        "25,810 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/mldiagnostics-infra-setup/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/a7d165b0d1c11f0de1ed7cbc95443c586d40367c"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25810,
-      "forks": 2131,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-08T18:35:42Z",
-      "category": "skills",
-      "score": 84,
-      "tier": "adopt",
-      "reasons": [
-        "1 more new skill file(s) in this repo",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": "https://github.com/google/skills/commits/a7d165b0d1c11f0de1ed7cbc95443c586d40367c"
-    }
-  ],
-  "newborn": [
-    {
-      "name": "wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "stars": 13718,
-      "forks": 1121,
-      "language": "Rust",
-      "license": "GPL-3.0",
-      "pushedAt": "2026-12-08T17:48:02Z",
-      "category": "skills",
-      "score": 92,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "13,718 stars",
-        "updated this week",
-        "GPL-3.0 license",
-        "new repo, 6 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "machina-exm/machinas-ugc-studio",
-      "url": "https://github.com/machina-exm/machinas-ugc-studio",
-      "description": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
-      "stars": 179,
-      "forks": 47,
-      "language": "TypeScript",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41961,
+      "forks": 5527,
+      "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-07T16:15:25Z",
+      "pushedAt": "2026-12-09T05:44:44Z",
       "category": "skills",
-      "score": 71,
-      "tier": "watch",
+      "score": 100,
+      "tier": "adopt",
       "reasons": [
-        "filed under skills",
-        "179 stars",
+        "new skill file: skills/activity-log/SKILL.md",
+        "41,961 stars",
         "updated this week",
         "MIT license",
-        "new repo, 1 day old",
-        "early traction"
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
       ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/activity-log/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
     },
     {
-      "name": "LewisOrton/tailremote",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "description": "0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale.",
-      "stars": 408,
-      "forks": 40,
-      "language": "C++",
-      "license": "AGPL-3.0",
-      "pushedAt": "2026-12-08T16:35:20Z",
-      "category": "enhancement",
-      "score": 62,
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41961,
+      "forks": 5527,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-09T05:44:44Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/adobe-after-effects-integrations/SKILL.md",
+        "41,961 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/adobe-after-effects-integrations/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41961,
+      "forks": 5527,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-09T05:44:44Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/adobe-after-effects-scripting/SKILL.md",
+        "41,961 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/adobe-after-effects-scripting/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
+    },
+    {
+      "name": "microsoft/skills",
+      "url": "https://github.com/microsoft/skills",
+      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+      "stars": 3324,
+      "forks": 388,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-08T18:01:06Z",
+      "category": "skills",
+      "score": 88,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: .github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+        "3,324 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": ".github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
+      "commitUrl": "https://github.com/microsoft/skills/commits/97ff865966d669c47be27703977f30df64d3533b"
+    },
+    {
+      "name": "microsoft/skills",
+      "url": "https://github.com/microsoft/skills",
+      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
+      "stars": 3324,
+      "forks": 388,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-08T18:01:06Z",
+      "category": "skills",
+      "score": 80,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: .github/plugins/azure-support/skills/azure-support/SKILL.md",
+        "3,324 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": ".github/plugins/azure-support/skills/azure-support/SKILL.md",
+      "commitUrl": "https://github.com/microsoft/skills/commits/97ff865966d669c47be27703977f30df64d3533b"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 41961,
+      "forks": 5527,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-09T05:44:44Z",
+      "category": "skills",
+      "score": 76,
       "tier": "watch",
       "reasons": [
-        "matched the search but not clearly about this topic",
-        "408 stars",
-        "updated this week",
-        "AGPL-3.0 license",
-        "new repo, 6 days old",
-        "early traction"
+        "2 more new skill file(s) in this repo"
       ],
-      "flags": [
-        "off-topic",
-        "newborn",
-        "self-host-required"
-      ],
+      "flags": [],
       "skillFiles": null,
-      "source": "search",
-      "newborn": true,
+      "source": "watched",
+      "newborn": false,
       "skillPath": null,
-      "commitUrl": null
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
     }
   ],
+  "newborn": [],
   "byCategory": {
-    "skills": [
-      {
-        "name": "RinDig/icm-architect",
-        "url": "https://github.com/RinDig/icm-architect",
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "stars": 9860,
-        "forks": 959,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2026-10-24T02:19:43Z",
-        "category": "skills",
-        "score": 56,
-        "tier": "watch",
-        "reasons": [
-          "9,860 stars",
-          "MIT license",
-          "well established"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
@@ -294,22 +206,22 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
+      "name": "wrong-nebula/sculta",
+      "score": 92,
+      "tier": "watch",
+      "category": "skills",
+      "first": "2026-12-08"
+    },
+    {
       "name": "agentes-chat/agentes-chat",
       "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
-    },
-    {
-      "name": "erkamyaman/rust-anything",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-18"
-    },
-    {
-      "name": "DIYgod/pinky",
-      "score": 88,
       "tier": "watch",
       "category": "skills",
       "first": "2026-11-17"
@@ -317,6 +229,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 4
+    "newSkillFiles": 7
   }
 }
