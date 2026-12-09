@@ -1,25 +1,31 @@
 # GitHub Radar — 2026-12-09
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 23 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 29 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+- **[MoyuFamily/ai-relay](https://github.com/MoyuFamily/ai-relay)** 🟡 WATCH · score 55/100 · ⭐ 131 · MIT · updated 0d ago
+  - Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) \| Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 42…
+  - Why: 131 stars; updated this week; MIT license; directly cuts AI spend
+  - Watch out: your prompts pass through their server — never paste your own key; needs a machine running, not phone-only
 
-## New inside repos you watch (6)
+## Just launched — new repos (3)
 
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,961 · MIT
-  - Added: [skills/activity-log/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/activity-log/SKILL.md)
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,961 · MIT
-  - Added: [skills/adobe-after-effects-integrations/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/adobe-after-effects-integrations/SKILL.md)
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 41,961 · MIT
-  - Added: [skills/adobe-after-effects-scripting/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/adobe-after-effects-scripting/SKILL.md)
-- **[microsoft/skills](https://github.com/microsoft/skills)** 🟢 ADOPT · ⭐ 3,324 · MIT
-  - Added: [.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md](https://github.com/microsoft/skills/blob/HEAD/.github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md)
-- **[microsoft/skills](https://github.com/microsoft/skills)** 🟢 ADOPT · ⭐ 3,324 · MIT
-  - Added: [.github/plugins/azure-support/skills/azure-support/SKILL.md](https://github.com/microsoft/skills/blob/HEAD/.github/plugins/azure-support/skills/azure-support/SKILL.md)
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟡 WATCH · ⭐ 41,961 · MIT
-  - Added: [see the commit](https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea)
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[Butter-Creatives/wrap-anything](https://github.com/Butter-Creatives/wrap-anything)** 🟡 WATCH · score 76/100 · ⭐ 337 · MIT · updated 1d ago
+  - Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code, Codex, Cursor.
+  - Why: filed under skills; 337 stars; updated this week; MIT license; new repo, 9 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents)** 🟡 WATCH · score 71/100 · ⭐ 218 · MIT · updated 5d ago
+  - Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer…
+  - Why: filed under skills; 218 stars; updated this week; MIT license; new repo, 5 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[lusor-ai/skills](https://github.com/lusor-ai/skills)** 🟡 WATCH · score 71/100 · ⭐ 39 · MIT · updated 1d ago
+  - Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.
+  - Why: filed under skills; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 

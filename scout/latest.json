@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:56:51.141Z",
+  "generatedAt": "2026-12-09T21:25:55.189Z",
   "date": "2026-12-09",
   "token": true,
   "searches": {
@@ -9,178 +9,164 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 23,
-  "rateRemaining": 6,
+  "apiCalls": 29,
+  "rateRemaining": 8,
   "newItems": 6,
   "blockedToday": 0,
-  "shortlist": [],
-  "watched": [
+  "shortlist": [
     {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41961,
-      "forks": 5527,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-09T05:44:44Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/activity-log/SKILL.md",
-        "41,961 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/activity-log/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41961,
-      "forks": 5527,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-09T05:44:44Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/adobe-after-effects-integrations/SKILL.md",
-        "41,961 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/adobe-after-effects-integrations/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41961,
-      "forks": 5527,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-09T05:44:44Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/adobe-after-effects-scripting/SKILL.md",
-        "41,961 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/adobe-after-effects-scripting/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
-    },
-    {
-      "name": "microsoft/skills",
-      "url": "https://github.com/microsoft/skills",
-      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
-      "stars": 3324,
-      "forks": 388,
+      "name": "MoyuFamily/ai-relay",
+      "url": "https://github.com/MoyuFamily/ai-relay",
+      "description": "Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) \\| Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 429 cooldown, balance probe & local CLI \\| Free Cloudflare/Vercel/Docker deploy",
+      "stars": 131,
+      "forks": 74,
       "language": "TypeScript",
       "license": "MIT",
-      "pushedAt": "2026-12-08T18:01:06Z",
-      "category": "skills",
-      "score": 88,
-      "tier": "adopt",
+      "pushedAt": "2026-12-09T13:32:18Z",
+      "category": "efficiency",
+      "score": 55,
+      "tier": "watch",
       "reasons": [
-        "new skill file: .github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
-        "3,324 stars",
+        "131 stars",
         "updated this week",
         "MIT license",
-        "first-party / well-known maintainer",
-        "contains SKILL.md skill files"
+        "directly cuts AI spend"
       ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": ".github/plugins/azure-skills/skills/azure-appservice-deploy/SKILL.md",
-      "commitUrl": "https://github.com/microsoft/skills/commits/97ff865966d669c47be27703977f30df64d3533b"
-    },
-    {
-      "name": "microsoft/skills",
-      "url": "https://github.com/microsoft/skills",
-      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents",
-      "stars": 3324,
-      "forks": 388,
-      "language": "TypeScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-08T18:01:06Z",
-      "category": "skills",
-      "score": 80,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: .github/plugins/azure-support/skills/azure-support/SKILL.md",
-        "3,324 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer"
+      "flags": [
+        "third-party-proxy",
+        "self-host-required"
       ],
-      "flags": [],
       "skillFiles": null,
-      "source": "watched",
+      "source": "search",
       "newborn": false,
-      "skillPath": ".github/plugins/azure-support/skills/azure-support/SKILL.md",
-      "commitUrl": "https://github.com/microsoft/skills/commits/97ff865966d669c47be27703977f30df64d3533b"
-    },
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
+  "watched": [],
+  "newborn": [
     {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 41961,
-      "forks": 5527,
-      "language": "JavaScript",
+      "name": "Butter-Creatives/wrap-anything",
+      "url": "https://github.com/Butter-Creatives/wrap-anything",
+      "description": "Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code, Codex, Cursor.",
+      "stars": 337,
+      "forks": 89,
+      "language": "HTML",
       "license": "MIT",
-      "pushedAt": "2026-12-09T05:44:44Z",
+      "pushedAt": "2026-12-09T06:06:11Z",
       "category": "skills",
       "score": 76,
       "tier": "watch",
       "reasons": [
-        "2 more new skill file(s) in this repo"
+        "filed under skills",
+        "337 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 9 days old",
+        "early traction"
       ],
-      "flags": [],
+      "flags": [
+        "newborn"
+      ],
       "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
+      "source": "search",
+      "newborn": true,
       "skillPath": null,
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/a79765242d31b158ce279f11a88f7eb155a52aea"
+      "commitUrl": null
+    },
+    {
+      "name": "michaelheina/threejs-cinematic-skill-for-agents",
+      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
+      "stars": 218,
+      "forks": 27,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-04T17:44:12Z",
+      "category": "skills",
+      "score": 71,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "218 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 5 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "lusor-ai/skills",
+      "url": "https://github.com/lusor-ai/skills",
+      "description": "Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.",
+      "stars": 39,
+      "forks": 5,
+      "language": "",
+      "license": "MIT",
+      "pushedAt": "2026-12-08T16:41:15Z",
+      "category": "skills",
+      "score": 71,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "updated this week",
+        "MIT license",
+        "new repo, 2 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
     }
   ],
-  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
     "free-tokens": [],
-    "efficiency": []
+    "efficiency": [
+      {
+        "name": "MoyuFamily/ai-relay",
+        "url": "https://github.com/MoyuFamily/ai-relay",
+        "description": "Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) \\| Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 429 cooldown, balance probe & local CLI \\| Free Cloudflare/Vercel/Docker deploy",
+        "stars": 131,
+        "forks": 74,
+        "language": "TypeScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-09T13:32:18Z",
+        "category": "efficiency",
+        "score": 55,
+        "tier": "watch",
+        "reasons": [
+          "131 stars",
+          "updated this week",
+          "MIT license",
+          "directly cuts AI spend"
+        ],
+        "flags": [
+          "third-party-proxy",
+          "self-host-required"
+        ],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ]
   },
   "blocked": [],
   "watching": [
@@ -229,6 +215,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 7
+    "newSkillFiles": 0
   }
 }
