@@ -1,5 +1,15 @@
 {
  "handledRuns": {
+  "48204924145": {
+   "at": "2026-12-09T11:59:24.747Z",
+   "workflow": "pages build and deployment",
+   "category": "flaky"
+  },
+  "48241435185": {
+   "at": "2026-12-09T11:59:16.664Z",
+   "workflow": "Web Developer",
+   "category": "code-bug"
+  },
   "48172097829": {
    "at": "2026-12-09T00:19:21.035Z",
    "workflow": "Gmail Junk Sweeper + Customer Care",
@@ -72,10 +82,10 @@
    "last": "2026-12-06T03:11:35.531Z"
   },
   "416469263:code-bug": {
-   "count": 2,
+   "count": 3,
    "issue": 52,
    "at": "2026-12-07T02:32:51.339Z",
-   "last": "2026-12-08T13:13:05.905Z"
+   "last": "2026-12-09T11:59:16.664Z"
   },
   "424191771:network": {
    "count": 1,
@@ -88,21 +98,28 @@
    "issue": 55,
    "at": "2026-12-09T00:19:21.035Z",
    "last": "2026-12-09T00:19:21.035Z"
+  },
+  "411677833:flaky": {
+   "count": 1,
+   "issue": 56,
+   "at": "2026-12-09T11:59:24.747Z",
+   "last": "2026-12-09T11:59:24.747Z"
   }
  },
  "hired": {
-  "424191771:code-bug": 53
+  "424191771:code-bug": 53,
+  "416469263:code-bug": 57
  },
  "aiCalls": {
-  "2026-12": 10
+  "2026-12": 12
  },
  "stats": {
-  "failures": 10,
+  "failures": 12,
   "merged": 0,
-  "delegated": 6,
-  "hired": 1
+  "delegated": 7,
+  "hired": 2
  },
  "heartbeatSeen": {},
- "heartbeatAt": "2026-12-09T00:19:28.791Z",
- "lastRun": "2026-12-09T00:19:31.424Z"
+ "heartbeatAt": "2026-12-09T11:59:35.420Z",
+ "lastRun": "2026-12-09T11:59:44.692Z"
 }
