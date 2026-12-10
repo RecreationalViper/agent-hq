@@ -1,7 +1,7 @@
 # Our YouTube channel: Motion Vault ™ (2026-12-10)
 
 - Subscribers: 0 (+0 since 2026-12-03)
-- Total views: 123 (+48 since 2026-12-03)
+- Total views: 127 (+52 since 2026-12-03)
 - Videos: 43
 
 ## Latest uploads
@@ -13,7 +13,7 @@
 - [Gundam vs Mechagodzilla — Ready Player One's CRAZIEST Fight 👊🔥](https://youtu.be/hPW0mRoQyj8) · 2026-12-07 · 1 views · 0 likes · 0 comments · 34s
 - [Gogeta Blue vs Broly — The Fight That BROKE Reality?! 🤯💥](https://youtu.be/73ttgUv_Ctw) · 2026-12-06 · 1 views · 0 likes · 0 comments · 60s
 - [Welcome Back ANTHEM?! Iron Man Game Looks INSANE 🔥](https://youtu.be/D9g6UwHkONs) · 2026-12-05 · 0 views · 0 likes · 0 comments · 55s
-- [Kaiju No. 8 vs the DIRECTOR GENERAL?!  🔥👀](https://youtu.be/D9pZU9BPEro) · 2026-12-05 · 2 views · 0 likes · 0 comments · 31s
+- [Kaiju No. 8 vs the DIRECTOR GENERAL?!  🔥👀](https://youtu.be/D9pZU9BPEro) · 2026-12-05 · 4 views · 0 likes · 0 comments · 31s
 - [Deku & All Might's DOUBLE DETROIT SMASH?! 💥 🥊](https://youtu.be/6PWKjSPuEh4) · 2026-12-05 · 2 views · 0 likes · 0 comments · 61s
 - [Kill or Spare? Jin's Hardest Choice 🍁⚔️](https://youtu.be/pA5WUl167EA) · 2026-12-04 · 0 views · 0 likes · 0 comments · 44s
 - [Saitama Stopped That Punch INCHES From Genos's Face 🤯🥊](https://youtu.be/CnZmn4m0Zzo) · 2026-12-04 · 0 views · 0 likes · 0 comments · 34s
