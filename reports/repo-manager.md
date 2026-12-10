@@ -1,18 +1,18 @@
 # Repo Manager
 
-_2026-12-10 02:56 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-10 18:01 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
+### Web Developer
 
-**What broke:** Google sign-in for Account 1 failed with 'invalid_grant' because the OAuth refresh token has expired, been revoked, or timed out under Google's 7-day testing-mode limit.
+**What broke:** The guide generation script failed validation checks because the generated draft mentioned Canva.
 
-**Fix:** Generate a new Google OAuth refresh token for Account 1 and update the corresponding repository secret.
+**Fix:** Update the webdev generator prompt to strictly forbid mentioning Canva or modify the validation check.
 
-_category `missing-secret` · confidence `high` · you: Generate a new refresh token for Account 1 in the Google OAuth Playground (or set the OAuth app publishing status to Production to prevent 7-day expiration) and update the Account 1 refresh token secret in GitHub repository settings._
+_category `code-bug` · confidence `high`_
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48445336622)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48483679498)
 
 ## Waiting on you
 
