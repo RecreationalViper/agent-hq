@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html",
+    "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+    "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+    "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+    "https://www.ntcompatible.com/story/visual-studio-code-1150-is-out-agents-span-repos-survive-restart-and-work-anywhere/",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
+    "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "https://huggingface.co/blog/recall-eval",
+    "https://arxiv.org/abs/2612.13610v1",
+    "https://arxiv.org/abs/2612.13597v1",
     "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
     "https://www.infoq.com/news/2026/12/amazon-ergo/",
     "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
@@ -313,6 +324,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-08",
-  "lastNotion": "2026-12-08"
+  "lastRun": "2026-12-09",
+  "lastNotion": "2026-12-09"
 }
