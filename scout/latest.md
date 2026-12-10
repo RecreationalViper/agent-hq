@@ -1,31 +1,32 @@
-# GitHub Radar — 2026-12-09
+# GitHub Radar — 2026-12-10
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 29 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 23 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (1)
 
-- **[MoyuFamily/ai-relay](https://github.com/MoyuFamily/ai-relay)** 🟡 WATCH · score 55/100 · ⭐ 131 · MIT · updated 0d ago
-  - Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) \| Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 42…
-  - Why: 131 stars; updated this week; MIT license; directly cuts AI spend
-  - Watch out: your prompts pass through their server — never paste your own key; needs a machine running, not phone-only
+- **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** 🟢 ADOPT · score 91/100 · ⭐ 84,046 · MIT · updated 1d ago
+  - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+  - Why: 84,046 stars; updated this week; MIT license; first-party / well-known maintainer; well established; contains SKILL.md skill files
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Just launched — new repos (3)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[Butter-Creatives/wrap-anything](https://github.com/Butter-Creatives/wrap-anything)** 🟡 WATCH · score 76/100 · ⭐ 337 · MIT · updated 1d ago
-  - Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code, Codex, Cursor.
-  - Why: filed under skills; 337 stars; updated this week; MIT license; new repo, 9 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[michaelheina/threejs-cinematic-skill-for-agents](https://github.com/michaelheina/threejs-cinematic-skill-for-agents)** 🟡 WATCH · score 71/100 · ⭐ 218 · MIT · updated 5d ago
-  - Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer…
-  - Why: filed under skills; 218 stars; updated this week; MIT license; new repo, 5 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[lusor-ai/skills](https://github.com/lusor-ai/skills)** 🟡 WATCH · score 71/100 · ⭐ 39 · MIT · updated 1d ago
-  - Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.
-  - Why: filed under skills; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
+- **[Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)** 🟡 WATCH · score 90/100 · ⭐ 1,258 · AGPL-3.0 · updated 0d ago
+  - Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile …
+  - Why: filed under skills; 1,258 stars; updated this week; AGPL-3.0 license; new repo, 1 day old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
+- **[shamsbd71/bd-etax-assistant](https://github.com/shamsbd71/bd-etax-assistant)** 🟡 WATCH · score 79/100 · ⭐ 123 · MIT · updated 2d ago
+  - Bangladesh personal income tax helper: AI skill, offline tax & wealth-statement checker, and NBR e-return draft autofill (AY 2026-27)
+  - Why: filed under skills; 123 stars; updated this week; MIT license; new repo, 4 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math)** 🟡 WATCH · score 68/100 · ⭐ 2,198 · MIT · updated 1d ago
+  - The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
+  - Why: matched the search but not clearly about this topic; 2,198 stars; updated this week; MIT license; new repo, 1 day old; early traction
+  - Watch out: matched the search but not clearly on topic; brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 

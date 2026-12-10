@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T21:25:55.189Z",
-  "date": "2026-12-09",
+  "generatedAt": "2026-12-10T14:39:26.875Z",
+  "date": "2026-12-10",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,34 +9,33 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 29,
-  "rateRemaining": 8,
+  "apiCalls": 23,
+  "rateRemaining": 9,
   "newItems": 6,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "MoyuFamily/ai-relay",
-      "url": "https://github.com/MoyuFamily/ai-relay",
-      "description": "Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) \\| Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 429 cooldown, balance probe & local CLI \\| Free Cloudflare/Vercel/Docker deploy",
-      "stars": 131,
-      "forks": 74,
-      "language": "TypeScript",
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 84046,
+      "forks": 5758,
+      "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-09T13:32:18Z",
-      "category": "efficiency",
-      "score": 55,
-      "tier": "watch",
+      "pushedAt": "2026-12-09T20:51:48Z",
+      "category": "skills",
+      "score": 91,
+      "tier": "adopt",
       "reasons": [
-        "131 stars",
+        "84,046 stars",
         "updated this week",
         "MIT license",
-        "directly cuts AI spend"
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
       ],
-      "flags": [
-        "third-party-proxy",
-        "self-host-required"
-      ],
-      "skillFiles": null,
+      "flags": [],
+      "skillFiles": true,
       "source": "search",
       "newborn": false,
       "skillPath": null,
@@ -46,80 +45,23 @@
   "watched": [],
   "newborn": [
     {
-      "name": "Butter-Creatives/wrap-anything",
-      "url": "https://github.com/Butter-Creatives/wrap-anything",
-      "description": "Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code, Codex, Cursor.",
-      "stars": 337,
-      "forks": 89,
-      "language": "HTML",
-      "license": "MIT",
-      "pushedAt": "2026-12-09T06:06:11Z",
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 1258,
+      "forks": 121,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-10T14:11:48Z",
       "category": "skills",
-      "score": 76,
+      "score": 90,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "337 stars",
+        "1,258 stars",
         "updated this week",
-        "MIT license",
-        "new repo, 9 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "michaelheina/threejs-cinematic-skill-for-agents",
-      "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
-      "description": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + a full 64 s trailer example.",
-      "stars": 218,
-      "forks": 27,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-04T17:44:12Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "218 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 5 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "lusor-ai/skills",
-      "url": "https://github.com/lusor-ai/skills",
-      "description": "Mobile infrastructure for AI agents. Official Lusor skills catalog for phone apps and MCP.",
-      "stars": 39,
-      "forks": 5,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-12-08T16:41:15Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
+        "AGPL-3.0 license",
+        "new repo, 1 day old",
         "early traction",
         "contains SKILL.md skill files"
       ],
@@ -131,42 +73,101 @@
       "newborn": true,
       "skillPath": null,
       "commitUrl": null
+    },
+    {
+      "name": "shamsbd71/bd-etax-assistant",
+      "url": "https://github.com/shamsbd71/bd-etax-assistant",
+      "description": "Bangladesh personal income tax helper: AI skill, offline tax & wealth-statement checker, and NBR e-return draft autofill (AY 2026-27)",
+      "stars": 123,
+      "forks": 60,
+      "language": "HTML",
+      "license": "MIT",
+      "pushedAt": "2026-12-08T18:51:03Z",
+      "category": "skills",
+      "score": 79,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "123 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 4 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "stars": 2198,
+      "forks": 518,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-09T22:12:21Z",
+      "category": "enhancement",
+      "score": 68,
+      "tier": "watch",
+      "reasons": [
+        "matched the search but not clearly about this topic",
+        "2,198 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 1 day old",
+        "early traction"
+      ],
+      "flags": [
+        "off-topic",
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
     }
   ],
   "byCategory": {
-    "skills": [],
-    "enhancement": [],
-    "free-tokens": [],
-    "efficiency": [
+    "skills": [
       {
-        "name": "MoyuFamily/ai-relay",
-        "url": "https://github.com/MoyuFamily/ai-relay",
-        "description": "Personal multi-relay AI API gateway for Claude Code, Codex & Gemini Native (/v1beta) \\| Aggregate OpenAI/Claude/NewAPI/OneAPI with Tier routing, 429 cooldown, balance probe & local CLI \\| Free Cloudflare/Vercel/Docker deploy",
-        "stars": 131,
-        "forks": 74,
-        "language": "TypeScript",
+        "name": "cloudflare/security-audit-skill",
+        "url": "https://github.com/cloudflare/security-audit-skill",
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "stars": 84046,
+        "forks": 5758,
+        "language": "JavaScript",
         "license": "MIT",
-        "pushedAt": "2026-12-09T13:32:18Z",
-        "category": "efficiency",
-        "score": 55,
-        "tier": "watch",
+        "pushedAt": "2026-12-09T20:51:48Z",
+        "category": "skills",
+        "score": 91,
+        "tier": "adopt",
         "reasons": [
-          "131 stars",
+          "84,046 stars",
           "updated this week",
           "MIT license",
-          "directly cuts AI spend"
+          "first-party / well-known maintainer",
+          "well established",
+          "contains SKILL.md skill files"
         ],
-        "flags": [
-          "third-party-proxy",
-          "self-host-required"
-        ],
-        "skillFiles": null,
+        "flags": [],
+        "skillFiles": true,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
-    ]
+    ],
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": []
   },
   "blocked": [],
   "watching": [
