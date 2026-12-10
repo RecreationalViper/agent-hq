@@ -1,4 +1,4 @@
-_Checked 2026-12-09 01:26 UTC._
+_Checked 2026-12-10 05:56 UTC._
 
 # HQ health — all clear
 
@@ -13,17 +13,17 @@ Agents alive: **23** · approved collections: **7** · problems: **0** · warnin
 <details><summary>What passed</summary>
 
 - agents — Daily Focus (daily-task) alive, last report 1d ago
-- agents — Seasonal Planner (seasonal) alive, last report 2d ago
-- agents — Content Planner (content) alive, last report 2d ago
-- agents — Product Ideas (ideas) alive, last report 7d ago
-- agents — Listing Writer (listing) alive, last report 5d ago
-- agents — Credit Scout (credit-scout) alive, last report 2d ago
+- agents — Seasonal Planner (seasonal) alive, last report 3d ago
+- agents — Content Planner (content) alive, last report 3d ago
+- agents — Product Ideas (ideas) alive, last report 1d ago
+- agents — Listing Writer (listing) alive, last report 6d ago
+- agents — Credit Scout (credit-scout) alive, last report 3d ago
 - agents — GitHub Radar (github-radar) alive, last report 1d ago
-- agents — Competitor Scout (competitor-scout) alive, last report 1d ago
-- agents — Partner Finder (partner-finder) alive, last report 7d ago
-- agents — SEO Scout (seo) alive, last report 6d ago
-- agents — Weekly Review (Manager) (review) alive, last report 3d ago
-- agents — Product Builder (product-builder) alive, last report 6d ago
+- agents — Competitor Scout (competitor-scout) alive, last report 2d ago
+- agents — Partner Finder (partner-finder) alive, last report 1d ago
+- agents — SEO Scout (seo) alive, last report 7d ago
+- agents — Weekly Review (Manager) (review) alive, last report 4d ago
+- agents — Product Builder (product-builder) alive, last report 7d ago
 - agents — Trend Scout (studio-scout) alive, last report 1d ago
 - agents — TikTok Sound Watcher (tiktok-sounds) alive, last report 1d ago
 - agents — TikTok Format Watcher (tiktok-formats) alive, last report 1d ago
@@ -33,8 +33,8 @@ Agents alive: **23** · approved collections: **7** · problems: **0** · warnin
 - agents — Social Strategist (studio-writer) alive, last report 1d ago
 - agents — Studio Critic (studio-critic) alive, last report 1d ago
 - agents — Growth Coach (growth-coach) alive, last report 1d ago
-- agents — Producer (studio-producer) alive, last report 2d ago
-- agents — Competitor Radar (competitor-radar) alive, last report 2d ago
+- agents — Producer (studio-producer) alive, last report 3d ago
+- agents — Competitor Radar (competitor-radar) alive, last report 3d ago
 - products — Evergreen & Candlelight is in season until 2026-12-26
 - products — Longest Night is in season until 2026-12-31
 - products — A Life is in season until 9999-12-31
