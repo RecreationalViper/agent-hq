@@ -1,38 +1,18 @@
 # Repo Manager
 
-_2026-12-09 11:59 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-10 02:56 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Web Developer
+### Gmail Junk Sweeper + Customer Care
 
-**What broke:** The generated Web Developer guide failed output validation checks because the draft contained prohibited topics ('mentions AI/automation').
+**What broke:** Google sign-in for Account 1 failed with 'invalid_grant' because the OAuth refresh token has expired, been revoked, or timed out under Google's 7-day testing-mode limit.
 
-**Fix:** Refine the prompt parameters or relaxation/retry logic in the webdev guide generation tool to avoid generating forbidden AI/automation topics.
+**Fix:** Generate a new Google OAuth refresh token for Account 1 and update the corresponding repository secret.
 
-_category `code-bug` · confidence `high` · you: Approve updates to the prompt instructions or content validation criteria for the Web Developer workflow._
+_category `missing-secret` · confidence `high` · you: Generate a new refresh token for Account 1 in the Google OAuth Playground (or set the OAuth app publishing status to Production to prevent 7-day expiration) and update the Account 1 refresh token secret in GitHub repository settings._
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48241435185)
-
-### pages build and deployment
-
-**What broke:** HttpError: Deployment request failed for 9358be0984b5fcd1cab71e99ceeb484119e8f632 due to in progress deployment.
-
-**Fix:** Wait for the running deployment fa5456fef2f5fb1c0f31338fff1c9214cf5538cb to complete or cancel it, and ensure concurrency settings are enabled for the workflow.
-
-_category `flaky` · confidence `high` · you: Cancel the in-progress Pages deployment fa5456fef2f5fb1c0f31338fff1c9214cf5538cb or wait for it to finish, then re-run the workflow._
-
-_Worth re-running once — this looks transient._
-
-Briefed to Mechanic: [#56](https://github.com/RecreationalViper/agent-hq/issues/56)
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48204924145)
-
-## Hiring
-
-- **Code Bug Specialist** — [#57](https://github.com/RecreationalViper/agent-hq/pull/57) · `code-bug` has failed 3 times with no owner. Issue #52.
-
-_The hire is a pull request because `manager/` is protected. Mark it ready, read the charter, then merge._
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48445336622)
 
 ## Waiting on you
 
