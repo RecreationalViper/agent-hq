@@ -1,17 +1,5 @@
 [
   {
-    "file": "2026-12-09-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-12-09"
-  },
-  {
-    "file": "2026-12-09-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
-    "date": "2026-12-09"
-  },
-  {
     "file": "2026-12-09-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -63,6 +51,42 @@
     "file": "2026-12-09-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
+    "date": "2026-12-09"
+  },
+  {
+    "file": "2026-12-09-partner-finder.md",
+    "agent": "partner-finder",
+    "name": "Partner Finder",
+    "date": "2026-12-09"
+  },
+  {
+    "file": "2026-12-09-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-12-09"
+  },
+  {
+    "file": "2026-12-09-ideas.md",
+    "agent": "ideas",
+    "name": "Product Ideas",
+    "date": "2026-12-09"
+  },
+  {
+    "file": "2026-12-09-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-12-09"
+  },
+  {
+    "file": "2026-12-09-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-09"
+  },
+  {
+    "file": "2026-12-09-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
     "date": "2026-12-09"
   },
   {
@@ -1773,30 +1797,6 @@
     "file": "2026-11-20-tiktok-sounds.md",
     "agent": "tiktok-sounds",
     "name": "TikTok Sound Watcher",
-    "date": "2026-11-20"
-  },
-  {
-    "file": "2026-11-20-studio-scout.md",
-    "agent": "studio-scout",
-    "name": "Trend Scout",
-    "date": "2026-11-20"
-  },
-  {
-    "file": "2026-11-20-trading-desk.md",
-    "agent": "trading-desk",
-    "name": "Trading Desk",
-    "date": "2026-11-20"
-  },
-  {
-    "file": "2026-11-20-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-11-20"
-  },
-  {
-    "file": "2026-11-20-listing.md",
-    "agent": "listing",
-    "name": "Listing Writer",
     "date": "2026-11-20"
   }
 ]

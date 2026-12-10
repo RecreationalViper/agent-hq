@@ -1,58 +1,58 @@
-# YouTube trends, US (2026-12-09)
+# YouTube trends, US (2026-12-10)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 31,536,073 views · 756,994/hr · 473,950 likes · 1,531 comments · 0:33
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 41,322,876 views · 750,213/hr · 1,084,516 likes · 8,156 comments · 0:34
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 47,474,922 views · 479,465/hr · 830,164 likes · 2,567 comments · 0:32
-- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 14,489,761 views · 417,922/hr · 238,993 likes · 989 comments · 0:22
-- [When your friend who watches Anime gets  married😭](https://youtu.be/K2MRzy8kYuQ) · TheAnimeMen · 9,571,429 views · 335,743/hr · 316,461 likes · 3,014 comments · 0:23
-- [Mfs on a random ahh side quest 😭✌️|| #chrishemsworth #chrisevans #doomsday #presstour #korea](https://youtu.be/hBCDjoQCgF8) · WahSabiii · 5,368,771 views · 332,131/hr · 139,053 likes · 1,822 comments · 0:14
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 68,650,091 views · 279,446/hr · 614,027 likes · 5,218 comments · 0:21
-- [Lawsuit from the grave💀](https://youtu.be/qhn8VIRXnvg) · Mrshege · 10,067,562 views · 278,356/hr · 144,916 likes · 689 comments · 0:14
+- [Sonic the Hedgehog 4 | Official Trailer (2027 movie)](https://youtu.be/lbnbHkpQRPw) · Paramount Pictures · 9,321,237 views · 705,193/hr · 395,785 likes · 48,113 comments · 3:12
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 47,192,621 views · 615,891/hr · 1,253,482 likes · 9,626 comments · 0:34
+- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 36,988,633 views · 585,236/hr · 547,934 likes · 1,708 comments · 0:33
+- [Godzilla x Kong: Supernova | Official Teaser Trailer](https://youtu.be/7-H5jiGZeTM) · Warner Bros. · 17,456,098 views · 509,920/hr · 242,114 likes · 21,116 comments · 2:56
+- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 3,381,936 views · 413,176/hr · 93,892 likes · 529 comments · 0:17
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,749,463 views · 404,359/hr · 863,379 likes · 2,614 comments · 0:32
+- [Unplanned Moments That Improved Scenes](https://youtu.be/yHZuXbqHZBk) · kliegnode. · 10,578,562 views · 316,724/hr · 255,662 likes · 411 comments · 0:29
+- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 17,749,921 views · 315,754/hr · 289,498 likes · 1,190 comments · 0:22
 
 ## Film & Animation: short videos (3 min or less)
-- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 31,536,073 views · 756,994/hr · 473,950 likes · 1,531 comments · 0:33
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 41,322,876 views · 750,213/hr · 1,084,516 likes · 8,156 comments · 0:34
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 47,474,922 views · 479,465/hr · 830,164 likes · 2,567 comments · 0:32
-- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 14,489,761 views · 417,922/hr · 238,993 likes · 989 comments · 0:22
-- [When your friend who watches Anime gets  married😭](https://youtu.be/K2MRzy8kYuQ) · TheAnimeMen · 9,571,429 views · 335,743/hr · 316,461 likes · 3,014 comments · 0:23
-- [Mfs on a random ahh side quest 😭✌️|| #chrishemsworth #chrisevans #doomsday #presstour #korea](https://youtu.be/hBCDjoQCgF8) · WahSabiii · 5,368,771 views · 332,131/hr · 139,053 likes · 1,822 comments · 0:14
-- [Auntie was just tryna help 🙏](https://youtu.be/uYonC1jfQyY) · TruthMemes · 68,650,091 views · 279,446/hr · 614,027 likes · 5,218 comments · 0:21
-- [Lawsuit from the grave💀](https://youtu.be/qhn8VIRXnvg) · Mrshege · 10,067,562 views · 278,356/hr · 144,916 likes · 689 comments · 0:14
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 47,192,621 views · 615,891/hr · 1,253,482 likes · 9,626 comments · 0:34
+- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 36,988,633 views · 585,236/hr · 547,934 likes · 1,708 comments · 0:33
+- [Godzilla x Kong: Supernova | Official Teaser Trailer](https://youtu.be/7-H5jiGZeTM) · Warner Bros. · 17,456,098 views · 509,920/hr · 242,114 likes · 21,116 comments · 2:56
+- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 3,381,936 views · 413,176/hr · 93,892 likes · 529 comments · 0:17
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,749,463 views · 404,359/hr · 863,379 likes · 2,614 comments · 0:32
+- [Unplanned Moments That Improved Scenes](https://youtu.be/yHZuXbqHZBk) · kliegnode. · 10,578,562 views · 316,724/hr · 255,662 likes · 411 comments · 0:29
+- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 17,749,921 views · 315,754/hr · 289,498 likes · 1,190 comments · 0:22
+- [Mfs on a random ahh side quest 😭✌️|| #chrishemsworth #chrisevans #doomsday #presstour #korea](https://youtu.be/hBCDjoQCgF8) · WahSabiii · 10,318,546 views · 273,643/hr · 241,941 likes · 2,665 comments · 0:14
 
 ## Gaming: fastest-rising
-- [Protecting the Tomb of the Minecraft Mafia](https://youtu.be/XbNyc7Azh7A) · FlameFrags · 6,130,543 views · 154,529/hr · 170,665 likes · 40,289 comments · 239:57
-- [BRILLIANT QUEEN SACRIFICE AT WORLD CHESS CHAMPIONSHIP!](https://youtu.be/00HGDLmo5Tk) · GothamChess · 1,337,875 views · 110,432/hr · 33,839 likes · 2,499 comments · 21:55
-- [New $80 Million Game Already Shutting Down](https://youtu.be/CrnbVS0qjW4) · penguinz0 · 457,959 views · 98,171/hr · 12,643 likes · 2,026 comments · 11:40
-- [GTA 6 Just Got a New Update - Full Patch Notes](https://youtu.be/-rd-8HRwuCU) · TGG · 1,268,594 views · 80,933/hr · 16,654 likes · 3,733 comments · 4:40
-- [Lord of Darkness | Character Reveal Trailer | Marvel Rivals](https://youtu.be/qYObbMEqybE) · Marvel Rivals · 989,381 views · 78,086/hr · 35,981 likes · 3,129 comments · 1:39
-- [PLAYROOMS](https://youtu.be/8SZsCqtGlzY) · Markiplier · 2,322,432 views · 72,070/hr · 67,357 likes · 3,137 comments · 157:44
-- [Grand Theft Auto VI 2](https://youtu.be/8_OUZMADYk4) · videogamedunkey · 2,086,553 views · 62,895/hr · 51,089 likes · 2,437 comments · 11:03
-- [FORTNITE JUST CHANGED EVERYTHING... WE'RE BACK! 🔥](https://youtu.be/jUNr4sbMhUU) · NICKMERCS · 399,084 views · 62,799/hr · 3,564 likes · 4 comments · 600:04
+- [🔴 LIVE NOW ;IN THIS town/world](https://youtu.be/zzYBNIRv1ic) · REAL FLEX · 1,023,245 views · 321,863/hr · 1,981 likes · 2 comments · 90:54
+- [What's ACTUALLY Illegal in GTA 6?](https://youtu.be/BG6G1pl7OVM) · Any Austin · 984,325 views · 127,256/hr · 31,361 likes · 3,130 comments · 25:05
+- [Protecting the Tomb of the Minecraft Mafia](https://youtu.be/XbNyc7Azh7A) · FlameFrags · 7,461,498 views · 121,888/hr · 181,889 likes · 42,575 comments · 239:57
+- [James May plays GTA VI for the first time](https://youtu.be/7ei5etpjGQM) · James May’s Planet Gin · 1,044,505 views · 102,258/hr · 23,957 likes · 2,124 comments · 11:47
+- [SMii7Y and Kryoz Fight To The Death](https://youtu.be/Y-S2JwDM4qA) · SMii7Y · 681,590 views · 97,347/hr · 24,656 likes · 900 comments · 24:48
+- [This Is Just Sad](https://youtu.be/YjppXTflPX4) · Dolan Darkest · 1,031,752 views · 93,798/hr · 21,992 likes · 2,792 comments · 2:48
+- [🔴LIVE | NEW FORTNITE FIRST PERSON | w/ John & Kona | HALF & HALF STREAM | #BUNGULATE](https://youtu.be/6DiAjfL3AXY) · TheBurntPeanut · 1,627,170 views · 85,820/hr · 12,701 likes · 127 comments · 456:37
+- [Jynxzi Is Speedrunning Chess (It's Insane)](https://youtu.be/A1eIVz_QYsw) · GothamChess · 766,924 views · 81,082/hr · 17,354 likes · 1,452 comments · 35:05
 
 ## Gaming: short videos (3 min or less)
-- [Lord of Darkness | Character Reveal Trailer | Marvel Rivals](https://youtu.be/qYObbMEqybE) · Marvel Rivals · 989,381 views · 78,086/hr · 35,981 likes · 3,129 comments · 1:39
-- [DEEP FREEZE | Official Trailer](https://youtu.be/YabFtogn8AU) · Minecraft · 833,554 views · 60,961/hr · 37,152 likes · 2,011 comments · 1:05
-- [Helldivers 2 x Dune Legendary Warbond | PS5 & PC Games](https://youtu.be/CBOPO-C3wbE) · PlayStation · 578,254 views · 34,699/hr · 15,953 likes · 1,110 comments · 2:26
+- [This Is Just Sad](https://youtu.be/YjppXTflPX4) · Dolan Darkest · 1,031,752 views · 93,798/hr · 21,992 likes · 2,792 comments · 2:48
+- [Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals](https://youtu.be/qYObbMEqybE) · Marvel Rivals · 2,123,854 views · 62,076/hr · 41,186 likes · 3,516 comments · 1:39
+- [Fortnite Is AI Now](https://youtu.be/jJJFxf4pvDE) · Lessons in Internet Culture · 712,075 views · 47,602/hr · 13,068 likes · 2,157 comments · 2:19
 
 ## Entertainment: fastest-rising
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 226,781,118 views · 1,121,028/hr · 1,303,298 likes · 0 comments · 0:21
-- [Shop the headphones in our channel bio😤 #toddlertantrums  #dadlife #hockey #parentinghacks #usa](https://youtu.be/PVdj_N0YQ14) · Snuzzo · 10,885,274 views · 913,602/hr · 42,298 likes · 446 comments · 0:13
-- [WAIT FOR IT 😳🥬](https://youtu.be/ACPdF0i-TDI) · Cadel and Mia · 29,690,124 views · 875,343/hr · 125,075 likes · 1,565 comments · 0:10
-- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 31,536,073 views · 756,993/hr · 473,950 likes · 1,531 comments · 0:33
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 41,322,876 views · 750,212/hr · 1,084,516 likes · 8,156 comments · 0:34
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 47,474,922 views · 479,464/hr · 830,164 likes · 2,567 comments · 0:32
-- [wait for it…](https://youtu.be/3fWas0YhWhk) · itsdondada · 5,061,032 views · 419,038/hr · 186,474 likes · 1,293 comments · 0:16
-- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 14,489,761 views · 417,921/hr · 238,993 likes · 989 comments · 0:22
+- [Butterfly wings #dog #dogshorts #dogvideos](https://youtu.be/Kv1SS4AC1f8) · FlarynWings · 60,938,403 views · 1,293,465/hr · 318,040 likes · 1,418 comments · 0:16
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 262,069,313 views · 1,170,784/hr · 1,495,979 likes · 0 comments · 0:21
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 47,192,621 views · 615,891/hr · 1,253,482 likes · 9,626 comments · 0:34
+- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 36,988,633 views · 585,235/hr · 547,934 likes · 1,708 comments · 0:33
+- [wait for it…](https://youtu.be/3fWas0YhWhk) · itsdondada · 16,050,738 views · 477,400/hr · 428,378 likes · 2,970 comments · 0:16
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,749,463 views · 404,358/hr · 863,379 likes · 2,614 comments · 0:32
+- [Shop the headphones in our channel bio😤 #toddlertantrums  #dadlife #hockey #parentinghacks #usa](https://youtu.be/PVdj_N0YQ14) · Snuzzo · 13,192,947 views · 394,313/hr · 47,017 likes · 479 comments · 0:13
+- [Dad caught him vaping and the homie had an excuse READY 💀🥀](https://youtu.be/9YvACHw2gVA) · Raven Ranks · 2,935,761 views · 357,015/hr · 53,537 likes · 571 comments · 0:18
 
 ## Entertainment: short videos (3 min or less)
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 226,781,118 views · 1,121,028/hr · 1,303,298 likes · 0 comments · 0:21
-- [Shop the headphones in our channel bio😤 #toddlertantrums  #dadlife #hockey #parentinghacks #usa](https://youtu.be/PVdj_N0YQ14) · Snuzzo · 10,885,274 views · 913,602/hr · 42,298 likes · 446 comments · 0:13
-- [WAIT FOR IT 😳🥬](https://youtu.be/ACPdF0i-TDI) · Cadel and Mia · 29,690,124 views · 875,343/hr · 125,075 likes · 1,565 comments · 0:10
-- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 31,536,073 views · 756,993/hr · 473,950 likes · 1,531 comments · 0:33
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 41,322,876 views · 750,212/hr · 1,084,516 likes · 8,156 comments · 0:34
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 47,474,922 views · 479,464/hr · 830,164 likes · 2,567 comments · 0:32
-- [wait for it…](https://youtu.be/3fWas0YhWhk) · itsdondada · 5,061,032 views · 419,038/hr · 186,474 likes · 1,293 comments · 0:16
-- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 14,489,761 views · 417,921/hr · 238,993 likes · 989 comments · 0:22
+- [Butterfly wings #dog #dogshorts #dogvideos](https://youtu.be/Kv1SS4AC1f8) · FlarynWings · 60,938,403 views · 1,293,465/hr · 318,040 likes · 1,418 comments · 0:16
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 262,069,313 views · 1,170,784/hr · 1,495,979 likes · 0 comments · 0:21
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 47,192,621 views · 615,891/hr · 1,253,482 likes · 9,626 comments · 0:34
+- [Togi gives his barber $10,000❤️ #togi](https://youtu.be/RgsAQ4_tlyY) · TOGI Vlogs · 36,988,633 views · 585,235/hr · 547,934 likes · 1,708 comments · 0:33
+- [wait for it…](https://youtu.be/3fWas0YhWhk) · itsdondada · 16,050,738 views · 477,400/hr · 428,378 likes · 2,970 comments · 0:16
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,749,463 views · 404,358/hr · 863,379 likes · 2,614 comments · 0:32
+- [Shop the headphones in our channel bio😤 #toddlertantrums  #dadlife #hockey #parentinghacks #usa](https://youtu.be/PVdj_N0YQ14) · Snuzzo · 13,192,947 views · 394,313/hr · 47,017 likes · 479 comments · 0:13
+- [Dad caught him vaping and the homie had an excuse READY 💀🥀](https://youtu.be/9YvACHw2gVA) · Raven Ranks · 2,935,761 views · 357,015/hr · 53,537 likes · 571 comments · 0:18

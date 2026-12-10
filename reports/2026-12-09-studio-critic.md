@@ -2,38 +2,19 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-### Studio Critic Review: 2026-12-09
+**Clip‑by‑Clip Review (scores 1‑10, 10 = best)**  
 
-**Clip 1: GTA VI (The Hybrid)**
-*   **Hook Strength:** 7/10 (Vice City neon is a vibe, but not a "shock").
-*   **Rewatch Value:** 4/10 (Nobody re-watches a Samsung UI menu).
-*   **Comment Bait:** 9/10 (Price/Hardware debates are engagement gold).
-*   **Copyright Risk:** 6/10 (Trailer footage is high-risk; keep cuts fast).
-*   **One Change:** Stop treating the Samsung UI as a "stretch." Intercut the UI shots *rapidly* over the trailer action to prove the "no console" claim without killing the hype mood.
+| # | Clip (title) | Hook | Rewatch | Comment‑bait | Copyright‑risk | One change that would most improve it |
+|---|--------------|------|---------|--------------|----------------|----------------------------------------|
+| 1 | **GTA VI – “Initial D Karin Futo Mid‑Air Save”** | **9** – the impossible drift flip hits the brain in the first 2 s. | **8** – the 360° roll + perfect landing loops nicely; viewers will replay to count the rotations. | **7** – “How did that happen?” invites “Did you see the guardrail?” comments. | **9** – single‑source stretch is only ~9 s and the move is a public‑play‑through; credit @pop_sket and keep the clip under 5 s of any one take. | **Swap the background music to a royalty‑free “Initial D”‑style eurobeat (or the “MONTAGEM ZORA” phonk) that’s cleared for commercial use.** |
+| 2 | **Godzilla x Kong: Supernova – “Kong Goes Ferocious”** | **8** – the roar + glowing eyes hit instantly; the swing is a visual punch. | **7** – a 5‑s smash‑freeze is replay‑worthy but could feel abrupt. | **6** – “What’s your favorite Kong moment?” works but is generic. | **8** – official trailer footage, under‑5 s, on‑screen title credit → safe. | **Add a 0.5 s slow‑mo on the impact and overlay the “ABYSS (Super Slowed)” phonk drop to sync the freeze‑frame, raising payoff and comment bait (“Did you feel the tremor?”).** |
+| 3 | **Dune: Part Three – “Sandworm Rise”** | **7** – the twin‑sun silhouette is gorgeous but the hook is slower than the 1‑2 s rule. | **6** – the 8‑s worm rise loops okay but may lose viewers without a tighter beat. | **5** – little prompt for comments; viewers just watch the pretty shot. | **9** – official trailer, <5 s per source, credit on screen → low risk. | **Insert a quick 1‑s “zoom‑in‑then‑out” on the worm’s maw synced to a hit in “Viva La Vida (Slowed)” (or a royalty‑free epic choir) and add on‑screen text “What would you do if a worm appeared?” to drive comments.** |
+| 4 | **Avengers : Doomsday / X‑Men Reboot – “Angel’s First Flight”** | **5** – a still frame of wings opening is visually nice but lacks motion in the first 2 s. | **4** – static hold → comic‑cover cut feels more like a teaser than a loopable clip. | **3** – no clear question; viewers may scroll past. | **7** – sourced from official stills; safe if credit is shown, but no video footage → lower engagement. | **Replace the static still with a 2‑second in‑game/film clip of Angel actually taking off (if any exists) or a quick 0.5 s slow‑mo of the wing‑unfolding from a behind‑the‑scenes reel, then sync to a beat (e.g., “MONTAGEM POLYCHROME”).** |
+| 5 | **The Apothecary Diaries S3 – “MaoMao’s Poison Taste Test”** | **8** – the deadpan “Arsenic. Again.” line lands immediately; the needle dip is a visual hook. | **8** – looping the dip ×3 with glitch zoom creates a perfect replay loop. | **9** – the “What poison did you hate the most?” prompt is strong for comment storms. | **8** – legal stream clip, <5 s, credit Crunchyroll → safe. | **Add a subtle “For The Weekend (Slowed)” vocal hit right on the needle‑dip climax to give a musical cue that encourages re‑watch on the beat.** |
 
-**Clip 2: Apothecary Diaries (The Deduction)**
-*   **Hook Strength:** 8/10 (The "eye-snap" is a perfect visual trigger).
-*   **Rewatch Value:** 9/10 (The "pause at 0:12" prompt is a professional rewatch play).
-*   **Comment Bait:** 7/10 (Theory-baiting for Ep 11 is smart).
-*   **Copyright Risk:** 4/10 (8-second unbroken stretches of anime are a death sentence for the account).
-*   **One Change:** Chop every "unbroken" stretch into 2–3 second cuts. Use zooms or mirror-flips to avoid the AI scanners.
+### Drop / Replace Recommendation
+**Clip 4 (Angel’s First Flight)** is the weakest on every metric and carries the highest risk of low watch‑time because it’s essentially a static image.  
+**Replace it with:** a 5‑second kinetic clip from the *X‑Men* teaser that shows Angel **charging his wings and soaring** (if a short motion clip is available) or, alternatively, a **Power‑Scaling “Strongest X‑Man?”** format using Angel plus a couple of other fan‑favorite mutants (e.g., Wolverine, Magneto) synced to a fast‑phonk beat. This will boost hook, rewatch value, and comment bait dramatically.
 
-**Clip 3: Elden Ring (The Parry)**
-*   **Hook Strength:** 5/10 (A player standing still is a "swipe-away" moment).
-*   **Rewatch Value:** 9/10 (Counting the parries is a top-tier engagement loop).
-*   **Comment Bait:** 8/10 (Gaming ego/bragging in the comments is guaranteed).
-*   **Copyright Risk:** 10/10 (Gameplay is the safest bet).
-*   **One Change:** Start the clip with the *first parry spark* (0.1s), then flash-cut back to the start of the dance. Give them the payoff immediately, then show the work.
-
----
-
-### 🚨 Critical Adjustment
-**Drop Clip 3 (Elden Ring).** 
-Why? You are ignoring a **272M view trailer record** for *Spider-Man: Beyond the Spider-Verse* (Trend #2) to post a gameplay clip that depends on the owner actually having the footage. 
-
-**Make instead:** A "Frame-Perfect" Spider-Verse edit. 
-*   **Hook:** The suit fracture shot (≈0:42).
-*   **Beat:** Loop the glitch transition 3x on a phonk beat.
-*   **Rewatch:** "Pause to see the comic panels" (Mirroring the Apothecary strategy).
-
-**Verdict: Cut the Elden Ring parry; the Spider-Verse hype is too big to waste.**
+### One‑Line Verdict
+**Cut the Angel static‑image clip first and swap it for a quick “Strongest X‑Man?” power‑scaling montage.**
