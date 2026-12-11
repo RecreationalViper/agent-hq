@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+    "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+    "https://claude.com/resources/articles/explore-artifacts",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://arxiv.org/abs/2612.17231v1",
+    "https://arxiv.org/abs/2612.17228v1",
+    "https://dev.to/yangkai/free-ai-api-credits-for-builders-what-is-actually-free-right-now-4pk6",
+    "https://supabase.com/blog/supabase-cli-v3-agentic-debugging",
+    "https://github.com/51bodila/quant-trading-math",
+    "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
     "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
     "https://www.prnewswire.com/news-releases/modelbest-and-openbmb-release-minicpm5-15b-a2-5b-the-first-on-device-model-to-reach-gold-medal-level-at-both-the-imo-and-the-cmo-302961386.html",
     "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
@@ -324,6 +335,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-09",
-  "lastNotion": "2026-12-09"
+  "lastRun": "2026-12-10",
+  "lastNotion": "2026-12-10"
 }
