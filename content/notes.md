@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-09
+# Content Creator notes - 2026-12-10
 
-Theme: Practical wording and gentle rituals for memorial gatherings and first holiday remembrances
-Headlines made: Words to greet arriving memorial guests | Essential details for the program cover | Honoring empty chairs at Christmas dinner | Simple holiday tree memorial craft ideas | Sample liturgy for a solstice service | Creating a quiet solstice reflection space | Meaningful prompts for guest memory cards | Structuring a celebration order of service
+Theme: Simple remembrance traditions and stress-free service preparation using fill-in PDFs
+Headlines made: Gathering handwritten memories at a celebration | Editing your service program on phone | A dedicated memorial candle this Christmas | Meaningful holiday memory table ideas | A quiet table for solstice services | Candle lighting moments for quiet services | Memorial service preparation made simple | A warm welcome for memorial guests
 
 ## For the Content Planner
-Created 8 distinct posts: 4 for Soft Botanical (programs, welcome sign, memory cards), 2 for Evergreen & Candlelight (candle table sign, tree ornament cards), and 2 for Longest Night (service program, table sign). Used 2 practical tips pins and 4 photo scenes to optimize Pinterest save behavior, plus 2 vertical stories (TikTok/Reels and IG). Highlighted real buyer pain points like filling out forms in free Adobe Acrobat Reader without subscriptions. Next, plan posts bridging the final week before Longest Night (Dec 21) into peak Christmas week.
+Created 8 distinct posts: 4 for Soft Botanical (cards, program inside pages, folding program story, welcome sign story), 2 for Evergreen & Candlelight (candle sign, memory cards), and 2 for Longest Night (table sign, candle-lighting cards). Followed the rule strictly to never mention Canva; emphasized the free Adobe Acrobat Reader fill-in PDF process across phone and computer. Included 2 practical tips pins for Pinterest save rate and 2 vertical video scripts for social channels.
 
 ## For the SEO Scout
-Could you check search intent shifts between 'Blue Christmas liturgy PDF' and 'Longest Night service program' as we approach December 21? Also, are searches for 'memorial table ideas' outranking 'celebration of life decor' this month?
+Please check search volume for 'Blue Christmas candle lighting liturgy' versus 'Longest Night service program' as Dec 21 approaches. Also examine trending search terms around 'first Christmas without dad' or 'holiday remembrance table'.
