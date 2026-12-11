@@ -1,57 +1,57 @@
-# YouTube trends, US (2026-12-10)
+# YouTube trends, US (2026-12-11)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 48,018,126 views · 578,926/hr · 1,285,118 likes · 9,878 comments · 0:34
-- [Sonic the Hedgehog 4 | Official Trailer (2027 movie)](https://youtu.be/lbnbHkpQRPw) · Paramount Pictures · 10,468,777 views · 535,856/hr · 416,635 likes · 49,762 comments · 3:12
-- [Godzilla x Kong: Supernova | Official Teaser Trailer](https://youtu.be/7-H5jiGZeTM) · Warner Bros. · 18,419,625 views · 454,227/hr · 249,397 likes · 21,368 comments · 2:56
-- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 6,278,880 views · 432,913/hr · 136,491 likes · 796 comments · 0:17
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,944,847 views · 385,762/hr · 869,226 likes · 2,624 comments · 0:32
-- [Unplanned Moments That Improved Scenes](https://youtu.be/yHZuXbqHZBk) · kliegnode. · 11,692,578 views · 294,386/hr · 281,943 likes · 448 comments · 0:29
-- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 18,205,714 views · 291,138/hr · 295,946 likes · 1,213 comments · 0:22
-- [Mfs on a random ahh side quest 😭✌️|| #chrishemsworth #chrisevans #doomsday #presstour #korea](https://youtu.be/hBCDjoQCgF8) · WahSabiii · 10,533,232 views · 239,247/hr · 247,299 likes · 2,710 comments · 0:14
+- [They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂](https://youtu.be/l7V0UhKsO90) · Plot Riot · 46,568,288 views · 1,047,094/hr · 210,392 likes · 120 comments · 0:31
+- [She Took Her SLEEPY Boyfriend on the CRAZIEST Amusement Park Rides! 🎢😂](https://youtu.be/Q_RP8jSVCkY) · Oops IRL · 17,163,229 views · 865,740/hr · 88,568 likes · 55 comments · 0:31
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 61,229,811 views · 592,496/hr · 1,550,382 likes · 11,452 comments · 0:34
+- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 16,762,040 views · 480,254/hr · 253,815 likes · 1,533 comments · 0:17
+- [Sonic the Hedgehog 4 | Official Trailer (2027 movie)](https://youtu.be/lbnbHkpQRPw) · Paramount Pictures · 14,291,872 views · 357,877/hr · 465,287 likes · 53,340 comments · 3:12
+- [I DID REAL STEEL IN REAL LIFE 🤖🥊](https://youtu.be/L1KA210V0no) · IShowSpeed · 5,964,684 views · 353,522/hr · 161,580 likes · 2,253 comments · 0:31
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 49,860,708 views · 338,550/hr · 895,074 likes · 2,645 comments · 0:32
+- [Unplanned Moments That Improved Scenes](https://youtu.be/yHZuXbqHZBk) · kliegnode. · 13,678,895 views · 227,537/hr · 341,879 likes · 585 comments · 0:29
 
 ## Film & Animation: short videos (3 min or less)
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 48,018,126 views · 578,926/hr · 1,285,118 likes · 9,878 comments · 0:34
-- [Godzilla x Kong: Supernova | Official Teaser Trailer](https://youtu.be/7-H5jiGZeTM) · Warner Bros. · 18,419,625 views · 454,227/hr · 249,397 likes · 21,368 comments · 2:56
-- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 6,278,880 views · 432,913/hr · 136,491 likes · 796 comments · 0:17
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,944,847 views · 385,762/hr · 869,226 likes · 2,624 comments · 0:32
-- [Unplanned Moments That Improved Scenes](https://youtu.be/yHZuXbqHZBk) · kliegnode. · 11,692,578 views · 294,386/hr · 281,943 likes · 448 comments · 0:29
-- [Jane Catches The Thief | The Mentalist | #shorts](https://youtu.be/PKEuwdyILM4) · RunnyShorts · 18,205,714 views · 291,138/hr · 295,946 likes · 1,213 comments · 0:22
-- [Mfs on a random ahh side quest 😭✌️|| #chrishemsworth #chrisevans #doomsday #presstour #korea](https://youtu.be/hBCDjoQCgF8) · WahSabiii · 10,533,232 views · 239,247/hr · 247,299 likes · 2,710 comments · 0:14
-- [Lawsuit from the grave💀](https://youtu.be/qhn8VIRXnvg) · Mrshege · 15,087,216 views · 235,628/hr · 231,606 likes · 854 comments · 0:14
+- [They Turned Into SIDEWALK STATUES… Then He SPRAYED Them! 😂](https://youtu.be/l7V0UhKsO90) · Plot Riot · 46,568,288 views · 1,047,094/hr · 210,392 likes · 120 comments · 0:31
+- [She Took Her SLEEPY Boyfriend on the CRAZIEST Amusement Park Rides! 🎢😂](https://youtu.be/Q_RP8jSVCkY) · Oops IRL · 17,163,229 views · 865,740/hr · 88,568 likes · 55 comments · 0:31
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 61,229,811 views · 592,496/hr · 1,550,382 likes · 11,452 comments · 0:34
+- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 16,762,040 views · 480,254/hr · 253,815 likes · 1,533 comments · 0:17
+- [I DID REAL STEEL IN REAL LIFE 🤖🥊](https://youtu.be/L1KA210V0no) · IShowSpeed · 5,964,684 views · 353,522/hr · 161,580 likes · 2,253 comments · 0:31
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 49,860,708 views · 338,550/hr · 895,074 likes · 2,645 comments · 0:32
+- [Unplanned Moments That Improved Scenes](https://youtu.be/yHZuXbqHZBk) · kliegnode. · 13,678,895 views · 227,537/hr · 341,879 likes · 585 comments · 0:29
+- [Who Are the Real Monsters?  | The Twilight Zone S01E36 #edit #fyp #foryou](https://youtu.be/zqH_Or5bKvw) · Wicket patan · 4,816,397 views · 223,554/hr · 200,810 likes · 1,397 comments · 3:00
 
 ## Gaming: fastest-rising
-- [🔴 LIVE NOW IN THIS town/world](https://youtu.be/Ftgpm-aomww) · Reel Frost · 1,075,059 views · 191,068/hr · 1,729 likes · 3 comments · 158:38
-- [🔴 LIVE NOW ;IN THIS town/world](https://youtu.be/zzYBNIRv1ic) · REAL FLEX · 1,023,606 views · 107,774/hr · 1,977 likes · 0 comments · 90:54
-- [What's ACTUALLY Illegal in GTA 6?](https://youtu.be/BG6G1pl7OVM) · Any Austin · 1,512,327 views · 107,612/hr · 41,117 likes · 3,916 comments · 25:05
-- [THINKING SPACE II 89%, 85% (29-100, 38-100, 46-100x3) 🔴 TOP 4](https://youtu.be/lCSNgrgYKRw) · Doggie · 338,841 views · 99,702/hr · 5,101 likes · 100 comments · 171:16
-- [SMii7Y and Kryoz Fight To The Death](https://youtu.be/Y-S2JwDM4qA) · SMii7Y · 1,073,158 views · 80,566/hr · 33,003 likes · 1,035 comments · 24:48
-- [James May plays GTA VI for the first time](https://youtu.be/7ei5etpjGQM) · James May’s Planet Gin · 1,261,261 views · 76,288/hr · 28,046 likes · 2,431 comments · 11:47
-- [Character Teaser - "Anastasya: A Night of Peaceful Slumber" | Genshin Impact #Anastasya](https://youtu.be/fpeZjZp5KpE) · Genshin Impact · 400,837 views · 72,503/hr · 42,810 likes · 2,390 comments · 4:53
-- [This Is Just Sad](https://youtu.be/YjppXTflPX4) · Dolan Darkest · 1,218,488 views · 70,359/hr · 24,595 likes · 3,078 comments · 2:48
+- ["In This Town" Live!!! #roblox](https://youtu.be/FPzg8y1oR3c) · Zenoblox12 · 7,091,371 views · 564,989/hr · 0 likes · 2 comments · 163:16
+- [Gukesh vs Sindarov | Game 13 | Salesforce FIDE World Championship 2026](https://youtu.be/jy9zFKhW7as) · ChessBase India · 3,826,219 views · 428,376/hr · 30,612 likes · 122 comments · 438:24
+- [We Played Hide and Seek… in Ghillie Suits](https://youtu.be/5JzQstOY9vo) · SMii7Yplus · 992,030 views · 102,137/hr · 39,598 likes · 999 comments · 28:15
+- [Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)](https://youtu.be/6wlj4Per8Jc) · Punish · 1,100,600 views · 85,177/hr · 20,327 likes · 2,193 comments · 2:35
+- [Path of Exile 2: The Fall of Innocence - 1.0 Release Cinematic](https://youtu.be/OMZWxGkBE2w) · Path of Exile · 580,381 views · 83,692/hr · 21,118 likes · 2,233 comments · 4:01
+- [What's ACTUALLY Illegal in GTA 6?](https://youtu.be/BG6G1pl7OVM) · Any Austin · 2,529,807 views · 73,430/hr · 59,022 likes · 5,094 comments · 25:05
+- [MAIN STREAM | RLCS CLUB KICK-OFF | DAY 2](https://youtu.be/2UD7aGSiiQU) · Rocket League Esports · 361,831 views · 59,594/hr · 2,886 likes · 30 comments · 551:02
+- [🔴LIVE | AGE OF EMPIRES 2 | 1v2 ME VS KONA & JOHN | #BUNGULATE](https://youtu.be/cIemY4b_-Yk) · TheBurntPeanut · 1,221,870 views · 54,428/hr · 10,764 likes · 141 comments · 409:24
 
 ## Gaming: short videos (3 min or less)
-- [This Is Just Sad](https://youtu.be/YjppXTflPX4) · Dolan Darkest · 1,218,488 views · 70,359/hr · 24,595 likes · 3,078 comments · 2:48
-- [Dracula: Lord of Darkness | Character Reveal Trailer | Marvel Rivals](https://youtu.be/qYObbMEqybE) · Marvel Rivals · 2,167,408 views · 53,473/hr · 41,603 likes · 3,555 comments · 1:39
+- [Star Wars Knights Of The Old Republic Remake - Reveal Trailer (4K)](https://youtu.be/6wlj4Per8Jc) · Punish · 1,100,600 views · 85,177/hr · 20,327 likes · 2,193 comments · 2:35
+- [Star Wars Knights of the Old Republic Remake Reveal Trailer](https://youtu.be/imHr2syRYNY) · GamersPrey · 779,207 views · 50,999/hr · 15,020 likes · 2,119 comments · 2:12
 
 ## Entertainment: fastest-rising
-- [Butterfly wings #dog #dogshorts #dogvideos](https://youtu.be/Kv1SS4AC1f8) · FlarynWings · 64,023,020 views · 1,198,236/hr · 333,537 likes · 1,488 comments · 0:16
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 272,831,070 views · 1,185,401/hr · 1,551,956 likes · 0 comments · 0:21
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 48,018,126 views · 578,925/hr · 1,285,118 likes · 9,878 comments · 0:34
-- [wait for it…](https://youtu.be/3fWas0YhWhk) · itsdondada · 16,563,232 views · 414,706/hr · 439,507 likes · 3,055 comments · 0:16
-- [Dad caught him vaping and the homie had an excuse READY 💀🥀](https://youtu.be/9YvACHw2gVA) · Raven Ranks · 5,693,528 views · 391,533/hr · 92,762 likes · 815 comments · 0:18
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,944,847 views · 385,761/hr · 869,226 likes · 2,624 comments · 0:32
-- [He truly deserved to be a commando 😭](https://youtu.be/5pR3Cdp3tb8) · Zaiken · 56,792,560 views · 351,408/hr · 0 likes · 4,341 comments · 0:14
-- [Shop the headphones in our channel bio😤 #toddlertantrums  #dadlife #hockey #parentinghacks #usa](https://youtu.be/PVdj_N0YQ14) · Snuzzo · 13,252,221 views · 333,166/hr · 47,184 likes · 479 comments · 0:13
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 305,121,807 views · 1,217,769/hr · 1,721,179 likes · 0 comments · 0:21
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 61,229,811 views · 592,496/hr · 1,550,382 likes · 11,452 comments · 0:34
+- [Ronaldo Jr And Yamal Finally Found Their True Loves 🥹 🥰](https://youtu.be/kjezlp7bQ0M) · HeavenSentAe · 34,981,000 views · 578,166/hr · 508,481 likes · 1,088 comments · 0:45
+- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 16,762,040 views · 480,253/hr · 253,815 likes · 1,533 comments · 0:17
+- [Unc don't PLAY about his chicken 🙏](https://youtu.be/H-Hrw_DY6LI) · ViralZone  · 5,989,423 views · 429,863/hr · 73,513 likes · 520 comments · 0:14
+- [I'm sorry bro 🥀](https://youtu.be/HHBKbJTIvp0) · caprison · 4,955,376 views · 368,909/hr · 85,002 likes · 4,596 comments · 0:11
+- [Dad caught him vaping and the homie had an excuse READY 💀🥀](https://youtu.be/9YvACHw2gVA) · Raven Ranks · 12,854,494 views · 367,899/hr · 201,183 likes · 1,362 comments · 0:18
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 49,860,708 views · 338,550/hr · 895,074 likes · 2,645 comments · 0:32
 
 ## Entertainment: short videos (3 min or less)
-- [Butterfly wings #dog #dogshorts #dogvideos](https://youtu.be/Kv1SS4AC1f8) · FlarynWings · 64,023,020 views · 1,198,236/hr · 333,537 likes · 1,488 comments · 0:16
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 272,831,070 views · 1,185,401/hr · 1,551,956 likes · 0 comments · 0:21
-- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 48,018,126 views · 578,925/hr · 1,285,118 likes · 9,878 comments · 0:34
-- [wait for it…](https://youtu.be/3fWas0YhWhk) · itsdondada · 16,563,232 views · 414,706/hr · 439,507 likes · 3,055 comments · 0:16
-- [Dad caught him vaping and the homie had an excuse READY 💀🥀](https://youtu.be/9YvACHw2gVA) · Raven Ranks · 5,693,528 views · 391,533/hr · 92,762 likes · 815 comments · 0:18
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 48,944,847 views · 385,761/hr · 869,226 likes · 2,624 comments · 0:32
-- [He truly deserved to be a commando 😭](https://youtu.be/5pR3Cdp3tb8) · Zaiken · 56,792,560 views · 351,408/hr · 0 likes · 4,341 comments · 0:14
-- [Shop the headphones in our channel bio😤 #toddlertantrums  #dadlife #hockey #parentinghacks #usa](https://youtu.be/PVdj_N0YQ14) · Snuzzo · 13,252,221 views · 333,166/hr · 47,184 likes · 479 comments · 0:13
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 305,121,807 views · 1,217,769/hr · 1,721,179 likes · 0 comments · 0:21
+- ["Also This Movie Is Top Secret" 😭🥀](https://youtu.be/ogY9xDicvAE) · SERGEANT · 61,229,811 views · 592,496/hr · 1,550,382 likes · 11,452 comments · 0:34
+- [Ronaldo Jr And Yamal Finally Found Their True Loves 🥹 🥰](https://youtu.be/kjezlp7bQ0M) · HeavenSentAe · 34,981,000 views · 578,166/hr · 508,481 likes · 1,088 comments · 0:45
+- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 16,762,040 views · 480,253/hr · 253,815 likes · 1,533 comments · 0:17
+- [Unc don't PLAY about his chicken 🙏](https://youtu.be/H-Hrw_DY6LI) · ViralZone  · 5,989,423 views · 429,863/hr · 73,513 likes · 520 comments · 0:14
+- [I'm sorry bro 🥀](https://youtu.be/HHBKbJTIvp0) · caprison · 4,955,376 views · 368,909/hr · 85,002 likes · 4,596 comments · 0:11
+- [Dad caught him vaping and the homie had an excuse READY 💀🥀](https://youtu.be/9YvACHw2gVA) · Raven Ranks · 12,854,494 views · 367,899/hr · 201,183 likes · 1,362 comments · 0:18
+- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 49,860,708 views · 338,550/hr · 895,074 likes · 2,645 comments · 0:32
