@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T14:39:26.875Z",
-  "date": "2026-12-10",
+  "generatedAt": "2026-12-11T07:49:29.908Z",
+  "date": "2026-12-11",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,163 +9,172 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 23,
-  "rateRemaining": 9,
-  "newItems": 6,
+  "apiCalls": 30,
+  "rateRemaining": 10,
+  "newItems": 5,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "cloudflare/security-audit-skill",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 84046,
-      "forks": 5758,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-09T20:51:48Z",
-      "category": "skills",
-      "score": 91,
-      "tier": "adopt",
+      "name": "repowise-dev/repowise",
+      "url": "https://github.com/repowise-dev/repowise",
+      "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+      "stars": 8583,
+      "forks": 1179,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-11T05:46:02Z",
+      "category": "enhancement",
+      "score": 70,
+      "tier": "watch",
       "reasons": [
-        "84,046 stars",
+        "8,583 stars",
         "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
+        "AGPL-3.0 license",
+        "well established"
       ],
       "flags": [],
-      "skillFiles": true,
+      "skillFiles": null,
       "source": "search",
       "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [
+  "watched": [
     {
-      "name": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "stars": 1258,
-      "forks": 121,
-      "language": "TypeScript",
-      "license": "AGPL-3.0",
-      "pushedAt": "2026-12-10T14:11:48Z",
-      "category": "skills",
-      "score": 90,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "1,258 stars",
-        "updated this week",
-        "AGPL-3.0 license",
-        "new repo, 1 day old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "shamsbd71/bd-etax-assistant",
-      "url": "https://github.com/shamsbd71/bd-etax-assistant",
-      "description": "Bangladesh personal income tax helper: AI skill, offline tax & wealth-statement checker, and NBR e-return draft autofill (AY 2026-27)",
-      "stars": 123,
-      "forks": 60,
-      "language": "HTML",
-      "license": "MIT",
-      "pushedAt": "2026-12-08T18:51:03Z",
-      "category": "skills",
-      "score": 79,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "123 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 4 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 2198,
-      "forks": 518,
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25934,
+      "forks": 2137,
       "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-09T22:12:21Z",
-      "category": "enhancement",
-      "score": 68,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-11T07:13:02Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/ads/ios-app-growth-developer/SKILL.md",
+        "25,934 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/ads/ios-app-growth-developer/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25934,
+      "forks": 2137,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-11T07:13:02Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/earth-engine-basics/SKILL.md",
+        "25,934 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/earth-engine-basics/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25934,
+      "forks": 2137,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-11T07:13:02Z",
+      "category": "skills",
+      "score": 92,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/mldiagnostics-byo-profile/SKILL.md",
+        "25,934 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/mldiagnostics-byo-profile/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 25934,
+      "forks": 2137,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-11T07:13:02Z",
+      "category": "skills",
+      "score": 76,
       "tier": "watch",
       "reasons": [
-        "matched the search but not clearly about this topic",
-        "2,198 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 1 day old",
-        "early traction"
+        "1 more new skill file(s) in this repo"
       ],
-      "flags": [
-        "off-topic",
-        "newborn"
-      ],
+      "flags": [],
       "skillFiles": null,
-      "source": "search",
-      "newborn": true,
+      "source": "watched",
+      "newborn": false,
       "skillPath": null,
-      "commitUrl": null
+      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
     }
   ],
+  "newborn": [],
   "byCategory": {
-    "skills": [
+    "skills": [],
+    "enhancement": [
       {
-        "name": "cloudflare/security-audit-skill",
-        "url": "https://github.com/cloudflare/security-audit-skill",
-        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-        "stars": 84046,
-        "forks": 5758,
-        "language": "JavaScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-09T20:51:48Z",
-        "category": "skills",
-        "score": 91,
-        "tier": "adopt",
+        "name": "repowise-dev/repowise",
+        "url": "https://github.com/repowise-dev/repowise",
+        "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
+        "stars": 8583,
+        "forks": 1179,
+        "language": "Python",
+        "license": "AGPL-3.0",
+        "pushedAt": "2026-12-11T05:46:02Z",
+        "category": "enhancement",
+        "score": 70,
+        "tier": "watch",
         "reasons": [
-          "84,046 stars",
+          "8,583 stars",
           "updated this week",
-          "MIT license",
-          "first-party / well-known maintainer",
-          "well established",
-          "contains SKILL.md skill files"
+          "AGPL-3.0 license",
+          "well established"
         ],
         "flags": [],
-        "skillFiles": true,
+        "skillFiles": null,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
     ],
-    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
@@ -193,18 +202,18 @@
       "first": "2026-11-06"
     },
     {
-      "name": "google/skills",
-      "score": 94,
-      "tier": "adopt",
-      "category": "skills",
-      "first": "2026-11-06"
-    },
-    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
       "category": "skills",
       "first": "2026-12-08"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "score": 91,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-12-10"
     },
     {
       "name": "agentes-chat/agentes-chat",
@@ -216,6 +225,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 4
   }
 }
