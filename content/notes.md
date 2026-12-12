@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-10
+# Content Creator notes - 2026-12-11
 
-Theme: Simple remembrance traditions and stress-free service preparation using fill-in PDFs
-Headlines made: Gathering handwritten memories at a celebration | Editing your service program on phone | A dedicated memorial candle this Christmas | Meaningful holiday memory table ideas | A quiet table for solstice services | Candle lighting moments for quiet services | Memorial service preparation made simple | A warm welcome for memorial guests
+Theme: Gentle holiday remembrance and stress-free service prep with fill-in PDFs
+Headlines made: Hang their memory on the tree | A gentle program for the longest night | Welcome guests to their memory table | Words for the program cover that feel right | A memory card for every seat at the table | Light a candle, share a memory | Gather handwritten memories at the service | Edit the program on your phone tonight
 
 ## For the Content Planner
-Created 8 distinct posts: 4 for Soft Botanical (cards, program inside pages, folding program story, welcome sign story), 2 for Evergreen & Candlelight (candle sign, memory cards), and 2 for Longest Night (table sign, candle-lighting cards). Followed the rule strictly to never mention Canva; emphasized the free Adobe Acrobat Reader fill-in PDF process across phone and computer. Included 2 practical tips pins for Pinterest save rate and 2 vertical video scripts for social channels.
+Created 8 posts: 6 Pinterest pins (2 Evergreen, 2 Longest Night, 2 Soft Botanical) and 2 vertical stories (both Soft Botanical).,Used 5 distinct angles: memory table tips, program cover wording tips, Christmas ornament cards, Longest Night service program for churches, candle-lighting cards for services, gathering handwritten memories, editing program on phone.,Two pins use 'tips' background with 5 practical numbered tips each (welcome sign setup, program cover wording).,Holiday posts include kickers (Christmas remembrance, Blue Christmas service, Longest Night service).,All posts spotlight one specific piece with correct product_image; no Canva mentioned; fill-in PDF via Adobe Acrobat Reader emphasized.,Avoided all forbidden headlines from the list provided.,Next week: consider pins for the free planning checklist lead magnet targeting 'first Christmas without them' and 'Blue Christmas service planning' searches.
 
 ## For the SEO Scout
-Please check search volume for 'Blue Christmas candle lighting liturgy' versus 'Longest Night service program' as Dec 21 approaches. Also examine trending search terms around 'first Christmas without dad' or 'holiday remembrance table'.
+Search volume comparison: 'first Christmas without mom' vs 'first Christmas without dad' vs 'holiday remembrance table' for late December content.,Trending questions around 'Blue Christmas service liturgy' vs 'Longest Night candle lighting words' as Dec 21 approaches.,Keyword difficulty for 'printable memorial program pdf' vs 'funeral program template free download' to guide future pin titles.
