@@ -116,6 +116,30 @@ async function candidateFiles(employee, policy, config, brief = "") {
   return { writable, picked };
 }
 
+// Oversized files used to vanish from context entirely, so the model could not
+// see the very file a brief named. Show exact-line windows around brief-token
+// matches instead; anchors inside a window stay byte-exact for edits.
+function excerptFor(text, brief, cap) {
+  const lines = text.split("\n");
+  const tokens = [...new Set(String(brief || "").toLowerCase().match(/[a-z0-9][a-z0-9_-]{3,}/g) || [])];
+  const hits = [];
+  lines.forEach((line, i) => { const low = line.toLowerCase(); if (tokens.some((t) => low.includes(t))) hits.push(i); });
+  const windows = [];
+  for (const h of hits) {
+    const start = Math.max(0, h - 25), end = Math.min(lines.length, h + 26);
+    const last = windows[windows.length - 1];
+    if (last && start <= last[1]) last[1] = Math.max(last[1], end); else windows.push([start, end]);
+    if (windows.reduce((n, w) => n + (w[1] - w[0]), 0) > 400) break;
+  }
+  if (!windows.length) windows.push([0, Math.min(lines.length, 120)]);
+  let out = `[excerpt: full file is ${lines.length} lines, too large for context; exact lines shown]\n`;
+  for (const [a, b] of windows) {
+    out += `\n// lines ${a + 1}-${b}\n` + lines.slice(a, b).join("\n");
+    if (out.length > cap) break;
+  }
+  return out.slice(0, cap);
+}
+
 async function readFileText(file, ref = "HEAD") {
   const j = await gh(`/repos/${REPO}/contents/${encodeURIComponent(file).replace(/%2F/g, "/")}?ref=${ref}`).catch(() => null);
   if (!j?.content) return null;
@@ -166,6 +190,13 @@ async function main() {
     if (!issue) { console.error(`issue #${ISSUE} not found`); process.exitCode = 2; return; }
     labels.push(...(issue.labels || []).map((l) => (typeof l === "string" ? l : l.name).toLowerCase()));
     brief = `${issue.title}\n\n${issue.body || ""}`;
+    // Briefs get corrected in comments; the worker must see those corrections,
+    // not only the original body. Latest comments ride along, capped.
+    try {
+      const comments = await gh(`/repos/${REPO}/issues/${ISSUE}/comments?per_page=20`);
+      const usable = (Array.isArray(comments) ? comments : []).filter((c) => c && c.body);
+      if (usable.length) brief += "\n\n## Later comments on this brief (newest last; corrections here override the body above)\n\n" + usable.slice(-6).map((c) => `### ${c.user?.login || "comment"}\n${String(c.body).slice(0, 1500)}`).join("\n\n");
+    } catch { /* comments are context, never a hard dependency */ }
     const assigned = labels.filter((l) => l.startsWith("agent:") && l !== "agent:ready");
     if (assigned.length && !assigned.includes(`agent:${employee.id}`)) {
       console.error(`issue #${ISSUE} belongs to ${assigned.join(", ")}, not ${employee.id}`);
@@ -182,8 +213,7 @@ async function main() {
   for (const f of picked) {
     const text = await readFileText(f);
     if (text == null) continue;
-    if (Buffer.byteLength(text, "utf8") > 12000) continue;
-    context.push(`===== FILE: ${f} =====\n${text}`);
+    context.push(`===== FILE: ${f} =====\n${Buffer.byteLength(text, "utf8") > 12000 ? excerptFor(text, brief, 12000) : text}`);
   }
 
   const system = `You are ${employee.name}, one employee inside a small personal automation repo.
