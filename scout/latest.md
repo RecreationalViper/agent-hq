@@ -1,33 +1,13 @@
 # GitHub Radar — 2026-12-12
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 22 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 20 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
-
-## New inside repos you watch (1)
-
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 42,050 · MIT
-  - Added: [skills/copilot-studio-agent-review/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/copilot-studio-agent-review/SKILL.md)
-
-## Just launched — new repos (3)
-
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** 🟡 WATCH · score 79/100 · ⭐ 908 · MIT · updated 1d ago
-  - Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions,…
-  - Why: filed under skills; 908 stars; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
+- **[kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)** 🟢 ADOPT · score 82/100 · ⭐ 11,419 · MIT · updated 1d ago
+  - AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with vo…
+  - Why: 11,419 stars; updated this week; MIT license; well established; contains SKILL.md skill files
   - Confirmed: contains `SKILL.md` skill files
-- **[warpdotdev/open-factory-spec](https://github.com/warpdotdev/open-factory-spec)** 🟡 WATCH · score 74/100 · ⭐ 711 · MIT · updated 0d ago
-  - Open Factory Spec is an open, declarative specification for building software factories.
-  - Why: filed under skills; 711 stars; updated this week; MIT license; new repo, 2 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** 🟡 WATCH · score 73/100 · ⭐ 1,526 · MIT · updated 0d ago
-  - Deterministic simulation and model-based testing. Verify your code.
-  - Why: filed under enhancement; 1,526 stars; updated this week; MIT license; new repo, 1 day old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 

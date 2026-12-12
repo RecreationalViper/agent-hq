@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:38:40.181Z",
+  "generatedAt": "2026-12-12T18:35:33.257Z",
   "date": "2026-12-12",
   "token": true,
   "searches": {
@@ -9,133 +9,69 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 22,
-  "rateRemaining": 6,
-  "newItems": 5,
+  "apiCalls": 20,
+  "rateRemaining": 9,
+  "newItems": 1,
   "blockedToday": 0,
-  "shortlist": [],
-  "watched": [
+  "shortlist": [
     {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42050,
-      "forks": 5555,
-      "language": "JavaScript",
+      "name": "kaomei/stickman-video-director",
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+      "stars": 11419,
+      "forks": 1899,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-11T05:31:51Z",
+      "pushedAt": "2026-12-11T13:06:05Z",
       "category": "skills",
-      "score": 100,
+      "score": 82,
       "tier": "adopt",
       "reasons": [
-        "new skill file: skills/copilot-studio-agent-review/SKILL.md",
-        "42,050 stars",
+        "11,419 stars",
         "updated this week",
         "MIT license",
-        "first-party / well-known maintainer",
         "well established",
         "contains SKILL.md skill files"
       ],
       "flags": [],
       "skillFiles": true,
-      "source": "watched",
+      "source": "search",
       "newborn": false,
-      "skillPath": "skills/copilot-studio-agent-review/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/661f6a79af554bc8dde726805b757a35b3a6224a"
-    }
-  ],
-  "newborn": [
-    {
-      "name": "maobao-ai/banana3-25d-parallax",
-      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-      "stars": 908,
-      "forks": 78,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-11T01:07:39Z",
-      "category": "skills",
-      "score": 79,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "908 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "warpdotdev/open-factory-spec",
-      "url": "https://github.com/warpdotdev/open-factory-spec",
-      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "stars": 711,
-      "forks": 43,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-12-11T22:36:27Z",
-      "category": "skills",
-      "score": 74,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "711 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": false,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "anomalyco/tear",
-      "url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "stars": 1526,
-      "forks": 36,
-      "language": "TypeScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-12T00:47:26Z",
-      "category": "enhancement",
-      "score": 73,
-      "tier": "watch",
-      "reasons": [
-        "filed under enhancement",
-        "1,526 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 1 day old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
+  "watched": [],
+  "newborn": [],
   "byCategory": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "kaomei/stickman-video-director",
+        "url": "https://github.com/kaomei/stickman-video-director",
+        "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+        "stars": 11419,
+        "forks": 1899,
+        "language": "Python",
+        "license": "MIT",
+        "pushedAt": "2026-12-11T13:06:05Z",
+        "category": "skills",
+        "score": 82,
+        "tier": "adopt",
+        "reasons": [
+          "11,419 stars",
+          "updated this week",
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
+        ],
+        "flags": [],
+        "skillFiles": true,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
@@ -187,6 +123,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }
