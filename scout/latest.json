@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T07:49:29.908Z",
-  "date": "2026-12-11",
+  "generatedAt": "2026-12-12T02:38:40.181Z",
+  "date": "2026-12-12",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,172 +9,134 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 30,
-  "rateRemaining": 10,
+  "apiCalls": 22,
+  "rateRemaining": 6,
   "newItems": 5,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [
     {
-      "name": "repowise-dev/repowise",
-      "url": "https://github.com/repowise-dev/repowise",
-      "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
-      "stars": 8583,
-      "forks": 1179,
-      "language": "Python",
-      "license": "AGPL-3.0",
-      "pushedAt": "2026-12-11T05:46:02Z",
-      "category": "enhancement",
-      "score": 70,
-      "tier": "watch",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42050,
+      "forks": 5555,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-11T05:31:51Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
       "reasons": [
-        "8,583 stars",
+        "new skill file: skills/copilot-studio-agent-review/SKILL.md",
+        "42,050 stars",
         "updated this week",
-        "AGPL-3.0 license",
-        "well established"
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
       ],
       "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/copilot-studio-agent-review/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/661f6a79af554bc8dde726805b757a35b3a6224a"
+    }
+  ],
+  "newborn": [
+    {
+      "name": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "stars": 908,
+      "forks": 78,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-11T01:07:39Z",
+      "category": "skills",
+      "score": 79,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "908 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 2 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "warpdotdev/open-factory-spec",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "stars": 711,
+      "forks": 43,
+      "language": "",
+      "license": "MIT",
+      "pushedAt": "2026-12-11T22:36:27Z",
+      "category": "skills",
+      "score": 74,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "711 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 2 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": false,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "anomalyco/tear",
+      "url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "stars": 1526,
+      "forks": 36,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-12T00:47:26Z",
+      "category": "enhancement",
+      "score": 73,
+      "tier": "watch",
+      "reasons": [
+        "filed under enhancement",
+        "1,526 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 1 day old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": false,
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25934,
-      "forks": 2137,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-11T07:13:02Z",
-      "category": "skills",
-      "score": 92,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/ads/ios-app-growth-developer/SKILL.md",
-        "25,934 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/ads/ios-app-growth-developer/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25934,
-      "forks": 2137,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-11T07:13:02Z",
-      "category": "skills",
-      "score": 92,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/earth-engine-basics/SKILL.md",
-        "25,934 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/earth-engine-basics/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25934,
-      "forks": 2137,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-11T07:13:02Z",
-      "category": "skills",
-      "score": 92,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/mldiagnostics-byo-profile/SKILL.md",
-        "25,934 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/mldiagnostics-byo-profile/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 25934,
-      "forks": 2137,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-11T07:13:02Z",
-      "category": "skills",
-      "score": 76,
-      "tier": "watch",
-      "reasons": [
-        "1 more new skill file(s) in this repo"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": "https://github.com/google/skills/commits/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6"
-    }
-  ],
-  "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
-      {
-        "name": "repowise-dev/repowise",
-        "url": "https://github.com/repowise-dev/repowise",
-        "description": "Open source index for coding agents. Up to 99% fewer files opened, plus the callers, tests, history, performance and production errors behind every function.",
-        "stars": 8583,
-        "forks": 1179,
-        "language": "Python",
-        "license": "AGPL-3.0",
-        "pushedAt": "2026-12-11T05:46:02Z",
-        "category": "enhancement",
-        "score": 70,
-        "tier": "watch",
-        "reasons": [
-          "8,583 stars",
-          "updated this week",
-          "AGPL-3.0 license",
-          "well established"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
@@ -202,6 +164,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -214,17 +183,10 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 4
+    "newSkillFiles": 1
   }
 }
