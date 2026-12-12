@@ -1,76 +1,91 @@
 {
-  "version": 2,
-  "_comment": "Role charters. These roles share the configured AI provider; they are not separate accounts. Add or remove one only by reviewing and merging a PR by hand.",
-  "manager": "repo-manager",
-  "employees": [
-    {
-      "id": "mechanic",
-      "name": "Mechanic",
-      "charter": "Investigate code-bug, network and flaky failures; create the smallest clear repair and a draft PR.",
-      "cadence": "on-failure",
-      "tier": "strong",
-      "mayWrite": [
-        "tools/",
-        "scout/",
-        "content/",
-        "reports/",
-        "researcher.mjs",
-        "run-agents.mjs",
-        "content-creator.mjs",
-        "trading-desk.mjs",
-        "ai-ask.mjs",
-        "ai-fallback.mjs",
-        "ai-gateway.mjs",
-        "ai-out.mjs",
-        "usage-log.mjs"
-      ],
-      "escalates": "any path outside the charter, any workflow/worker/manager edit, secrets, billing or external side effects"
-    },
-    {
-      "id": "config-keeper",
-      "name": "Config Keeper",
-      "charter": "Diagnose missing keys, provider quotas, access scopes and configuration. Explain what the owner must change; never edit secrets.",
-      "cadence": "on-failure",
-      "tier": "cheap",
-      "mayWrite": [
-        "reports/"
-      ],
-      "escalates": "anything requiring a secret, account permission or billing change"
-    },
-    {
-      "id": "dependency-scout",
-      "name": "Dependency Scout",
-      "charter": "Research dependency and provider changes, then propose pinned low-risk updates and evidence.",
-      "cadence": "weekly:mon",
-      "tier": "cheap",
-      "mayWrite": [
-        "scout/",
-        "reports/"
-      ],
-      "escalates": "major updates or anything needing a new paid service"
-    },
-    {
-      "id": "docs-scribe",
-      "name": "Docs Scribe",
-      "charter": "Improve documentation, runbooks and reports to reflect the current repo; avoid changing code.",
-      "cadence": "weekly:fri",
-      "tier": "cheap",
-      "mayWrite": [
-        "content/",
-        "reports/"
-      ],
-      "escalates": "product/business policy changes"
-    },
-    {
-      "id": "quartermaster",
-      "name": "Quartermaster",
-      "charter": "Review the org chart, stale employee tasks, stale PRs, repeated incidents and weekly metrics; suggest what to hire next.",
-      "cadence": "weekly:sun",
-      "tier": "cheap",
-      "mayWrite": [
-        "reports/"
-      ],
-      "escalates": "hiring and policy changes"
-    }
-  ]
+ "version": 2,
+ "_comment": "Role charters. These roles share the configured AI provider; they are not separate accounts. Add or remove one only by reviewing and merging a PR by hand.",
+ "manager": "repo-manager",
+ "employees": [
+  {
+   "id": "mechanic",
+   "name": "Mechanic",
+   "charter": "Investigate code-bug, network and flaky failures; create the smallest clear repair and a draft PR.",
+   "cadence": "on-failure",
+   "tier": "strong",
+   "mayWrite": [
+    "tools/",
+    "scout/",
+    "content/",
+    "reports/",
+    "researcher.mjs",
+    "run-agents.mjs",
+    "content-creator.mjs",
+    "trading-desk.mjs",
+    "ai-ask.mjs",
+    "ai-fallback.mjs",
+    "ai-gateway.mjs",
+    "ai-out.mjs",
+    "usage-log.mjs"
+   ],
+   "escalates": "any path outside the charter, any workflow/worker/manager edit, secrets, billing or external side effects"
+  },
+  {
+   "id": "config-keeper",
+   "name": "Config Keeper",
+   "charter": "Diagnose missing keys, provider quotas, access scopes and configuration. Explain what the owner must change; never edit secrets.",
+   "cadence": "on-failure",
+   "tier": "cheap",
+   "mayWrite": [
+    "reports/"
+   ],
+   "escalates": "anything requiring a secret, account permission or billing change"
+  },
+  {
+   "id": "dependency-scout",
+   "name": "Dependency Scout",
+   "charter": "Research dependency and provider changes, then propose pinned low-risk updates and evidence.",
+   "cadence": "weekly:mon",
+   "tier": "cheap",
+   "mayWrite": [
+    "scout/",
+    "reports/"
+   ],
+   "escalates": "major updates or anything needing a new paid service"
+  },
+  {
+   "id": "docs-scribe",
+   "name": "Docs Scribe",
+   "charter": "Improve documentation, runbooks and reports to reflect the current repo; avoid changing code.",
+   "cadence": "weekly:fri",
+   "tier": "cheap",
+   "mayWrite": [
+    "content/",
+    "reports/"
+   ],
+   "escalates": "product/business policy changes"
+  },
+  {
+   "id": "quartermaster",
+   "name": "Quartermaster",
+   "charter": "Review the org chart, stale employee tasks, stale PRs, repeated incidents and weekly metrics; suggest what to hire next.",
+   "cadence": "weekly:sun",
+   "tier": "cheap",
+   "mayWrite": [
+    "reports/"
+   ],
+   "escalates": "hiring and policy changes"
+  },
+  {
+   "id": "specialist-code-bug",
+   "name": "Code Bug Specialist",
+   "charter": "Own every code-bug failure in this repo: diagnose it, fix it in a small diff, and report what changed.",
+   "cadence": "on-failure",
+   "tier": "cheap",
+   "mayWrite": [
+    "content/",
+    "reports/",
+    "scout/"
+   ],
+   "escalates": "anything that needs a secret, a paid service or a workflow change",
+   "hiredAt": "2026-12-07T02:33:01.883Z",
+   "why": "`code-bug` has failed 3 times with no owner. Issue #44."
+  }
+ ]
 }
