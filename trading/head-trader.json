@@ -1,4 +1,4 @@
 {
-  "date": "2026-11-08",
-  "priority": "1. Assign explicit stop-loss levels to AMZN and COST immediately (tighten to the 50-day SMA or the maximum 8% threshold).\n2. Take no new stock trades next week; the desk is at its 40% maximum stock ceiling.\n3. Require the Risk Manager to reject any trade recommendation lacking a numerical stop price."
+  "date": "2026-12-12",
+  "priority": "1. **Move COST stop to breakeven (entry price):** Do not let a winning trade become an 8% loss.\n2. **Re-specify QQQ invalidation:** Replace the contradictory RSI rule with an explicit price level or moving average cross immediately.\n3. **Impose a risk-off filter:** Bar any new equity or index buys while the VIX remains above 25 and credit spreads widen."
 }

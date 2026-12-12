@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-12-head-trader.md",
+    "agent": "head-trader",
+    "name": "Head Trader",
+    "date": "2026-12-12"
+  },
+  {
     "file": "2026-12-12-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-23-content.md",
     "agent": "content",
     "name": "Content Planner",
-    "date": "2026-11-23"
-  },
-  {
-    "file": "2026-11-23-seasonal.md",
-    "agent": "seasonal",
-    "name": "Seasonal Planner",
     "date": "2026-11-23"
   }
 ]
