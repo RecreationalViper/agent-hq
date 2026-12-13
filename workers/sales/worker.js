@@ -476,7 +476,7 @@ async function openAiStyle(url, key, model, system, history, extra = {}) {
 async function groqChat(env, system, history) {
   if (!env.GROQ_API_KEY) throw new Error("no key");
   const errs = [];
-  for (const [model, extra] of [["openai/gpt-oss-120b", { reasoning_effort: "low" }], ["llama-3.3-70b-versatile", {}], ["openai/gpt-oss-20b", { reasoning_effort: "low" }], ["meta-llama/llama-4-scout-17b-16e-instruct", {}], ["qwen/qwen3-32b", { reasoning_effort: "none" }]]) {
+  for (const [model, extra] of [["llama-3.3-70b-versatile", {}], ["llama-3.1-8b-instant", {}]]) {
     try { const t = await openAiStyle("https://api.groq.com/openai/v1/chat/completions", env.GROQ_API_KEY, model, system, history, extra); if (t) return t; }
     catch (e) { errs.push(e.message.slice(0, 60)); if (!/HTTP (429|413|404|5\d\d)/.test(e.message)) throw e; }
   }
@@ -708,7 +708,7 @@ ${facts.join("\n")}`;
   if (r.lookup && typeof r.lookup === "object" && (owner || ["web", "think", "report", "markets", "read", "image"].includes(r.lookup.tool))) {
     lResult = await fridayLookup(env, r.lookup);
     if (r.lookup.tool === "image") { if (/^IMAGE /.test(lResult)) { image = lResult.slice(6); say = /^\s*one sec\.?\s*$/i.test(say) || !say ? "Here it is." : say; } else say = lResult; }
-    else if (["note", "direct", "wish"].includes(r.lookup.tool) || /^Couldn't|isn't connected|Unknown lookup/.test(lResult)) say = r.lookup.tool === "note" && lResult === "Saved to Notion." ? say : lResult;
+    else if (["note", "direct", "wish", "think"].includes(r.lookup.tool) || /^Couldn't|isn't connected|Unknown lookup/.test(lResult)) say = r.lookup.tool === "note" && lResult === "Saved to Notion." ? say : String(lResult).replace(/\*\*?/g, "").trim();
     else { const a2 = await secondPass(`${r.lookup.tool.toUpperCase()} RESULT`, r.lookup, lResult); if (a2) say = a2; else { say = `Here's what I found: ${String(lResult).replace(/\n+/g, ". ").slice(0, 600)}`; await fridayLog(env, "lookup", `second pass gave no answer for ${r.lookup.tool}`); } }
   }
   let sResult = null;
@@ -1324,8 +1324,8 @@ async function fridayLookup(env, a = {}) {
       // Claude first (if it has credit), then Gemini's strongest free model
       const deep = async () => {
         if (!env.GEMINI_API_KEY) return "No deep-thinking model is available right now.";
-        for (const m of ["gemini-pro-latest", "gemini-2.5-pro", "gemini-flash-latest"]) {
-          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${env.GEMINI_API_KEY}`, { method: "POST", signal: AbortSignal.timeout(45000), headers: { "content-type": "application/json" },
+        for (const m of ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-pro"]) {
+          const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${env.GEMINI_API_KEY}`, { method: "POST", signal: AbortSignal.timeout(20000), headers: { "content-type": "application/json" },
             body: JSON.stringify({ systemInstruction: { parts: [{ text: "You're helping FRIDAY, Josiah's personal voice assistant, think through a hard question for him. Be accurate, practical and specific. Say what you're unsure of. Under 250 words, plain text." }] }, contents: [{ role: "user", parts: [{ text: `${q}${a.context ? `\n\nContext: ${String(a.context).slice(0, 3000)}` : ""}` }] }] }) }).catch(() => null);
           const j = r ? await r.json().catch(() => ({})) : {};
           const t = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
