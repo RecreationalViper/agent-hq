@@ -177,7 +177,9 @@
   "delegated": 8,
   "hired": 4
  },
- "heartbeatSeen": {},
- "heartbeatAt": "2026-12-13T07:35:07.470Z",
- "lastRun": "2026-12-13T07:35:11.847Z"
+ "heartbeatSeen": {
+  "Gmail Junk Sweeper + Customer Care": 49076492453
+ },
+ "heartbeatAt": "2026-12-13T23:07:02.368Z",
+ "lastRun": "2026-12-13T23:07:07.673Z"
 }

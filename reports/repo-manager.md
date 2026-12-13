@@ -1,38 +1,16 @@
 # Repo Manager
 
-_2026-12-13 07:35 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-13 23:07 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Web Developer
+None since the last check.
 
-**What broke:** The web developer generation failed validation checks for 'a statistic' on both the initial draft and after rewriting.
+## Silent agents
 
-**Fix:** Adjust the prompt instructions or validation criteria for 'a statistic' in the web developer build script to prevent repeated check failures.
+These are on a schedule but have not run when they should have:
 
-_category `code-bug` · confidence `medium` · you: Review the web developer build script and validation checks for 'a statistic', or trigger a rerun if non-deterministic._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49074965205)
-
-### HQ Audit
-
-**What broke:** The audit step failed because automated link checks received 403 Forbidden responses from Payhip, which blocks automated scrapers.
-
-**Fix:** Update the link-checking audit script to ignore or whitelist 403 responses specifically for Payhip URLs.
-
-_category `code-bug` · confidence `high` · you: Review the link audit configuration or script to ignore 403 responses from Payhip domains._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49074804182)
-
-### Gmail Junk Sweeper + Customer Care
-
-**What broke:** Google sign-in failed with invalid_grant because the OAuth refresh token for Account 1 has expired, been revoked, or is invalid.
-
-**Fix:** Generate a new Gmail OAuth refresh token using Google OAuth Playground and update the secret for Account 1.
-
-_category `missing-secret` · confidence `high` · you: Generate a new refresh token in the Google OAuth Playground and update the corresponding Account 1 Gmail refresh token secret in GitHub repository secrets._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49055422001)
+- **Gmail Junk Sweeper + Customer Care** — last ran 17h ago, expected every ~2h ([run](https://github.com/RecreationalViper/agent-hq/actions/runs/49076492453))
 
 ## Waiting on you
 
