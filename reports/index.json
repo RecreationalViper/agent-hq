@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-12-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-12"
+  },
+  {
     "file": "2026-12-12-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-23-github-radar.md",
     "agent": "github-radar",
     "name": "GitHub Radar",
-    "date": "2026-11-23"
-  },
-  {
-    "file": "2026-11-23-credit-scout.md",
-    "agent": "credit-scout",
-    "name": "Credit Scout",
     "date": "2026-11-23"
   }
 ]

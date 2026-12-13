@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+    "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+    "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "https://dev.to/altrouter/a-free-llm-api-tier-is-worth-2-to-29-cents-a-day-you-run-out-of-requests-not-money-1mjd",
+    "https://www.tokenpost.com/news/technology/73888",
+    "https://explainx.ai/blog/ritonchain-awesome-free-ai-apis-89-providers-claude-code-guide-december-2026",
+    "https://ai.info/news/zyphra-zaya-1-5-8b-diffusion-coding-model",
+    "https://www.aiandtech.news/article/ai2-releases-molmo-3-for-spatial-understanding-in-images",
+    "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
     "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
     "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
     "https://claude.com/resources/articles/explore-artifacts",
@@ -335,6 +346,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-10",
-  "lastNotion": "2026-12-10"
+  "lastRun": "2026-12-12",
+  "lastNotion": "2026-12-12"
 }
