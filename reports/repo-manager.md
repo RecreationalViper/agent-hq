@@ -1,50 +1,38 @@
 # Repo Manager
 
-_2026-12-12 18:02 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-13 07:35 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
 ### Web Developer
 
-**What broke:** The generated webdev guide failed automated content validation checks due to invented statistics or social proof.
+**What broke:** The web developer generation failed validation checks for 'a statistic' on both the initial draft and after rewriting.
 
-**Fix:** Re-run the workflow to allow the generator another attempt, or update prompt constraints in the generator script to strictly forbid citing unverified statistics.
+**Fix:** Adjust the prompt instructions or validation criteria for 'a statistic' in the web developer build script to prevent repeated check failures.
 
-_category `flaky` · confidence `medium` · you: Trigger a re-run of the Web Developer workflow or approve prompt constraint updates if failures persist._
+_category `code-bug` · confidence `medium` · you: Review the web developer build script and validation checks for 'a statistic', or trigger a rerun if non-deterministic._
 
-_Worth re-running once — this looks transient._
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49074965205)
 
-Briefed to Mechanic: [#59](https://github.com/RecreationalViper/agent-hq/issues/59)
+### HQ Audit
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48968947347)
+**What broke:** The audit step failed because automated link checks received 403 Forbidden responses from Payhip, which blocks automated scrapers.
 
-### Web Developer
+**Fix:** Update the link-checking audit script to ignore or whitelist 403 responses specifically for Payhip URLs.
 
-**What broke:** The generated guide failed validation checks because it still mentioned 'Canva' after rewriting.
+_category `code-bug` · confidence `high` · you: Review the link audit configuration or script to ignore 403 responses from Payhip domains._
 
-**Fix:** Retry the generation workflow or adjust the generation prompt/forbidden-terms enforcement to ensure 'Canva' is excluded.
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49074804182)
 
-_category `flaky` · confidence `high` · you: Re-run the workflow. If it continues to fail content checks, inspect the webdev generation prompt and rewrite logic._
+### Gmail Junk Sweeper + Customer Care
 
-_Worth re-running once — this looks transient._
+**What broke:** Google sign-in failed with invalid_grant because the OAuth refresh token for Account 1 has expired, been revoked, or is invalid.
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48949318565)
+**Fix:** Generate a new Gmail OAuth refresh token using Google OAuth Playground and update the secret for Account 1.
 
-### Deep Researcher
+_category `missing-secret` · confidence `high` · you: Generate a new refresh token in the Google OAuth Playground and update the corresponding Account 1 Gmail refresh token secret in GitHub repository secrets._
 
-**What broke:** The backup AI model returned markdown-formatted text beginning with '**' instead of valid raw JSON, causing JSON.parse to fail after multiple attempts.
-
-**Fix:** Sanitize LLM output by extracting JSON blocks or stripping markdown formatting prior to JSON.parse, and request structured JSON output where supported.
-
-_category `code-bug` · confidence `high` · you: Review and approve a draft PR from mechanic to add robust JSON extraction/fallback handling for AI responses._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/48931088747)
-
-## Hiring
-
-- **Code Bug Specialist** — [#60](https://github.com/RecreationalViper/agent-hq/pull/60) · `code-bug` has failed 3 times with no owner. Issue #45.
-
-_The hire is a pull request because `manager/` is protected. Mark it ready, read the charter, then merge._
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49055422001)
 
 ## Waiting on you
 
