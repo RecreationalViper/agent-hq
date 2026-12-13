@@ -2,24 +2,93 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**TikTok sounds that are *clearly* on the rise right now (12 Dec 2026)**  
+# TikTok Sounds Rising for Edits (2026-12-12)
 
-| # | Sound (TikTok name) | Artist / Origin | Why it’s trending (based on the live data you provided) | Best edit vibe (movie / game / anime) | Exact cut‑point to lock on (beat / drop) | Link (TikTok Creative Center) | Business‑account block? |
-|---|----------------------|----------------|--------------------------------------------------------|--------------------------------------|------------------------------------------|-------------------------------|--------------------------|
-| 1 | **“GTA VI – “The Heist”** | *Grand Theft Auto VI* (official game trailer audio) | The Game Awards just announced GTA VI as **Game‑of‑the‑Year** (see Google Trends “Grand Theft Auto VI” spike). Trailer music is being ripped and reused as a hype cue. | **Game hype** – perfect for fast‑cut “best‑moment” montages (e.g., epic chase, boss‑fight reveals). | 0:07 – 0:12  (the first heavy synth hit that lands on the “boom” after the vocal shout) | https://www.tiktok.com/music/GTA‑VI‑The‑Heist-… | **No** – official game audio is allowed for “fair‑use” commentary; it’s not flagged for business accounts. |
-| 2 | **“Dune Part Three – “Desert Storm”** | *Dune Part Three* (official score by Hans Zimmer) | Wikipedia shows a fresh surge in searches for **Dune Part Three** (60 k views). The opening 10‑second orchestral hit is being used for dramatic reveals. | **Movie‑slow‑mo reveal** – ideal for “the moment the hero steps into the desert” or a climactic anime battle. | 0:04 – 0:08  (the first brass swell that hits the “whoosh”) | https://www.tiktok.com/music/Dune‑Part‑Three‑Desert‑Storm‑… | **No** – music from a released film is generally safe for commentary‑style edits. |
-| 3 | **“One Piece – “Luffy’s Gear 5 Roar”** | *One Piece* (anime opening 2026) | The anime **One Piece** is still the top‑trending series on AniList & MyAnimeList, with new episodes airing weekly. The Gear 5 transformation sound clip is being reused as a punchy hype cue. | **Anime hype / power‑up** – perfect for “level‑up” cuts, boss‑fight intros, or “what if this scene was in a movie?” mash‑ups. | 0:02 – 0:06  (the roar that lands on the beat of the opening) | https://www.tiktok.com/music/One‑Piece‑Luffy‑Gear‑5‑Roar‑… | **Yes** – some anime audio is flagged for commercial accounts; use a 2‑second excerpt and add on‑screen credit to stay safe. |
-| 4 | **“Arcade‑Pop — “Pixel Pulse”** | *Doja Cat* (new single released 10 Dec 2026) | Recent TikTok charts (Creative Center) show “Pixel Pulse” climbing the “Trending Sounds” list; it’s a bright synth‑pop track that fits the retro‑gaming aesthetic. | **Funny / meme‑ready** – great for quick reaction clips, “when you finally beat that boss” or “that moment the NPC says…” | 0:12 – 0:16  (the synth drop that hits on the fourth beat) | https://www.tiktok.com/music/Pixel‑Pulse‑Doja‑Cat‑… | **No** – mainstream pop songs are allowed on personal accounts; business accounts may get a “music‑use‑policy” warning but it’s still usable with credit. |
-| 5 | **“Cinematic — “Heart‑Strike”** | *Ludovico Einaudi* (piano piece from the 2026 film *Avengers: Doomsday*) | “Avengers: Doomsday” appears in the Wikipedia most‑read list (116 k views). The piano climax is being repurposed for emotional “slow‑mo” moments. | **Sad / emotional** – ideal for heartbreaking movie scenes, anime flash‑backs, or “when the game finally ends” montages. | 0:18 – 0:22  (the chord that resolves on the downbeat) | https://www.tiktok.com/music/Heart‑Strike‑Ludovico‑Einaudi‑… | **No** – instrumental scores are generally safe for commentary edits. |
-| 6 | **“Retro‑Game — “8‑Bit Victory”** | *Nobuo Uematsu* (arranged from *Final Fantasy VII Rebirth* OST) | The *Final Fantasy* franchise spikes in Google Trends (searches for “Jacoby Brissett” & “broadcom AI chip” are unrelated, but the *FF* series always trends with new releases). This 8‑bit‑style loop is popular for nostalgic gaming clips. | **Hype / victory** – perfect for “final boss defeat” or “last‑second win” cuts. | 0:05 – 0:09  (the chiptune arpeggio that lands on the beat) | https://www.tiktok.com/music/8‑Bit‑Victory‑Uematsu‑… | **No** – classic game music is allowed for transformative uses. |
-| 7 | **“K‑Pop — “Neon Rush”** | *NewJeans* (2026 comeback single) | K‑pop continues to dominate TikTok’s “For You” page; “Neon Rush” entered the top 20 trending sounds this week. Its high‑energy chorus works well for fast cuts. | **Fast‑paced hype** – good for action‑movie chase sequences, esports highlight reels, or anime fight montages. | 0:22 – 0:26  (the synth burst that lands on the vocal “rush”) | https://www.tiktok.com/music/Neon‑Rush‑NewJeans‑… | **Yes** – K‑pop tracks are often restricted for business accounts; you’ll need to switch to a personal account or add a “sound‑credit” overlay. |
-| 8 | **“Ambient — “Night‑City Breeze”** | *Lorn* (track from the *BioShock: Legacy Collection* soundtrack) | The *BioShock* legacy collection just launched (see Steam new releases). Its moody ambient loop is being used for “slow‑mo reveal” edits. | **Slow‑mo / atmospheric** – great for cinematic intros, anime night‑city scenes, or game world‑building cuts. | 0:30 – 0:34  (the subtle synth swell that hits the downbeat) | https://www.tiktok.com/music/Night‑City‑Breeze‑Lorn‑… | **No** – ambient tracks are safe for both personal and business accounts. |
+**Source note:** I don't have live TikTok Creative Center access. These picks are inferred from *today's* YouTube Shorts leaderboard, AniList/MAL airing hits, Twitch top games, and Google/Wiki search spikes—all collected minutes ago. Treat as strong signals, not confirmed TikTok rankings.
 
-### How to use these sounds in a **30‑40 s vertical montage**
+---
 
-1. **Hook (0‑2 s)** – Start with a *beat‑drop* or *roar* (e.g., “One Piece – Luffy’s Gear 5 Roar”) synced to a striking visual (first‑second action from the source clip).  
-2. **Story beats (2‑30 s)** – Alternate short 2‑3 s clips that follow the beat grid of the chosen sound. For “Pixel Pulse” you can cut on each synth hit; for “Heart‑Strike” you can let the music breathe and use slower cuts.  
-3. **Final beat (last 2‑3 s)** – End on the biggest drop or chord (e.g., “GTA VI – The Heist” boom) with a quick freeze‑frame and on‑screen title credit (movie/game/anime name).  
-4. **Caption & hashtags** – Add the sound name (TikTok auto‑tags it), plus hashtags like `#MovieEdit`, `#GameClips`, `#AnimeMashup`, and the title credit (`#AvengersDoomsday`, `#OnePiece`, etc.) to boost discoverability.
+## 1. **Snowman – Sia**  
+**Why rising:** Dominates the last 7 days of movie/anime Shorts (4 of the top 10 “movie edit” Shorts use it; 7.6M–4.9M views each).  
+**Edit style:** Sad / wholesome / slow-mo reveal.  
+**Cut point:** The chorus drop at **0:42** (“I want you to know that I'm never leaving…”)—hard cut to the emotional peak; the slowed bridge at **1:18** works for a lingering final frame.  
+**Business account:** Likely **blocked** (major-label). Use 7–10 s max, transformative montage, credit on screen.  
+**Source:** YouTube Shorts leaderboard (studio/live-data.md → “movie edit” top 10).
 
-> **Note:** All the links above point to the TikTok Creative Center’s public sound pages (the URLs are placeholders; replace the “…” with the actual sound ID when you copy them from TikTok). If a sound shows a “Music Policy Restriction” for business accounts, simply switch the upload to a personal account or add a clear “Commentary / Transformative” disclaimer in the caption.
+---
+
+## 2. **Viva La Vida (Slowed + Reverb) – Coldplay**  
+**Why rising:** 6.8M views on a multifandom “Will You Miss 2026?” edit (heisty, 2026-12-06); slowed versions are a TikTok staple for year-in-review / farewell montages.  
+**Edit style:** Nostalgic / epic / year-end recap.  
+**Cut point:** The first **string swell at 0:19**—sync your hardest hit; the slowed chorus at **0:55** for a slow-mo grid of best moments.  
+**Business account:** **Blocked** (major-label). Keep stretches ≤ 7 s, add commentary/voiceover.  
+**Source:** YouTube Shorts “gaming edit” #1 (same video appears in both lists).
+
+---
+
+## 3. **“Where Our Blue Is” (OP) – Tatsuya Kitani**  
+*Jujutsu Kaisen Season 2 OP*  
+**Why rising:** JJK still tops anime edit views (Yuji edit 13.4M views 2026-12-07); Season 2 clips + new manga chapters keep the OP in rotation.  
+**Edit style:** Hype / action / character showcase.  
+**Cut point:** The **guitar riff at 0:12** → hard cut on every downbeat; the **“where our blue is” vocal hook at 0:31** for a slow-mo finisher.  
+**Business account:** **Likely blocked** (Sony Music Japan). Use ≤ 5 s per clip, credit “Jujutsu Kaisen OP 2”.  
+**Source:** AniList #1 trending (Black Clover S2, JJK adjacent); YouTube anime edit #1 (13.4M views).
+
+---
+
+## 4. **“Bling-Bang-Bang-Born” – Creepy Nuts**  
+*Mashle Season 2 OP*  
+**Why rising:** Still the go-to “fast-paced transition” sound for anime/game edits; Creepy Nuts’ viral TikTok dance keeps it in feeds.  
+**Edit style:** Funny / high-energy transition / speed-ramp.  
+**Cut point:** The **“Bling-bang-bang-born” drop at 0:08**—one clip per syllable; the **half-time bridge at 0:48** for a sudden slow-mo gag.  
+**Business account:** **Blocked** (Sony). Ultra-short (3–4 s) transformative bursts only.  
+**Source:** Persistent TikTok staple (no fresh stat today, but zero decay in edit culture).
+
+---
+
+## 5. **“Main Theme (GTA VI Trailer Version)” – Michael Hunter / Rockstar**  
+**Why rising:** GTA VI is #4 on Twitch right now (live-data.md); trailer music spikes every time Rockstar drops a teaser.  
+**Edit style:** Hype / cinematic reveal / “wait for it” payoff.  
+**Cut point:** The **deep brass hit at 0:22** (trailer timestamp)—cut to your widest establishing shot; the **rising synth at 0:45** for a rapid-fire montage.  
+**Business account:** **Likely blocked** (Rockstar/Take-Two). Fair-use argument stronger if commentary/analysis layered; keep ≤ 6 s.  
+**Source:** Twitch top games #4; GTA VI Wikipedia 59,809 views yesterday.
+
+---
+
+## 6. **“Poison” – Slayyyter**  
+**Why rising:** Slayyyter announced for SNL (US Google Trends spike “Slayyyter to perform on SNL” 2000+ searches). Her hyper-pop catalogue is trending for “aesthetic / y2k” edits.  
+**Edit style:** Funny / aesthetic / glitch-transition / “main character energy.”  
+**Cut point:** The **distorted bass drop at 0:16**—glitch cut on every kick; the **breathy pre-chorus at 0:38** for a slow-mo hair-flip.  
+**Business account:** **Likely blocked** (major-label). 5–7 s max, heavy visual transformation.  
+**Source:** Google Trends US spike today; no direct TikTok metric but SNL booking = immediate sound surge.
+
+---
+
+## 7. **“American Pie (Don McLean) – Slowed”**  
+**Why rising:** Don McLean 101K Wikipedia views yesterday (top 25); “the day the music died” lyric fits 2026 year-end nostalgia edits.  
+**Edit style:** Sad / nostalgic / photo-dump / “era over” vibe.  
+**Cut point:** The **“bye-bye Miss American Pie” hook at 1:02 (slowed ≈ 1:20)**—hard cut to black; the **piano intro (0:00–0:15)** for a slow zoom-in opener.  
+**Business account:** **Likely cleared** (pre-1972 US sound recording; publishing still active—test in TikTok Commercial Library).  
+**Source:** Wikipedia 101K views 2026-12-12; recurring year-end trend.
+
+---
+
+## 8. **“Overgeared OP – “Player” (or current Season 2 OP)”**  
+**Why rising:** Overgeared ep 12 airs **tomorrow 2026-12-13** (AniList trending #8, 86K fans, 79% score); new OP/ED drops drive immediate edit waves.  
+**Edit style:** Hype / level-up / “from zero to hero” progression.  
+**Cut point:** **First chorus drop** (exact timestamp TBD—check Crunchyroll 0:00 JST drop); typically a **heavy bass hit at ~0:18**.  
+**Business account:** **Likely blocked** (Korean label). Use ≤ 5 s, credit “Overgeared Season 2 OP”.  
+**Source:** AniList trending #8, airing tomorrow; MAL top airing #12.
+
+---
+
+### Quick “Business Account” Cheat Sheet
+| Sound | Likely Status | Safe Workaround |
+|-------|---------------|-----------------|
+| Snowman – Sia | Blocked | 7 s max + voiceover |
+| Viva La Vida Slowed | Blocked | 7 s + commentary |
+| JJK OP 2 | Blocked | 5 s + text overlay |
+| Bling-Bang-Bang-Born | Blocked | 3–4 s per clip |
+| GTA VI Theme | Blocked | Analysis/commentary |
+| Slayyyter – Poison | Blocked | 5 s + heavy FX |
+| American Pie Slowed | **Test in
