@@ -1,13 +1,10 @@
-# GitHub Radar — 2026-12-12
+# GitHub Radar — 2026-12-13
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 20 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[kaomei/stickman-video-director](https://github.com/kaomei/stickman-video-director)** 🟢 ADOPT · score 82/100 · ⭐ 11,419 · MIT · updated 1d ago
-  - AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with vo…
-  - Why: 11,419 stars; updated this week; MIT license; well established; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
 ## Agent skills you could install (0)
 
