@@ -1,23 +1,35 @@
 # Repo Manager
 
-_2026-12-13 23:07 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-14 10:56 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-None since the last check.
+### HQ Audit
 
-## Silent agents
+**What broke:** The link audit step exited with code 1 after Payhip returned HTTP 403 for automated requests, which the checker treated as a fatal failure despite noting it is expected behavior.
 
-These are on a schedule but have not run when they should have:
+**Fix:** Update the link audit checker to allowlist Payhip domains or treat HTTP 403 responses from Payhip as non-fatal warnings instead of hard failures.
 
-- **Gmail Junk Sweeper + Customer Care** — last ran 17h ago, expected every ~2h ([run](https://github.com/RecreationalViper/agent-hq/actions/runs/49076492453))
+_category `code-bug` · confidence `high` · you: Review the mechanic's PR to allowlist Payhip 403 status codes in the link verification audit._
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49222808345)
+
+### Gmail Junk Sweeper + Customer Care
+
+**What broke:** Google sign-in failed: invalid_grant — the refresh token is wrong, expired or revoked
+
+**Fix:** Generate a new OAuth refresh token (testing-mode tokens last 7 days) via the Google OAuth Playground and update the repository secret used for the Gmail account (e.g., GMAIL_REFRESH_TOKEN) with the new value
+
+_category `missing-secret` · confidence `high` · you: Create a new refresh token in the OAuth Playground and replace the existing secret in the repository settings_
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49196573667)
 
 ## Waiting on you
 
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot
-- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot
+- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **7 days old**
 
 ## The org
 
