@@ -1,5 +1,17 @@
 {
   "covered": [
+    "https://www.datastudios.org/post/gemini-api-gemini-4-cache-writes-1-25x-input-price-january-12",
+    "https://www.gmt8press.com/flash/detail/1594611",
+    "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "https://www.air.security/blog-posts/ai-hulud",
+    "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "https://www.anthropic.com/news/risk-report-updates",
+    "https://www.anthropic.com/news/anthropic-cyber-mission",
+    "https://www.anthropic.com/news/cyber-verification-program",
+    "https://github.com/rokartur/rscode",
+    "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
     "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
@@ -346,6 +358,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-12",
-  "lastNotion": "2026-12-12"
+  "lastRun": "2026-12-13",
+  "lastNotion": "2026-12-13"
 }
