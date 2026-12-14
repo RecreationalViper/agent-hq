@@ -1,14 +1,14 @@
-# Content Creator notes - 2026-12-12
+# Content Creator notes - 2026-12-13
 
-Theme: Gentle holiday remembrance rituals and practical service preparation
-Headlines made: A quiet candle at Christmas dinner | Writing their name on the tree | Planning a gentle solstice reflection service | Order of service for winter solstice | Preserving written memories after the service | How to handle printing for someone | Easing the burden of service programs | A simple keepsake for grieving families
+Theme: Practical ceremony wording, holiday remembrance rituals, and quiet solstice service planning
+Headlines made: What to write on memorial welcome signs | Prompts that help guests share memories | Organizing your celebration of life program | A gentle Christmas table candle ritual | Gentle ways to remember them together | Setting up a quiet remembrance table | Candle lighting words for quiet evenings | Simple steps to print funeral programs
 
 ## For the Content Planner
-- Created 8 posts total: 6 Pinterest pins and 2 vertical video/story concepts (Dec 12 calendar timing).
-- Highlighted both active holiday suites: Evergreen & Candlelight (candle sign, tree ornament cards) and Longest Night (Blue Christmas sign, folding service program).
-- Covered all 6 requested featured pieces across the sets, matching exact product IDs and image references.
-- Developed 2 tips-format pins offering practical guidance for memorial tree ornament crafting and Blue Christmas service coordination.
-- Used real autocomplete keyword data (e.g., 'blue christmas service ideas', 'funeral program order of service', 'share a memory card template') naturally in titles and text.
+- Created 8 finished posts: 6 high-save Pinterest pins (2 tips formats, 4 styled photo scenes) and 2 vertical video/story concepts for Instagram and TikTok/Reels.
+- Balanced seasonal urgency (Longest Night on Dec 21 and Christmas on Dec 25) with year-round Soft Botanical needs: 4 posts for holiday suites (2 Evergreen, 2 Longest Night) and 4 posts for Soft Botanical.
+- Covered all 6 spotlighted pieces explicitly: welcome sign poster, funeral program cover, holiday memory cards, holiday candle table sign, Longest Night candle-lighting cards, and Longest Night table sign (plus inside program spread and botanical memory cards).
+- Avoided every listed previously used headline and Canva mentions, ensuring 100% adherence to fill-in PDF and Adobe Acrobat Reader specifications.
 
 ## For the SEO Scout
-Could you pull search volume and common phrasing for 'solstice memorial service' vs 'longest night service' for the final week before Dec 21?,Are searches for 'first christmas without mom' or general 'holiday memorial table' driving higher clicks on Pinterest this month?
+- What are the trending search queries specifically around 'first new year without' or New Year's memorial reflections as we approach late December?
+- Are searches for 'secular memorial service script' or 'celebration of life readings' clustering higher on Pinterest or Google?

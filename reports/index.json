@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-13-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-13"
+  },
+  {
     "file": "2026-12-13-webdev.md",
     "agent": "webdev",
     "name": "Web Developer",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-23-backtest.md",
     "agent": "backtest",
     "name": "Backtest Analyst",
-    "date": "2026-11-23"
-  },
-  {
-    "file": "2026-11-23-studio-producer.md",
-    "agent": "studio-producer",
-    "name": "Producer",
     "date": "2026-11-23"
   }
 ]
