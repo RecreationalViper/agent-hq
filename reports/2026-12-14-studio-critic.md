@@ -1,0 +1,19 @@
+# Studio Critic - 2026-12-14
+
+> ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
+
+**Clip‑by‑Clip Review**
+
+| # | Clip | Hook (1‑10) | Rewatch (1‑10) | Comment‑bait (1‑10) | Copyright Risk (1‑10) | One change that would lift the score |
+|---|------|------------|----------------|---------------------|------------------------|--------------------------------------|
+| 1 | **Avengers: Doomsday – first full team assembly** | **8** – a 1‑sec wide team shot is instantly recognizable, but the 3‑sec close‑ups can feel a bit long for a 30‑sec vertical. | **7** – the portal VFX is a strong finish, yet the middle “reaction” segment is static; viewers may not loop. | **6** – fans will comment on “who’s the new hero?” but the clip lacks a clear prompt. | **7** – using the official post‑credits VOD is safe, but any >3‑sec stretch risks the “full‑scene” rule. | **Add a text prompt on the hook** (“Which new Avenger are you most excited for? 👀”) and trim the reaction block to two 1‑sec reaction cuts. |
+| 2 | **The Hunger Games: Sunrise – President Snow line** | **9** – the close‑up of Snow plus the instant green‑screen caption hits the TikTok lip‑sync trend hard. | **8** – the loopable 2‑sec caption makes it re‑watchable; the only dip is the 1‑sec crowd cut. | **9** – the “Me vs. My bank account” meme invites comments and duets. | **9** – a short trailer clip ≤3 sec is low‑risk. | **Swap the crowd reaction for a quick text‑only flash** (“Bank account: 💀”) to keep the visual flow tighter. |
+| 3 | **Apothecary Diaries S3 – “deduction face” montage** | **6** – the opening clue shot is a bit slow for a hook; viewers need context. | **5** – the 3‑second clue chain feels disjointed; re‑watch value low. | **4** – niche anime audience; without a clear question, comments will be sparse. | **8** – official Crunchyroll clip ≤5 sec is safe. | **Replace the clue chain with a single 2‑sec “mystery solved” flash** (text + deduction face) and lead with a bold caption (“What did MaoMao just figure out?”) to boost hook and comment bait. |
+| 4 | **GTA 5 → GTA VI “13‑Year Memories” montage** | **7** – the first heist cut is iconic, but the jump to GTA Online feels abrupt; the hook could be tighter. | **8** – nostalgic timeline encourages looping; the final VI logo hold is strong. | **7** – nostalgia prompts “What’s your favorite GTA memory?” but could use a clearer call‑to‑action. | **8** – all source material is official and ≤6 sec total; risk low. | **Start with a quick 1‑sec flash of the GTA V logo** before the heist cut, then overlay “13 years later →” to tighten the hook and give a built‑in prompt. |
+| 5 | **Fortnite × Final Fantasy VII – Cloud glider & Sephiroth** | **9** – the glider deploy is a wow‑factor visual that grabs instantly. | **9** – the 3‑sec loop (glider → emote → fanfare) is perfect for re‑watch. | **9** – “Cloud in Fortnite? 😭⚔️” is a built‑in comment hook; cross‑fandom fans love it. | **7** – using in‑game capture is safe, but the FFVII assets are trademarked; keep each stretch ≤3 sec and add clear credit. | **Add a tiny on‑screen “Fortnite x FFVII” badge** in the corner to reinforce credit and avoid any claim of un‑attributed use. |
+
+**Drop / Replace Recommendation**
+
+- **Clip 3 (Apothecary Diaries)** scores the lowest overall and is the most niche. It also suffers from a weak hook and limited comment bait. **Drop this clip** and replace it with a more universally appealing anime moment that fits the current trend—e.g., a **“Jujutsu Kaisen Shibuya – Gojo’s “Infinity” reveal”** (≈2 sec wide‑shot, instantly recognizable, high comment potential “Did you see that?”). That would give a stronger hook, higher rewatch, and lower copyright risk (official trailer clip ≤3 sec).
+
+**One‑line verdict:** *Cut the Apothecary Diaries clip first and swap it for a quick, iconic Jujutsu Kaisen “Infinity” moment.*
