@@ -1,10 +1,34 @@
-# GitHub Radar — 2026-12-13
+# GitHub Radar — 2026-12-14
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 29 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (2)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+- **[VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)** 🟢 ADOPT · score 78/100 · ⭐ 38,066 · MIT · updated 1d ago
+  - Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemin…
+  - Why: 38,066 stars; updated this week; MIT license; well established
+- **[sherwinvishesh/Intelligent-Model-Router](https://github.com/sherwinvishesh/Intelligent-Model-Router)** 🟡 WATCH · score 60/100 · ⭐ 673 · Apache-2.0 · updated 2d ago
+  - Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model th…
+  - Why: 673 stars; updated this week; Apache-2.0 license; directly cuts AI spend
+
+## Just launched — new repos (3)
+
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[Jaksenc/icon-design](https://github.com/Jaksenc/icon-design)** 🟡 WATCH · score 82/100 · ⭐ 751 · MIT · updated 4d ago
+  - One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
+  - Why: filed under skills; 751 stars; updated this week; MIT license; new repo, 4 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** 🟡 WATCH · score 79/100 · ⭐ 443 · MIT · updated 2d ago
+  - GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
+  - Why: filed under skills; 443 stars; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[bubu-brain-com/skills](https://github.com/bubu-brain-com/skills)** 🟡 WATCH · score 67/100 · ⭐ 50 · MIT · updated 0d ago
+  - Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package includes a SKILL.md, task-specific references …
+  - Why: filed under skills; updated this week; MIT license; new repo, 2 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 
