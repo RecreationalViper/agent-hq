@@ -2,68 +2,60 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**MotionVault Growth & Monetization Check‑in – 13 Dec 2026**
+# MotionVault Growth & Monetization Coach — 2026-12-13
 
 ---
 
-## 1️⃣ Where we stand vs. the money goals  
+## 1. Where We Stand vs. Money Goals
 
-| Platform | Current status (as of 13 Dec) | Minimum threshold for *partner‑level* earnings* | What to verify in‑app |
-|----------|------------------------------|-----------------------------------------------|----------------------|
-| **YouTube Shorts (YPP)** | 0 subscribers, 143 total views, 47 Shorts uploaded. | • **1 000 subscribers** **and** • **4 000 valid watch‑hours** **or** • **10 M Shorts views** in the last 90 days (the rule changes often). | Open the **YouTube Studio → Monetization** tab and look for the “Shorts eligibility” banner. |
-| **TikTok Creator Rewards** | 53 followers, ~9 k total video views (sum of the 10‑day list). | • **10 000 followers** **and** • **≥ 100 k video views** in the last 30 days (varies by region & reward tier). | Check **TikTok → Pro Account → Creator Fund** page for the exact numbers for your region. |
-| **Instagram Reels (future)** | 5 followers – not yet a revenue source. | Instagram is still testing a Reels Play bonus; typically you need **10 k followers** + **10 k views** on a Reel. | If you ever enable a creator account, the “Insights” panel will show eligibility. |
+| Platform | Current | Requirement (confirm in-app — they change) | Gap |
+|---|---|---|---|
+| **YouTube Partner Program (Shorts route)** | 0 subs · 147 total views (all-time) | 1,000 subs **AND** 10M valid public Shorts views in last 90 days | **Subs: 1,000 short** · **Views: ~9.999M short** |
+| **TikTok Creator Rewards** | 53 followers · ~5–10K views/30d (est. from recent posts) | 10,000 followers **AND** 100K video views in last 30 days · 18+ · eligible country · good standing | **Followers: 9,947 short** · **Views: ~90–95K short** |
 
-\*These thresholds are the *official* baselines as of late 2025; both YouTube and TikTok update them frequently, so double‑check the in‑app dashboards before counting on any payout.
-
----
-
-## 2️⃣ Three highest‑impact actions for **today**  
-
-| # | What to do | Why it matters (hook, trend, reward) | How to execute (phone‑ready) |
-|---|------------|--------------------------------------|------------------------------|
-| **1** | **Post a TikTok using the “Snowman – Sia (slowed)” sound** with a *“Super‑villain reveal”* edit from the **“Superman Is the Villain AGAIN?!”** clip you already have. | The Sia slowed track is the top‑performing emotional montage sound right now (high replay, good for the “watch again” loop). A strong emotional hook (“What if Superman never saved us?”) drives comments & shares → pushes you toward the TikTok reward view‑count goal. | • Open the existing 57 s “Superman” edit.<br>• Trim to 30‑35 s: start with the **first 2 s** of the villain‑reveal flash (hook).<br>• Add the **Sia slowed** audio (use TikTok’s CML version to avoid copyright).<br>• Overlay **on‑screen title** “Superman = Villain? 😱” + credit “Injustice 3 Trailer”.<br>• Caption: “What if the hero turned evil? #Superman #Injustice3 #SiaSnowman”.<br>• Post **right now** (peak TikTok scroll time ≈ 12‑2 PM EST). |
-| **2** | **Upload a YouTube Short for the “Solo Leveling – Season 3” power‑up** (clip #2 in the trend table). | Solo Leveling is spiking on Google Trends and has a highly engaged fandom. A 30‑s “new power?” montage tends to get > 200 k Shorts views in its first 48 h for similar creators, moving you toward the 10 M Shorts‑view threshold. | • Use the *first‑episode* power‑up clip (00:18‑00:38).<br>• Hook: **“NEW POWER? 🤯”** (text overlay 0‑2 s).<br>• Keep the clip **chronological** (activation → slash → shocked enemy).<br>• End with **“WATCH AGAIN!”** graphic + “Solo Leveling S3” credit.<br>• Add a short caption with hashtags: `#SoloLeveling #Season3 #PowerUp #AnimeEdit`.<br>• Publish **by 4 PM PST** (YouTube Shorts view‑boost window). |
-| **3** | **Test a “GTA VI – Midnight Heist” hype montage** on TikTok using the **“FREAKED OUT – Fat Papi & prodshushy”** sound. | GTA VI just launched on Steam; the “Midnight Heist” teaser is already viral. Pairing it with a high‑energy phonk sound drives *shares* and *completion rate*, both key for TikTok’s Creator Rewards algorithm. | • Pull the 30‑s teaser (car jump → rooftop duel → exploding car).<br>• Sync cuts to the **0:11 bass drop** of the “FREAKED OUT” track (cut on every kick).<br>• Hook text: **“HEIST COMPLETE? 🚨”** (first 2 s).<br>• Credit: “Grand Theft Auto VI – Midnight Heist”.<br>• Caption: `#GTAVI #Heist #GamingEdit #FreakedOut`.<br>• Post **now** (TikTok gaming audience peaks around 6‑9 PM EST). |
-
-*All three pieces keep the **30‑40 s vertical** format, include an on‑screen title credit, and use a trending sound or hook that encourages re‑watch.*
+**Reality check:** Neither platform is close. TikTok is 5–10× further along on engagement, but both need **consistent viral hits**, not one-offs. The 47 YouTube Shorts averaging 3 views each means **discovery is broken** — not content quality.
 
 ---
 
-## 3️⃣ One risk to fix **right now**
+## 2. Today’s 3 Highest-Impact Actions
 
-**Risk:** *Potential reused‑content strikes.*  
-- Several of your recent uploads (e.g., the “Superman” and “Kaiju No. 8” Shorts) are **> 30 s of unedited trailer footage**. TikTok’s Creator Rewards program penalizes “reused content” that isn’t sufficiently transformed, and YouTube may flag them for copyright if the clip exceeds a few seconds of the original source.  
+| # | Action | Exact Spec | Why |
+|---|---|---|---|
+| **1** | **Post Clip A (One Piece Ep 1180 Gear 5 punch) to TikTok + Shorts by 14:00 JST** | • Hook: 0.8s freeze on fist impact → slow-mo Luffy face (0–2s)<br>• 3 story stretches (Gear 5 aura, Kizaru laser, Saturn punch) unbroken<br>• End: “TO BE CONTINUED” card + bass drop → “Gear 5: Unleashed” text (last 2s)<br>• Length: 38s · Audio: Montagem Zora (Slowed) — test in Commercial Library first; fallback to royalty-free phonk<br>• On-screen credit: “ONE PIECE – EP 1180” lower-third<br>• Hashtags: #onepiece #gear5 #luffy #egghead #animeedit | Episode airs **today 23:15 JST** — first-mover advantage on the biggest anime moment this week. Cross-post captures both algorithm waves. |
+| **2** | **Post Clip B (JoJo SBR Johnny’s first Spin) to TikTok only by 18:00 JST** | • Hook: Zoom into rotating nail + whoosh SFX (0–2s)<br>• 3 Ken-Burns pans: nail → bullet → Gyro grin (1.5s / 1s / 1s)<br>• Freeze on bullet impact + spark overlay (0.8s)<br>• End: “First Spin – Legend Begins” on beat (32s total)<br>• Audio: No Signal Funk (Slowed) — test in-app; fallback to free funk loop<br>• Credit: “JOJO – STEEL BALL RUN (Manga)” | Zero anime footage exists → any clean manga edit gets algorithm push. TikTok anime niche loves “first moment” clips. |
+| **3** | **Fix YouTube Shorts discovery: re-upload Clip A as a *new* Short with optimized metadata** | • Title: “Luffy’s FIRST Gear 5 Named Attack 😱 One Piece 1180”<br>• Description: 2-line hook + “Clip from Ep 1180 · #OnePiece #Gear5 #Shorts”<br>• Tags: one piece, gear 5, luffy, egghead arc, anime edit<br>• Thumbnail: custom 1080×1920 frame of impact freeze + “EP 1180” text<br>• Publish **after** TikTok goes live (cross-post penalty is a myth; timing matters) | Current YT Shorts get 0–6 views because titles/tags/thumbnails are generic. Treat each upload like a product launch. |
+
+---
+
+## 3. One Risk to Fix This Week
+
+**YouTube “reused content” / low-effort flag risk** — 47 Shorts, 147 total views, near-zero retention signals to YouTube that the channel is a clip farm. If monetization review ever happens, **you’ll be rejected for “repetitious/reused content”** even if each edit is transformative.
 
 **Fix:**  
-- For every new edit, **ensure at least 2 distinct transformation steps** (e.g., speed‑ramp + on‑screen text + rapid cut to a reaction shot).  
-- Keep any single source stretch **under 6 seconds** and overlay a **lower‑third credit** with the title.  
-- Add a **quick reaction or commentary overlay** (voice‑over or caption) to make it “original”.  
-
-Implement this checklist before you publish any new video today.
-
----
-
-## 4️⃣ One metric to watch this week  
-
-**TikTok “Average Watch‑Time %” per video** (found in TikTok → Pro Account → Analytics → Content).  
-
-- A **≥ 65 %** average watch‑time on a 30‑s Short indicates the hook + final beat are working and the video is likely to be boosted in the “For You” feed, directly feeding the reward‑view count goal.  
-- If any new post falls below **55 %**, revisit the hook (first 2 s) and the ending beat (add a “watch again” graphic or sound cue).  
-
-Track this metric daily; aim for **steady upward trend** across the three videos you post today.
+- Add **visible commentary layer** (text analysis, “why this frame matters,” frame-count breakdown) to **every 3rd Short** starting this week.  
+- Keep each source stretch **≤4 seconds** (already in plan — enforce it).  
+- Pin a channel trailer Short that shows *your editing process* (timeline, sound sync, color grade) — proves human creative input.  
+- Document in `studio/notes.md` every clip’s transformative choices (hook design, pacing, audio sync) for future appeal evidence.
 
 ---
 
-### Quick next‑steps checklist (copy‑paste to your phone)
+## 4. One Metric to Watch This Week
 
-```
-☑️ Verify YPP & TikTok reward thresholds in the apps.
-☑️ Trim & post the Superman Sia‑slow edit (TikTok, now).
-☑️ Publish Solo Leveling power‑up Short (YouTube, by 4 PM PST).
-☑️ Create GTA VI “Midnight Heist” hype TikTok (now).
-☑️ Apply transformation checklist to all three videos.
-☑️ Monitor TikTok Avg Watch‑Time % daily → adjust hooks next week.
-```
+**YouTube Shorts Average Percentage Viewed (APV) on Clip A** — target **>50%**.  
+- If APV < 30%: hook is failing or pacing drags → re-cut first 3 seconds.  
+- If APV > 60%: double down on that structure for next 5 clips.  
 
-Good luck, and remember: **hook → story beat → climax → credit** is the formula that drives both views and revenue. 🚀
+Check in YouTube Studio → Content → Clip A → Analytics → “Key moments for audience retention.” Do this **daily for 7 days**; it’s the only metric that tells you whether the *edit* works, not just the topic.
+
+---
+
+## Quick Setup Checklist (if not done)
+
+- [ ] YouTube Studio → **Earn** tab → verify YPP requirements in your region (some countries have different thresholds)  
+- [ ] TikTok → **Creator Tools → Creator Rewards** → confirm eligibility & country status  
+- [ ] Link both accounts in `studio/channels.json` to your **Link.me** (already there) for cross-traffic  
+- [ ] Enable **“Remix” / “Duet”** on TikTok clips — lets the algorithm test your content in other creators’ feeds  
+
+---
+
+**Bottom line:** Today’s One Piece clip is your best shot at a 100K+ view day on TikTok and breaking the 0-view streak on YouTube. Execute the 3 actions above, then measure APV. Everything else is noise until that number moves.

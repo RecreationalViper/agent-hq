@@ -1,57 +1,56 @@
-# YouTube trends, US (2026-12-13)
+# YouTube trends, US (2026-12-14)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 28,062,391 views · 822,898/hr · 1,442,985 likes · 134,600 comments · 10:19
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 22,228,863 views · 643,129/hr · 207,870 likes · 1,614 comments · 0:20
-- [Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran](https://youtu.be/EPjsChSFhHY) · Susanne · 24,469,178 views · 551,760/hr · 106,879 likes · 103 comments · 0:31
-- [Kai Cenat Came Prepared For Anthony Mackie! 😭💀](https://youtu.be/g9iUw285-EE) · Succesful Celebrity · 4,656,641 views · 402,206/hr · 117,852 likes · 1,480 comments · 0:18
-- [Subscribe for day 4😭🤷‍♂️ #comedy #funny](https://youtu.be/5VYsVwu0PZs) · El Pickle  · 11,788,672 views · 329,369/hr · 166,776 likes · 3,174 comments · 0:30
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 51,209,039 views · 258,050/hr · 922,844 likes · 2,672 comments · 0:32
-- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 19,837,668 views · 230,480/hr · 274,766 likes · 1,689 comments · 0:17
-- [#joke #eelfeel #skit #sketch #comedy #viral #vine #funny #youtubeshorts #shorts #jokes #sketchcomedy](https://youtu.be/r3fWVyXorHo) · Eelfeel · 2,567,507 views · 227,035/hr · 131,388 likes · 545 comments · 0:11
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 34,944,752 views · 655,874/hr · 252,048 likes · 1,867 comments · 0:20
+- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 33,154,019 views · 627,703/hr · 1,593,713 likes · 140,997 comments · 10:19
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 4,800,891 views · 406,398/hr · 69,056 likes · 752 comments · 0:13
+- [#joke #eelfeel #skit #sketch #comedy #viral #vine #funny #youtubeshorts #shorts #jokes #sketchcomedy](https://youtu.be/r3fWVyXorHo) · Eelfeel · 9,379,933 views · 312,405/hr · 327,461 likes · 1,255 comments · 0:11
+- [Kai Cenat Came Prepared For Anthony Mackie! 😭💀](https://youtu.be/g9iUw285-EE) · Succesful Celebrity · 9,274,934 views · 306,166/hr · 216,544 likes · 2,421 comments · 0:18
+- [IShowSpeed Was Forced to Get Married in China 💍 #ishowspeed #china #wedding](https://youtu.be/BgZyR8KKKWk) · Undercover Panda · 15,226,159 views · 257,241/hr · 327,574 likes · 2,895 comments · 0:50
+- [Subscribe for day 4😭🤷‍♂️ #comedy #funny](https://youtu.be/5VYsVwu0PZs) · El Pickle  · 12,322,276 views · 226,065/hr · 171,510 likes · 3,241 comments · 0:30
+- [How to prepare for Avengers: Doomsday 😭](https://youtu.be/zqFEx-KkCtU) · Yahya Alhihi · 3,865,533 views · 220,005/hr · 86,074 likes · 851 comments · 0:12
 
 ## Film & Animation: short videos (3 min or less)
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 22,228,863 views · 643,129/hr · 207,870 likes · 1,614 comments · 0:20
-- [Phillies land All-Star closer Jhoan Duran ahead of MLB trade deadline 👀🔥 #jhoanduran](https://youtu.be/EPjsChSFhHY) · Susanne · 24,469,178 views · 551,760/hr · 106,879 likes · 103 comments · 0:31
-- [Kai Cenat Came Prepared For Anthony Mackie! 😭💀](https://youtu.be/g9iUw285-EE) · Succesful Celebrity · 4,656,641 views · 402,206/hr · 117,852 likes · 1,480 comments · 0:18
-- [Subscribe for day 4😭🤷‍♂️ #comedy #funny](https://youtu.be/5VYsVwu0PZs) · El Pickle  · 11,788,672 views · 329,369/hr · 166,776 likes · 3,174 comments · 0:30
-- [Send this to your love 🧡](https://youtu.be/sEb0_GLQJP4) · CapiSean_CapiSara · 51,209,039 views · 258,050/hr · 922,844 likes · 2,672 comments · 0:32
-- [Send it to your bestie #cute #relatable #animation #meme #funny](https://youtu.be/89DKdNzOvNw) · pio the platypus · 19,837,668 views · 230,480/hr · 274,766 likes · 1,689 comments · 0:17
-- [#joke #eelfeel #skit #sketch #comedy #viral #vine #funny #youtubeshorts #shorts #jokes #sketchcomedy](https://youtu.be/r3fWVyXorHo) · Eelfeel · 2,567,507 views · 227,035/hr · 131,388 likes · 545 comments · 0:11
-- [Lawsuit from the grave💀](https://youtu.be/qhn8VIRXnvg) · Mrshege · 26,142,878 views · 192,798/hr · 406,417 likes · 1,202 comments · 0:14
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 34,944,752 views · 655,874/hr · 252,048 likes · 1,867 comments · 0:20
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 4,800,891 views · 406,398/hr · 69,056 likes · 752 comments · 0:13
+- [#joke #eelfeel #skit #sketch #comedy #viral #vine #funny #youtubeshorts #shorts #jokes #sketchcomedy](https://youtu.be/r3fWVyXorHo) · Eelfeel · 9,379,933 views · 312,405/hr · 327,461 likes · 1,255 comments · 0:11
+- [Kai Cenat Came Prepared For Anthony Mackie! 😭💀](https://youtu.be/g9iUw285-EE) · Succesful Celebrity · 9,274,934 views · 306,166/hr · 216,544 likes · 2,421 comments · 0:18
+- [IShowSpeed Was Forced to Get Married in China 💍 #ishowspeed #china #wedding](https://youtu.be/BgZyR8KKKWk) · Undercover Panda · 15,226,159 views · 257,241/hr · 327,574 likes · 2,895 comments · 0:50
+- [Subscribe for day 4😭🤷‍♂️ #comedy #funny](https://youtu.be/5VYsVwu0PZs) · El Pickle  · 12,322,276 views · 226,065/hr · 171,510 likes · 3,241 comments · 0:30
+- [How to prepare for Avengers: Doomsday 😭](https://youtu.be/zqFEx-KkCtU) · Yahya Alhihi · 3,865,533 views · 220,005/hr · 86,074 likes · 851 comments · 0:12
+- [The fact that in SNL The Roxbury Guys (1996), Jim Carrey unexpectedly did THIS is crazy](https://youtu.be/9LrNVdOmaL0) · Spoody · 2,576,843 views · 216,502/hr · 42,780 likes · 271 comments · 0:15
 
 ## Gaming: fastest-rising
-- [Ruby and Rey Love Story! (Brawl Stars Animation)](https://youtu.be/BQmJMrhHOK0) · Brawl Stars · 15,154,506 views · 603,644/hr · 433,558 likes · 12,901 comments · 2:25
-- [SEN vs G2 | Playoffs | Red Bull Home Ground World Final 2026](https://youtu.be/BoxO-giXsSg) · Red Bull Esports · 1,142,028 views · 539,746/hr · 6,209 likes · 7 comments · 531:25
-- [Animation vs. Sonic](https://youtu.be/Kyhr9mNSQUk) · Alan Becker · 3,512,152 views · 174,717/hr · 169,067 likes · 12,381 comments · 15:59
-- [New Gotham Chess Bot (It's Terrifying)](https://youtu.be/R_DbzVz_1bo) · GothamChess · 6,459,273 views · 167,726/hr · 145,791 likes · 9,738 comments · 29:42
-- [10,000 Minecraft Player War: END vs NETHER](https://youtu.be/FZcTjE_PdBU) · Spoke · 5,797,439 views · 149,259/hr · 142,334 likes · 36,418 comments · 239:54
-- [Official ASL Feed: The Game Awards 2026](https://youtu.be/JwnIia1VOjw) · thegameawards · 5,448,956 views · 103,723/hr · 62,760 likes · 1,119 comments · 267:41
-- [SIDEMEN AMONG US CHAOS VOTING](https://youtu.be/9PbHCVmw7nE) · MoreSidemen · 1,201,739 views · 98,615/hr · 31,315 likes · 1,566 comments · 80:16
-- [Is GTA6's Airport Realistic?](https://youtu.be/GC7B2ronOWE) · Any Austin · 1,305,639 views · 89,398/hr · 44,117 likes · 3,181 comments · 33:36
+- [PGL Major Singapore 2026 - Grand Final](https://youtu.be/46rF9XLm4N0) · PGL · 5,289,920 views · 469,416/hr · 56,586 likes · 211 comments · 591:00
+- [Ruby and Rey Love Story! (Brawl Stars Animation)](https://youtu.be/BQmJMrhHOK0) · Brawl Stars · 18,588,817 views · 424,198/hr · 485,874 likes · 14,174 comments · 2:25
+- [New Gotham Chess Bot (It's Terrifying)](https://youtu.be/R_DbzVz_1bo) · GothamChess · 7,851,553 views · 137,200/hr · 165,610 likes · 10,783 comments · 29:42
+- [Animation vs. Sonic](https://youtu.be/Kyhr9mNSQUk) · Alan Becker · 5,152,118 views · 132,725/hr · 207,090 likes · 14,269 comments · 15:59
+- [10,000 Minecraft Player War: END vs NETHER](https://youtu.be/FZcTjE_PdBU) · Spoke · 6,968,581 views · 121,072/hr · 151,252 likes · 38,366 comments · 239:54
+- [AI games are getting scary good..](https://youtu.be/AWvlNEwj2Tw) · Asmongold TV   · 1,182,039 views · 96,016/hr · 30,034 likes · 3,698 comments · 101:11
+- [SIDEMEN AMONG US CHAOS VOTING](https://youtu.be/9PbHCVmw7nE) · MoreSidemen · 2,697,906 views · 87,305/hr · 54,609 likes · 2,314 comments · 80:16
+- [🔴LIVE | CLASSIC Party Games Night! | DAWSON OAKS | Hutch x John x Habibi x Gingy x MORE | #BUNGULATE](https://youtu.be/EnqVvJ6PExE) · TheBurntPeanut · 1,341,414 views · 67,258/hr · 10,667 likes · 129 comments · 442:21
 
 ## Gaming: short videos (3 min or less)
-- [Ruby and Rey Love Story! (Brawl Stars Animation)](https://youtu.be/BQmJMrhHOK0) · Brawl Stars · 15,154,506 views · 603,644/hr · 433,558 likes · 12,901 comments · 2:25
-- [Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer](https://youtu.be/c-cwALLuNqs) · Fortnite · 670,091 views · 35,085/hr · 23,932 likes · 1,884 comments · 2:03
+- [Ruby and Rey Love Story! (Brawl Stars Animation)](https://youtu.be/BQmJMrhHOK0) · Brawl Stars · 18,588,817 views · 424,198/hr · 485,874 likes · 14,174 comments · 2:25
 
 ## Entertainment: fastest-rising
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 384,090,339 views · 1,272,974/hr · 2,138,826 likes · 0 comments · 0:21
-- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 28,062,391 views · 822,896/hr · 1,442,985 likes · 134,600 comments · 10:19
-- [Mateo’s Aura Is on Another Level 🥶🔥](https://youtu.be/hS_CbRZmrlM) · Insane · 8,152,007 views · 661,626/hr · 74,412 likes · 1,745 comments · 0:33
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 22,228,863 views · 643,128/hr · 207,870 likes · 1,614 comments · 0:20
-- [They both look so confused HELP 😭 #katseye](https://youtu.be/RvYNuNtzueM) · Everything Eyekons · 12,805,874 views · 532,258/hr · 0 likes · 616 comments · 0:10
-- [Ronaldo Jr And Yamal Finally Found Their True Loves 🥹 🥰](https://youtu.be/kjezlp7bQ0M) · HeavenSentAe · 57,848,460 views · 518,021/hr · 785,778 likes · 1,501 comments · 0:45
-- [FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂](https://youtu.be/ALo0jVYoBcQ) · ClipMan · 24,100,226 views · 450,642/hr · 268,965 likes · 1,259 comments · 0:36
-- [Kai Cenat Came Prepared For Anthony Mackie! 😭💀](https://youtu.be/g9iUw285-EE) · Succesful Celebrity · 4,656,641 views · 402,203/hr · 117,852 likes · 1,480 comments · 0:18
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 408,530,287 views · 1,274,893/hr · 2,268,283 likes · 0 comments · 0:21
+- [Cooking class sang along 🍳😂 if your pup always wants to come along #golden #dogmom #puppy](https://youtu.be/TLjQcZTVquo) · Peekahood · 27,354,967 views · 949,184/hr · 182,926 likes · 1,194 comments · 0:16
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 34,944,752 views · 655,873/hr · 252,048 likes · 1,867 comments · 0:20
+- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 33,154,019 views · 627,702/hr · 1,593,713 likes · 140,998 comments · 10:19
+- [Mateo’s Aura Is on Another Level 🥶🔥](https://youtu.be/hS_CbRZmrlM) · Insane · 16,043,054 views · 516,897/hr · 139,676 likes · 3,355 comments · 0:33
+- [They both look so confused HELP 😭 #katseye](https://youtu.be/RvYNuNtzueM) · Everything Eyekons · 19,101,876 views · 446,561/hr · 0 likes · 825 comments · 0:10
+- [FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂](https://youtu.be/ALo0jVYoBcQ) · ClipMan · 32,134,417 views · 445,101/hr · 353,163 likes · 1,588 comments · 0:36
+- [What If Conjoined Twins Get Arrested?](https://youtu.be/85CFabcRUcs) · Law By Mike · 6,954,244 views · 439,632/hr · 137,036 likes · 806 comments · 0:25
 
 ## Entertainment: short videos (3 min or less)
-- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 384,090,339 views · 1,272,974/hr · 2,138,826 likes · 0 comments · 0:21
-- [Mateo’s Aura Is on Another Level 🥶🔥](https://youtu.be/hS_CbRZmrlM) · Insane · 8,152,007 views · 661,626/hr · 74,412 likes · 1,745 comments · 0:33
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 22,228,863 views · 643,128/hr · 207,870 likes · 1,614 comments · 0:20
-- [They both look so confused HELP 😭 #katseye](https://youtu.be/RvYNuNtzueM) · Everything Eyekons · 12,805,874 views · 532,258/hr · 0 likes · 616 comments · 0:10
-- [Ronaldo Jr And Yamal Finally Found Their True Loves 🥹 🥰](https://youtu.be/kjezlp7bQ0M) · HeavenSentAe · 57,848,460 views · 518,021/hr · 785,778 likes · 1,501 comments · 0:45
-- [FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂](https://youtu.be/ALo0jVYoBcQ) · ClipMan · 24,100,226 views · 450,642/hr · 268,965 likes · 1,259 comments · 0:36
-- [Kai Cenat Came Prepared For Anthony Mackie! 😭💀](https://youtu.be/g9iUw285-EE) · Succesful Celebrity · 4,656,641 views · 402,203/hr · 117,852 likes · 1,480 comments · 0:18
-- [Robert Downey Jr Ends Kai Cenat Stream! 😭](https://youtu.be/x_lLMDcCQFo) · DaPlug · 4,609,052 views · 348,063/hr · 126,922 likes · 890 comments · 0:19
+- [6 Types of BASKETBALL HOOPS 🏀](https://youtu.be/hGP3VBb9-hw) · Colin Amazing · 408,530,287 views · 1,274,893/hr · 2,268,283 likes · 0 comments · 0:21
+- [Cooking class sang along 🍳😂 if your pup always wants to come along #golden #dogmom #puppy](https://youtu.be/TLjQcZTVquo) · Peekahood · 27,354,967 views · 949,184/hr · 182,926 likes · 1,194 comments · 0:16
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 34,944,752 views · 655,873/hr · 252,048 likes · 1,867 comments · 0:20
+- [Mateo’s Aura Is on Another Level 🥶🔥](https://youtu.be/hS_CbRZmrlM) · Insane · 16,043,054 views · 516,897/hr · 139,676 likes · 3,355 comments · 0:33
+- [They both look so confused HELP 😭 #katseye](https://youtu.be/RvYNuNtzueM) · Everything Eyekons · 19,101,876 views · 446,561/hr · 0 likes · 825 comments · 0:10
+- [FUNNY CHRISTMAS GIFT IDEAS 2026 🎁😂](https://youtu.be/ALo0jVYoBcQ) · ClipMan · 32,134,417 views · 445,101/hr · 353,163 likes · 1,588 comments · 0:36
+- [What If Conjoined Twins Get Arrested?](https://youtu.be/85CFabcRUcs) · Law By Mike · 6,954,244 views · 439,632/hr · 137,036 likes · 806 comments · 0:25
+- [Don’t bite the hand that feeds you… #loyalty #sheep](https://youtu.be/ORDFqT7JWBo) · EBTGANG4L · 8,072,442 views · 352,757/hr · 152,954 likes · 1,971 comments · 0:10
