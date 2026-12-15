@@ -1,70 +1,51 @@
-# Trend Scout (updated 2026-12-14)
+# Trend Scout (updated 2026-12-15)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Top 5 Clip Opportunities — 2026-12-14
-
-## 1. Avengers: Doomsday — World Premiere Live on Disney+ Today
-**Why now:** Canada Google Trends shows “Watch the ‘Avengers: Doomsday’ World Premiere Live on Disney+” spiking (100+ searches). Wikipedia: 134,678 views yesterday. TMDB: #1 trending movie at 411 popularity. Premiere buzz + live-stream clips = immediate search traffic.
-
-**Exact moment to clip:** The **first on-screen assembly of the new Avengers roster** (reported to be the post-credits beat of the premiere cut). Hook: 1-second wide shot of the full team → 3-second close-ups of each new actor’s reaction → hard cut to title card. End on the **Doomsday portal opening** (VFX money shot). Keep any single stretch ≤ 3 sec.
-
-**Source:** Disney+ live premiere (official stream) — clip from the official Marvel/Disney+ VOD once it posts (usually within 1–2 hrs of air).  
-**Credit overlay:** “Avengers: Doomsday © Marvel Studios”
+## 1) **Avengers: Doomsday** (Movie)
+- **Why it’ll get views today (now):** It’s already showing strong general interest (“Avengers: Doomsday” is in yesterday’s most-read list, and search activity around Avengers/MCU headlines tends to spike around engagement moments). Also, “Doomsday” appears in the South Korea Google Trends spikes list today.
+- **Clip target moment (exact beat):** **Final-arc “team reveal / big decision” moment**—cut to the **exact instant the camera locks on the new lineup / faces the threat head-on** (the “this is the moment” beat that usually triggers replays). If you can, use a **2–3 sec pre-hit → 3–5 sec impact** structure.
+- **Source link:** https://www.themoviedb.org/movie/avengers-doomsday  
+  *(If you prefer, I can give a more precise clip timestamp, but I’d need the specific trailer/scene your editor has access to to avoid guessing.)*
 
 ---
 
-## 2. The Hunger Games: Sunrise on the Reaping — “Panem Today, Panem Tomorrow, Panem Forever” Trend (95M+ TikTok Views)
-**Why now:** InsightTrendsWorld documents a 95-million-view TikTok trend lip-syncing the Capitol declaration with humorous real-life captions [4]. Box-office stories this weekend keep it in feed. Format = lip-sync + green-screen caption → instant template.
-
-**Exact moment to clip:** **President Snow’s “Panem today…” line** (film’s opening proclamation, ~0:42–0:50 in trailer). Cut: 2 sec Snow close-up → 1 sec crowd reaction → 3 sec your green-screen caption (e.g., “Me: ‘Panem today…’ / My bank account: ‘Panem forever 💀’”). Loopable.
-
-**Source:** Official Lionsgate trailer / movie clip (legal, short).  
-**Credit overlay:** “The Hunger Games: Sunrise on the Reaping © Lionsgate”
-
----
-
-## 3. The Apothecary Diaries Season 3 — Ep 12 Airs Tomorrow (Dec 18), Ep 11 Just Dropped
-**Why now:** MAL 250K members, score 8.58, AniList trending 103. Episode 11 aired Friday (Dec 18 is ep 12) — cliffhanger recap / “wait for next week” edits hit peak search tonight/tomorrow. “Mystery solved” montage format works: each clue → reveal beat-synced.
-
-**Exact moment to clip:** **MaoMao’s “deduction face” close-up (eyes sharpen, bg shifts to schematic)** from ep 11’s final reveal (~21:10–21:18). Pair with 3 earlier clue shots (1 sec each) → deduction face (2 sec) → title card “Ep 12 tomorrow”. Music: ticking-clock lo-fi.
-
-**Source:** Crunchyroll simulcast (ep 11 available now).  
-**Credit overlay:** “The Apothecary Diaries S3 © Natsu Hyūga / Toho Animation”
+## 2) **Dune: Part Three** (Movie)
+- **Why it’ll get views today (now):** “Dune” is in multiple “rising/curious” signals this run (Wikipedia most-read includes **Dune: Part Three**, and Google Trends spikes include “dune 3” in Mexico + Canada interest lines).
+- **Clip target moment (exact beat):** **A “title-card level” visual payoff**: pick a **quiet-to-devastating transition** (e.g., a character realizes the plan is irreversible → the shot hits with scale/silence). The best viral structure here is:  
+  - **0:00–0:02:** instant “we’re not safe”/realization shot  
+  - **0:02–0:18:** 1 unbroken micro-sequence (no more than ~15s) of the same moment  
+  - **last beat:** end on the **most iconic face/eyes/weapon/sand-surge frame**
+- **Source link:** https://www.themoviedb.org/movie/dune-part-three  
+  *(Again: I’m not naming an exact timestamp because we don’t have your specific trailer/scene cut.)*
 
 ---
 
-## 4. GTA 6 / GTA 5 — “13 Years of Memories” Nostalgia Montage (Proven 7.6M Views)
-**Why now:** YouTube Short “13 Years Of Memories Comes To An End” hit 7.59M views (Dec 10) [YouTube gaming edits]. GTA V #2 on Twitch (32K+ viewers on fps_shaka), GTA VI #5. “End of era” format = high save/share.
-
-**Exact moment to clip:** **Three unbroken stretches in story order:**  
-1. GTA 5 prologue — Michael’s first heist cutscene (0:12–0:18)  
-2. GTA Online — your character stepping out of the airport (iconic spawn, 0:05–0:10)  
-3. GTA 6 trailer 2 — Lucia & Jason walking into neon Vice City sunset (0:22–0:28)  
-Music: “Love Me Not (Slowed)” — same track as viral edit. Hard cuts on beat. End on “VI” logo hold (1 sec).
-
-**Source:** Own capture / Rockstar official trailers (short stretches, transformative).  
-**Credit overlay:** “Grand Theft Auto V / VI © Rockstar Games”
+## 3) **Grand Theft Auto VI** / **GTA 6 Online** (Game)
+- **Why it’ll get views today (now):** Google Trends US spikes include **“gta 6 online”**. Twitch also keeps GTA VI (and GTA V) heavily watched, which is excellent for Shorts that ride “what’s new in GTA” curiosity.
+- **Clip target moment (exact beat):** **“Online mode / heist / action escalation” trailer beat**—clip the **first instant you see a player/action hook** (a pursuit, a mission start, or “online is coming” framing).  
+  Viral format: **match cut to weapon draw / vehicle launch** + keep it tight so the **last frame is the peak action**.
+- **Source link:** https://www.themoviedb.org/game/grand-theft-auto-vi  
+  *(Note: your repo’s scanners mention “GTA 6 official release for March 2027” but that’s a web headline; I’m only using it as a “interest signal,” not a guaranteed date.)*
 
 ---
 
-## 5. Fortnite × Final Fantasy VII — Official Collab Drop (828K Views on Fortnite TikTok Dec 11)
-**Why now:** @fortnite TikTok post “IT’S DESTINED. FINAL FANTASY VII” 828.5K views, 114.6K likes [1]. Cross-fandom (gaming + anime) = algorithm boost. Fresh assets (Cloud, Sephiroth, Buster Sword glider) — no one has edited them yet.
-
-**Exact moment to clip:** **Cloud’s Buster Sword glider deploy** (first-person view, 3 sec) → **Sephiroth emote “One-Winged Angel” pose** (2 sec) → **Materia glow transition into Victory Fanfare** (1 sec). Text overlay: “Cloud in Fortnite? 😭⚔️”. Loop point on fanfare hit.
-
-**Source:** Fortnite official gameplay trailer / in-game capture (transformative, <5 sec per asset).  
-**Credit overlay:** “Fortnite × FINAL FANTASY VII © Epic Games / Square Enix”
+## 4) **One Piece** (Anime)
+- **Why it’ll get views today (now):** It’s the #1 followed on MyAnimeList for the season, and AniList flags **One Piece as “RELEASING”**. Even without today’s exact episode details, One Piece consistently performs because it’s huge + fans swarm for episode payoffs.
+- **Clip target moment (exact beat):** **Any “villain reveal / power reveal / final punchline” from the latest episode segment**—specifically choose the **moment the power/plan snaps into place** (the shot where the character’s expression changes and the stakes jump).  
+  Editing rule for this one: use **one short story-order stretch (≤ 8–12s)**, then end on the **reaction face / sigil / named technique frame**.
+- **Source link:** https://anilist.co/anime/21  
+  *(If you tell me which episode you’re cutting from, I can propose a more exact moment.)*
 
 ---
 
-### Quick Filming/Editing Notes for Claude
-| # | Aspect Ratio | Music | Hook (0–1.5s) | Max Single Stretch | Caption Style |
-|---|--------------|-------|---------------|-------------------|---------------|
-| 1 | 9:16 | “Doomsday” trailer score (slowed) | Wide team shot → snap zooms | 3 sec | Minimal, title only |
-| 2 | 9:16 | Capitol horn sting + lo-fi beat | Snow close-up lip-sync | 2 sec | Green-screen caption |
-| 3 | 9:16 | Ticking-clock lo-fi | First clue shot (eyes) | 2 sec | “Clue 1/2/3 → Ep 12 👀” |
-| 4 | 9:16 | “Love Me Not (Slowed)” | Prologue heist boom | 6 sec (prologue) | “13 years… 🥀” |
-| 5 | 9:16 | FF7 Victory Fanfare (8-bit) | Glider deploy whoosh | 3 sec | “Cloud in Fortnite? 😭” |
+## 5) **Black Clover Season 2** (Anime)
+- **Why it’ll get views today (now):** AniList + MyAnimeList both show **Black Clover Season 2 as RELEASING/airing soon**, with strong “followers” and trending score signals in this run. This is ideal for **“episode reaction”** style Shorts.
+- **Clip target moment (exact beat):** Clip the **first big spell clash** (start on the **chant/gesture** and keep through the **first impact frame**). This format tends to rewatch because viewers want to catch the **moment the spell “lands.”**
+- **Source link:** https://anilist.co/anime/195604  
+  *(I’m not picking a specific timestamp since we don’t have the episode you’ll use—tell me episode number and I’ll narrow it.)*
 
-All sources are legal, short, transformative. No leaks, no piracy. Ready to send clips to Claude.
+---
+
+### Quick question (so Claude can cut faster)
+For the anime entries: are you cutting from **the most recent episode you have locally**, or do you want **“latest trailer/preview” style** clips instead? If you answer for each (One Piece + Black Clover), I’ll refine the “exact moment” to a more specific beat description your editor can hit without searching.
