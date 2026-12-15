@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "https://openai.com/index/meet-skydive",
+    "https://api-docs.deepseek.com/zh-cn/updates/",
+    "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+    "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+    "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+    "https://github.com/gradiated/grad",
+    "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+    "https://arxiv.org/abs/2612.22935v1",
+    "https://arxiv.org/abs/2612.22849v1",
+    "https://arxiv.org/abs/2612.22802v1",
+    "https://xix.ai/ko/ainews/apple-waives-cloud-api-fees-for-small-developers-ai-ecosystem-at-breaking-point-due-to-high-compute-costs.html",
+    "https://dev.to/thepraticalstack/cloudflare-workers-ai-10000-free-neuronsday-vs-nvidia-nim-vs-vercel-ai-gateway-2026-63n",
+    "https://www.chuangyingshe.com/2026/12/15/siliconflow-xingchen-asr-paid/",
     "https://www.datastudios.org/post/gemini-api-gemini-4-cache-writes-1-25x-input-price-january-12",
     "https://www.gmt8press.com/flash/detail/1594611",
     "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
@@ -358,6 +372,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-13",
-  "lastNotion": "2026-12-13"
+  "lastRun": "2026-12-15",
+  "lastNotion": "2026-12-15"
 }
