@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T19:42:46.568Z",
-  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T15:32:03.423Z",
+  "date": "2026-12-15",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,32 +9,30 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 18,
-  "rateRemaining": 9,
-  "newItems": 2,
+  "apiCalls": 16,
+  "rateRemaining": 4992,
+  "newItems": 1,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "CodebuffAI/freebuff",
-      "url": "https://github.com/CodebuffAI/freebuff",
-      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-      "stars": 14706,
-      "forks": 1610,
+      "name": "matrixmapai/OpenABCode",
+      "url": "https://github.com/matrixmapai/OpenABCode",
+      "description": "OpenABCode is a coding agent that dynamically routes development tasks to the best-fit model",
+      "stars": 483,
+      "forks": 8,
       "language": "TypeScript",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-14T18:39:11Z",
-      "category": "enhancement",
-      "score": 70,
+      "license": "AGPL-3.0",
+      "pushedAt": "2026-12-14T08:07:34Z",
+      "category": "efficiency",
+      "score": 60,
       "tier": "watch",
       "reasons": [
-        "14,706 stars",
+        "483 stars",
         "updated this week",
-        "Apache-2.0 license",
-        "well established"
+        "AGPL-3.0 license",
+        "directly cuts AI spend"
       ],
-      "flags": [
-        "hype-claims"
-      ],
+      "flags": [],
       "skillFiles": null,
       "source": "search",
       "newborn": false,
@@ -42,70 +40,39 @@
       "commitUrl": null
     }
   ],
-  "watched": [
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42121,
-      "forks": 5579,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-14T04:54:12Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/d2-erd-to-entities/SKILL.md",
-        "42,121 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/d2-erd-to-entities/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/1db13942ffcb54ad2ebe87ce36d0683a898050e1"
-    }
-  ],
+  "watched": [],
   "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": [
       {
-        "name": "CodebuffAI/freebuff",
-        "url": "https://github.com/CodebuffAI/freebuff",
-        "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-        "stars": 14706,
-        "forks": 1610,
+        "name": "matrixmapai/OpenABCode",
+        "url": "https://github.com/matrixmapai/OpenABCode",
+        "description": "OpenABCode is a coding agent that dynamically routes development tasks to the best-fit model",
+        "stars": 483,
+        "forks": 8,
         "language": "TypeScript",
-        "license": "Apache-2.0",
-        "pushedAt": "2026-12-14T18:39:11Z",
-        "category": "enhancement",
-        "score": 70,
+        "license": "AGPL-3.0",
+        "pushedAt": "2026-12-14T08:07:34Z",
+        "category": "efficiency",
+        "score": 60,
         "tier": "watch",
         "reasons": [
-          "14,706 stars",
+          "483 stars",
           "updated this week",
-          "Apache-2.0 license",
-          "well established"
+          "AGPL-3.0 license",
+          "directly cuts AI spend"
         ],
-        "flags": [
-          "hype-claims"
-        ],
+        "flags": [],
         "skillFiles": null,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
-    ],
-    "free-tokens": [],
-    "efficiency": []
+    ]
   },
   "blocked": [],
   "watching": [
@@ -154,6 +121,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }

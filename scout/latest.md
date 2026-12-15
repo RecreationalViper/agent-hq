@@ -1,18 +1,12 @@
-# GitHub Radar — 2026-12-14
+# GitHub Radar — 2026-12-15
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (1)
 
-- **[CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff)** 🟡 WATCH · score 70/100 · ⭐ 14,706 · Apache-2.0 · updated 0d ago
-  - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ …
-  - Why: 14,706 stars; updated this week; Apache-2.0 license; well established
-  - Watch out: marketing language — verify the limits
-
-## New inside repos you watch (1)
-
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 42,121 · MIT
-  - Added: [skills/d2-erd-to-entities/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/d2-erd-to-entities/SKILL.md)
+- **[matrixmapai/OpenABCode](https://github.com/matrixmapai/OpenABCode)** 🟡 WATCH · score 60/100 · ⭐ 483 · AGPL-3.0 · updated 1d ago
+  - OpenABCode is a coding agent that dynamically routes development tasks to the best-fit model
+  - Why: 483 stars; updated this week; AGPL-3.0 license; directly cuts AI spend
 
 ## Agent skills you could install (0)
 
