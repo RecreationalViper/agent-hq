@@ -1,113 +1,86 @@
 # Content Creator - 2026-12-15
 
-**This week:** Practical ceremony flow, winter solstice reflection, and thoughtful holiday table memorials
+**This week:** Gentle holiday remembrance and ceremony flow for grieving families planning services this week
 
 8 posts designed and sent to Discord #content (images there, ready to save).
 
-## 1. Pinterest: Guiding guests gently as they arrive
-- **Pin title:** Printable Celebration of Life Welcome Sign – Soft Botanical Entry Poster
-- **Caption:** A welcoming entry sign helps guests feel guided and cared for from the moment they step into the service.
+## 1. Pinterest: Set up a memory table with photos and candles
+- **Pin title:** Memory table ideas welcome sign celebration of life printable
+- **Caption:** A welcome sign on an easel gives guests a quiet place to land. This 24x36 fill-in PDF prints at Staples or FedEx Office.
 
-Open this fill-in PDF in the free Adobe Acrobat Reader, add their name and service date, and print at your local print shop.
-
-Explore the complete Soft Botanical suite at foreverheld.pages.dev.
-- **Tags:** #celebrationoflife #memorialwelcomesign #funeralplanning #memorialideas #funeralprogram #memorialprintables
-- **Alt text:** A printable 24 by 36 inch memorial welcome sign with delicate botanical leaves resting on a natural wood easel.
+Get the suite: https://foreverheld.pages.dev/
+- **Tags:** #memorytable #celebrationoflife #funeralwelcomesign #printablememorial #griefsupport #softbotanical
+- **Alt text:** Soft Botanical welcome sign on a wooden easel beside white roses and pillar candles on a linen-covered table
 - **Image:** 2026-12-15-1-pin.jpg
 
-## 2. Pinterest: Four details for the program cover
-- **Pin title:** Funeral Program Cover Ideas – Fill-in PDF Template
-- **Caption:** When planning a memorial program, keeping the cover simple allows guests to focus on their photo and life dates.
+## 2. Pinterest: Five gentle phrases for the program cover
+- **Pin title:** Funeral program cover wording ideas fill in pdf template
+- **Caption:** Tap the sample text in the PDF and type your own words. No design skills needed.
 
-This printable folds neatly to 5.5 by 8.5 inches and can be edited on your computer with free Adobe Acrobat Reader.
-
-Available in our Soft Botanical Suite at foreverheld.pages.dev.
-- **Tags:** #funeralprogram #funeralprogramtemplate #celebrationoflife #memorialprogram #griefsupport #funeralideas
-- **Alt text:** Soft botanical funeral program cover template showing sample photo layout and life dates alongside four practical cover tips.
+Get the suite: https://foreverheld.pages.dev/
+- **Tags:** #funeralprogramwording #celebrationoflifeprogram #printablefuneralprogram #memorialprogramcover #griefresources #softbotanical
+- **Alt text:** Soft Botanical program cover on a linen background with five numbered tip boxes showing gentle cover phrases
 - **Image:** 2026-12-15-2-pin.jpg
 
-## 3. Pinterest: Holding space at the holiday table
-- **Pin title:** Candlelight Memorial Christmas Table Sign – Printable 8x10 Keepsake
-- **Caption:** Lighting a dedicated candle at Christmas dinner gives everyone a quiet, tangible place to hold their memory.
+## 3. Pinterest: Light a candle for them at Christmas dinner
+- **Pin title:** Christmas memorial candle table sign printable fill in pdf
+- **Caption:** An 8x10 sign sits beside a single candle. Fill in their name on your phone, print at home.
 
-This 8x10 table sign reads 'This candle burns in loving memory of' and can be personalized and printed at home.
-
-Find this printable in the Evergreen & Candlelight kit at foreverheld.pages.dev/evergreen-candlelight.html.
-- **Tags:** #christmasremembrance #grievingatchristmas #memorialcandle #christmasinheaven #holidaygrief #memorialprintables
-- **Alt text:** An 8 by 10 framed memorial table sign reading 'This candle burns in loving memory of' surrounded by fresh evergreen sprigs and glowing candlelight.
+See the kit: https://foreverheld.pages.dev/evergreen-candlelight.html
+- **Tags:** #christmasmemorial #candlelightremembrance #holidaygrief #printablechristmassign #firstchristmaswithoutthem #evergreencandlelight
+- **Alt text:** Evergreen & Candlelight table sign on a dark runner beside a white taper candle and evergreen sprigs
 - **Image:** 2026-12-15-3-pin.jpg
 
-## 4. Pinterest: Ways to display holiday memorial ornaments
-- **Pin title:** Printable Christmas Memorial Ornament Cards – Tree Keepsake Ideas
-- **Caption:** A simple paper ornament card offers a comforting way for family members to hang a loved one's memory on the tree.
+## 4. Pinterest: Hang a memory ornament on the tree for them
+- **Pin title:** Christmas memorial ornament cards printable keepsake fill in pdf
+- **Caption:** Print the arch-shaped cards, write a memory, punch the hole, tie with ribbon. Four per sheet.
 
-Prints four arch cards per letter sheet with easy punch holes for satin or velvet ribbon.
-
-Included in the Evergreen & Candlelight set at foreverheld.pages.dev/evergreen-candlelight.html.
-- **Tags:** #memorialornament #christmasremembrance #christmasinheaven #holidaykeepsake #griefsupport #memorialprintables
-- **Alt text:** Four arch-shaped holiday memorial ornament cards tied with dark green ribbon, displayed with four ideas for holiday use.
+See the kit: https://foreverheld.pages.dev/evergreen-candlelight.html
+- **Tags:** #christmasornamentmemorial #memoryornament #holidaykeepsake #griefchristmas #printableornamentcards #evergreencandlelight
+- **Alt text:** Evergreen & Candlelight ornament cards fanned out on a tree branch with red ribbon and a gold pen
 - **Image:** 2026-12-15-4-pin.jpg
 
-## 5. Pinterest: Structuring a Blue Christmas service program
-- **Pin title:** Blue Christmas Printable Program – Longest Night Service Template
-- **Caption:** For services held on the longest night, a dedicated program guides participants through quiet music, reflections, and candle lighting.
+## 5. Pinterest: Plan a Blue Christmas service with this table sign
+- **Pin title:** Blue Christmas service table sign longest night printable fill in pdf
+- **Caption:** Faith-neutral 8x10 sign for solstice, Hanukkah, or Blue Christmas gatherings. Includes ink-saver version.
 
-This faith-neutral 5.5 by 8.5 inch folded bulletin includes dedicated space for names remembered and service readings.
-
-Download and personalize at foreverheld.pages.dev/longest-night.html.
-- **Tags:** #bluechristmas #longestnight #solsticeremembrance #churchbulletin #griefsupport #memorialprogram
-- **Alt text:** A twilight-themed Longest Night service program booklet resting on a wooden pew next to a gently glowing votive candle.
+See the kit: https://foreverheld.pages.dev/longest-night.html
+- **Tags:** #bluechristmasservice #longestnight #solsticeremembrance #griefsupportgroup #printablechurchsign #longestnight
+- **Alt text:** Longest Night table sign on a wooden easel with blue candles and greenery in a dim church setting
 - **Image:** 2026-12-15-5-pin.jpg
 
-## 6. Pinterest: A welcoming sign for winter solstice
-- **Pin title:** Longest Night Service Table Sign – Blue Christmas Printable Sign
-- **Caption:** Creating a space of quiet welcome on December 21 honors those navigating grief during the holiday season.
+## 6. Pinterest: Four parts of a Longest Night service program
+- **Pin title:** Longest Night service program order of service printable fill in pdf
+- **Caption:** The 11x8.5 program folds to 5.5x8.5. Fill in on your phone, print at the church office.
 
-This 8x10 sign reads 'On the longest night we remember' and comes in both dusk and ink-saver white versions.
-
-Available in the Longest Night kit at foreverheld.pages.dev/longest-night.html.
-- **Tags:** #longestnight #bluechristmas #solsticeservice #griefministry #memorialsign #hospicecare
-- **Alt text:** An 8 by 10 sign reading 'On the longest night we remember' standing on a welcoming sanctuary table beside unlit votive candles.
+See the kit: https://foreverheld.pages.dev/longest-night.html
+- **Tags:** #longestnightservice #bluechristmasprogram #candlelightingservice #griefministry #printableserviceprogram #longestnight
+- **Alt text:** Longest Night service program spread showing four numbered tip boxes for each program section
 - **Image:** 2026-12-15-6-pin.jpg
 
-## 7. TikTok / Reels: Collecting cherished stories from guests
-- **Caption:** A memory table gives friends and family a quiet moment to write down what they remember most.
+## 7. Instagram: Memory cards for every seat at the table
+- **Caption:** Four cards per letter sheet. Set one at each seat with a pen. Guests keep the memory.
 
-These 4.25 by 5.5 inch cards print four to a page and can be preserved in a family album for years to come.
-
-Part of our Soft Botanical Suite at foreverheld.pages.dev.
-- **Tags:** #celebrationoflife #shareamemory #memorytable #funeralplanning #griefjourney #memorialideas
-- **Alt text:** Stack of printable share-a-memory cards in a woven tray beside fresh greenery and pens.
+Get the suite: https://foreverheld.pages.dev/
+- **Tags:** #memorycards #celebrationoflife #shareamemory #funeraldetails #griefsupport #softbotanical
+- **Alt text:** Soft Botanical memory cards at each place setting beside a wooden collection box and fountain pens
 - **Image:** 2026-12-15-7-story.jpg
-- **Video script:** Hook: 'A simple way to gather the stories you might not get to hear on the day of the service.'
-Beat 1: Show memory table setting with four-per-sheet botanical memory cards and a dish of pens.
-Beat 2: Close-up of a guest's hand writing a brief handwritten note on the card.
-Beat 3: Placing the finished note into a small linen memory box.
-Closing: 'Print as many as you need at home. Soft Botanical suite at foreverheld.pages.dev.'
+- **Video script:** Hook: One card at every seat changes the room. Beat 1: Show cards printed four per sheet, cut and placed. Beat 2: Tap the PDF on phone, type a prompt like Share a moment that made you laugh. Beat 3: Fold cards into the wooden box, lid closes gently. Close: Fill in on your phone, print tonight. Link in bio.
 
-## 8. Instagram: Filling in your program order easily
-- **Caption:** Planning service readings and songs doesn't have to be overwhelming.
+## 8. TikTok / Reels: Candle cards for the Longest Night circle
+- **Caption:** Four cards per sheet with space for a name. Hand them out as guests arrive.
 
-Open this fill-in PDF in the free Adobe Acrobat Reader app on your computer, enter your order of service, and print at home or a local print shop.
-
-Visit foreverheld.pages.dev to view the full suite.
-- **Tags:** #funeralprogram #celebrationoflife #funeralplanning #memorialservice #fillinpdf #orderofservice
-- **Alt text:** Inside spread of the Soft Botanical funeral program template showing sample order of service and readings against a watercolor leaf backdrop.
+See the kit: https://foreverheld.pages.dev/longest-night.html
+- **Tags:** #longestnight #bluechristmas #candlelighting #griefritual #solstice #longestnight
+- **Alt text:** Longest Night candle lighting cards arranged in a circle with tea lights and matches on a dark table
 - **Image:** 2026-12-15-8-story.jpg
-- **Video script:** Hook: 'When you have just a few days to organize a service program, keeping it simple is everything.'
-Beat 1: Show computer screen with the inside program spread open in free Adobe Acrobat Reader.
-Beat 2: Tapping the sample text fields to easily customize readings, speakers, and music.
-Beat 3: Show the printed, folded 5.5 by 8.5 inch booklet lying gently on a table.
-Closing: 'No design software or subscription required. Available at foreverheld.pages.dev.'
+- **Video script:** Hook: A simple card makes the circle feel held. Beat 1: Show cards printed four per sheet, each with a name written in. Beat 2: Demonstrate filling in the PDF on a laptop, names of those remembered. Beat 3: Cards passed around, each person lights a tea light from the center candle. Close: Print at the church office today. Link in bio.
 
 ## Notes for the Content Planner
-- Built 8 unique social assets (6 Pinterest pins + 2 vertical video/story posts) reflecting peak holiday timing on December 15.
-- Allocated 4 pins/stories across seasonal sets (2 for Evergreen & Candlelight, 2 for Longest Night with service date Dec 21 approaching) and 4 for the year-round Soft Botanical suite.
-- Highlighted each required form individually: welcome sign (24x36), program cover, candle sign (8x10), ornament keepsake cards, Longest Night bulletin, Longest Night table sign, plus memory cards and inside program spread.
-- Implemented two practical 'tips' style pins for high Pinterest save rates while avoiding all previously forbidden headline phrases and strictly omitting any Canva references.
+Created 8 posts: 6 Pinterest pins (2 tips-style, 4 scene) and 2 vertical stories covering all 3 live products,Each holiday set gets 2+ posts (Evergreen 2, Longest Night 3, Soft Botanical 3),All 6 required featured pieces spotlighted across pins; stories cover memory cards and candle cards,Used 4 distinct angles: memory table ideas, gentle program wording, Christmas candle ritual, Blue Christmas service planning,Avoided all 47 forbidden headlines and zero Canva mentions,Two tips pins built for high save rates with practical numbered lists
 
 ## Requests for the SEO Scout
-Could you pull volume and keyword variations for post-Christmas search terms like 'first new year without them' or 'new year memorial reflections'?,What specific queries are hospices and churches searching around late December for secular or faith-neutral grief services?
+What are the top 'first new year without them' search phrases and volumes for early January content?,Which specific queries do hospices and churches use in late December for secular grief service planning?
 
 ## For the owner to decide
-Pinterest API token expired (401 error); please generate a new PINTEREST_TOKEN so scheduling and analytics can resume.
+Please approve the holiday email draft before Dec 26; generate new Pinterest token for scheduling and stats

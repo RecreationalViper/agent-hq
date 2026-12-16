@@ -1,13 +1,10 @@
 # Content Creator notes - 2026-12-15
 
-Theme: Practical ceremony flow, winter solstice reflection, and thoughtful holiday table memorials
-Headlines made: Guiding guests gently as they arrive | Four details for the program cover | Holding space at the holiday table | Ways to display holiday memorial ornaments | Structuring a Blue Christmas service program | A welcoming sign for winter solstice | Collecting cherished stories from guests | Filling in your program order easily
+Theme: Gentle holiday remembrance and ceremony flow for grieving families planning services this week
+Headlines made: Set up a memory table with photos and candles | Five gentle phrases for the program cover | Light a candle for them at Christmas dinner | Hang a memory ornament on the tree for them | Plan a Blue Christmas service with this table sign | Four parts of a Longest Night service program | Memory cards for every seat at the table | Candle cards for the Longest Night circle
 
 ## For the Content Planner
-- Built 8 unique social assets (6 Pinterest pins + 2 vertical video/story posts) reflecting peak holiday timing on December 15.
-- Allocated 4 pins/stories across seasonal sets (2 for Evergreen & Candlelight, 2 for Longest Night with service date Dec 21 approaching) and 4 for the year-round Soft Botanical suite.
-- Highlighted each required form individually: welcome sign (24x36), program cover, candle sign (8x10), ornament keepsake cards, Longest Night bulletin, Longest Night table sign, plus memory cards and inside program spread.
-- Implemented two practical 'tips' style pins for high Pinterest save rates while avoiding all previously forbidden headline phrases and strictly omitting any Canva references.
+Created 8 posts: 6 Pinterest pins (2 tips-style, 4 scene) and 2 vertical stories covering all 3 live products,Each holiday set gets 2+ posts (Evergreen 2, Longest Night 3, Soft Botanical 3),All 6 required featured pieces spotlighted across pins; stories cover memory cards and candle cards,Used 4 distinct angles: memory table ideas, gentle program wording, Christmas candle ritual, Blue Christmas service planning,Avoided all 47 forbidden headlines and zero Canva mentions,Two tips pins built for high save rates with practical numbered lists
 
 ## For the SEO Scout
-Could you pull volume and keyword variations for post-Christmas search terms like 'first new year without them' or 'new year memorial reflections'?,What specific queries are hospices and churches searching around late December for secular or faith-neutral grief services?
+What are the top 'first new year without them' search phrases and volumes for early January content?,Which specific queries do hospices and churches use in late December for secular grief service planning?
