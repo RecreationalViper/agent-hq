@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:32:03.423Z",
-  "date": "2026-12-15",
+  "generatedAt": "2026-12-16T08:43:52.533Z",
+  "date": "2026-12-16",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,31 +9,58 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 16,
-  "rateRemaining": 4992,
-  "newItems": 1,
+  "apiCalls": 24,
+  "rateRemaining": 6,
+  "newItems": 7,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "matrixmapai/OpenABCode",
-      "url": "https://github.com/matrixmapai/OpenABCode",
-      "description": "OpenABCode is a coding agent that dynamically routes development tasks to the best-fit model",
-      "stars": 483,
-      "forks": 8,
+      "name": "KnowifyLab/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "stars": 96622,
+      "forks": 8211,
       "language": "TypeScript",
-      "license": "AGPL-3.0",
-      "pushedAt": "2026-12-14T08:07:34Z",
-      "category": "efficiency",
-      "score": 60,
-      "tier": "watch",
+      "license": "MIT",
+      "pushedAt": "2026-12-16T07:41:41Z",
+      "category": "skills",
+      "score": 86,
+      "tier": "adopt",
       "reasons": [
-        "483 stars",
+        "96,622 stars",
         "updated this week",
-        "AGPL-3.0 license",
-        "directly cuts AI spend"
+        "MIT license",
+        "well established",
+        "contains SKILL.md skill files"
       ],
       "flags": [],
-      "skillFiles": null,
+      "skillFiles": true,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "doorlessai/stickman-video-director",
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+      "stars": 12019,
+      "forks": 1988,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-16T04:54:24Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "adopt",
+      "reasons": [
+        "12,019 stars",
+        "updated this week",
+        "MIT license",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
       "source": "search",
       "newborn": false,
       "skillPath": null,
@@ -41,38 +68,155 @@
     }
   ],
   "watched": [],
-  "newborn": [],
+  "newborn": [
+    {
+      "name": "Intelfy-Co/virality-skills",
+      "url": "https://github.com/Intelfy-Co/virality-skills",
+      "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+      "stars": 555,
+      "forks": 37,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-14T04:13:10Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "555 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 5 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 \\| Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "stars": 814,
+      "forks": 106,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-15T17:30:56Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "814 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 4 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "ssesweb/local-mcp",
+      "url": "https://github.com/ssesweb/local-mcp",
+      "description": "LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling",
+      "stars": 321,
+      "forks": 44,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-16T08:32:48Z",
+      "category": "skills",
+      "score": 73,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "321 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "new repo, 13 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "byCategory": {
-    "skills": [],
-    "enhancement": [],
-    "free-tokens": [],
-    "efficiency": [
+    "skills": [
       {
-        "name": "matrixmapai/OpenABCode",
-        "url": "https://github.com/matrixmapai/OpenABCode",
-        "description": "OpenABCode is a coding agent that dynamically routes development tasks to the best-fit model",
-        "stars": 483,
-        "forks": 8,
+        "name": "KnowifyLab/Understand-Anything",
+        "url": "https://github.com/KnowifyLab/Understand-Anything",
+        "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+        "stars": 96622,
+        "forks": 8211,
         "language": "TypeScript",
-        "license": "AGPL-3.0",
-        "pushedAt": "2026-12-14T08:07:34Z",
-        "category": "efficiency",
-        "score": 60,
-        "tier": "watch",
+        "license": "MIT",
+        "pushedAt": "2026-12-16T07:41:41Z",
+        "category": "skills",
+        "score": 86,
+        "tier": "adopt",
         "reasons": [
-          "483 stars",
+          "96,622 stars",
           "updated this week",
-          "AGPL-3.0 license",
-          "directly cuts AI spend"
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
         ],
         "flags": [],
-        "skillFiles": null,
+        "skillFiles": true,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      },
+      {
+        "name": "doorlessai/stickman-video-director",
+        "url": "https://github.com/doorlessai/stickman-video-director",
+        "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+        "stars": 12019,
+        "forks": 1988,
+        "language": "Python",
+        "license": "MIT",
+        "pushedAt": "2026-12-16T04:54:24Z",
+        "category": "skills",
+        "score": 82,
+        "tier": "adopt",
+        "reasons": [
+          "12,019 stars",
+          "updated this week",
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
+        ],
+        "flags": [],
+        "skillFiles": true,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
-    ]
+    ],
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": []
   },
   "blocked": [],
   "watching": [
