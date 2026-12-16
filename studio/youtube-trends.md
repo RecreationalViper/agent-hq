@@ -3,54 +3,54 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 27,571,648 views · 444,865/hr · 352,487 likes · 2,725 comments · 0:13
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,340,506 views · 399,641/hr · 267,517 likes · 1,963 comments · 0:20
-- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 41,126,026 views · 399,350/hr · 1,763,507 likes · 147,949 comments · 10:19
-- [She was trying to sing along with the singer but something hilarious  happened 😄](https://youtu.be/7QcQwWS5NRk) · TrueCore · 2,437,811 views · 372,749/hr · 0 likes · 257 comments · 0:12
-- [With the sole exception of Bucky Barnes, ofc 🙂‍↕️ || #avengersdoomsday #xmen #thunderbolts #cast](https://youtu.be/HQq05nQRanU) · WahSabiii · 12,440,438 views · 218,209/hr · 353,137 likes · 4,402 comments · 0:14
-- [she had a period emergency on the plane. he wanted in. #shorts](https://youtu.be/OQYPWZ-FVJ8) · Jeenie.Weenie · 7,581,829 views · 189,619/hr · 135,478 likes · 752 comments · 0:38
-- [IShowSpeed Was Forced to Get Married in China 💍 #ishowspeed #china #wedding](https://youtu.be/BgZyR8KKKWk) · Undercover Panda · 20,450,709 views · 187,013/hr · 432,779 likes · 3,824 comments · 0:50
-- [Kindness pays off. #kindness #ai #animation](https://youtu.be/trJVCz4VA4U) · Denys Reach · 7,392,984 views · 183,307/hr · 65,074 likes · 399 comments · 0:24
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 28,529,896 views · 435,629/hr · 362,561 likes · 2,806 comments · 0:13
+- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 41,492,679 views · 389,618/hr · 1,768,173 likes · 148,132 comments · 10:19
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,353,657 views · 386,636/hr · 267,745 likes · 1,965 comments · 0:20
+- [She was trying to sing along with the singer but something hilarious  happened 😄](https://youtu.be/7QcQwWS5NRk) · TrueCore · 3,482,211 views · 346,361/hr · 0 likes · 289 comments · 0:12
+- [With the sole exception of Bucky Barnes, ofc 🙂‍↕️ || #avengersdoomsday #xmen #thunderbolts #cast](https://youtu.be/HQq05nQRanU) · WahSabiii · 12,651,568 views · 209,030/hr · 357,577 likes · 4,484 comments · 0:14
+- [IShowSpeed Was Forced to Get Married in China 💍 #ishowspeed #china #wedding](https://youtu.be/BgZyR8KKKWk) · Undercover Panda · 20,451,948 views · 181,202/hr · 432,779 likes · 3,823 comments · 0:50
+- [she had a period emergency on the plane. he wanted in. #shorts](https://youtu.be/OQYPWZ-FVJ8) · Jeenie.Weenie · 7,694,991 views · 176,904/hr · 137,572 likes · 757 comments · 0:38
+- [POV: Me if anyone spoils Doomsday…😠 #theboys #viral #shorts #doomsday #avengers](https://youtu.be/EjT4t5t4gMw) · The Johnson Brothers · 6,277,401 views · 175,503/hr · 271,040 likes · 2,397 comments · 1:00
 
 ## Film & Animation: short videos (3 min or less)
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 27,571,648 views · 444,865/hr · 352,487 likes · 2,725 comments · 0:13
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,340,506 views · 399,641/hr · 267,517 likes · 1,963 comments · 0:20
-- [She was trying to sing along with the singer but something hilarious  happened 😄](https://youtu.be/7QcQwWS5NRk) · TrueCore · 2,437,811 views · 372,749/hr · 0 likes · 257 comments · 0:12
-- [With the sole exception of Bucky Barnes, ofc 🙂‍↕️ || #avengersdoomsday #xmen #thunderbolts #cast](https://youtu.be/HQq05nQRanU) · WahSabiii · 12,440,438 views · 218,209/hr · 353,137 likes · 4,402 comments · 0:14
-- [she had a period emergency on the plane. he wanted in. #shorts](https://youtu.be/OQYPWZ-FVJ8) · Jeenie.Weenie · 7,581,829 views · 189,619/hr · 135,478 likes · 752 comments · 0:38
-- [IShowSpeed Was Forced to Get Married in China 💍 #ishowspeed #china #wedding](https://youtu.be/BgZyR8KKKWk) · Undercover Panda · 20,450,709 views · 187,013/hr · 432,779 likes · 3,824 comments · 0:50
-- [Kindness pays off. #kindness #ai #animation](https://youtu.be/trJVCz4VA4U) · Denys Reach · 7,392,984 views · 183,307/hr · 65,074 likes · 399 comments · 0:24
-- [The fact that in SNL The Roxbury Guys (1996), Jim Carrey unexpectedly did THIS is crazy](https://youtu.be/9LrNVdOmaL0) · Spoody · 10,785,756 views · 173,777/hr · 155,393 likes · 1,139 comments · 0:15
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 28,529,896 views · 435,629/hr · 362,561 likes · 2,806 comments · 0:13
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,353,657 views · 386,636/hr · 267,745 likes · 1,965 comments · 0:20
+- [She was trying to sing along with the singer but something hilarious  happened 😄](https://youtu.be/7QcQwWS5NRk) · TrueCore · 3,482,211 views · 346,361/hr · 0 likes · 289 comments · 0:12
+- [With the sole exception of Bucky Barnes, ofc 🙂‍↕️ || #avengersdoomsday #xmen #thunderbolts #cast](https://youtu.be/HQq05nQRanU) · WahSabiii · 12,651,568 views · 209,030/hr · 357,577 likes · 4,484 comments · 0:14
+- [IShowSpeed Was Forced to Get Married in China 💍 #ishowspeed #china #wedding](https://youtu.be/BgZyR8KKKWk) · Undercover Panda · 20,451,948 views · 181,202/hr · 432,779 likes · 3,823 comments · 0:50
+- [she had a period emergency on the plane. he wanted in. #shorts](https://youtu.be/OQYPWZ-FVJ8) · Jeenie.Weenie · 7,694,991 views · 176,904/hr · 137,572 likes · 757 comments · 0:38
+- [POV: Me if anyone spoils Doomsday…😠 #theboys #viral #shorts #doomsday #avengers](https://youtu.be/EjT4t5t4gMw) · The Johnson Brothers · 6,277,401 views · 175,503/hr · 271,040 likes · 2,397 comments · 1:00
+- [The fact that in SNL The Roxbury Guys (1996), Jim Carrey unexpectedly did THIS is crazy](https://youtu.be/9LrNVdOmaL0) · Spoody · 11,138,950 views · 169,853/hr · 160,390 likes · 1,182 comments · 0:15
 
 ## Gaming: fastest-rising
-- [GRANDMASTER GOTHAM CHESS.](https://youtu.be/uUoSTJjml7c) · GothamChess · 2,205,517 views · 184,414/hr · 53,195 likes · 5,701 comments · 33:30
-- [How did we end up in this situation again?](https://youtu.be/0FOHZp891ao) · SMii7Yplus · 830,678 views · 110,628/hr · 33,466 likes · 814 comments · 40:03
-- [I MADE MY OWN GAME WITH AI..](https://youtu.be/zWbahUuzMvU) · Asmongold TV   · 1,250,275 views · 73,656/hr · 54,883 likes · 3,252 comments · 67:25
-- [🔴LIVE | MONDAY Party Games! | Among Us | w/ Cloakzy x John x Winnie x Kona + MORE | #BUNGULATE](https://youtu.be/b3DKeTvPNro) · TheBurntPeanut · 1,442,707 views · 64,230/hr · 11,315 likes · 109 comments · 431:33
-- [Roblox sent everyone a gift.](https://youtu.be/aZoESIhwxKM) · KreekCraft · 430,463 views · 56,037/hr · 11,012 likes · 2,364 comments · 14:02
-- [This Is Just Pathetic](https://youtu.be/PJhhMjO4h-0) · Dolan Darkest · 676,704 views · 52,206/hr · 15,002 likes · 2,301 comments · 3:26
-- [FORTNITE WITH TIMTHETATMAN, SYPHERPK & HUTCH! THE BOYS ARE BACK 🔥](https://youtu.be/-OncA3MDX8I) · NICKMERCS · 330,931 views · 51,655/hr · 2,387 likes · 4 comments · 598:13
-- [FORTNITE IS BACK... (DAY 3)](https://youtu.be/tRXjXB52BY4) · TimTheTatman · 259,021 views · 50,224/hr · 1,741 likes · 4 comments · 600:38
+- [GAME INI DITONTON GELI GAK DITONTON PENASARAN](https://youtu.be/1VZjpfay-94) · Hernandaadis · 6,659,415 views · 1,131,511/hr · 4,872 likes · 8 comments · 71:49
+- [🔴LIVE | TUESDAY NIGHT PARTY GAMES | LIARS BAR | HUTCH X WINNIE X KONA | #BUNGULATE](https://youtu.be/xSJJm7GxQnU) · TheBurntPeanut · 1,236,420 views · 616,198/hr · 10,504 likes · 22 comments · 420:56
+- [GRANDMASTER GOTHAM CHESS.](https://youtu.be/uUoSTJjml7c) · GothamChess · 2,645,126 views · 170,949/hr · 59,282 likes · 5,975 comments · 33:30
+- [How did we end up in this situation again?](https://youtu.be/0FOHZp891ao) · SMii7Yplus · 1,130,074 views · 102,526/hr · 40,346 likes · 903 comments · 40:03
+- [SOLO Q TO DIAMOND](https://youtu.be/H4_YoSpIPE4) · Jynxzi · 704,239 views · 84,353/hr · 6,184 likes · 63 comments · 309:20
+- [THINKING SPACE II 89%, 88 (29-100 x2) 🔴 6 END ATTEMPTS 🔴 TOP 4](https://youtu.be/mwUMTAteFyo) · Doggie · 316,883 views · 80,961/hr · 4,110 likes · 58 comments · 158:54
+- [I MADE MY OWN GAME WITH AI..](https://youtu.be/zWbahUuzMvU) · Asmongold TV   · 1,307,620 views · 63,823/hr · 55,565 likes · 3,367 comments · 67:25
+- [Roblox sent everyone a gift.](https://youtu.be/aZoESIhwxKM) · KreekCraft · 653,793 views · 58,398/hr · 13,779 likes · 2,719 comments · 14:02
 
 ## Gaming: short videos (3 min or less)
-- [I Spent Over a Year Working on This Video](https://youtu.be/eUcTfK4ieG4) · WolfeyVGC · 590,094 views · 45,443/hr · 26,694 likes · 1,147 comments · 1:12
+- [I Spent Over a Year Working on This Video](https://youtu.be/eUcTfK4ieG4) · WolfeyVGC · 672,893 views · 40,784/hr · 28,727 likes · 1,206 comments · 1:12
 
 ## Entertainment: fastest-rising
-- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 56,533,915 views · 1,474,834/hr · 554,121 likes · 7,760 comments · 0:14
-- [DON’T CHECK THE SOUND😭😭](https://youtu.be/_UnuPIqcjfw) · Pepe Ranker · 60,577,737 views · 863,479/hr · 725,781 likes · 15,019 comments · 0:31
-- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 9,959,946 views · 458,458/hr · 87,823 likes · 1,719 comments · 0:31
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 27,571,648 views · 444,864/hr · 352,487 likes · 2,725 comments · 0:13
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,340,506 views · 399,641/hr · 267,517 likes · 1,963 comments · 0:20
-- [Cooking class sang along 🍳😂 if your pup always wants to come along #golden #dogmom #puppy](https://youtu.be/TLjQcZTVquo) · Peekahood · 30,074,356 views · 380,766/hr · 200,863 likes · 1,289 comments · 0:16
-- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 3,970,301 views · 339,579/hr · 0 likes · 142 comments · 0:23
-- [That little "I did it" with the world's guiltiest dog standing behind her😂](https://youtu.be/WKtA1dR6uSg) · Scroll Stopper · 2,742,347 views · 323,299/hr · 70,104 likes · 2,089 comments · 0:15
+- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 56,860,151 views · 1,358,795/hr · 556,536 likes · 7,792 comments · 0:14
+- [DON’T CHECK THE SOUND😭😭](https://youtu.be/_UnuPIqcjfw) · Pepe Ranker · 61,133,150 views · 829,835/hr · 729,430 likes · 15,077 comments · 0:31
+- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 12,971,712 views · 513,965/hr · 107,202 likes · 2,136 comments · 0:31
+- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 6,722,268 views · 442,096/hr · 0 likes · 189 comments · 0:23
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 28,529,896 views · 435,629/hr · 362,561 likes · 2,806 comments · 0:13
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,353,657 views · 386,636/hr · 267,745 likes · 1,965 comments · 0:20
+- [That little "I did it" with the world's guiltiest dog standing behind her😂](https://youtu.be/WKtA1dR6uSg) · Scroll Stopper · 4,591,225 views · 382,729/hr · 100,445 likes · 2,859 comments · 0:15
+- [This genuinely never happened 🥀](https://youtu.be/ck-LzViKTIQ) · Smirk · 15,812,024 views · 282,369/hr · 331,320 likes · 4,654 comments · 0:16
 
 ## Entertainment: short videos (3 min or less)
-- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 56,533,915 views · 1,474,834/hr · 554,121 likes · 7,760 comments · 0:14
-- [DON’T CHECK THE SOUND😭😭](https://youtu.be/_UnuPIqcjfw) · Pepe Ranker · 60,577,737 views · 863,479/hr · 725,781 likes · 15,019 comments · 0:31
-- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 9,959,946 views · 458,458/hr · 87,823 likes · 1,719 comments · 0:31
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 27,571,648 views · 444,864/hr · 352,487 likes · 2,725 comments · 0:13
-- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,340,506 views · 399,641/hr · 267,517 likes · 1,963 comments · 0:20
-- [Cooking class sang along 🍳😂 if your pup always wants to come along #golden #dogmom #puppy](https://youtu.be/TLjQcZTVquo) · Peekahood · 30,074,356 views · 380,766/hr · 200,863 likes · 1,289 comments · 0:16
-- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 3,970,301 views · 339,579/hr · 0 likes · 142 comments · 0:23
-- [That little "I did it" with the world's guiltiest dog standing behind her😂](https://youtu.be/WKtA1dR6uSg) · Scroll Stopper · 2,742,347 views · 323,299/hr · 70,104 likes · 2,089 comments · 0:15
+- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 56,860,151 views · 1,358,795/hr · 556,536 likes · 7,792 comments · 0:14
+- [DON’T CHECK THE SOUND😭😭](https://youtu.be/_UnuPIqcjfw) · Pepe Ranker · 61,133,150 views · 829,835/hr · 729,430 likes · 15,077 comments · 0:31
+- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 12,971,712 views · 513,965/hr · 107,202 likes · 2,136 comments · 0:31
+- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 6,722,268 views · 442,096/hr · 0 likes · 189 comments · 0:23
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 28,529,896 views · 435,629/hr · 362,561 likes · 2,806 comments · 0:13
+- ["What Abt The Granpa" 😭🥀](https://youtu.be/fvoHUce8N5g) · SERGEANT · 41,353,657 views · 386,636/hr · 267,745 likes · 1,965 comments · 0:20
+- [That little "I did it" with the world's guiltiest dog standing behind her😂](https://youtu.be/WKtA1dR6uSg) · Scroll Stopper · 4,591,225 views · 382,729/hr · 100,445 likes · 2,859 comments · 0:15
+- [This genuinely never happened 🥀](https://youtu.be/ck-LzViKTIQ) · Smirk · 15,812,024 views · 282,369/hr · 331,320 likes · 4,654 comments · 0:16
