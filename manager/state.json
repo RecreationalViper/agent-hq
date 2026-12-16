@@ -1,5 +1,10 @@
 {
  "handledRuns": {
+  "49537029801": {
+   "at": "2026-12-16T03:57:41.674Z",
+   "workflow": "HQ Audit",
+   "category": "code-bug"
+  },
   "49492332618": {
    "at": "2026-12-15T08:38:06.727Z",
    "workflow": "Gmail Junk Sweeper + Customer Care",
@@ -129,10 +134,10 @@
  "prNotes": {},
  "delegations": {
   "424191771:code-bug": {
-   "count": 5,
+   "count": 6,
    "issue": 44,
    "at": "2026-12-05T04:42:56.229Z",
-   "last": "2026-12-14T10:46:47.494Z"
+   "last": "2026-12-16T03:57:41.674Z"
   },
   "411181614:code-bug": {
    "count": 3,
@@ -184,15 +189,17 @@
   "411181614:code-bug": 60
  },
  "aiCalls": {
-  "2026-12": 25
+  "2026-12": 26
  },
  "stats": {
-  "failures": 25,
+  "failures": 26,
   "merged": 0,
   "delegated": 8,
   "hired": 4
  },
- "heartbeatSeen": {},
- "heartbeatAt": "2026-12-15T08:38:17.153Z",
- "lastRun": "2026-12-15T08:38:22.546Z"
+ "heartbeatSeen": {
+  "Gmail Junk Sweeper + Customer Care": 49528963833
+ },
+ "heartbeatAt": "2026-12-16T03:57:49.301Z",
+ "lastRun": "2026-12-16T03:57:53.591Z"
 }
