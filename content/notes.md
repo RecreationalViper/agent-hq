@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-15
+# Content Creator notes - 2026-12-16
 
-Theme: Gentle holiday remembrance and ceremony flow for grieving families planning services this week
-Headlines made: Set up a memory table with photos and candles | Five gentle phrases for the program cover | Light a candle for them at Christmas dinner | Hang a memory ornament on the tree for them | Plan a Blue Christmas service with this table sign | Four parts of a Longest Night service program | Memory cards for every seat at the table | Candle cards for the Longest Night circle
+Theme: Practical ceremony flow, gentle winter rituals, and how friends can help with printing
+Headlines made: Keeping handwritten memorial cards in a box | How to help a friend print programs | A dedicated candle sign for Christmas | Quiet holiday cards for shared stories | A gentle welcome sign for solstice | Candle lighting words for quiet gatherings | A practical way to help someone grieving | Candle rituals for the longest night
 
 ## For the Content Planner
-Created 8 posts: 6 Pinterest pins (2 tips-style, 4 scene) and 2 vertical stories covering all 3 live products,Each holiday set gets 2+ posts (Evergreen 2, Longest Night 3, Soft Botanical 3),All 6 required featured pieces spotlighted across pins; stories cover memory cards and candle cards,Used 4 distinct angles: memory table ideas, gentle program wording, Christmas candle ritual, Blue Christmas service planning,Avoided all 47 forbidden headlines and zero Canva mentions,Two tips pins built for high save rates with practical numbered lists
+Created 8 distinct posts: 6 Pinterest pins (2 tips list pins, 4 scene pins) and 2 vertical video stories (1 botanical art, 1 scene-table). Highlighted all 3 active products, emphasizing Longest Night ahead of December 21 and Evergreen & Candlelight ahead of Christmas. Covered key angles: friend helping with printing, memory card preservation, Christmas table memorial, and solstice candle service rituals. Used real search terms from SEO Scout autocomplete without repeating any prohibited headlines.
 
 ## For the SEO Scout
-What are the top 'first new year without them' search phrases and volumes for early January content?,Which specific queries do hospices and churches use in late December for secular grief service planning?
+What are the early search volume indicators for 'first new year without them' and memorial resolutions for late December/January? Could you scan search volume for 'celebration of life bookmark templates' to test interest for early 2027?
