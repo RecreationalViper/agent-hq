@@ -1,5 +1,10 @@
 {
  "handledRuns": {
+  "49891616605": {
+   "at": "2026-12-16T22:46:15.770Z",
+   "workflow": "Gmail Junk Sweeper + Customer Care",
+   "category": "missing-secret"
+  },
   "49721531068": {
    "at": "2026-12-16T15:30:45.767Z",
    "workflow": "Gmail Junk Sweeper + Customer Care",
@@ -179,10 +184,10 @@
    "last": "2026-12-16T15:24:11.294Z"
   },
   "412432301:missing-secret": {
-   "count": 7,
+   "count": 8,
    "issue": 55,
    "at": "2026-12-09T00:19:21.035Z",
-   "last": "2026-12-16T15:30:45.767Z"
+   "last": "2026-12-16T22:46:15.770Z"
   },
   "411677833:flaky": {
    "count": 1,
@@ -204,15 +209,15 @@
   "411181614:code-bug": 60
  },
  "aiCalls": {
-  "2026-12": 29
+  "2026-12": 30
  },
  "stats": {
-  "failures": 29,
+  "failures": 30,
   "merged": 0,
   "delegated": 8,
   "hired": 4
  },
  "heartbeatSeen": {},
- "heartbeatAt": "2026-12-16T15:30:56.436Z",
- "lastRun": "2026-12-16T15:31:01.992Z"
+ "heartbeatAt": "2026-12-16T22:46:25.619Z",
+ "lastRun": "2026-12-16T22:46:30.992Z"
 }
