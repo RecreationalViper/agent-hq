@@ -1,5 +1,18 @@
 {
   "covered": [
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+    "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+    "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "https://vercel.com/changelog/raven-1-now-available-on-ai-gateway-for-free",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://github.com/lymvista/DeskDive",
+    "https://arxiv.org/abs/2612.25069v1",
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
     "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
     "https://openai.com/index/meet-skydive",
     "https://api-docs.deepseek.com/zh-cn/updates/",
@@ -372,6 +385,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-15",
-  "lastNotion": "2026-12-15"
+  "lastRun": "2026-12-16",
+  "lastNotion": "2026-12-16"
 }
