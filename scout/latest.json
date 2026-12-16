@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T08:43:52.533Z",
+  "generatedAt": "2026-12-16T19:33:04.902Z",
   "date": "2026-12-16",
   "token": true,
   "searches": {
@@ -9,212 +9,174 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 24,
+  "apiCalls": 28,
   "rateRemaining": 6,
-  "newItems": 7,
+  "newItems": 5,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "KnowifyLab/Understand-Anything",
-      "url": "https://github.com/KnowifyLab/Understand-Anything",
-      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-      "stars": 96622,
-      "forks": 8211,
-      "language": "TypeScript",
+      "name": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "stars": 1232,
+      "forks": 80,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-16T07:41:41Z",
-      "category": "skills",
-      "score": 86,
-      "tier": "adopt",
+      "pushedAt": "2026-12-16T13:44:46Z",
+      "category": "enhancement",
+      "score": 58,
+      "tier": "watch",
       "reasons": [
-        "96,622 stars",
+        "1,232 stars",
         "updated this week",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
+        "MIT license"
       ],
       "flags": [],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "doorlessai/stickman-video-director",
-      "url": "https://github.com/doorlessai/stickman-video-director",
-      "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-      "stars": 12019,
-      "forks": 1988,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-16T04:54:24Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "adopt",
-      "reasons": [
-        "12,019 stars",
-        "updated this week",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
-  "watched": [],
-  "newborn": [
-    {
-      "name": "Intelfy-Co/virality-skills",
-      "url": "https://github.com/Intelfy-Co/virality-skills",
-      "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-      "stars": 555,
-      "forks": 37,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-14T04:13:10Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "555 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 5 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 \\| Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "stars": 814,
-      "forks": 106,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-15T17:30:56Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "814 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 4 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "ssesweb/local-mcp",
-      "url": "https://github.com/ssesweb/local-mcp",
-      "description": "LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling",
-      "stars": 321,
-      "forks": 44,
-      "language": "JavaScript",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-16T08:32:48Z",
-      "category": "skills",
-      "score": 73,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "321 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "new repo, 13 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": true,
+      "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
+  "watched": [
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26168,
+      "forks": 2164,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-16T18:55:25Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
+        "26,168 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26168,
+      "forks": 2164,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-16T18:55:25Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/bigquery-search/SKILL.md",
+        "26,168 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/bigquery-search/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26168,
+      "forks": 2164,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-16T18:55:25Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/cloud-monitoring-metric-anomaly/SKILL.md",
+        "26,168 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/cloud-monitoring-metric-anomaly/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26168,
+      "forks": 2164,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-16T18:55:25Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "adopt",
+      "reasons": [
+        "4 more new skill file(s) in this repo",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
+    }
+  ],
+  "newborn": [],
   "byCategory": {
-    "skills": [
+    "skills": [],
+    "enhancement": [
       {
-        "name": "KnowifyLab/Understand-Anything",
-        "url": "https://github.com/KnowifyLab/Understand-Anything",
-        "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-        "stars": 96622,
-        "forks": 8211,
-        "language": "TypeScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-16T07:41:41Z",
-        "category": "skills",
-        "score": 86,
-        "tier": "adopt",
-        "reasons": [
-          "96,622 stars",
-          "updated this week",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
-        ],
-        "flags": [],
-        "skillFiles": true,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "doorlessai/stickman-video-director",
-        "url": "https://github.com/doorlessai/stickman-video-director",
-        "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-        "stars": 12019,
-        "forks": 1988,
+        "name": "mikutyan4/P-Accept",
+        "url": "https://github.com/mikutyan4/P-Accept",
+        "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+        "stars": 1232,
+        "forks": 80,
         "language": "Python",
         "license": "MIT",
-        "pushedAt": "2026-12-16T04:54:24Z",
-        "category": "skills",
-        "score": 82,
-        "tier": "adopt",
+        "pushedAt": "2026-12-16T13:44:46Z",
+        "category": "enhancement",
+        "score": 58,
+        "tier": "watch",
         "reasons": [
-          "12,019 stars",
+          "1,232 stars",
           "updated this week",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
+          "MIT license"
         ],
         "flags": [],
-        "skillFiles": true,
+        "skillFiles": null,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
     ],
-    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
@@ -242,13 +204,6 @@
       "first": "2026-11-06"
     },
     {
-      "name": "google/skills",
-      "score": 94,
-      "tier": "adopt",
-      "category": "skills",
-      "first": "2026-11-06"
-    },
-    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -261,10 +216,17 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
+    },
+    {
+      "name": "agentes-chat/agentes-chat",
+      "score": 90,
+      "tier": "watch",
+      "category": "skills",
+      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 7
   }
 }
