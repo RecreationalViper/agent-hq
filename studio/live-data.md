@@ -1,195 +1,195 @@
-# Live data (2026-12-15)
+# Live data (2026-12-16)
 
 Collected minutes before this run from free public sources. These numbers are real; quote them, and don't invent others.
 
 ## Google Trends: what's spiking in search right now, worldwide
 Searches spiking in the last 24h per country (approx. searches). Pick out movies, shows, anime, games, actors and music.
-- **United States:** canada (200+; "Brazil, Canada, Mexico to Form Group to Counter Trump Influence") · 2027 footwear predictions amal clooney (200+; "Put Down the Black Shoes—Amal Clooney Just Wore the Heel Colour That Looks Chic With All D") · us housing market mortgage rates (5000+; "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief") · al-hazem vs al qadsiah (1000+; "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head") · world chess (2000+; "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion") · colin farrell (500+; "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (") · las vegas raiders football (500+; "Bills 40-37 Packers (Dec 13, 2026) Final Score") · travel (1000+; "US warns Americans traveling to this Caribbean island due to crime") · minnesota (500+; "Trump administration cuts off disaster aid to Minnesota") · devin cochran (1000+; "Another Lions OL likely out for season; Giovanni Manu's window to open")
-- **United Kingdom:** 2027 footwear predictions amal clooney (100+; "Put Down the Black Shoes—Amal Clooney Just Wore the Heel Colour That Looks Chic With All D") · al-hazem vs al qadsiah (200+; "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head") · kevin o'leary (100+; "Kevin O'Leary tells Americans earning $140,000 to expect a two-bedroom home, not a 3,500-s") · eastenders denise fox alternative reality (500+; "EastEnders airs tragic alternative reality for Denise Fox and shock unannounced return in ") · daryl gurney (100+; "Daryl Gurney vs Andras Borbely — 2027 World Championship") · aldi cheese caterpillar (200+; "Aldi transforms Cuthbert the Caterpillar into a Christmas cheeseboard") · lemme (100+; "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Dea") · milos kerkez (100+; "Kerkez defends his poor Liverpool assists return") · rangers v hearts team news (100+; "Rangers vs Hearts injury news: 9 out and 6 doubts but both managers hopeful on several at ") · uk pension rise data discrepancy (1000+; "UK state pension may be too low due to pay data errors")
-- **Canada:** recalled chicken nuggets canada (2000+; "Recall: Chicken nuggets, strips and burgers recalled across Canada") · prison escape (100+; "Manhunt underway for partner of convicted murderer who escaped prison in her daughter's cl") · king movie (100+; "Shah Rukh Khan Unveils Action Packed Trailer for ‘King’") · bucky irving (200+; "Buccaneers' Bucky Irving hints at retirement in cryptic Instagram posts") · 15 décembre (100+; "Horoscope du jour: 15 décembre 2026") · copa del rey (100+; "Ibai Gómez: "Puedo estar loco, pero creo realmente que podemos eliminar al Barcelona"") · chess (1000+; "Javokhir Sindarov is the world chess champion. Now bring on Magnus Carlsen | Bryan Armen G") · pedestrian (100+; "Hit-and-run driver sends one person to hospital in downtown Barrie collision") · emergency management agency (100+; "Judge again orders Trump administration to remove immigration enforcement rules from FEMA ") · hermes toronto (200+; "Car smashes through Hermès boutique in Yorkville")
-- **Japan:** 砂川リチャード (500+; "「奥さんめちゃくちゃ美しいな」巨人・リチャードと元アイドル妻の幸せいっぱい結婚式、披露宴に大反響「ＨＫＴのメンバーも来てくれて・・・」ＳＮＳ「こんな日が来るなんて」「すごく愛されて") · 島田裕巳 (100+; "麻生太郎の姪だけ皇族費が倍増…小林よしのり×島田裕巳｢藤原氏の末裔を名乗る一族と皇室の近すぎる関係｣") · 小野田大臣 (5000+; "小野田大臣、真顔で95秒フリーズ？ 記者の持論に「何度も言いますけど、要望の場ではございません」と一蹴（ABEMA TIMES）") · ドリスピ (200+; "バンダイナムコ「ドリスピ」サービス終了を発表 来年2月 約13年の歴史に幕（スポニチアネックス）") · ゴジラ 入場 特典 第 二 弾 (100+; "『ゴジラ-0.0』入場者特典第2弾はゴジラVSキングギドラ 白組描き下ろしのアートボード（オリコン）") · 萩本欽一 (100+; "萩本欽一 自身の葬儀で弔辞を読む人物を指名 「今のところ」と名を挙げたファミリーメンバーとは？（スポニチアネックス）") · ふたご座流星群 今日 (500+; "星にお願いし放題 ふたご座流星群 北の夜空に瞬く光 ひときわ明るい火球も 北海道") · ミニロト 当選番号 (5000+; "第1417回ミニロトの当選番号、抽選結果（2026年12月15日）") · kingレイナ (500+; "元RIZIN・KINGレイナ、まさかの相手に対戦要求 ネット期待「かなり見たい」「煽り上手いな」（ENCOUNT）") · 就職活動 (200+; "就活日程3カ月前倒し、競争激化に懸念 サンマルク「歯止めきかず」")
-- **South Korea:** 리사 (200+; "리사, 성적 모욕·허위 주장에 법적 대응 예고 "책임 물을 것"") · 재판 (200+; "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소‥이상직 신청 철회") · 전청조 (200+; "전청조 10개월 추가 실형·남현희 11억 승소…3년 만에 TV 소환된 사기극") · 김도현 (200+; "연극 ‘슛 더 크로우’ 국내 초연…임하룡·박지일·김도현·최재웅 등 캐스팅") · 김희애 (200+; "김희애, 119억원에 산 주차장에 빌딩 올렸더니…추정 시세 500억원") · ppi (200+; "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%") · 유럽 (1000+; "유럽도 뚫는 테슬라 FSD…국토부 규제 명분 '흔들'에 현대차 비상") · 이마트 트레이더스 (200+; "이마트 트레이더스 의정부점, 나흘간 10만명 방문…광역상권 공략 통했다") · 내일 날씨 (200000+; "강원 산간 적설 1.5m...고립에 시설물 붕괴 위험") · 강제 징수 (1000+; "[단독] 참깨왕, 체납 중에도 협회 만들어 광폭 행보‥유관기관은 '화환'")
-- **Brazil:** grêmio novorizontino (200+; "Novorizontino contrata o atacante Carlos Eduardo, ex-Mirassol e Palmeiras") · resultado do dia de hoje (100+; "G1 | Loterias - Dia de Sorte 1372") · zagueiro (200+; "Pec revela encontro com zagueiro do Inter após grave lesão e desabafa: "Tive crise de ansi") · corrida tardezinha (200+; "Inscrições para 6 etapas da Corrida Tardezinha 2027 abrem-se nesta semana") · boeing 787 (500+; "Plane Collision at JFK Airport Leaves at Least 3 Injured") · irmao do cantor bruno morreu (10000+; "Morre irmão do cantor Bruno, da dupla com Marrone") · vitinho botafogo (200+; "Botafogo projeta interesse de outros clubes e não deve se opor à saída de Vitinho") · isabel teixeira (1000+; "Após descobrir que é pai de Brigitte, Ademir vai tirar satisfações com Pilar em Quem Ama C") · al hazm x al quadisiya (2000+; "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head") · dana white (200+; "UFC reportedly exploring card on US Navy ship as Dana White teases huge event in 2027")
-- **Mexico:** al qadsiah (200+; "Al Hazem vs Al-Qadisiya goals prediction: about 3.2 goals expected") · megacable (500+; "Explora Megacable adquisiciones en 2027 tras su fibra") · disney (200+; "How Disney Lost James Cameron and What That Means for the ‘Avatar’ Sequels | Exclusive") · el bebeto (500+; "Quién es El Bebeto: Atacan a balazos el autobús del cantante en Puebla") · al-hazm - al qadisiya (5000+; "Julián Quiñones madruga con golazo en la Saudi Pro League y rompe su mala racha: Resumen A") · david faitelson (200+; "¡Qué bueno que el duopolio no tuvo juegos de vuelta! - Balance de la jornada") · metro (100+; "8 hospitalized after Metro bus slams into power pole in Los Angeles") · comercio (500+; "Carney adelanta que Canadá negociará un acuerdo de libre comercio con Brasil") · inteligencia artificial (200+; "El Papa: que la política desarme la tecnología para servir a la paz") · martes de frescura walmart (200+; "Oficial | Las mejores OFERTAS en frutas y verduras del Martes de Frescura de Walmart HOY 1")
-- **Philippines:** dle results 2026 (1000+; "H-O Passers: November and December 2026 Dentist Board Exam Results") · malampaya fund graft verdict napoles (200+; "Malampaya fund scam case: Napoles, 8 others found guilty") · lotto result (500+; "Super Lotto 6/49 Results for December 15, 2026 | Lotto Results | GMA News Online") · 6/58 lotto result (2000+; "Ultra Lotto 6/58 Results for December 15, 2026 | Lotto Results | GMA News Online") · kim jong-hyeon dating rumors confirmed (200+; "Former NU'EST member Kim Jong-hyeon confirms romance with Lee Hyun-joo, denies living toge") · gcash (500+; "How to Use Mastercard Pay Local with GCash") · toby tiangco (200+; "Tiangco Reveals Receiving P5-M Checks After Voting to Impeach VP Sara Duterte") · thunderbolts (100+; "These 2 MCU Movies Are Being Rewatched the Most as Fans Prepare for Avengers: Doomsday") · gratuity pay for government employees (10000+; "Marcos OKs year-end incentives for gov't workers, COS, JO personnel") · simbang gabi schedule (200+; "Holiday Mass schedules 2026: Simbang Gabi, Christmas, New Year Masses at malls")
-- **India:** ഗൗതം ഗംഭീര് (500+; "ബിസിസിഐ ‘വിലക്ക്’ ആരാധകർക്ക് ബാധകമല്ലല്ലോ! ‘ഗോ ബാക്, ഗംഭീർ’ മുദ്രാവാദ്യം, നിർത്താതെ കൂക്കു") · liam livingstone (500+; "Liam Livingstone set to snub CSK IPL deal for PSL: reports") · magistrate (200+; "Supreme Court Grills Magistrate For Denying Bail In Defiance Of Its Order") · माइकल ब्रेसवेल (2000+; "आईपीएल छोड़कर पाकिस्तान सुपर लीग में क्यों जा रहे हैं दुनिया के बड़े खिलाड़ी?") · ದಕ್ಷಿಣ ಕನ್ನಡ (200+; "ದಕ್ಷಿಣ ಕನ್ನಡ ಹೆಸರು ಬದಲಾವಣೆ: ‘ಮಂಗಳೂರು ಜಿಲ್ಲೆ’ ಹೆಸರಿಗೆ 128 ಜನ ಬೆಂಬಲ, ಸರ್ಕಾರದ ಅಂಗಳಕ್ಕೆ ಪ್ರಸ್ತ") · वाराणसी (500+; "'सपा सरकार में तुष्टिकरण की पराकाष्ठा थी...', अमित शाह ने अखिलेश यादव पर साधा निशाना") · अनिल कपूर (200+; "शाहरुख खान की 'किंग' में अनिल कपूर का दिखा खूंखार अंदाज, लुक ने खींचा ध्यान, फैंस हुए फिदा") · ananya pandey (200+; "'So Many Virtues In Bae I Wish I Possessed'") · al-hazem vs al qadsiah (2000+; "Al Hazem vs Al-Qadisiya Odds: 1X2 (6.65 / 5.13 / 1.34), Asian Handicap & Over/Under | Saud") · chanmari fc vs gokulam kerala fc standings (1000+; "NUSC face Sreenidi Deccan in IFL top-table clash; Chanmari host Gokulam")
+- **United States:** pluribus (200+; "Apple TV's 9-Episode Sci-Fi Series Is Still Undefeated in Worldbuilding") · jake paul (200+; "Jake Paul offers to forfeit entire fight purse and retire from boxing if Cedric Doumbe bea") · fitness (1000+; "Trainer Talks: Peloton’s Jess Sims on Having a Coach, Staying Consistent & Keeping Fitness") · nvidia jensen huang (5000+; "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns") · cole hutson (500+; "Cole Hutson nets goal for Capitals") · esquire (1000+; "The best last-minute Christmas gifts that'll still arrive on time — and still feel thought") · kevin hart (200+; "Dwayne Johnson was left in tears after Kevin Hart crashed his interview") · black panther (200+; "Letitia Wright had plenty to say about the massive scale of 'Avengers: Doomsday'") · jarred shaw (500+; "Dallas basketball player returns to mother's embrace after 19 months in Indonesian prison") · disney hulu hallmark streaming deal (500+; "Hallmark Movies Coming to Disney+ and Hulu, Starting With Holiday Titles")
+- **United Kingdom:** david beckham man utd takeover (200+; "What next for the Glazers at Man United? Will they sell amid relegation battle or wait unt") · darts results (5000+; "Jonny Clayton dumped out of World Darts Championship by Joe Hunt - as it happened") · cormoran strike (1000+; "Who is Mark Wildish? Strike pays tribute to cast member who died aged 53") · trail blazers vs nuggets (200+; "New $25 Polymarket promo code “CUSE” launched for Nuggets-Trail Blazers NBA") · william hill (200+; "William Hill Sign-Up Offer | Bet £10 Get £40 in Free Bets + EVS Epic Boost for any Luke to") · tesla (200+; "Tesla's self-driving system approved for whole of EU") · infinity vision (100+; "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide") · perijove covid symptoms (500+; "What is Covid-19 variant perijove? World Health Organisation monitoring latest strain") · ipl auction 2027 (500+; "Nahid Rana, Taskin Ahmed, Hasan Mahmud make late entry into IPL auction shortlist") · cavaliers vs spurs (1000+; "Game Preview: San Antonio Spurs at Cleveland Cavaliers")
+- **Canada:** demar derozan (100+; "Stephen Curry passes DeMar DeRozan in scoring") · 明天的天氣 (100+; "首波冷氣團要來了？鄭明典曬圖揭「冷空氣南衝」關鍵：低溫仍有變數") · esquire (500+; "This Huge $500 Godzilla Lego Set Is Honestly So Worth It") · nick suzuki (200+; "Suzuki Guides Slafkovsky Through Scoring Slumps in Montreal") · damian lillard (100+; "Report: Blazers' Lillard under review by NBA over possibility of new blood clot") · jensen huang nvidia (2000+; "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns") · alexander ovechkin (500+; "Washington Wizards to honor Alex Ovechkin with 'Wizard of Gr8ness Night'") · lotto max draw (100+; "$20 million lottery jackpot won in this part of Canada") · jamal murray (200+; "New NBA Trade Rumors on Jamal Murray, Nuggets Having Only '1 Untouchable' at Deadline") · virus (100+; "Tremont man dies just over a year after being infected by tick-borne illness")
+- **Japan:** anan (100+; "【From Editors】祝・10周年を迎えた4人組ゲーム実況グループ・ナポリの男たち。撮影舞台裏をお届けします！") · gre4n boyz マタウタイタイ (100+; "GRe4N BOYZ「愛唄」再録Ver.ミュージックビデオ公開、ガラス越しに別れを告げる男女の半生描く（音楽ナタリー）") · 大統領 (500+; "米中首脳会談でトランプ氏「台湾の指導者の考えや行動を支持しない」、習主席に理解示す…新華社報道（読売新聞オンライン）") · 職員 (200+; "山形・鶴岡、職員給与引き上げ見送りへ 財政難で 労組は反発（毎日新聞）") · イマネ・ケリフ (100+; "五輪”性別騒動“の女子ボクサー、ボコボコKO勝利！「これは残酷だ」プロ戦で元フランス王者を圧倒（イーファイト）") · 重岡大毅 (1000+; "元WEST.メンバー3人がFC発足発表 重岡大毅、桐山照史、中間淳太…（オリコン）") · 星乃珈琲店 (2000+; "星乃珈琲店の炎上に「私も嫌な思いをした」の声が続々…一方でコメダ珈琲店に称賛が集まった《令和の残酷な構造》") · 利率 (200+; "美債殖利率時隔兩年再度倒掛，歷史上每次倒掛之後發生了什麼事？") · u18日清食品リーグ バスケットボール競技大会 (100+; "福田佳也「一つでも多く勝つことに集中したい」山梨学院（山梨県）") · バウンティラッシュ (2000+; "バンダイナムコENT、『ONE PIECE バウンティラッシュ』で超レジェンダリーキャラ 「神の騎士団 軍子宮」が12月16日14時より登場")
+- **South Korea:** 변호사 (100+; "‘변호사 대신 AI에 도움’ … 대형 보험사 상대 소송서 이겼다") · 두산 베어스 (200+; "대형 FA 수혈 기회 놓친 두산의 레벨업 위한 선결과제…‘30홈런 거포’ 양석환 부활") · 평택시 (500+; "칠곡군, ‘2026 후원자 감사의 날’ 개최…후원자 12명 수상") · 임영웅 (200+; "시흥시 "별빛웅바라기 영웅시대, 후원금 300만원 기부"") · 최동원 (100+; "AI로 복원한 최동원 “마, 함 해보입시더”") · 노희경 (200+; "송혜교·공유 오작교, 알고보니 최민식 오른팔..이해우, '카지노'→'천천히 강렬하게' 활약") · 랜섬웨어 (100+; "[단독] ‘랜섬웨어 피해’ 본죽…임직원 이름·연락처·주소도 털렸다") · 아시아나항공 (2000+; "아시아나 기내에 울려 퍼진 작별 인사…“승무원님 우시네요” [현장영상]") · 대한민국의 합동참모의장 (100+) · 은마아파트 (2000+; "강남구 "은마아파트 이주기간 10개월…내년 5월부터 시작"")
+- **Brazil:** carlos alberto sbt (5000+; "Outro Canal: SBT dispensa todo o elenco de 'A Praça É Nossa', exceto humorista que é jurad") · alos3 (100+; "Allos anuncia R$ 438 milhões em dividendos com três chances de garantir os pagamentos") · gov (5000+; "VÍDEO: Trump tenta encerrar reunião do G20, mas Lula pede a palavra") · rauls elenco (200+; "Do Coral das Quebradas a ‘Rauls’ na Netflix: MC Chaverin chega às telas como Lukinha") · pe de meia (500+; "Governo propõe retirar R$ 1 bilhão do Farmácia Popular em projeto do Orçamento de 2027") · kling 4.5 (100+; "Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effectiv") · donovan mitchell (100+; "Donovan Mitchell to Brooklyn Nets Floated By NBA Insider: 5 That Could Pursue Trade, Inclu") · trail blazers x nuggets (2000+; "theScore Bet Promo Code RUSSELL: Get $1,000 Bonus for Nuggets-Trail Blazers") · victor wembanyama (500+; "Wembanyama's late-scoring magic steers Spurs past Cavaliers") · tobias harris (100+; "Tobias Harris may trigger a lineup shakeup Spurs fans have been waiting for")
+- **Mexico:** jorge ruvalcaba (100+; "Toluca busca a exjugador de Pumas como refuerzo para el Clausura 2027") · dune (1000+; "Dune: Part Three First Reviews: Epic in Scope, Visually Stunning, and Packed with Spectacu") · avengers secret wars (100+; "Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIV") · lmp (200+; "Tomateros viene de atrás en Culiacán para vencer a Águilas") · demar derozan (200+; "Stephen Curry passes DeMar DeRozan in scoring") · gran cochisse fallecimiento (500+; "Muere Gran Cochisse a los 74 años, tricampeón mundial y maestro de lucha libre en Guadalaj") · nikola jokić (200+; "Sources--Jokic is Nuggets' only untouchable in trade talks") · deni avdija (200+; "Dylan Harper (ankle) downgraded to out Tuesday") · evander (200+; "¿Evander a Rayados? El nuevo objetivo de Monterrey y el otro interesado dentro de México") · ja morant (200+; "Two Chilean men plead guilty to burglary of Burrow, Morant homes")
+- **Philippines:** vista land (100+; "Vista Land makes last-minute bond payment, barely beating cutoff") · sidy cissoko (100+; "Smash Sidy Cissoko’s 3-Point Prop Tonight") · aaron gordon (200+; "Kings Have Registered Interest In Aaron Gordon") · demar derozan (500+; "Stephen Curry passes DeMar DeRozan in scoring") · nikola jokić (500+; "Sources--Jokic is Nuggets' only untouchable in trade talks") · steam replay 2026 (200+; "Steam Replay returns to shame us with the number of hours we spent in idle and incremental") · ja morant (200+; "Two Chilean men plead guilty to burglary of Burrow, Morant homes") · toumani camara (200+; "Trail Blazers' Toumani Camara: Good to go Tuesday") · damian lillard (500+; "Trail Blazers' Damian Lillard says he doesn't have blood clot") · domantas sabonis (200+; "Kings and Mavericks Agreed to a Trade Ahead of Domantas Sabonis Move")
+- **India:** કેરેટ (1000+; "સોનું 176 રૂપિયા વધીને 1.26 લાખ રૂપિયા પર પહોંચ્યું: ચાંદી 281 રૂપિયા ઘટીને 1.48 લાખ રૂપિય") · jio (1000+; "Jio launches Smart School programme to drive affordable technology adoption") · పోలవరం (200+; "జంట సొరంగాలకు ఇరువైపులా దెబ్బతిన్న లైనింగ్‌") · india vs sri lanka (dec 16, 2026) international cricket council pre match breakdown and analysis (200+; "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri") · आदिवासी (2000+; "विधानसभा प्रदर्शन में इंटेलिजेंस चीफ अमित कुमार समेत कई पुलिस अधिकारी घायल, दो दर्जन जवानो") · చీర (200+; "Kids Dress:అమ్మాయిల కోసం లేటెస్ట్ ఇండోవెస్టర్న్ డ్రెస్ కలెక్షన్") · jiohotstar (10000+; "Latest Malayalam, Tamil, Telugu, Kannada OTT releases of the week: Aakasamlo Oka Tara to O") · jio hotstar (2000+; "Latest OTT releases (December 14-December 20): 22 new movies and TV shows on Netflix, Prim") · హ్యాకర్ (200+; "Cyberattack: 31 నిమిషాల్లోనే హ్యాకింగ్‌.. అతిపెద్ద సూపర్‌మార్కెట్‌ ఖాళీ..") · विधान भवन नागपूर (200+; "नागपुर में बनेगा नया विधान भवन, आज शाम 4.30 बजे CM फडणवीस करेंगे भूमिपूजन; क्या होगा पुरान")
 
 ## Wikipedia: most-read articles yesterday (what people are curious about)
-Date: 2026/12/14. Pick out the movies, shows, anime, games and actors.
-- Lee Majors: 385,034 views
-- Killing of JonBenét Ramsey: 275,118 views
-- Avengers: Doomsday: 193,043 views
-- .xxx: 164,874 views
-- Deen Castronovo: 162,964 views
-- The Lord of the Rings: The Hunt for Gollum: 130,078 views
-- Dick Van Dyke: 119,991 views
-- Killing of Jacky Jie Cai Liang: 119,127 views
-- G20: 107,176 views
-- Paul Martin: 105,055 views
-- Patsy Ramsey: 86,761 views
-- Ramayana (2026 film): 84,349 views
-- John Bennett Ramsey: 83,376 views
-- Eetha: 81,542 views
-- Dario Amodei: 80,885 views
-- Farrah Fawcett: 75,179 views
-- Ansel Adams: 67,748 views
-- Dune: Part Three: 67,225 views
-- Gadi Eisenkot: 67,059 views
-- Eamonn Holmes: 65,065 views
-- Nithya Raman: 60,579 views
-- Jeff Bezos: 59,370 views
-- Karen Velez: 57,776 views
-- Anna's Archive: 55,225 views
-- 2027 PDC World Darts Championship: 54,763 views
-- XXX: 54,384 views
-- Slayyyter: 53,453 views
-- Justin Timberlake: 51,205 views
-- Grand Theft Auto VI: 50,742 views
-- 2026 G20 Miami summit: 50,405 views
-- .xyz: 49,559 views
-- Journey (band): 49,338 views
-- Josh Allen: 48,139 views
-- Elizabeth Holmes: 47,796 views
-- TamilRockers: 46,598 views
-- Bigg Boss (Hindi TV series) season 20: 45,680 views
-- ChatGPT: 45,489 views
-- Maatrubhumi: May War Rest in Peace: 44,631 views
-- Lindsay Wagner: 44,449 views
-- Cameron Diaz: 43,882 views
-- Jake Lang: 42,396 views
-- Benjamin Netanyahu: 40,869 views
-- You Can See Everything: 39,854 views
-- Ujjwal Nikam: 39,385 views
-- The Gilded Age (TV series): 38,814 views
-- Macaulay Culkin: 38,746 views
-- Anya Taylor-Joy: 37,949 views
-- Kelsey Grammer: 37,193 views
-- 2026 Milwaukee Islamic Dawa Center shooting: 37,048 views
-- 2026 Barič explosions: 37,030 views
+Date: 2026/12/15. Pick out the movies, shows, anime, games and actors.
+- Avengers: Doomsday: 595,017 views
+- Killing of JonBenét Ramsey: 238,596 views
+- .xxx: 175,968 views
+- The Lord of the Rings: The Hunt for Gollum: 140,450 views
+- Killing of Jacky Jie Cai Liang: 133,012 views
+- Jeff Bezos: 124,754 views
+- Lee Majors: 121,015 views
+- G20: 114,516 views
+- King (2026 film): 108,216 views
+- Dune: Part Three: 106,709 views
+- Raoni Metuktire: 85,061 views
+- .xyz: 82,752 views
+- Warren Buffett: 81,524 views
+- Patsy Ramsey: 74,624 views
+- Ramayana (2026 film): 73,536 views
+- John Bennett Ramsey: 70,960 views
+- 2027 PDC World Darts Championship: 68,057 views
+- Anya Taylor-Joy: 66,902 views
+- Ansel Adams: 66,716 views
+- Eetha: 61,520 views
+- 2026 Milwaukee mosque shooting: 57,969 views
+- Avengers: Secret Wars: 53,871 views
+- 2026 G20 Miami summit: 53,767 views
+- XXX (film series): 52,131 views
+- Dick Van Dyke: 51,029 views
+- Killing of Alex Pretti: 49,919 views
+- XXX (2002 film): 49,442 views
+- Deen Castronovo: 49,198 views
+- Justin Timberlake: 47,843 views
+- Bigg Boss (Hindi TV series) season 20: 46,386 views
+- Jamie O'Hara (footballer): 46,044 views
+- Anna's Archive: 44,399 views
+- Zendaya: 42,999 views
+- ChatGPT: 42,621 views
+- Ian McKellen: 42,154 views
+- Earth's inner core: 41,737 views
+- Dune (2021 film): 41,492 views
+- Lip plate: 40,604 views
+- Grand Theft Auto VI: 40,125 views
+- Elizabeth Holmes: 39,437 views
+- Dario Amodei: 39,298 views
+- Trevor Lawrence: 38,327 views
+- Sandy Hook Elementary School shooting: 38,316 views
+- XXX (video game): 37,905 views
+- Mason Rudolph (American football): 37,316 views
+- YouTube: 37,266 views
+- Florence Pugh: 36,958 views
+- Dune: Part Two: 36,956 views
+- Werwulf: 36,025 views
+- Maatrubhumi: May War Rest in Peace: 35,993 views
 
 ## AniList: trending anime right now
-- [Overgeared](https://anilist.co/anime/212888) · trending score 286 · 90,246 fans · 80% · FINISHED
-- [Nia Liston: The Merciless Maiden](https://anilist.co/anime/206949) · trending score 252 · 37,395 fans · 74% · RELEASING · ep 12 airs 2026-12-22
-- [ONE PIECE](https://anilist.co/anime/21) · trending score 150 · 777,903 fans · 87% · RELEASING · ep 1181 airs 2027-01-03
-- [The Cold Sato-san is Only Sweet to Me](https://anilist.co/anime/209502) · trending score 146 · 27,207 fans · 65% · RELEASING · ep 12 airs 2026-12-22
-- [Hello, I am a Witch and my Crush Wants me to Make a Love Potion!](https://anilist.co/anime/207191) · trending score 129 · 40,300 fans · 76% · RELEASING · ep 12 airs 2026-12-21
-- [Black Clover Season 2](https://anilist.co/anime/195604) · trending score 111 · 120,589 fans · 88% · RELEASING · ep 12 airs 2026-12-19
-- [Black Clover](https://anilist.co/anime/97940) · trending score 92 · 613,760 fans · 79% · FINISHED
-- [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) · trending score 91 · 123,964 fans · 85% · RELEASING · ep 12 airs 2026-12-18
-- [So What's Wrong with Getting Reborn as a Goblin?](https://anilist.co/anime/209219) · trending score 89 · 27,374 fans · 64% · RELEASING · ep 12 airs 2026-12-21
-- [Full Clearing Another World under a Goddess with Zero Believers](https://anilist.co/anime/205896) · trending score 80 · 30,155 fans · 65% · RELEASING · ep 11 airs 2026-12-20
-- [Even the Student Council Has Its Holes!](https://anilist.co/anime/191656) · trending score 78 · 65,121 fans · 75% · RELEASING · ep 11 airs 2026-12-19
-- [As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World Season 3](https://anilist.co/anime/185756) · trending score 74 · 34,719 fans · 71% · FINISHED
-- [Fool Night](https://anilist.co/anime/213457) · trending score 72 · 58,731 fans · 82% · FINISHED
-- [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://anilist.co/anime/186541) · trending score 66 · 36,218 fans · 68% · RELEASING · ep 12 airs 2026-12-20
-- [PSYREN](https://anilist.co/anime/204011) · trending score 65 · 27,050 fans · 69% · RELEASING · ep 9 airs 2026-12-21
+- [The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life](https://anilist.co/anime/207329) · trending score 277 · 62,527 fans · 73% · RELEASING · ep 12 airs 2026-12-22
+- [Overgeared](https://anilist.co/anime/212888) · trending score 225 · 90,246 fans · 80% · FINISHED
+- [ONE PIECE](https://anilist.co/anime/21) · trending score 161 · 777,903 fans · 87% · RELEASING · ep 1181 airs 2027-01-03
+- [Nia Liston: The Merciless Maiden](https://anilist.co/anime/206949) · trending score 127 · 37,395 fans · 74% · RELEASING · ep 12 airs 2026-12-22
+- [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) · trending score 85 · 123,964 fans · 85% · RELEASING · ep 12 airs 2026-12-18
+- [Black Clover Season 2](https://anilist.co/anime/195604) · trending score 81 · 120,589 fans · 88% · RELEASING · ep 12 airs 2026-12-19
+- [Even the Student Council Has Its Holes!](https://anilist.co/anime/191656) · trending score 79 · 65,121 fans · 75% · RELEASING · ep 11 airs 2026-12-19
+- [The Cold Sato-san is Only Sweet to Me](https://anilist.co/anime/209502) · trending score 79 · 27,207 fans · 65% · RELEASING · ep 12 airs 2026-12-22
+- [Fool Night](https://anilist.co/anime/213457) · trending score 75 · 58,731 fans · 82% · FINISHED
+- [Hello, I am a Witch and my Crush Wants me to Make a Love Potion!](https://anilist.co/anime/207191) · trending score 72 · 40,300 fans · 76% · RELEASING · ep 12 airs 2026-12-21
+- [Black Clover](https://anilist.co/anime/97940) · trending score 66 · 613,760 fans · 79% · FINISHED
+- [Firefly Wedding](https://anilist.co/anime/205909) · trending score 66 · 68,654 fans · 77% · RELEASING · ep 11 airs 2026-12-18
+- [Bleach](https://anilist.co/anime/269) · trending score 53 · 544,256 fans · 79% · FINISHED
+- [Blue Box Season 2](https://anilist.co/anime/189123) · trending score 51 · 58,159 fans · 83% · RELEASING · ep 11 airs 2026-12-20
+- [Chitose Is in the Ramune Bottle 2nd Cour](https://anilist.co/anime/198727) · trending score 50 · 18,926 fans · 78% · RELEASING · ep 11 airs 2026-12-22
 
 ## Steam: top sellers and new releases (US)
-- Top sellers: Steam Frame, Steam Frame, Steam Machine, Steam Machine, Defilade, Steam Deck, Steam Deck, Steam Controller, Dirt Town, Witchfire
-- New releases: Pave The Universe, 10 calls, UNIT 42: Adrift in Space, Sandcastle, Last Call Market, TCG Football Card Shop Simulator, Orson, P.I.: Midnight at the Grand Hotel, Multi Purpose Wheel Incremental, Sort The Plushie Store, Christmas Inc
-- Coming soon: Clawuuudy Demo, NULL.REF EXODUS Demo, Ryze Demo, Time Defense Demo, I Have Bingo But Cannot Scream, Main Street Operator, Very Busy Business Owner, Zup! C, Relocate Motorhomes Simulator, HexaWorld
+- Top sellers: Defilade, Steam Machine, Steam Machine, Steam Frame, Steam Frame, Steam Deck, Steam Deck, Dirt Town, Steam Controller, Steam Deck - Valve Certified Refurbished
+- New releases: SZKELETAL: Estrogen Dracul's Potato Hunger, FrogPop, Together in Pieces: Jigsaw Puzzles, Kitty Killshot, PROJECT SENA, Starfall Samurai, The Rite, Touhou Chihaya Battle Festival, How to Train Your Spirit: The Exorcism of a Busty Ghost, Campfire Simulator
+- Coming soon: Goth Girl Aim Trainer, Rudravati: Curse of Bhankilla, 疯狂邻居, Spitshot Demo, Necropolis, Landlord Empire Demo, Crack & Stack Demo, XXL WOOFIA, Odd Rune Out, Gulovacka
 
 ## MyAnimeList: anime airing this season and top airing now
 ### This season, most followed
-- [One Piece](https://myanimelist.net/anime/21) · score 8.72 · 2,754,811 members · airs sunday 23:15 JST
-- [Case Closed](https://myanimelist.net/anime/235) · score 8.18 · 384,300 members · airs saturday 18:00 JST
-- [Steel Ball Run: JoJo's Bizarre Adventure](https://myanimelist.net/anime/61469) · score 9 · 267,158 members
-- [The Apothecary Diaries Season 3](https://myanimelist.net/anime/61987) · score 8.58 · 250,817 members · 12 eps · airs friday 23:00 JST
-- [Cyberpunk: Edgerunners 2](https://myanimelist.net/anime/61990) · score 8.1 · 241,957 members · 10 eps
-- [Black Clover Season 2](https://myanimelist.net/anime/61967) · score 8.89 · 195,339 members · airs saturday 23:00 JST
-- [Reincarnated as a Sword Season 2](https://myanimelist.net/anime/53913) · score 7.48 · 123,853 members · 12 eps · airs thursday 00:00 JST
-- [The Exiled Heavy Knight Knows How to Game the System](https://myanimelist.net/anime/59741) · score 6.8 · 117,557 members · 26 eps · airs friday 00:26 JST
-- [Firefly Wedding](https://myanimelist.net/anime/63293) · score 7.73 · 116,418 members · 12 eps · airs friday 23:30 JST
-- [Blue Box Season 2](https://myanimelist.net/anime/61323) · score 8.29 · 115,938 members · 12 eps · airs sunday 16:30 JST
-- [Overgeared](https://myanimelist.net/anime/64340) · score 7.85 · 110,940 members · 12 eps · airs friday 23:30 JST
-- [Even the Student Council Has Its Holes!](https://myanimelist.net/anime/61578) · score 7.84 · 104,894 members · 12 eps · airs sunday 00:30 JST
-- [Shin Chan](https://myanimelist.net/anime/966) · score 7.83 · 96,280 members · airs saturday 16:30 JST
-- [Tokyo Revengers: War of the Three Titans Arc](https://myanimelist.net/anime/59088) · score 7.82 · 92,979 members · 13 eps · airs saturday 01:23 JST
-- [The Ramparts of Ice Season 2](https://myanimelist.net/anime/64534) · score 8.46 · 87,246 members · 13 eps · airs thursday 23:56 JST
+- [One Piece](https://myanimelist.net/anime/21) · score 8.72 · 2,754,976 members · airs sunday 23:15 JST
+- [Case Closed](https://myanimelist.net/anime/235) · score 8.18 · 384,311 members · airs saturday 18:00 JST
+- [Steel Ball Run: JoJo's Bizarre Adventure](https://myanimelist.net/anime/61469) · score 9 · 267,341 members
+- [The Apothecary Diaries Season 3](https://myanimelist.net/anime/61987) · score 8.58 · 251,268 members · 12 eps · airs friday 23:00 JST
+- [Cyberpunk: Edgerunners 2](https://myanimelist.net/anime/61990) · score 8.1 · 242,340 members · 10 eps
+- [Black Clover Season 2](https://myanimelist.net/anime/61967) · score 8.89 · 195,679 members · airs saturday 23:00 JST
+- [Reincarnated as a Sword Season 2](https://myanimelist.net/anime/53913) · score 7.48 · 123,959 members · 12 eps · airs thursday 00:00 JST
+- [The Exiled Heavy Knight Knows How to Game the System](https://myanimelist.net/anime/59741) · score 6.8 · 117,694 members · 26 eps · airs friday 00:26 JST
+- [Firefly Wedding](https://myanimelist.net/anime/63293) · score 7.73 · 116,822 members · 12 eps · airs friday 23:30 JST
+- [Blue Box Season 2](https://myanimelist.net/anime/61323) · score 8.29 · 116,110 members · 12 eps · airs sunday 16:30 JST
+- [Overgeared](https://myanimelist.net/anime/64340) · score 7.85 · 112,624 members · 12 eps · airs friday 23:30 JST
+- [Even the Student Council Has Its Holes!](https://myanimelist.net/anime/61578) · score 7.83 · 105,218 members · 12 eps · airs sunday 00:30 JST
+- [Shin Chan](https://myanimelist.net/anime/966) · score 7.83 · 96,282 members · airs saturday 16:30 JST
+- [Tokyo Revengers: War of the Three Titans Arc](https://myanimelist.net/anime/59088) · score 7.82 · 93,086 members · 13 eps · airs saturday 01:23 JST
+- [The Ramparts of Ice Season 2](https://myanimelist.net/anime/64534) · score 8.46 · 87,440 members · 13 eps · airs thursday 23:56 JST
 
 ### Top airing right now
-- [Steel Ball Run: JoJo's Bizarre Adventure](https://myanimelist.net/anime/61469) · score 9 · 267,158 members
-- [Black Clover Season 2](https://myanimelist.net/anime/61967) · score 8.89 · 195,339 members · airs saturday 23:00 JST
-- [One Piece](https://myanimelist.net/anime/21) · score 8.72 · 2,754,811 members · airs sunday 23:15 JST
-- [Chiikawa](https://myanimelist.net/anime/50250) · score 8.64 · 29,669 members · airs friday 07:40 JST
-- [The Apothecary Diaries Season 3](https://myanimelist.net/anime/61987) · score 8.58 · 250,817 members · 12 eps · airs friday 23:00 JST
-- [Renegade Immortal](https://myanimelist.net/anime/55809) · score 8.47 · 13,707 members · 180 eps
-- [The Ramparts of Ice Season 2](https://myanimelist.net/anime/64534) · score 8.46 · 87,246 members · 13 eps · airs thursday 23:56 JST
-- [Heaven Official's Blessing Short Films](https://myanimelist.net/anime/60988) · score 8.46 · 13,033 members
-- [Aoashi Season 2](https://myanimelist.net/anime/61603) · score 8.34 · 57,662 members · 12 eps · airs sunday 17:00 JST
+- [Steel Ball Run: JoJo's Bizarre Adventure](https://myanimelist.net/anime/61469) · score 9 · 267,341 members
+- [Black Clover Season 2](https://myanimelist.net/anime/61967) · score 8.89 · 195,679 members · airs saturday 23:00 JST
+- [One Piece](https://myanimelist.net/anime/21) · score 8.72 · 2,754,976 members · airs sunday 23:15 JST
+- [Chiikawa](https://myanimelist.net/anime/50250) · score 8.64 · 29,693 members · airs friday 07:40 JST
+- [The Apothecary Diaries Season 3](https://myanimelist.net/anime/61987) · score 8.58 · 251,268 members · 12 eps · airs friday 23:00 JST
+- [Renegade Immortal](https://myanimelist.net/anime/55809) · score 8.47 · 13,713 members · 180 eps
+- [The Ramparts of Ice Season 2](https://myanimelist.net/anime/64534) · score 8.46 · 87,440 members · 13 eps · airs thursday 23:56 JST
+- [Heaven Official's Blessing Short Films](https://myanimelist.net/anime/60988) · score 8.46 · 13,038 members
+- [Aoashi Season 2](https://myanimelist.net/anime/61603) · score 8.34 · 57,781 members · 12 eps · airs sunday 17:00 JST
 - [Swallowed Star 4th Season](https://myanimelist.net/anime/56524) · score 8.32 · 6,881 members · 175 eps
 
 ## Twitch: most-watched games and streams right now
 ### Top games by viewers now
-1. Just Chatting · 2. Grand Theft Auto V · 3. League of Legends · 4. Path of Exile 2 · 5. Counter-Strike · 6. ARK: Survival Ascended · 7. World of Warcraft · 8. Fortnite · 9. Grand Theft Auto VI · 10. Dota 2 · 11. VALORANT · 12. Attack on Titan 3 · 13. Special Events · 14. IRL · 15. Apex Legends · 16. Escape from Tarkov · 17. ROB RUN · 18. World of Tanks · 19. Minecraft · 20. Tibia
+1. Just Chatting · 2. Grand Theft Auto VI · 3. Path of Exile 2 · 4. Games + Demos · 5. World of Warcraft · 6. Liar's Bar · 7. Counter-Strike · 8. League of Legends · 9. Fortnite · 10. VALORANT · 11. Genshin Impact · 12. Dead by Daylight · 13. Escape from Tarkov · 14. ROB RUN · 15. Grand Theft Auto V · 16. Always On · 17. Overwatch · 18. Marvel Rivals · 19. Dota 2 · 20. Tibia
 
 ### Biggest live streams now
-- 加藤純一うん〇ちゃん · Attack on Titan 3 · 34,838 watching · "進撃の巨人３をやる3日目"
-- eliasn97 · ARK: Survival Ascended · 31,573 watching · "ARK STREAMING VILLA TAG 2 🔥🇪🇸 | !iconleague  !lyora !eligella !gaming !uncut "
-- fps_shaka · Grand Theft Auto V · 31,398 watching · "けーさつ"
-- Trymacs · ARK: Survival Ascended · 24,861 watching · "5 Tage Krasseste ARK Lan des Jahres! | !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dol"
-- 柊ツルギ · Grand Theft Auto V · 21,003 watching · "VCR GTA 3日目 ギャング抽選どうなるか"
-- RavshanN · Just Chatting · 19,388 watching · "🔴 ИТОГИ РОЗЫГРЫША LADA VESTA SPORT 2026 и 100 призов /w @anarabdullaev !тг !бб "
-- stylishnoob4 · Grand Theft Auto V · 17,834 watching · "救急隊院長になりました。自覚を持って患者さんのために生きていきます。"
-- Bondarenk01 · Just Chatting · 17,400 watching · "ГОРБУШКА @syslov171 @d1pro4 @technov33 !розыгрыш"
-- StRoGo · Counter-Strike · 17,061 watching · "🔴 КАЛИБРОВКА 3W / 3L @m3wsu"
-- Caedrel · League of Legends · 16,485 watching · "🔴CLIMBING TODAY ✅  AT MY OWN PACE ✅  CHALLENGER ON THE HORIZON ✅ SLOWLY LOSING "
-- Papaplatte · Special Events · 15,085 watching · "🦖 XXL ARK VILLA MIT ELI, TRYMACS, REWI, WIELAND, ZARBEX, HÄNNO 🦖"
-- HandOfBlood · IRL · 12,533 watching · "🦖 LIVE aus der ARK-Villa | ARK-LAN Tag 2 🦖"
+- caseoh_ · Games + Demos · 56,071 watching · "🟨SPOOKY TIME🟨"
+- xQc · Just Chatting · 40,568 watching · "🐃LIVE🐃ALERT🐃DRAMA🐃NEWS🐃VIDEOS🐃REACTS🐃THINGS🐃LOCK IN🐃SLOP CODDING A LITT"
+- KaiCenat · Just Chatting · 38,664 watching · "🎂BIRTHDAY STREAM🎂"
+- TheBurntPeanut · Liar's Bar · 36,704 watching · "TUESDAY NIGHT PARTY GAMES | LIARS BAR | HUTCH X WINNIE X KONA | #BUNGULATE"
+- vanillamace · Just Chatting · 13,006 watching · "CHRISTMAS CHARITY STREAM !donate"
+- summit1g · World of Warcraft · 10,637 watching · "Hyjal20 now. 60 Rogue. - Not gotten mad in <0> days. - !journey for %10 off - !s"
+- Tfue · ROB RUN · 10,306 watching · "450+ YEAR POV"
+- Pikabooirl · World of Warcraft · 9,559 watching · "WOW FOREVER HUGE NEW BIS?? NEW HUNTER SOON?? MULTISTREAMING! !rxp !vetra !youtub"
+- MOONMOON · Path of Exile 2 · 8,770 watching · "hardcore SSF | shadow | act 3 | finalized filter + sound effect normalization"
+- Ludwig · Counter-Strike · 8,744 watching · "16K TONIGHT WITH SFAM"
+- supertf · Counter-Strike · 8,212 watching · "dominant hyper masculine force of nature arrives with a desire to win once more"
+- yourragegaming · Grand Theft Auto VI · 8,168 watching · "YRG TNTL + HEAVYYYYY REACTS + MORE GTA TONIGHT ????"
 
 ## Last.fm: songs rising right now (for TikTok sound ideas)
 (unavailable today: 403 Forbidden)
 
 ## YouTube: most-viewed short edits from the last 7 days
 ### "movie edit"
-- [She Never Needed to Change... ❤️🥹   #shorts #edit](https://youtu.be/46c7V702d2o) · Blue Lapse · 21,196,519 views · 193,779 likes · 937 comments · 2026-12-09
-- [Justice Will Not Be Absent ⚖️✨#edit #shorts #movie #shortsfeed](https://youtu.be/TqG__6BVdY4) · Goe Goe · 11,874,527 views · 225,356 likes · 727 comments · 2026-12-10
-- [Kong vs Skullcrawler #shorts #movie #film #movies #edit #moviemoments #kingkong #kongskullisland](https://youtu.be/udJrskDt0iY) · HORRIFIC · 9,225,869 views · 132,079 likes · 246 comments · 2026-12-09
-- [Even a Dog Understands Feelings! ❤️😊 | Red Dog | Snowman - Sia #edit #shorts](https://youtu.be/fq0DZ_RYIuc) · W Maxx editz · 9,597,723 views · 97,611 likes · 534 comments · 2026-12-09
-- [When a Millionaire Lives in a Slum.#movie #shorts #edit](https://youtu.be/OHC0ky2OnUg) · Maple Snippets · 8,208,691 views · 250,093 likes · 2,316 comments · 2026-12-09
-- [He can outsmart anyone.🔥#edit #shorts #foryou](https://youtu.be/kJ_meiX0ZOc) · JJ_EditZ · 5,188,884 views · 241,105 likes · 389 comments · 2026-12-10
-- [The funny version of Edward.😂😂😁 #foryou #movie #fyp #edit](https://youtu.be/Chjg6mAxGMI) · kenrey Ke · 4,809,294 views · 104,475 likes · 459 comments · 2026-12-10
-- [A woman humiliates a street performer🤦‍♀️A Twist Ending😲#shorts #edit #trending #fyp #film #drama](https://youtu.be/wfE9sv8xnto) · Movie Channel688 · 4,814,566 views · 133,872 likes · 345 comments · 2026-12-10
-- [Dinosaur instead of lunch? | The Twilight Zone S01E03 #edit #fyp #foryou](https://youtu.be/XkPh5Sn7KSU) · Wicket patan · 4,415,981 views · 188,864 likes · 8,672 comments · 2026-12-09
-- [The Best Christmas Movie Of All Time?🎄 | Home Alone 2 | #edit #shorts](https://youtu.be/vsd61l3K8Js) · wholelottanothing · 4,424,143 views · 127,380 likes · 2,050 comments · 2026-12-09
+- [Justice Will Not Be Absent ⚖️✨#edit #shorts #movie #shortsfeed](https://youtu.be/TqG__6BVdY4) · Goe Goe · 12,895,602 views · 247,205 likes · 775 comments · 2026-12-10
+- [Even a Dog Understands Feelings! ❤️😊 | Red Dog | Snowman - Sia #edit #shorts](https://youtu.be/fq0DZ_RYIuc) · W Maxx editz · 10,132,617 views · 102,474 likes · 556 comments · 2026-12-09
+- [He can outsmart anyone.🔥#edit #shorts #foryou](https://youtu.be/kJ_meiX0ZOc) · JJ_EditZ · 5,577,409 views · 261,699 likes · 429 comments · 2026-12-10
+- [The funny version of Edward.😂😂😁 #foryou #movie #fyp #edit](https://youtu.be/Chjg6mAxGMI) · kenrey Ke · 4,816,096 views · 104,663 likes · 460 comments · 2026-12-10
+- [Ненавидели друг друга, но пришлось стать командой😳🤝🔥 #shorts #movie #edit #video](https://youtu.be/WFyMr28HU74) · bazavibe · 5,510,240 views · 144,560 likes · 564 comments · 2026-12-14
+- [Dinosaur instead of lunch? | The Twilight Zone S01E03 #edit #fyp #foryou](https://youtu.be/XkPh5Sn7KSU) · Wicket patan · 4,557,161 views · 195,191 likes · 8,921 comments · 2026-12-09
+- [The Best Christmas Movie Of All Time?🎄 | Home Alone 2 | #edit #shorts](https://youtu.be/vsd61l3K8Js) · wholelottanothing · 4,618,027 views · 130,904 likes · 2,202 comments · 2026-12-09
+- [The Most Beautiful and Most Powerful Mutant #movie #edit #foryou #film](https://youtu.be/Iw-oQvuxCvQ) · Seth.movie8 · 3,626,351 views · 118,252 likes · 913 comments · 2026-12-09
+- [I often travel just to run into people like you who treat me! ✨🤍#edit #shorts #movie #shortsfeed](https://youtu.be/AUtOk1Waj4A) · Goe Goe · 3,776,257 views · 101,288 likes · 346 comments · 2026-12-14
+- [Barney's Magic Trick Gets Them Stopped at Airport Security#edit #movie #film](https://youtu.be/Hkq2LbwQHk0) · PikoScene · 3,395,916 views · 89,334 likes · 455 comments · 2026-12-10
 
 ### "anime edit"
-- [Gojo turns an ordinary day into a happy one #jujutsukaisen #shorts](https://youtu.be/6K3yXV8yb-4) · @sonicdk18 · 3,794,004 views · 0 likes · 138 comments · 2026-12-09
-- [A cor do olho decide o seu poder... e ninguém nunca viu o meu 👁️](https://youtu.be/WTwSzYypDuI) · rtr · 2,386,096 views · 88,590 likes · 5,054 comments · 2026-12-12
-- [He Went From Water Breathing To HINOKAMI KAGURA? Comment the Anime 😭🔥 | Tanjiro Edit |](https://youtu.be/gozE-ErZOwU) · MersinEdits · 2,539,860 views · 54,882 likes · 2,584 comments · 2026-12-08
-- [Anime World VS Real World 😱 | Tanjiro in New York 🗽| #demonslayer #anime #tanjiro #yuji](https://youtu.be/cQqHQvbtzgI) · DA3X-9  · 3,324,361 views · 0 likes · 68 comments · 2026-12-10
-- [可愛い怪力少女 #アニメ #edit #anime #shorts #medalist #メダリスト](https://youtu.be/odW37vTwQt8) · anime killer · 2,672,627 views · 34,161 likes · 100 comments · 2026-12-11
-- [Tuer quelqu’un avec des masques 😨 l Detective Conan l #anime #animeedit #shorts](https://youtu.be/74Kt6qVqNUU) · Animoment VF · 2,550,297 views · 66,212 likes · 208 comments · 2026-12-11
-- [TOP cleaner in the world #anime #animeedit #animation](https://youtu.be/S2NwCYA50P0) · KaelVibe · 2,315,921 views · 33,051 likes · 219 comments · 2026-12-10
-- [They Surrounded the Wrong Guy 💀 (Full Metal Panic? Fumoffu) #anime](https://youtu.be/Dc3Xrpytmpc) · Anime Trozz · 2,566,420 views · 0 likes · 1,163 comments · 2026-12-10
-- [Nobody is immune to Shoko😭 #anime #jjk #relatable #shoko #trending](https://youtu.be/9KtRTbIDTbI) · ꜱᴛᴀʀʟɪɢʜᴛ ᴇᴅɪᴛᴢ · 2,382,355 views · 97,926 likes · 991 comments · 2026-12-11
-- [Instead of fangs, i have horns which are just as sharp. #ringingbell #chirin #anime #shorts](https://youtu.be/-NKRv1E6qrs) · Verge.Chaser_ae · 1,934,543 views · 90,556 likes · 1,321 comments · 2026-12-11
+- [Gojo turns an ordinary day into a happy one #jujutsukaisen #shorts](https://youtu.be/6K3yXV8yb-4) · @sonicdk18 · 3,853,820 views · 0 likes · 138 comments · 2026-12-09
+- [A cor do olho decide o seu poder... e ninguém nunca viu o meu 👁️](https://youtu.be/WTwSzYypDuI) · rtr · 2,559,132 views · 92,525 likes · 5,206 comments · 2026-12-12
+- [可愛い怪力少女 #アニメ #edit #anime #shorts #medalist #メダリスト](https://youtu.be/odW37vTwQt8) · anime killer · 2,752,893 views · 35,227 likes · 105 comments · 2026-12-11
+- [Anime World VS Real World 😱 | Tanjiro in New York 🗽| #demonslayer #anime #tanjiro #yuji](https://youtu.be/cQqHQvbtzgI) · DA3X-9  · 3,331,566 views · 0 likes · 68 comments · 2026-12-10
+- [Instead of fangs, i have horns which are just as sharp. #ringingbell #chirin #anime #shorts](https://youtu.be/-NKRv1E6qrs) · Verge.Chaser_ae · 2,395,550 views · 110,925 likes · 1,594 comments · 2026-12-11
+- [TOP cleaner in the world #anime #animeedit #animation](https://youtu.be/S2NwCYA50P0) · KaelVibe · 2,466,878 views · 35,635 likes · 239 comments · 2026-12-10
+- [They Surrounded the Wrong Guy 💀 (Full Metal Panic? Fumoffu) #anime](https://youtu.be/Dc3Xrpytmpc) · Anime Trozz · 2,656,743 views · 0 likes · 1,212 comments · 2026-12-10
+- [Nobody is immune to Shoko😭 #anime #jjk #relatable #shoko #trending](https://youtu.be/9KtRTbIDTbI) · ꜱᴛᴀʀʟɪɢʜᴛ ᴇᴅɪᴛᴢ · 2,546,533 views · 103,971 likes · 1,042 comments · 2026-12-11
+- [A CADA SEGUNDO, A SITUAÇÃO PIORAVA, MAS...](https://youtu.be/0gKeH7qYaUI) · Nerdcf  · 2,134,999 views · 71,477 likes · 162 comments · 2026-12-10
+- [Naoya edit ##shorts #fyp #trending #anime #edit #popular #new #jujutsukaisen #nayoa #jjk #good](https://youtu.be/pR9Kfa-vJK4) · Siah? · 1,854,088 views · 69,506 likes · 8,080 comments · 2026-12-13
 
 ### "gaming edit"
-- [Ranking the Funniest GTA 6 Moments 😂🔥](https://youtu.be/Y-c1KCKme5s) · Rank Render · 13,380,587 views · 150,960 likes · 4,447 comments · 2026-12-08
-- [Brawl Stars rank up #brawlstars #ranked #gaming](https://youtu.be/3Ej2C6gQrwc) · JB CLIPS · 11,452,069 views · 56,918 likes · 176 comments · 2026-12-08
-- ["13 Years Of Memories Comes To An End" | Gta 6 Edit | Love Me Not (Slowed) | #gtavi #edit](https://youtu.be/sIKz-5DMCY0) · Moment Editz · 7,724,891 views · 0 likes · 3,067 comments · 2026-12-10
-- [One Of The Most Emotional Scene Of GTA 6 ❤️‍🩹✨ || GTA 6 Edit || Love Me Not (Slowed) || #edit #gta6](https://youtu.be/294jv4HKZbY) · FLAME_EDITZ · 6,481,306 views · 0 likes · 768 comments · 2026-12-10
-- [They thought they can kill the yellow man... 🥀 #roblox #inkgame #shorts](https://youtu.be/Yy5HqnHpS_Y) · Luci · 4,208,360 views · 43,072 likes · 1,323 comments · 2026-12-09
-- [The Final GAMBIT 🔫😂♟️](https://youtu.be/tdfmfKdONUI) · HecticSherlock Gaming · 3,654,183 views · 86,779 likes · 2,335 comments · 2026-12-10
-- [Ranking The Funniest VR Fail Games moments 😂 #shorts #vr #gaming #fails](https://youtu.be/bcKK0QCwO4E) · Rankings Trend's · 2,756,709 views · 15,199 likes · 38 comments · 2026-12-08
-- [Don't even try to team on the yellow man... 😈 #roblox #inkgame #shorts](https://youtu.be/3VFzLufe2YA) · Luci · 2,458,741 views · 16,553 likes · 430 comments · 2026-12-10
-- [Drawing Shark in 10 Minutes 🦈 But My Game Crashed 💀 #howtodraw #roblox #speeddraw #drawing](https://youtu.be/7MG-laiWzkw) · pauline · 2,033,386 views · 12,201 likes · 204 comments · 2026-12-08
-- [DIAVOLO x VIDEO GAMES EDIT | NO SIGNAL FUNK (SLOWED)](https://youtu.be/MZqgTzIKyVg) · Tanner · 1,509,177 views · 87,202 likes · 1,299 comments · 2026-12-11
+- ["13 Years Of Memories Comes To An End" | Gta 6 Edit | Love Me Not (Slowed) | #gtavi #edit](https://youtu.be/sIKz-5DMCY0) · Moment Editz · 7,753,274 views · 0 likes · 3,077 comments · 2026-12-10
+- [One Of The Most Emotional Scene Of GTA 6 ❤️‍🩹✨ || GTA 6 Edit || Love Me Not (Slowed) || #edit #gta6](https://youtu.be/294jv4HKZbY) · FLAME_EDITZ · 6,576,179 views · 0 likes · 772 comments · 2026-12-10
+- [The Final GAMBIT 🔫😂♟️](https://youtu.be/tdfmfKdONUI) · HecticSherlock Gaming · 3,814,999 views · 89,404 likes · 2,417 comments · 2026-12-10
+- [13 years old Memories..❤️‍🩹 | Gta 6 edit | #shorts #gta5 #gta #gta6](https://youtu.be/1ot1qir9YpE) · Ryzo Edit · 1,982,700 views · 29,935 likes · 287 comments · 2026-12-13
+- [Don't even try to team on the yellow man... 😈 #roblox #inkgame #shorts](https://youtu.be/3VFzLufe2YA) · Luci · 2,520,022 views · 16,801 likes · 440 comments · 2026-12-10
+- [Drunken Goddess Reflux Max 99 DAMAGE #gaming #anime #animememes #shorts #demongirl](https://youtu.be/OyUclu_gL_g) · Mroutlett · 2,202,092 views · 56,901 likes · 1,319 comments · 2026-12-10
+- [DIAVOLO x VIDEO GAMES EDIT | NO SIGNAL FUNK (SLOWED)](https://youtu.be/MZqgTzIKyVg) · Tanner · 1,539,887 views · 88,344 likes · 1,335 comments · 2026-12-11
+- [#love #keşfet #reels #viral #fyp #funny #anime #india #shortvideo #gaming #usa #edit #2025 #humor](https://youtu.be/9VZw91gM9hg) · Medine · 2,116,542 views · 1,785 likes · 225 comments · 2026-12-09
+- [Edit ahh movement 😭 #Fortnite #Invincible](https://youtu.be/_u4oa56idxg) · BucketJosh · 1,453,191 views · 45,695 likes · 611 comments · 2026-12-09
+- ["A Mother's Love❤️" | Mars Needs Moms | Snowman - Sia #edit #shorts](https://youtu.be/q5fKnJ7VIAA) · Darkhold AE · 1,096,058 views · 15,459 likes · 545 comments · 2026-12-10
 
 ## TMDB: trending movies and shows today
-- Avengers: Doomsday (movie, 2026) · popularity 772
-- Dune: Part Three (movie, 2026) · popularity 444
-- Esref Tek (tv, 2026) · popularity 126
-- I Play Rocky (movie, 2026) · popularity 24
-- Paper Tiger (movie, 2026) · popularity 14
-- Bad Day (movie, 2026) · popularity 187
-- Proxies (movie, 2026) · popularity 113
-- The Odyssey (movie, 2026) · popularity 162
-- Spider-Man: Brand New Day (movie, 2026) · popularity 202
-- Clayface (movie, 2026) · popularity 210
-- Victorian Psycho (movie, 2026) · popularity 7
-- The Champs (movie, 2026) · popularity 2
-- Signal (tv, 2016) · popularity 48
-- Batman: Knightfall Part 2: Knightquest (movie, 2026) · popularity 54
-- The Lord of the Rings: The Hunt for Gollum (movie, 2027) · popularity 22
+- Avengers: Doomsday (movie, 2026) · popularity 707
+- Dune: Part Three (movie, 2026) · popularity 313
+- Esref Tek (tv, 2026) · popularity 1959
+- I Play Rocky (movie, 2026) · popularity 73
+- Paper Tiger (movie, 2026) · popularity 58
+- Spider-Man: Brand New Day (movie, 2026) · popularity 204
+- The Only Living Pickpocket in New York (movie, 2026) · popularity 34
+- Victorian Psycho (movie, 2026) · popularity 30
+- The Champs (movie, 2026) · popularity 20
+- Bad Day (movie, 2026) · popularity 191
+- Avengers: Doomsday World Premiere (movie, 2026) · popularity 8
+- The Odyssey (movie, 2026) · popularity 155
+- Proxies (movie, 2026) · popularity 160
+- Clayface (movie, 2026) · popularity 191
+- Hershey (movie, 2026) · popularity 15
