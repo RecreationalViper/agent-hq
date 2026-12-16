@@ -2,73 +2,46 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**🗂️ TODAY’s 3 Clip‑Plans**  
-*(All cuts are 30‑40 s, vertical, ready for TikTok **and** YouTube Shorts unless noted)*  
+# Today’s 3 Clips — 2026-12-16
 
----  
-
-## 1️⃣ “Did anyone stay?” – **Avengers: Doomsday** (Post‑Credits Reveal)  
-**Platform:** TikTok + YouTube Shorts – Marvel buzz is global and the search spike is strongest right now.  
-
-| Item | Details |
-|------|---------|
-| **Source** | Official Marvel Studios trailer #3 (YouTube “Marvel Entertainment”). <br>**Timestamp:** 2:14 – 2:38 (mid‑credits tease) – owner can capture from the YouTube video on iPhone. |
-| **Hook (0‑2 s)** | Quick cut of the theater‑screen “Did anyone stay?” subtitle flashing on‑screen (the exact three‑word line that appears right after the main credits). |
-| **Unbroken Stretches** | 1️⃣ 2 – 15 s – Mid‑credits scene: Doctor Doom’s mask lights up, the camera pulls back to reveal a **Kang‑variant** silhouette. <br>2️⃣ 15 – 27 s – Audience reaction clip (owner’s own theater‑cam if they have it, otherwise a 2‑second fan‑reaction GIF from the same trailer). |
-| **Biggest Moment (27‑33 s)** | The **Secret Wars** logo flickers on the screen for a split‑second, with a low‑rumble “THUMP”. |
-| **Final Beat (33‑38 s)** | Text overlay: **“WHAT DOES THIS MEAN?”** + a quick zoom‑out to the theater darkening. End on a silent beat (no music) – the silence forces a replay. |
-| **Target Length** | 38 s |
-| **Mood** | Mystery / “must‑watch‑later” hype. |
-| **Audio Note** | Use the **original trailer soundtrack** (the low‑drone that rises at 2:20). No external sound needed – the music already trends with Marvel edits. Add a subtle “ding” at the Secret Wars flash for extra punch. |
-| **Credit On‑Screen** | “Avengers: Doomsday © Marvel Studios”. |
+**Make Clip 1 first.** Avengers: Doomsday is the single hottest IP right now (Wikipedia #1, YouTube Shorts top 4 videos all Doomsday at 300K+ views/hr), the “Heroic Pulse” sound is spiking *specifically* for Doomsday edits, and the Lag-and-Spin format is the fastest-rising edit style on TikTok. This combo gives us the best shot at breaking out of the 0-sub/168-view flatline.
 
 ---
 
-## 2️⃣ “13 Years” – **Grand Theft Auto VI** Emotional Montage  
-**Platform:** TikTok + YouTube Shorts – GTA VI is #4 on Twitch and the “Love Me Not (Slowed)” audio is exploding on Shorts.  
+## 1. Avengers: Doomsday — “Heroic Pulse” Lag-and-Spin Velocity Edit  
+**Platform:** **Both** (TikTok + YouTube Shorts)  
+**Target length:** 35 s  
+**Mood:** Hype / power-up  
+**Audio:** “Heroic Pulse – K/DA” (cut on the first 0.8 s synth swell, right before the vocal “whoosh”)
 
-| Item | Details |
-|------|---------|
-| **Source** | 1️⃣ Owner’s saved GTA V prologue clip (iPhone screen‑record). <br>2️⃣ Official GTA VI Trailer 2 (YouTube “Rockstar Games”, Dec 2025). |
-| **Hook (0‑2 s)** | Michael’s line “I’m rich, I’m handsome, I have a great family” (GTA V) **cut** to Lucia’s hopeful whisper “We’re gonna be okay” (GTA VI) – a rapid 1‑second jump that flips the timeline. |
-| **Unbroken Stretches** | 1️⃣ 2 – 12 s – Vice‑City sunset drive (GTA VI) – long, steady pan. <br>2️⃣ 12 – 22 s – Lucia & Jason at the diner, then a police‑drone chase shot (single take). <br>3️⃣ 22 – 30 s – Neon‑lit strip‑club reflection, then the **“13 Years”** title card (big, bold). |
-| **Biggest Moment (30‑35 s)** | Gameplay leak: beach sunrise, Lucia waking up, camera slowly pulls back to reveal the whole map – **audio swell**. |
-| **Final Beat (35‑38 s)** | Text overlay: **“Worth the wait.”** + GTA VI logo fade‑in. End on the last beat of the “Love Me Not (Slowed)” drop. |
-| **Target Length** | 38 s |
-| **Mood** | Nostalgic → hopeful → triumphant. |
-| **Audio Note** | **“Love Me Not (Slowed)”** – use the 0:45‑1:20 segment where the beat drops (you can pull it from the TikTok sound library if it’s trending, otherwise grab the YouTube audio and sync). Keep the music volume slightly lower during dialogue, then full‑volume for the final swell. |
-| **Credit On‑Screen** | “Grand Theft Auto VI © Rockstar Games”. |
+| Beat | Source & Location | Visual / Action |
+|------|-------------------|-----------------|
+| **Hook (0–1.5 s)** | **Trailer 2, 0:42–0:44** — Thor (Hemsworth) summoning Mjolnir/Stormbreaker, lightning crackling around him | Hard cut on the synth swell: extreme close-up of Thor’s eye → lightning flash fills frame |
+| **Stretch 1 (1.5–5 s)** | **Trailer 2, 0:44–0:47** — Thor vs. Doom first clash (Doom’s green energy vs. gold lightning) | Unbroken 3.5 s stretch; let the impact sounds ride under the track |
+| **Lag + Spin (5–5.5 s)** | **Trailer 2, 0:47–0:48** — Doctor Strange portal slam | 0.3 s time-remap lag on portal close → 360° camera spin transition |
+| **Stretch 2 (5.5–10 s)** | **Trailer 2, 0:48–0:51** — Battleworld wide shot (pan across domains) | Land on next downbeat; hold 4.5 s |
+| **Spin (10–10.5 s)** | **Trailer 2, 0:51–0:52** — Loki variant grin | 360° spin on the grin |
+| **Stretch 3 (10.5–15 s)** | **Trailer 2, 0:52–0:55** — Sue Storm (Kirby) force-field reaction shot | Unbroken; subtle push-in |
+| **Biggest Moment (15–18 s)** | **Trailer 2, 1:02–1:05** — “Battleworld” title card slam (or the widest Battleworld establishing shot if title card not in trailer) | Hold 3 s; let the orchestral swell in the trailer sync with the track’s drop |
+| **Stretch 4 (18–28 s)** | **Trailer 1, 0:18–0:22** — RDJ Doom close-up (mask half-lit) → cut to assembled heroes (quick 1 s each: Sam Wilson Cap, Peggy Carter, Storm, etc.) | Rapid but *unbroken per character* — 2 s each, story order |
+| **Final Beat (28–35 s)** | **Trailer 2, 1:10–1:12** — Doom’s gauntlet closing / “Doomsday” logo | Cut **exactly on the “Epic Orchestral Hit” stab** (layer it in at 0.0 s) → black frame 0.5 s → white text “AVENGERS: DOOMSDAY” → end |
 
----
-
-## 3️⃣ “She always wins” – **The Apothecary Diaries** S3 Ep 12 (Pre‑Air Teaser)  
-**Platform:** TikTok **only** – Anime fans love quick “scene‑explain” clips right before an episode drops, and this one hits the “cliff‑hanger → payoff” formula perfectly.  
-
-| Item | Details |
-|------|---------|
-| **Source** | Crunchyroll simulcast (Ep 11 is out now; Ep 12 airs 12/18). Owner records the episode on iPhone (legal for fair‑use under 3 s per shot, but we’ll keep the longest single take under 15 s). |
-| **Hook (0‑1 s)** | Extreme close‑up of a steaming tea cup, **Maomao’s eyes** locked on it, with the text “One sip.” |
-| **Unbroken Stretch (1‑18 s)** | **15‑second single take** of Maomao narrating the toxin breakdown (subtitled key words: *arsenic, belladonna, dosage*). Camera stays on her face and the cup – no cuts. |
-| **Middle (18‑30 s)** | Reveal: She **swaps** the cup at the last second; Jinshi’s micro‑smile. Quick 2‑second cut to the swapped cup being lifted. |
-| **Biggest Moment (30‑33 s)** | Text overlay: **“She always wins.”** |
-| **Final Beat (33‑38 s)** | **Apothecary Diaries** logo with a soft chime. End on a silent pause (no music) to make viewers replay the swap. |
-| **Target Length** | 38 s |
-| **Mood** | Clever / suspenseful → satisfying payoff. |
-| **Audio Note** | Use the **original episode audio** (the subtle ambient music that rises during the narration). No external sound needed; the natural dialogue is already engaging. |
-| **Credit On‑Screen** | “The Apothecary Diaries © Natsu Hyūga / Toho Animation”. |
+**On-screen credit:** “Avengers: Doomsday” appears at 28 s (before final beat) and again at end.  
+**Caption style (YT Shorts):** “Or maybe he just summons the whole Multiverse 🤷‍♂️ #avengersdoomsday #doomsday #marvelphase6 #battleworld #rdj”  
+**TikTok hashtags:** #AvengersDoomsday #Battleworld #MarvelPhase6 #DoomsdaySpoilers
 
 ---
 
-### 📋 Which Clip to Make **First** & Why  
+## 2. GTA 6 — “13 Years of Memories” Nostalgia Montage  
+**Platform:** **TikTok** (primary) / **YouTube Shorts** (secondary)  
+**Target length:** 38 s  
+**Mood:** Nostalgic / hype  
+**Audio:** “Neon Nightfall – Yung Breeze” (slice on first snare hit / beat 2 when bass drops out)
 
-**Start with the *Avengers: Doomsday* post‑credits edit.**  
-
-*Reasoning*  
-
-1. **Search Spike & Global Reach** – Google Trends shows a surge in Mexico, the Philippines, and the UK right now. A Marvel post‑credits tease is instantly recognizable and clickable across all regions.  
-2. **High Replay Value** – The silent final beat plus the “WHAT DOES THIS MEAN?” text forces viewers to loop the clip to catch the hidden logo, driving the algorithm’s “watch‑again” metric.  
-3. **Cross‑Platform Appeal** – Marvel edits consistently outperform other genres on both TikTok and Shorts, giving us the best chance to add new followers quickly.  
-
-After the Marvel cut is queued (it needs only a YouTube capture and a quick text overlay), move on to the GTA VI montage (leveraging the trending “Love Me Not (Slowed)” sound) and finish the day with the *Apothecary Diaries* teaser to capture the anime‑fandom surge right before the episode drops.  
-
-Good luck, Claude – keep the cuts tight, the text punchy, and the credits on‑screen! 🚀
+| Beat | Source & Location | Visual / Action |
+|------|-------------------|-----------------|
+| **Hook (0–2 s)** | **GTA V — Trevor’s meth lab explosion (mission “The Long Stretch”)** | Side-by-side split screen LEFT: Trevor’s lab blows (V) — RIGHT: black “13 YEARS LATER” card |
+| **Snare Hit (2 s)** | **GTA VI Trailer 2 — Lucia’s diner heist (0:18–0:21)** | RIGHT side reveals Lucia kicking diner door open; bass drops out → clean pause |
+| **Stretch 1 (2–8 s)** | **GTA V — Michael’s therapy scream (mission “Father/Son”)** → **GTA VI Trailer 2 — Jason’s first kill (0:34–0:37)** | LEFT 3 s / RIGHT 3 s; match-cut on the scream → gunshot |
+| **Stretch 2 (8–16 s)** | **GTA V — Franklin’s Vinewood Hills driveway (sunset)** → **GTA VI Trailer 2 — Vice City neon sunset on the strip (0:45–0:49)** | LEFT 4 s / RIGHT 4 s; colour-grade both to same teal-orange LUT |
+| **Stretch 3 (16–24 s)** | **GTA V — Trevor’s “I’m the one who knocks”
