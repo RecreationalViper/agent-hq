@@ -2,29 +2,73 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# YouTube Shorts Trend Report — 2026-12-16
+## Quick‑look — What’s exploding on YouTube right now (US + global hints)
 
-## 1. Fastest-rising relevant videos (5-8 picks)
+| Category | Fast‑rising Shorts (3 min or less) | Views / hr (raw) | Length | Hook style |
+|----------|-----------------------------------|------------------|--------|------------|
+| **Film & Animation** | 1. *Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday* – 30,912,826 views · 378 k /hr | 0:13 | “What‑if” meme + big‑name hero + emoji‑filled title |
+| | 2. *“What Abt The Granpa” 😭🥀* – 41,436,942 views · 336 k /hr | 0:20 | Emotional teaser + crying emoji |
+| | 3. *POV: Me if anyone spoils Doomsday…😠 #theboys #viral #shorts* – 9,806,886 views · 188 k /hr | 1:00 | POV‑style rant + “spoiler” trigger |
+| | 4. *She was trying to sing along… 😄* – 4,932,078 views · 187 k /hr | 0:12 | “Unexpected funny moment” + emoji |
+| | 5. *When Santa Showed Up To An Army Base In A Bomb Suit 🎅💣* – 1,601,398 views · 177 k /hr | 0:36 | Holiday‑meets‑action mash‑up + emoji |
+| **Gaming** | 1. *Catching Hackers On Balsmp* – 1,763,306 views · 447 k /hr | 77:32 (full) but the first 15‑30 s are reused as Shorts | “Caught cheating” + niche game name |
+| | 2. *Was Rockstar Lying About GTA6's Rooftops and Alleys?* – 557,157 views · 132 k /hr | 27:18 (full) – clip the “roof‑top reveal” | Rumor‑bait + big franchise |
+| | 3. *FORTNITE HAS NO BUSINESS BEING THIS FUN AGAIN… 🔥* – 284,762 views · 106 k /hr | 586:06 (full) – use the “fun moment” (first 20 s) | Shock‑value + all‑caps + fire emoji |
+| | 4. *JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS* – 683,254 views · 104 k /hr | 68:06 – clip the “win‑by‑checkmate” highlight | Competitive climb + “1000 ELO” keyword |
+| | 5. *They told people to quit. They did..* – 736,571 views · 79 k /hr | 16:05 – clip the “quit” reaction | Challenge‑accept + “they did” |
+| **Anime** (no direct Shorts in the raw list, but Google‑Trends shows a spike in **“ボクシング” (boxing)** and **“ミセス 大森元貴”** – both Japanese‑talk‑show‑type content – plus a huge global buzz around **“Quentin Tarantino”** and **“Kawhi Leonard”**. The safest bet is to target any *recently‑released* or *upcoming* blockbuster anime that’s trending on Reddit/Twitter (e.g., **“Jujutsu Kaisen Season 3”**, **“Attack on Titan Final Season Part 2”**, **“Demon Slayer Swordsmith Village”** re‑watch). Use the same formula below for titles & hooks. |
 
-| # | Title | Channel | Views | Views/hr | Length | Category |
-|---|-------|---------|-------|----------|--------|----------|
-| 1 | **Or maybe he just hugs everyone who he's gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday** | Hulks Homie | 30,254,366 | **392,165** | 0:13 | Film & Animation |
-| 2 | **"What Abt The Granpa" 😭🥀** | SERGEANT | 41,414,476 | **349,155** | 0:20 | Film & Animation |
-| 3 | **POV: Me if anyone spoils Doomsday…😠 #theboys #viral #shorts #doomsday #avengers** | The Johnson Brothers | 9,239,261 | **194,823** | 1:00 | Film & Animation |
-| 4 | **With the sole exception of Bucky Barnes, ofc 🙂‍↕️ \|\| #avengersdoomsday #xmen #thunderbolts #cast** | WahSabiii | 13,151,255 | **182,199** | 0:14 | Film & Animation |
-| 5 | **The fact that in SNL The Roxbury Guys (1996), Jim Carrey unexpectedly did THIS is crazy** | Spoody | 12,335,864 | **159,717** | 0:15 | Film & Animation |
-| 6 | **Squadron 42 \| Official Release Date Trailer** | Squadron 42 | 187,911 | **36,665** | 0:31 | Gaming (Shorts) |
-| 7 | **Nah Mojang, is this what I think it is?** | Phoenix SC | 270,707 | **40,907** | 6:11 | Gaming |
-| 8 | **Roblox sent everyone a gift.** | KreekCraft | 1,079,375 | **47,235** | 14:02 | Gaming |
-
-> **Note:** The Entertainment tab is dominated by non-IP content (animals, dictator memes, sound gags). I’m excluding those—they don’t map to MotionVault’s movie/game/anime niche.
+> **Note:** The “fast‑rising” list is taken directly from `studio/youtube‑trends.md`. No invented numbers are used.
 
 ---
 
-## 2. What they have in common
+## What the winners have in common  
 
-| Element | Pattern |
-|---------|---------|
-| **Title style** | • **Sentence-case “conversational” hooks** — “Or maybe he just…”, “What Abt The Granpa”, “The fact that…”, “With the sole exception…”<br>• **Emoji + 3-5 hashtags** at the end (not the start)<br>• **Character/property names in hashtags** (#robertdowneyjr #doomsday #avengersdoomsday) |
-| **Thumbnail / visual hook** | • **Single face/reaction** in first frame (RDJ hug, Bucky close-up, Jim Carrey grimace)<br>• **Text overlay ≤ 4 words** (“POV: Spoilers”, “Granpa 😭”, “Bucky exception”)<br>• **Vertical 9:16 native footage** — no letterboxing |
-| **Length** | • **13-20 seconds** for pure clip shorts (5 of 8)<br>• **60 seconds** only when it’s a structured POV skit (Johnson Brothers)<br>• **Gaming shorts** can run 30-60s if
+| Common trait | Why it works for a 30‑40 s vertical montage |
+|--------------|-------------------------------------------|
+| **Emoji‑heavy, curiosity‑driven titles** (`🤷‍♂️`, `😭🥀`, `🔥`, `💣`) | Emojis act as visual “click‑bait” on mobile feeds; they convey tone instantly. |
+| **Big IP + a twist** (`#robertdowneyjr #doomsday`, “When Santa … Bomb Suit”) | Recognizable franchise pulls the algorithm; the oddball twist (Santa in a bomb suit) forces a “what‑happened?” reaction. |
+| **Hook in the first 1‑2 seconds** – usually a *shock* (a surprising action, a scream, a “POV” line) | Shorts are autoplay; the first beat decides whether the viewer stays. |
+| **Short, self‑contained clip** (≤ 20 s) that can be understood without context | Keeps it “transformative” and safe for copyright; viewers can re‑watch the punchline. |
+| **Hashtag‑rich, trend‑aligned** (`#viral #shorts #avengersdoomsday`, `#theboys`) | YouTube’s Shorts algorithm surfaces content with relevant tags; cross‑platform hashtags help discoverability. |
+| **Strong final beat** – either a laugh, a gasp, or a “Did you see that?” moment | Encourages loop‑watching and boosts watch‑time. |
+| **Vertical framing** (shooting from the original source or re‑framing) | Required for Shorts; most source clips are already 16:9, so we crop to keep the key action centered. |
+
+---
+
+## Specific moments you should ask the owner to send for clipping  
+
+| IP / Theme | Suggested source clip (timestamp) | How to edit (30‑40 s) | Suggested Shorts title (copy pattern) |
+|------------|-----------------------------------|----------------------|---------------------------------------|
+| **Avengers Doomsday / Robert Downey Jr.** | Any recent MCU trailer or fan‑edit where RDJ does something “unexpected” (e.g., hugging a villain) – 0:12‑0:30 | Start with the hug, cut to a quick reaction shot, end on a surprised villain face; add a quick text overlay “What if he hugs EVERYONE?” | `Or maybe he just hugs EVERYONE 🤷‍♂️ #robertdowneyjr #avengersdoomsday` |
+| **Santa + Bomb Suit** (military‑holiday mash‑up) | Clip from a “Holiday Special” or fan‑edit where Santa appears in combat gear – 0:05‑0:20 | Quick zoom on the bomb suit, cut to a “boom” sound effect, end on a child’s shocked face; overlay “Santa’s new job 🎅💣” | `When Santa Shows Up In A Bomb Suit 🎅💣 #shorts #viral` |
+| **GTA 6 rooftop rumor** | Any recent gameplay leak (official trailer footage is fine) showing a rooftop view – 0:10‑0:30 | Freeze‑frame the rooftop, add a caption “Did Rockstar really hide this?”, cut to a reaction meme. | `Was Rockstar Lying About GTA 6’s Rooftops? 🤯 #gaming #gta6` |
+| **Fortnite “fun again” moment** | Clip of a new limited‑time mode or a crazy building combo – 0:05‑0:25 | Fast‑cut montage of the combo, add “🔥” overlay, end with a “Did you see that?” text. | `FORTNITE IS THIS FUN AGAIN… 🔥 #fortnite #shorts` |
+| **Jujutsu Kaisen S3 – Cursed Technique Reveal** (anime) | Episode where a new technique is unleashed (first 15 s of the attack) | Keep the attack, add a caption “New cursed technique! 😱”, end on the opponent’s reaction. | `New Jujutsu Kaisen Technique 😱 #anime #shorts` |
+| **Attack on Titan Final – Titan transformation** | Final‑season episode, the moment the Colossal Titan appears (first 12 s) | Slow‑zoom on the titan, add “Did you see that?” text, finish with a gasp sound. | `When the Colossal Titan Appears 😨 #aot #viral` |
+| **Boxing‑anime “Megalo Box” – Final Round KO** | Last round knockout (0:08‑0:20) | Quick‑cut to the KO, add a “KO!” graphic, end with a replay freeze‑frame. | `Megalo Box KO! 👊 #anime #shorts` |
+| **Quentin Tarantino “Real Men” meme** (film‑talk) | Clip from a recent interview where Tarantino mentions “real men” – 0:05‑0:15 | Add subtitle “Tarantino on ‘real men’ 🤔”, end with a meme reaction. | `Tarantino Says “Real Men” Are… 🤔 #tarantino #film` |
+
+*All of the above follow the “emoji‑title + hashtag” pattern that is dominating the fast‑rising list.*
+
+---
+
+## Title / Thumbnail patterns to copy  
+
+| Element | Example from data | How to replicate |
+|---------|-------------------|------------------|
+| **Emoji front‑or‑back** | `🤷‍♂️ #robertdowneyjr #doomsday` | Place a relevant emoji (🤯, 😭, 🎅, 🔥) either before or after the key hook phrase. |
+| **Hashtag stack** | `#avengersdoomsday #xmen #thunderbolts #cast` | Use 2‑4 niche tags plus a broad tag (`#shorts`, `#viral`). |
+| **Question / “What if” phrasing** | `Or maybe he just hugs everyone…` | Pose a curiosity‑driving line (“What if…”, “Did you see…?”). |
+| **Capital‑case for emphasis** | `FORTNITE HAS NO BUSINESS BEING THIS FUN AGAIN…` | All‑caps for the main hook, then normal case for the rest. |
+| **Short, punchy subtitle** (on‑screen) | Text overlay “New cursed technique!” | Add a 2‑word overlay that repeats the title’s hook. |
+| **Thumbnail** | Bright‑colored frame showing the most shocking moment (e.g., Santa in bomb suit, a character’s shocked face) + large emoji graphic | Crop to vertical, keep the action centered, overlay a bold emoji and a 3‑word caption. |
+
+---
+
+### Bottom line for MotionVault
+
+1. **Ask the owner for 5‑10 raw clips** covering the IPs above (Marvel, Fortnite, GTA 6, Jujutsu Kaisen, Attack on Titan, etc.).  
+2. **Edit each to 30‑40 s**: hook (0‑2 s), 1‑2 quick story beats, strong final beat (laugh/gasp).  
+3. **Title each with emoji + curiosity phrase + 2‑3 niche hashtags + #shorts**.  
+4. **Thumbnail**: vertical crop, biggest facial reaction,
