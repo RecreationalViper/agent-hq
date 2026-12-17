@@ -1,18 +1,32 @@
 # Repo Manager
 
-_2026-12-17 16:58 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-17 21:11 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
+### HQ Audit
 
-**What broke:** Google sign-in failed with invalid_grant because the OAuth refresh token for Account 1 has expired or been revoked.
+**What broke:** The audit link checker failed with exit code 1 due to 8 Payhip links returning 403 Forbidden responses from automated bot protection.
 
-**Fix:** Google OAuth refresh token for Account 1.
+**Fix:** Update the audit link check script to exclude Payhip URLs or treat 403 status codes from Payhip as non-fatal warnings rather than test failures.
 
-_category `missing-secret` · confidence `high` · you: Generate a new refresh token for Account 1 using the Google OAuth Playground and update the corresponding repository secret._
+_category `code-bug` · confidence `high` · you: Approve a PR updating the link checker to allow or ignore 403 responses on Payhip domains._
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50106802339)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50144102114)
+
+### Deep Researcher
+
+**What broke:** The backup AI returned markdown-formatted text starting with '**' instead of valid JSON across multiple retries, leading to a JSON parse error in 0_research.
+
+**Fix:** Sanitize or extract JSON from markdown fences/text before parsing in 0_research, or enforce JSON response mode in the API call.
+
+_category `flaky` · confidence `high` · you: None required unless repeated failures occur; verify whether the research script strips markdown formatting prior to JSON parsing._
+
+_Worth re-running once — this looks transient._
+
+Briefed to Mechanic: [#61](https://github.com/RecreationalViper/agent-hq/issues/61)
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50112312011)
 
 ## Waiting on you
 

@@ -1,5 +1,15 @@
 {
  "handledRuns": {
+  "50112312011": {
+   "at": "2026-12-17T21:11:16.297Z",
+   "workflow": "Deep Researcher",
+   "category": "flaky"
+  },
+  "50144102114": {
+   "at": "2026-12-17T21:10:57.982Z",
+   "workflow": "HQ Audit",
+   "category": "code-bug"
+  },
   "50106802339": {
    "at": "2026-12-17T16:58:35.011Z",
    "workflow": "Gmail Junk Sweeper + Customer Care",
@@ -164,10 +174,10 @@
  "prNotes": {},
  "delegations": {
   "424191771:code-bug": {
-   "count": 7,
+   "count": 8,
    "issue": 44,
    "at": "2026-12-05T04:42:56.229Z",
-   "last": "2026-12-17T03:13:06.361Z"
+   "last": "2026-12-17T21:10:57.982Z"
   },
   "411181614:code-bug": {
    "count": 4,
@@ -210,6 +220,12 @@
    "issue": 59,
    "at": "2026-12-12T18:01:01.432Z",
    "last": "2026-12-12T18:01:41.626Z"
+  },
+  "411181614:flaky": {
+   "count": 1,
+   "issue": 61,
+   "at": "2026-12-17T21:11:16.297Z",
+   "last": "2026-12-17T21:11:16.297Z"
   }
  },
  "hired": {
@@ -219,15 +235,15 @@
   "411181614:code-bug": 60
  },
  "aiCalls": {
-  "2026-12": 32
+  "2026-12": 34
  },
  "stats": {
-  "failures": 32,
+  "failures": 34,
   "merged": 0,
-  "delegated": 8,
+  "delegated": 9,
   "hired": 4
  },
  "heartbeatSeen": {},
- "heartbeatAt": "2026-12-17T16:58:45.530Z",
- "lastRun": "2026-12-17T16:58:51.069Z"
+ "heartbeatAt": "2026-12-17T21:11:25.736Z",
+ "lastRun": "2026-12-17T21:11:30.580Z"
 }
