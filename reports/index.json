@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-17-trading-desk.md",
+    "agent": "trading-desk",
+    "name": "Trading Desk",
+    "date": "2026-12-17"
+  },
+  {
     "file": "2026-12-17-product-builder.md",
     "agent": "product-builder",
     "name": "Product Builder",
@@ -1792,11 +1798,5 @@
     "agent": "content-creator",
     "name": "Content Creator",
     "date": "2026-11-28"
-  },
-  {
-    "file": "2026-11-27-head-trader.md",
-    "agent": "head-trader",
-    "name": "Head Trader",
-    "date": "2026-11-27"
   }
 ]

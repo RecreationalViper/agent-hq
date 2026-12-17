@@ -1,6 +1,61 @@
 {
-  "realizedUsd": -0.04,
+  "realizedUsd": -0.43,
   "log": [
+    {
+      "date": "2026-12-17",
+      "side": "buy",
+      "symbol": "SHY",
+      "usd": 5,
+      "stopPct": 6,
+      "invalidation": "yields rise sharply and price drops below 20‑day low",
+      "reason": "short‑duration Treasury, best fixed‑income pick, raises treasury weight to 20%",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-17-SHY-buy-4-mxrzbcwb"
+    },
+    {
+      "date": "2026-12-17",
+      "side": "buy",
+      "symbol": "VWO",
+      "usd": 5,
+      "stopPct": 9,
+      "invalidation": "price closes below its 50‑day moving average",
+      "reason": "broad emerging‑market index, diversifies index exposure to hit 30% target",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-17-VWO-buy-3-mxrzbaih"
+    },
+    {
+      "date": "2026-12-17",
+      "side": "buy",
+      "symbol": "META",
+      "usd": 5,
+      "stopPct": 7,
+      "invalidation": "RSI drops below 50 and price breaks below 50‑day moving average",
+      "reason": "highest momentum stock, 20‑day +14.6%, adds to 30% stock allocation",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-17-META-buy-2-mxrzb85h"
+    },
+    {
+      "date": "2026-12-17",
+      "side": "buy",
+      "symbol": "PLD",
+      "usd": 5,
+      "stopPct": 8,
+      "invalidation": "price falls below its 20‑day low",
+      "reason": "top REIT pick, strong 5‑day momentum, fits 10% REIT target",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-17-PLD-buy-1-mxrzb5ou"
+    },
+    {
+      "date": "2026-12-17",
+      "side": "sell",
+      "symbol": "COST",
+      "usd": null,
+      "stopPct": null,
+      "invalidation": null,
+      "reason": "losing position, stop loss hit, free capital for higher‑quality ideas",
+      "resultPct": -0.0395,
+      "client_order_id": "ahq-2026-12-17-COST-sell-0-mxrzb382"
+    },
     {
       "date": "2026-12-03",
       "side": "buy",
@@ -66,12 +121,6 @@
       "invalidation": "default 8% stop (bought before stops existed)",
       "set": "2026-11-09"
     },
-    "COST": {
-      "stopPct": 8,
-      "price": 974.6,
-      "invalidation": "default 8% stop (bought before stops existed)",
-      "set": "2026-11-09"
-    },
     "GLD": {
       "stopPct": 10,
       "price": 308.55,
@@ -89,6 +138,30 @@
       "price": 606.45,
       "invalidation": "5‑day momentum turns negative and RSI >70",
       "set": "2026-12-03"
+    },
+    "PLD": {
+      "stopPct": 8,
+      "price": 118.45,
+      "invalidation": "price falls below its 20‑day low",
+      "set": "2026-12-17"
+    },
+    "META": {
+      "stopPct": 7,
+      "price": 656.31,
+      "invalidation": "RSI drops below 50 and price breaks below 50‑day moving average",
+      "set": "2026-12-17"
+    },
+    "VWO": {
+      "stopPct": 9,
+      "price": 49.01,
+      "invalidation": "price closes below its 50‑day moving average",
+      "set": "2026-12-17"
+    },
+    "SHY": {
+      "stopPct": 6,
+      "price": 76.49,
+      "invalidation": "yields rise sharply and price drops below 20‑day low",
+      "set": "2026-12-17"
     }
   }
 }
