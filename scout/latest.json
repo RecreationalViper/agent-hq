@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T19:33:04.902Z",
-  "date": "2026-12-16",
+  "generatedAt": "2026-12-17T10:12:00.057Z",
+  "date": "2026-12-17",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,25 +9,51 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 28,
-  "rateRemaining": 6,
+  "apiCalls": 25,
+  "rateRemaining": 9,
   "newItems": 5,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "mikutyan4/P-Accept",
-      "url": "https://github.com/mikutyan4/P-Accept",
-      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "stars": 1232,
-      "forks": 80,
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "stars": 3927,
+      "forks": 568,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-17T09:34:39Z",
+      "category": "skills",
+      "score": 60,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "3,927 stars",
+        "updated this week",
+        "MIT license"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "Anil-matcha/open-skydive",
+      "url": "https://github.com/Anil-matcha/open-skydive",
+      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+      "stars": 3866,
+      "forks": 642,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-16T13:44:46Z",
-      "category": "enhancement",
+      "pushedAt": "2026-12-16T19:26:51Z",
+      "category": "skills",
       "score": 58,
       "tier": "watch",
       "reasons": [
-        "1,232 stars",
+        "filed under skills",
+        "3,866 stars",
         "updated this week",
         "MIT license"
       ],
@@ -41,131 +67,136 @@
   ],
   "watched": [
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26168,
-      "forks": 2164,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-16T18:55:25Z",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42200,
+      "forks": 5599,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-17T06:09:53Z",
       "category": "skills",
-      "score": 100,
+      "score": 94,
       "tier": "adopt",
       "reasons": [
-        "new skill file: skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
-        "26,168 stars",
+        "new skill file: skills/chromium-tab-visibility/SKILL.md",
+        "42,200 stars",
         "updated this week",
-        "Apache-2.0 license",
+        "MIT license",
         "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
+        "well established"
       ],
       "flags": [],
-      "skillFiles": true,
+      "skillFiles": null,
       "source": "watched",
       "newborn": false,
-      "skillPath": "skills/cloud/assuredworkloads-violation-remediation/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26168,
-      "forks": 2164,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-16T18:55:25Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/bigquery-search/SKILL.md",
-        "26,168 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/bigquery-search/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26168,
-      "forks": 2164,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-16T18:55:25Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/cloud-monitoring-metric-anomaly/SKILL.md",
-        "26,168 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/cloud-monitoring-metric-anomaly/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26168,
-      "forks": 2164,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-16T18:55:25Z",
-      "category": "skills",
-      "score": 84,
-      "tier": "adopt",
-      "reasons": [
-        "4 more new skill file(s) in this repo",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": "https://github.com/google/skills/commits/f5bd2810cf856962e91a9f06c1dcbd8bfc973247"
+      "skillPath": "skills/chromium-tab-visibility/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/66ba5f9707b703ba5e699f5361e29ec86040b580"
     }
   ],
-  "newborn": [],
+  "newborn": [
+    {
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "stars": 2939,
+      "forks": 445,
+      "language": "HTML",
+      "license": "MIT",
+      "pushedAt": "2026-12-17T09:20:45Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "2,939 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 11 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "stars": 762,
+      "forks": 154,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-17T10:08:36Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "762 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "new repo, 3 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "byCategory": {
-    "skills": [],
-    "enhancement": [
+    "skills": [
       {
-        "name": "mikutyan4/P-Accept",
-        "url": "https://github.com/mikutyan4/P-Accept",
-        "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-        "stars": 1232,
-        "forks": 80,
+        "name": "saadkamal/opensky",
+        "url": "https://github.com/saadkamal/opensky",
+        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+        "stars": 3927,
+        "forks": 568,
+        "language": "JavaScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-17T09:34:39Z",
+        "category": "skills",
+        "score": 60,
+        "tier": "watch",
+        "reasons": [
+          "filed under skills",
+          "3,927 stars",
+          "updated this week",
+          "MIT license"
+        ],
+        "flags": [],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      },
+      {
+        "name": "Anil-matcha/open-skydive",
+        "url": "https://github.com/Anil-matcha/open-skydive",
+        "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+        "stars": 3866,
+        "forks": 642,
         "language": "Python",
         "license": "MIT",
-        "pushedAt": "2026-12-16T13:44:46Z",
-        "category": "enhancement",
+        "pushedAt": "2026-12-16T19:26:51Z",
+        "category": "skills",
         "score": 58,
         "tier": "watch",
         "reasons": [
-          "1,232 stars",
+          "filed under skills",
+          "3,866 stars",
           "updated this week",
           "MIT license"
         ],
@@ -177,6 +208,7 @@
         "commitUrl": null
       }
     ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
@@ -204,6 +236,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -216,17 +255,10 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 7
+    "newSkillFiles": 1
   }
 }
