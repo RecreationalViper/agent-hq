@@ -1,34 +1,28 @@
 # GitHub Radar — 2026-12-17
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 25 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 17 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (0)
 
-- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** 🟡 WATCH · score 60/100 · ⭐ 3,927 · MIT · updated 0d ago
-  - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live,…
-  - Why: filed under skills; 3,927 stars; updated this week; MIT license
-- **[Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive)** 🟡 WATCH · score 58/100 · ⭐ 3,866 · MIT · updated 1d ago
-  - Open-source voice-and-screen agent. Say it, your Mac does it.
-  - Why: filed under skills; 3,866 stars; updated this week; MIT license
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
-## New inside repos you watch (1)
-
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 42,200 · MIT
-  - Added: [skills/chromium-tab-visibility/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/chromium-tab-visibility/SKILL.md)
-
-## Just launched — new repos (2)
+## Just launched — new repos (3)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[doorlessai/explainer-video](https://github.com/doorlessai/explainer-video)** 🟡 WATCH · score 82/100 · ⭐ 2,939 · MIT · updated 0d ago
-  - Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code…
-  - Why: filed under skills; 2,939 stars; updated this week; MIT license; new repo, 11 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** 🟡 WATCH · score 82/100 · ⭐ 762 · Apache-2.0 · updated 0d ago
-  - 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ …
-  - Why: filed under skills; 762 stars; updated this week; Apache-2.0 license; new repo, 3 days old; early traction; contains SKILL.md skill files
+- **[Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies)** 🟡 WATCH · score 82/100 · ⭐ 327 · MIT · updated 6d ago
+  - The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewater & WorldQuant published, 10 bots on…
+  - Why: filed under skills; 327 stars; updated this week; MIT license; new repo, 7 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
+- **[KhairallahA/awesome-free-ai](https://github.com/KhairallahA/awesome-free-ai)** 🟡 WATCH · score 64/100 · ⭐ 200 · MIT · updated 1d ago
+  - Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0
+  - Why: filed under enhancement; 200 stars; updated this week; MIT license; new repo, 2 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[crispens/fanqiecli](https://github.com/crispens/fanqiecli)** 🟡 WATCH · score 60/100 · ⭐ 371 · no license · updated 1d ago
+  - 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \| Fanqie Novel Downloader
+  - Why: filed under skills; 371 stars; updated this week; new repo, 4 days old; early traction
+  - Watch out: no license — check before reusing; brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 

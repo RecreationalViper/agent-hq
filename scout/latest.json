@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:12:00.057Z",
+  "generatedAt": "2026-12-17T18:15:02.177Z",
   "date": "2026-12-17",
   "token": true,
   "searches": {
@@ -9,110 +9,61 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 25,
+  "apiCalls": 17,
   "rateRemaining": 9,
-  "newItems": 5,
+  "newItems": 3,
   "blockedToday": 0,
-  "shortlist": [
-    {
-      "name": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "stars": 3927,
-      "forks": 568,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-17T09:34:39Z",
-      "category": "skills",
-      "score": 60,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "3,927 stars",
-        "updated this week",
-        "MIT license"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "Anil-matcha/open-skydive",
-      "url": "https://github.com/Anil-matcha/open-skydive",
-      "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-      "stars": 3866,
-      "forks": 642,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-16T19:26:51Z",
-      "category": "skills",
-      "score": 58,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "3,866 stars",
-        "updated this week",
-        "MIT license"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
-  "watched": [
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42200,
-      "forks": 5599,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-17T06:09:53Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/chromium-tab-visibility/SKILL.md",
-        "42,200 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/chromium-tab-visibility/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/66ba5f9707b703ba5e699f5361e29ec86040b580"
-    }
-  ],
+  "shortlist": [],
+  "watched": [],
   "newborn": [
     {
-      "name": "doorlessai/explainer-video",
-      "url": "https://github.com/doorlessai/explainer-video",
-      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-      "stars": 2939,
-      "forks": 445,
-      "language": "HTML",
+      "name": "Carm1ne6/quant-strategies",
+      "url": "https://github.com/Carm1ne6/quant-strategies",
+      "description": "The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewater & WorldQuant published, 10 bots on SEC 13F & CFTC hedge fund data and 10 desks. Codex, Claude Code & Grok Bot.",
+      "stars": 327,
+      "forks": 57,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-17T09:20:45Z",
+      "pushedAt": "2026-12-11T23:41:27Z",
       "category": "skills",
       "score": 82,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "2,939 stars",
+        "327 stars",
         "updated this week",
         "MIT license",
-        "new repo, 11 days old",
+        "new repo, 7 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "KhairallahA/awesome-free-ai",
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+      "stars": 200,
+      "forks": 19,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-16T14:01:40Z",
+      "category": "enhancement",
+      "score": 64,
+      "tier": "watch",
+      "reasons": [
+        "filed under enhancement",
+        "200 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 2 days old",
         "early traction"
       ],
       "flags": [
@@ -125,30 +76,29 @@
       "commitUrl": null
     },
     {
-      "name": "nexu-io/opentv",
-      "url": "https://github.com/nexu-io/opentv",
-      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-      "stars": 762,
-      "forks": 154,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-17T10:08:36Z",
+      "name": "crispens/fanqiecli",
+      "url": "https://github.com/crispens/fanqiecli",
+      "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \\| Fanqie Novel Downloader",
+      "stars": 371,
+      "forks": 35,
+      "language": "Shell",
+      "license": null,
+      "pushedAt": "2026-12-16T13:04:10Z",
       "category": "skills",
-      "score": 82,
+      "score": 60,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "762 stars",
+        "371 stars",
         "updated this week",
-        "Apache-2.0 license",
-        "new repo, 3 days old",
-        "early traction",
-        "contains SKILL.md skill files"
+        "new repo, 4 days old",
+        "early traction"
       ],
       "flags": [
+        "no-license",
         "newborn"
       ],
-      "skillFiles": true,
+      "skillFiles": null,
       "source": "search",
       "newborn": true,
       "skillPath": null,
@@ -156,58 +106,7 @@
     }
   ],
   "byCategory": {
-    "skills": [
-      {
-        "name": "saadkamal/opensky",
-        "url": "https://github.com/saadkamal/opensky",
-        "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-        "stars": 3927,
-        "forks": 568,
-        "language": "JavaScript",
-        "license": "MIT",
-        "pushedAt": "2026-12-17T09:34:39Z",
-        "category": "skills",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "filed under skills",
-          "3,927 stars",
-          "updated this week",
-          "MIT license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "Anil-matcha/open-skydive",
-        "url": "https://github.com/Anil-matcha/open-skydive",
-        "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
-        "stars": 3866,
-        "forks": 642,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2026-12-16T19:26:51Z",
-        "category": "skills",
-        "score": 58,
-        "tier": "watch",
-        "reasons": [
-          "filed under skills",
-          "3,866 stars",
-          "updated this week",
-          "MIT license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
@@ -259,6 +158,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }
