@@ -1,18 +1,10 @@
 # Repo Manager
 
-_2026-12-17 03:13 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-17 10:30 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### HQ Audit
-
-**What broke:** The audit step exited with code 1 because the script treats Payhip 403 responses as fatal errors, even though they are expected.
-
-**Fix:** Update the audit script to ignore 403 responses for Payhip links (e.g., skip or treat them as non‑blocking).
-
-_category `code-bug` · confidence `high` · you: Review and merge a PR that adjusts the script to treat Payhip 403 responses as acceptable, then re‑run the workflow._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/49924288658)
+None since the last check.
 
 ## Waiting on you
 
