@@ -1,35 +1,59 @@
-# Product Builder (updated 2026-12-03)
+# Product Builder (updated 2026-12-17)
 
-# Build Spec: Memory & Hope New Year's Kit
+# Build Spec: Classic Elegance — Valentine's Remembrance Duo
 
-## Product Name
-**Memory & Hope New Year's Kit** – a small fill-in PDF set (bookmark + reflection insert) for New Year's Eve/Day remembrance.
-
-## Why Now
-**Seasonal Planner** (Product Ideas section) proposed two New Year's items: a **"Memory & Hope" bookmark card** and a **"Year-End Reflection" one-page program insert**.  
-- New Year's Eve/Day (Dec 31–Jan 1) is ~28 days out — inside Pinterest's 30-day lead window.  
-- No New Year's-specific product exists in the approved list; this fills a gap competitors often miss (most stop at Christmas).  
-- Pairs naturally with **Soft Botanical** (gentle watercolor sky/botanical palette) and can later be offered as an add-on to that bundle.  
-- Owner works from iPhone, $0 budget: two single-page PDFs are fast to build and test.
+**Product name:** Classic Elegance Valentine's Remembrance Duo  
+**Why now:** Seasonal Planner identifies Valentine's (Feb 14) as the next major remembrance window with `marketFrom: 2026-12-26` for Forever in My Heart. Product Ideas agent notes a gap for low-cost sympathy-gift printables buyers can give immediately. Classic Elegance is **built but unlisted** — adding a seasonal duo gives it a launch hook, pairs with the year-round style, and creates a $6.99 entry product for the 50-day Valentine's window (Dec 26–Feb 14). No new style work needed; reuses Classic Elegance fonts/assets.
 
 ---
 
-## Pages & Exact Sizes (US standard only)
+## Pages & Exact Sizes (US Letter only)
 
-| Page | Size | Orientation | Panels/Sheets |
-|------|------|-------------|---------------|
-| 1. Memory & Hope Bookmark | 2 in × 6 in | Portrait | Single card, 3 per US Letter sheet (2×6 fits 3-up with 0.25 in gaps) |
-| 2. Year-End Reflection Insert | 5.5 in × 8.5 in | Portrait | Single page, prints on US Letter (2-up) or half-letter |
+| # | Piece | Size | Qty/US Letter sheet | File name |
+|---|-------|------|---------------------|-----------|
+| 1 | **Spouse/Partner Photo Bookmark** | 2 × 7 in | 4 per sheet (landscape, 0.125″ bleed) | `classic-valentine-bookmark.pdf` |
+| 2 | **Empty-Chair Place Card (Valentine edition)** | 3.5 × 2 in folded (flat 7 × 2 in) | 4 per sheet (landscape) | `classic-valentine-placecard.pdf` |
+| 3 | **Start Here Guide** | 8.5 × 11 in (portrait) | 1 | `classic-valentine-guide.pdf` |
 
-> Both files are **fill-in PDFs** — buyers type in free Adobe Acrobat Reader on phone, tablet, or computer. No Canva.
+All PDFs are fill-in, editable in free Adobe Acrobat Reader on phone/tablet/computer.
 
 ---
 
-## Fill-in Fields (gentle voice, sample text in *italics*)
+## Fill-In Fields (gentle voice, sample text)
 
-### Page 1 — Memory & Hope Bookmark (2×6 in)
-| Field Name | Sample Text | Lines |
-|------------|-------------|-------|
-| `bookmark_name` | *In loving memory of Maya Chen* | 1 |
-| `bookmark_dates` | *1952 – 2026* | 1 |
-| `bookmark_moment` | *The way she laughed at her own
+### 1. Bookmark (front only; back prints lined for handwriting)
+| Field name | Sample text | Lines | Notes |
+|---|---|---|---|
+| `photo` | [photo slot] | — | 1.8 × 2.2 in frame, centered top |
+| `nameLine` | In loving memory of **Elizabeth** | 1 | Cormorant Garamond Italic, 18 pt, centered |
+| `datesLine` | 1952 – 2025 | 1 | Inter Light, 12 pt, centered |
+| `heartLine` | Forever in my heart | 1 | Cormorant Garamond Italic, 14 pt, gold accent |
+
+### 2. Place Card (folded tent; outside only)
+| Field name | Sample text | Lines | Notes |
+|---|---|---|---|
+| `topLine` | In loving memory | 1 | Editable; default “In loving memory” |
+| `nameLine` | **Elizabeth** | 1 | Cormorant Garamond Italic, 20 pt, centered |
+| `bottomLine` | You’re still at this table | 1 | Inter Light, 11 pt, centered |
+
+### 3. Start Here Guide
+No editable fields. One-page printable: printing tips (cardstock 80–100 lb, double-sided for bookmark), cutting lines, folding place card, suggested paper, “You can edit on your phone in the free Adobe Acrobat Reader app.”
+
+---
+
+## Artwork Needed per Page
+
+| Piece | Artwork |
+|---|---|
+| Bookmark | Classic Elegance border: thin gold keyline (0.5 pt) around card; single gold heart-line divider (two hearts as one continuous line) under `datesLine`; cream background. |
+| Place Card | Same gold keyline border; gold heart-line divider centered between `nameLine` and `bottomLine`; cream background. Ink-saver version: keyline only, no gold fill (owner toggles via layer). |
+| Guide | Classic Elegance header (logo + “Valentine's Remembrance Duo”), numbered steps with tiny gold heart bullets. |
+
+Fonts: **Cormorant Garamond Italic** (headlines) + **Inter Light** (body) — fill-in text renders in system Times/Helvetica per PDF spec.
+
+---
+
+## Pricing & Bundle
+
+- **Standalone price:** **$6.99** (impulse-buy, matches Forever in My Heart $8.99 suite)
+- **Bundle option:** Add to Classic Elegance full suite (when listed) as “+
