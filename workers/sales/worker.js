@@ -166,10 +166,12 @@ async function status() {
 async function ask(env, question) {
   const index = await teamIndex(), seen = new Set(), picks = [];
   for (const r of index) if (!seen.has(r.agent) && picks.length < 7) { seen.add(r.agent); picks.push(r); }
+  const reports = await Promise.all(picks.map((r) =>
+    fetch(`${RAW}/reports/${encodeURIComponent(r.file)}`).then((x) => (x.ok ? x.text() : "")).catch(() => "")
+  ));
   let context = "";
-  for (const r of picks) {
-    const t = await fetch(`${RAW}/reports/${encodeURIComponent(r.file)}`).then((x) => (x.ok ? x.text() : "")).catch(() => "");
-    context += `\n\n### ${r.name} (${r.date})\n${t.slice(0, 2500)}`;
+  for (let i = 0; i < picks.length; i++) {
+    context += `\n\n### ${picks[i].name} (${picks[i].date})\n${reports[i].slice(0, 2500)}`;
   }
   const sales = await salesSummary(env).catch(() => "");
   const out = await env.AI.run("@cf/openai/gpt-oss-120b", {
