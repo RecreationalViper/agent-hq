@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T18:15:02.177Z",
-  "date": "2026-12-17",
+  "generatedAt": "2026-12-18T05:39:51.415Z",
+  "date": "2026-12-18",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,96 +9,96 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 17,
-  "rateRemaining": 9,
+  "apiCalls": 22,
+  "rateRemaining": 7,
   "newItems": 3,
   "blockedToday": 0,
   "shortlist": [],
-  "watched": [],
+  "watched": [
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26217,
+      "forks": 2171,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-18T03:52:15Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/artifact-registry-troubleshooting/SKILL.md",
+        "26,217 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/artifact-registry-troubleshooting/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/1e8630bf5fe8696d46c786df52b66ad46bb7220c"
+    },
+    {
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26217,
+      "forks": 2171,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-18T03:52:15Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
+        "26,217 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/1e8630bf5fe8696d46c786df52b66ad46bb7220c"
+    }
+  ],
   "newborn": [
     {
-      "name": "Carm1ne6/quant-strategies",
-      "url": "https://github.com/Carm1ne6/quant-strategies",
-      "description": "The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strategies AQR, Bridgewater & WorldQuant published, 10 bots on SEC 13F & CFTC hedge fund data and 10 desks. Codex, Claude Code & Grok Bot.",
-      "stars": 327,
-      "forks": 57,
-      "language": "Python",
+      "name": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "stars": 538,
+      "forks": 86,
+      "language": "Java",
       "license": "MIT",
-      "pushedAt": "2026-12-11T23:41:27Z",
+      "pushedAt": "2026-12-18T05:36:03Z",
       "category": "skills",
-      "score": 82,
+      "score": 84,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "327 stars",
+        "538 stars",
         "updated this week",
         "MIT license",
-        "new repo, 7 days old",
+        "new repo, 8 days old",
         "early traction",
         "contains SKILL.md skill files"
       ],
       "flags": [
-        "newborn"
+        "newborn",
+        "self-host-required"
       ],
       "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "KhairallahA/awesome-free-ai",
-      "url": "https://github.com/KhairallahA/awesome-free-ai",
-      "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
-      "stars": 200,
-      "forks": 19,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-16T14:01:40Z",
-      "category": "enhancement",
-      "score": 64,
-      "tier": "watch",
-      "reasons": [
-        "filed under enhancement",
-        "200 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "crispens/fanqiecli",
-      "url": "https://github.com/crispens/fanqiecli",
-      "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill \\| Fanqie Novel Downloader",
-      "stars": 371,
-      "forks": 35,
-      "language": "Shell",
-      "license": null,
-      "pushedAt": "2026-12-16T13:04:10Z",
-      "category": "skills",
-      "score": 60,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "371 stars",
-        "updated this week",
-        "new repo, 4 days old",
-        "early traction"
-      ],
-      "flags": [
-        "no-license",
-        "newborn"
-      ],
-      "skillFiles": null,
       "source": "search",
       "newborn": true,
       "skillPath": null,
@@ -135,13 +135,6 @@
       "first": "2026-11-06"
     },
     {
-      "name": "google/skills",
-      "score": 94,
-      "tier": "adopt",
-      "category": "skills",
-      "first": "2026-11-06"
-    },
-    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -154,10 +147,17 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
+    },
+    {
+      "name": "agentes-chat/agentes-chat",
+      "score": 90,
+      "tier": "watch",
+      "category": "skills",
+      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 2
   }
 }
