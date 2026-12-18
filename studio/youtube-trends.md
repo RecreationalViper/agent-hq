@@ -3,54 +3,54 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,627/hr · 94,156 likes · 317 comments · 0:10
-- [Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭](https://youtu.be/523xhoxFyx8) · Cine Vault YT · 12,280,035 views · 389,616/hr · 176,633 likes · 1,116 comments · 0:13
-- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 9,814,409 views · 382,976/hr · 637,360 likes · 9,563 comments · 2:47
-- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 46,179,389 views · 317,341/hr · 1,830,534 likes · 151,072 comments · 10:19
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 33,030,484 views · 316,036/hr · 433,587 likes · 3,249 comments · 0:13
-- [Bro Held a 12-Season Grudge and Came Back Swinging.#shorts](https://youtu.be/wFHbgQcd3nk) · Flying Bird · 7,230,570 views · 224,078/hr · 88,971 likes · 586 comments · 0:22
-- [How a Roller Coaster Becomes a Secret Hideout 🤫](https://youtu.be/SJjQ6UnwgRU) · i8Gaming · 5,932,748 views · 188,005/hr · 40,953 likes · 35 comments · 1:18
-- [She couldn’t pay the lights. #kindness #ai #animation](https://youtu.be/92Z1rx2neKU) · Denys Reach · 9,495,225 views · 179,879/hr · 47,010 likes · 204 comments · 0:24
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 25,301,003 views · 1,123,508/hr · 380,890 likes · 1,061 comments · 0:10
+- [Wait for the unicorn at the end 🦄](https://youtu.be/-3bm3jMsITY) · She Who Knows · 12,952,248 views · 637,617/hr · 115,372 likes · 646 comments · 1:11
+- [When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas](https://youtu.be/LQisbDBb1Ac) · The Johnson Brothers · 7,781,495 views · 415,772/hr · 271,741 likes · 1,739 comments · 1:07
+- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 13,978,293 views · 326,249/hr · 814,860 likes · 11,979 comments · 2:47
+- [This kid is a GENIUS... #shorts #shortsfeed #youtubeshorts #cringe #school #comedy #funny](https://youtu.be/Og8z7o76ZAQ) · LouisAyy · 6,495,369 views · 314,746/hr · 150,592 likes · 38,362 comments · 0:45
+- [Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭](https://youtu.be/523xhoxFyx8) · Cine Vault YT · 15,141,485 views · 310,676/hr · 207,730 likes · 1,305 comments · 0:13
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 33,727,174 views · 277,057/hr · 445,685 likes · 3,316 comments · 0:13
+- [A girl who feels embarrassed because of her disabled older brother](https://youtu.be/aORoY5-JuSs) · EditPulses · 5,296,391 views · 214,150/hr · 119,071 likes · 1,146 comments · 2:21
 
 ## Film & Animation: short videos (3 min or less)
-- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,627/hr · 94,156 likes · 317 comments · 0:10
-- [Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭](https://youtu.be/523xhoxFyx8) · Cine Vault YT · 12,280,035 views · 389,616/hr · 176,633 likes · 1,116 comments · 0:13
-- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 9,814,409 views · 382,976/hr · 637,360 likes · 9,563 comments · 2:47
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 33,030,484 views · 316,036/hr · 433,587 likes · 3,249 comments · 0:13
-- [Bro Held a 12-Season Grudge and Came Back Swinging.#shorts](https://youtu.be/wFHbgQcd3nk) · Flying Bird · 7,230,570 views · 224,078/hr · 88,971 likes · 586 comments · 0:22
-- [How a Roller Coaster Becomes a Secret Hideout 🤫](https://youtu.be/SJjQ6UnwgRU) · i8Gaming · 5,932,748 views · 188,005/hr · 40,953 likes · 35 comments · 1:18
-- [She couldn’t pay the lights. #kindness #ai #animation](https://youtu.be/92Z1rx2neKU) · Denys Reach · 9,495,225 views · 179,879/hr · 47,010 likes · 204 comments · 0:24
-- [When Santa Showed Up To An Army Base In A Bomb Suit 🎅💣](https://youtu.be/QKb40dHoB3A) · Military Exposed Shorts · 4,953,293 views · 155,919/hr · 195,046 likes · 1,594 comments · 0:36
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 25,301,003 views · 1,123,508/hr · 380,890 likes · 1,061 comments · 0:10
+- [Wait for the unicorn at the end 🦄](https://youtu.be/-3bm3jMsITY) · She Who Knows · 12,952,248 views · 637,617/hr · 115,372 likes · 646 comments · 1:11
+- [When you think you’re the glue of the friend group…😒 #theboys #viral #shorts #christmas](https://youtu.be/LQisbDBb1Ac) · The Johnson Brothers · 7,781,495 views · 415,772/hr · 271,741 likes · 1,739 comments · 1:07
+- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 13,978,293 views · 326,249/hr · 814,860 likes · 11,979 comments · 2:47
+- [This kid is a GENIUS... #shorts #shortsfeed #youtubeshorts #cringe #school #comedy #funny](https://youtu.be/Og8z7o76ZAQ) · LouisAyy · 6,495,369 views · 314,746/hr · 150,592 likes · 38,362 comments · 0:45
+- [Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭](https://youtu.be/523xhoxFyx8) · Cine Vault YT · 15,141,485 views · 310,676/hr · 207,730 likes · 1,305 comments · 0:13
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 33,727,174 views · 277,057/hr · 445,685 likes · 3,316 comments · 0:13
+- [A girl who feels embarrassed because of her disabled older brother](https://youtu.be/aORoY5-JuSs) · EditPulses · 5,296,391 views · 214,150/hr · 119,071 likes · 1,146 comments · 2:21
 
 ## Gaming: fastest-rising
-- [JUGAMOS EL PRIMER JUEGO DE ROXY](https://youtu.be/BTKSfwDOd0A) · Fede Vigevani · 16,085,061 views · 688,523/hr · 545,527 likes · 44,747 comments · 18:23
-- [NEW FORTNITE UPDATE W/ CLOAKZY & TIMTHETATMAN 🔥](https://youtu.be/DBQrFoIXCPs) · NICKMERCS · 308,307 views · 264,758/hr · 2,336 likes · 0 comments · 557:51
-- [Speed Chess Championship XI: World #1 Magnus vs. Upcoming Star Sina Movahed | Ro16](https://youtu.be/5uMMmaB7WXE) · Chess.com · 1,243,366 views · 181,262/hr · 6,800 likes · 42 comments · 226:28
-- [An AI game just blew up on Steam..](https://youtu.be/tKg6ab54hhI) · Asmongold TV   · 1,022,405 views · 169,771/hr · 39,384 likes · 3,322 comments · 13:01
-- [Was Rockstar Lying About GTA6's Rooftops and Alleys?](https://youtu.be/mTolQeOISoA) · Any Austin · 2,938,041 views · 108,953/hr · 62,380 likes · 4,745 comments · 27:18
-- [never invite a trapper to your minecraft server](https://youtu.be/keB27GK61cQ) · JudeLow · 431,424 views · 88,090/hr · 21,276 likes · 3,321 comments · 239:59
-- [The Doomsday Disaster](https://youtu.be/-J8fq9oKkOY) · Dolan Darkest · 514,635 views · 85,558/hr · 10,876 likes · 2,198 comments · 3:15
-- [We Played A Game About Shoveling Snow...](https://youtu.be/7hPAIutpPJI) · SMii7Y · 2,164,617 views · 76,490/hr · 65,093 likes · 1,717 comments · 27:55
+- [JUGAMOS EL PRIMER JUEGO DE ROXY](https://youtu.be/BTKSfwDOd0A) · Fede Vigevani · 19,058,974 views · 469,658/hr · 585,131 likes · 47,122 comments · 18:23
+- [BUSCANDO A LOS PAYASOS EN MI CASA! 💀](https://youtu.be/pnuuIL2mwEQ) · FedeGames · 5,748,442 views · 347,905/hr · 91,320 likes · 6,508 comments · 18:39
+- [🔴LIVE | THURSDAY PARTY GAMES | GOOSE GOOSE DUCK | w/ HUTCHMF | THICC MEN THURSDAY | #BUNGULATE](https://youtu.be/ZNvD-7LDyg8) · TheBurntPeanut · 1,196,353 views · 119,632/hr · 9,656 likes · 63 comments · 440:17
+- [How the f*ck did xQc make THIS??](https://youtu.be/dA7qMQp5jQg) · Asmongold TV   · 1,519,595 views · 85,674/hr · 39,358 likes · 3,098 comments · 42:34
+- [MAGNUS CARLSEN: 5000 ELO ](https://youtu.be/yrnQaijeZJc) · GothamChess · 1,847,576 views · 80,068/hr · 34,448 likes · 4,285 comments · 29:26
+- [Was Rockstar Lying About GTA6's Rooftops and Alleys?](https://youtu.be/mTolQeOISoA) · Any Austin · 3,503,424 views · 79,290/hr · 69,931 likes · 5,332 comments · 27:18
+- [never invite a trapper to your minecraft server](https://youtu.be/keB27GK61cQ) · JudeLow · 1,498,493 views · 67,755/hr · 43,577 likes · 3,758 comments · 239:59
+- [We Played A Game About Shoveling Snow...](https://youtu.be/7hPAIutpPJI) · SMii7Y · 2,521,944 views · 55,405/hr · 72,396 likes · 1,813 comments · 27:55
 
 ## Gaming: short videos (3 min or less)
-- [Winterfest 2026 | Gameplay Trailer](https://youtu.be/M6yf0So6L34) · Fortnite · 208,745 views · 15,445/hr · 7,202 likes · 437 comments · 0:39
+- none in the chart today
 
 ## Entertainment: fastest-rising
-- [Rumi and Jinu drew each other, but there was #kpop #rumi #jinu](https://youtu.be/FG5IsroW-ew) · CubiChaos · 26,540,949 views · 1,852,438/hr · 144,844 likes · 303 comments · 0:31
-- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,615/hr · 94,156 likes · 317 comments · 0:10
-- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 62,425,531 views · 771,926/hr · 628,577 likes · 8,501 comments · 0:14
-- [This CANNOT be good parenting 💔🙏](https://youtu.be/uKSCqPKc15Y) · Sir Gronk · 7,162,524 views · 578,034/hr · 98,816 likes · 1,534 comments · 0:13
-- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 17,894,263 views · 559,641/hr · 496,083 likes · 5,919 comments · 0:16
-- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 32,839,027 views · 511,015/hr · 212,380 likes · 4,270 comments · 0:31
-- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 27,199,758 views · 501,570/hr · 0 likes · 365 comments · 0:23
-- [IShowSpeed Was Shocked Seeing Jamal Randomly Dancing In China! 😭](https://youtu.be/zOSZU8GE-bo) · PluggedUp · 14,706,464 views · 435,628/hr · 287,288 likes · 2,231 comments · 0:21
+- [Rumi and Jinu drew each other, but there was #kpop #rumi #jinu](https://youtu.be/FG5IsroW-ew) · CubiChaos · 44,330,318 views · 1,405,242/hr · 226,991 likes · 373 comments · 0:31
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 25,301,003 views · 1,123,504/hr · 380,890 likes · 1,061 comments · 0:10
+- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 63,261,990 views · 644,947/hr · 640,125 likes · 8,633 comments · 0:14
+- [Ranking Uncanny Strength Moments #funny](https://youtu.be/m_yG2Edb43c) · MrRanker · 29,409,581 views · 629,273/hr · 414,120 likes · 7,792 comments · 0:33
+- [This CANNOT be good parenting 💔🙏](https://youtu.be/uKSCqPKc15Y) · Sir Gronk · 18,527,398 views · 625,714/hr · 180,739 likes · 3,343 comments · 0:13
+- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 21,753,180 views · 442,198/hr · 543,216 likes · 6,762 comments · 0:16
+- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 34,842,555 views · 427,615/hr · 220,566 likes · 4,478 comments · 0:31
+- [The Magic Fridge is Back! 😂 🍻 #guys #magic #fridge #classic #funny #commercial #90s #lol](https://youtu.be/i9f3a0LwkWQ) · Now Dig This · 14,849,798 views · 427,216/hr · 262,498 likes · 679 comments · 0:19
 
 ## Entertainment: short videos (3 min or less)
-- [Rumi and Jinu drew each other, but there was #kpop #rumi #jinu](https://youtu.be/FG5IsroW-ew) · CubiChaos · 26,540,949 views · 1,852,438/hr · 144,844 likes · 303 comments · 0:31
-- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,615/hr · 94,156 likes · 317 comments · 0:10
-- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 62,425,531 views · 771,926/hr · 628,577 likes · 8,501 comments · 0:14
-- [This CANNOT be good parenting 💔🙏](https://youtu.be/uKSCqPKc15Y) · Sir Gronk · 7,162,524 views · 578,034/hr · 98,816 likes · 1,534 comments · 0:13
-- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 17,894,263 views · 559,641/hr · 496,083 likes · 5,919 comments · 0:16
-- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 32,839,027 views · 511,015/hr · 212,380 likes · 4,270 comments · 0:31
-- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 27,199,758 views · 501,570/hr · 0 likes · 365 comments · 0:23
-- [IShowSpeed Was Shocked Seeing Jamal Randomly Dancing In China! 😭](https://youtu.be/zOSZU8GE-bo) · PluggedUp · 14,706,464 views · 435,628/hr · 287,288 likes · 2,231 comments · 0:21
+- [Rumi and Jinu drew each other, but there was #kpop #rumi #jinu](https://youtu.be/FG5IsroW-ew) · CubiChaos · 44,330,318 views · 1,405,242/hr · 226,991 likes · 373 comments · 0:31
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 25,301,003 views · 1,123,504/hr · 380,890 likes · 1,061 comments · 0:10
+- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 63,261,990 views · 644,947/hr · 640,125 likes · 8,633 comments · 0:14
+- [Ranking Uncanny Strength Moments #funny](https://youtu.be/m_yG2Edb43c) · MrRanker · 29,409,581 views · 629,273/hr · 414,120 likes · 7,792 comments · 0:33
+- [This CANNOT be good parenting 💔🙏](https://youtu.be/uKSCqPKc15Y) · Sir Gronk · 18,527,398 views · 625,714/hr · 180,739 likes · 3,343 comments · 0:13
+- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 21,753,180 views · 442,198/hr · 543,216 likes · 6,762 comments · 0:16
+- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 34,842,555 views · 427,615/hr · 220,566 likes · 4,478 comments · 0:31
+- [The Magic Fridge is Back! 😂 🍻 #guys #magic #fridge #classic #funny #commercial #90s #lol](https://youtu.be/i9f3a0LwkWQ) · Now Dig This · 14,849,798 views · 427,216/hr · 262,498 likes · 679 comments · 0:19

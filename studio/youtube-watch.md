@@ -1,23 +1,23 @@
-# YouTube Shorts Watcher (updated 2026-12-17)
+# YouTube Shorts Watcher (updated 2026-12-18)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# YouTube Shorts Trend Report — 2026-12-17
+# YouTube Shorts Trend Report — 2026-12-18
 
-## 1. Fastest-rising relevant videos (Film & Animation + Gaming + top edits)
+## 1. Fastest-rising relevant videos (Film & Animation + Gaming)
 
-| # | Title | Channel | Views | Views/hr | Length | Category |
-|---|-------|---------|-------|----------|--------|----------|
-| 1 | **Generational lock in🙏** | GKShortzzz | 4,752,875 | **896,627** | 0:10 | Film & Animation |
-| 2 | **Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭** | Cine Vault YT | 12,280,035 | **389,616** | 0:13 | Film & Animation |
-| 3 | **Or maybe he just hugs everyone who he's gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday** | Hulks Homie | 33,030,484 | **316,036** | 0:13 | Film & Animation |
-| 4 | **Bro Held a 12-Season Grudge and Came Back Swinging.#shorts** | Flying Bird | 7,230,570 | **224,078** | 0:22 | Film & Animation |
-| 5 | **"13 Years Of Peak Era Comes To An End" \| Gta 6 Edit \| Love Me Not (Slowed) \| #gtavi #edit** | Moment Editz | 16,880,360 | — | ~0:30 | Gaming edit (7-day) |
-| 6 | **Emotional Scene Of Every Gta 5 Characters! This is So Sad ❤️‍🩹😭 #gta #shorts #gta5 #gta6** | FlushyXEditz | 12,142,138 | — | ~0:45 | Gaming edit (7-day) |
-| 7 | **How Rent-a-Girlfriend was created😭** | TheAnimeMen | 4,651,158 | — | ~0:40 | Anime edit (7-day) |
-| 8 | **Instead of fangs, i have horns which are just as sharp. #ringingbell #chirin #anime #shorts** | Verge.Chaser_ae | 3,125,601 | — | ~0:30 | Anime edit (7-day) |
+| Rank | Title | Channel | Views | Views/hr | Length | Why it matters |
+|------|-------|---------|-------|----------|--------|----------------|
+| 1 | **Generational lock in🙏** | GKShortzzz | 25.3M | **1,123,508** | 0:10 | Highest velocity in category; pure hook, no fluff |
+| 2 | **Or maybe he just hugs everyone who he's gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday** | Hulks Homie | 33.7M | 277,057 | 0:13 | Marvel/Doomsday IP + RDJ face = instant click |
+| 3 | **Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭** | Cine Vault YT | 15.1M | 310,676 | 0:13 | Behind-the-scenes actor moment, 13 sec |
+| 4 | **Wait for the unicorn at the end 🦄** | She Who Knows | 12.9M | 637,617 | 1:11 | "Wait for X" retention bait + emoji |
+| 5 | **When you think you're the glue of the friend group…😒 #theboys #viral #shorts #christmas** | The Johnson Brothers | 7.7M | 415,772 | 1:07 | Relatable skit + trending show tag (#theboys) |
+| 6 | **This kid is a GENIUS... #shorts #shortsfeed #youtubeshorts #cringe #school #comedy #funny** | LouisAyy | 6.4M | 314,746 | 0:45 | Hashtag stack + curiosity gap ("GENIUS") |
+| 7 | **Ugly outfit exchange at the airport 😂 #shorts** | Brotherofcolor | 13.9M | 326,249 | 2:47 | Longer but high views; challenge format |
+| 8 | **A girl who feels embarrassed because of her disabled older brother** | EditPulses | 5.2M | 214,150 | 2:21 | Emotional narrative, longer hold |
 
-> **Note:** The “views/hr” column is only in the live API charts (Film & Animation, Gaming, Entertainment). The 7-day edit lists don’t include upload time, so I can’t compute views/hr for them.
+> **Gaming shorts:** *None in the chart today.* All top gaming videos are 18–440 min long-form. Short-form gaming clips are not breaking into the fastest-rising list right now.
 
 ---
 
@@ -25,22 +25,27 @@
 
 | Element | Pattern |
 |---------|---------|
-| **Length** | **10–30 seconds** dominates. 7 of 8 above are ≤ 0:22; the GTA edits run 30–45 s but are montage-style with fast cuts. |
-| **Hook (first 1–2 s)** | Visual + text combo: a striking frame + a one-line caption that poses a question or promises a payoff (“Generational lock in🙏”, “Bro Held a 12-Season Grudge…”, “Instead of fangs, I have horns…”). |
-| **Title style** | **Sentence-case, emoji-heavy, hashtag-stuffed** (3–5 tags). Movie/anime clips use character/series tags (`#robertdowneyjr #doomsday #avengersdoomsday`, `#jujutsukaisen #jjk`). Gaming edits lead with franchise + emotion (`Gta 6 Edit`, `Emotional Scene Of Every Gta 5 Characters`). |
-| **Thumbnail/first frame** | High-contrast close-up (face, prop, or iconic silhouette) + bold overlay text (≤ 4 words). No generic “watch this” frames. |
-| **Topic** | **Nostalgia payoff** (12-season grudge, 13-year GTA era), **actor-breaking-character** (Evans/Hemsworth, RDJ “hugs everyone he’ll kill”), **hidden lore/mechanic** (eye-color power system, Chirin’s horns), **emotional climax** (“No One Hurts My Kid”, GTA goodbye montage). |
-| **Audio** | Slowed/reverb pop tracks (Love Me Not, Sia’s Snowman) or OST snippets. No voiceover — let the visuals + music carry it. |
-| **Credit** | Title/series name on screen (bottom-left or center) for transformative fair-use safety. |
+| **Length** | **10–13 seconds** wins on velocity (top 3 are ≤13s). 1-min range works for narrative/skit. |
+| **Title style** | • Emoji in first 3 words 🙏🦄😭🤷‍♂️😒😂<br>• Curiosity gap: "Wait for…", "When you think…", "Or maybe…"<br>• Specific names/IP: #robertdowneyjr, #doomsday, #theboys, Chris Evans, Chris Hemsworth<br>• Hashtag stack at end (3–7 tags) |
+| **Hook** | Visual or text hook in **first 1–2 seconds**: "Generational lock in", "Wait for the unicorn", RDJ hugging, Mjolnir flying. No slow intros. |
+| **Topic** | • **Marvel/MCU** (Doomsday, RDJ, Evans/Hemsworth) — 2 of top 3<br>• **Relatable micro-skits** (friend group, kid genius, outfit swap)<br>• **Emotional payoff** (embarrassed sister, unicorn reveal) |
+| **Structure** | Single continuous clip or 2–3 cuts max. No montage overload. End on the promised beat (unicorn, hug, hammer break). |
+| **Credit** | Title on screen (implied by channel branding); no explicit "source" text in these viral shorts. |
 
 ---
 
-## 3. Titles / moments the studio should clip *this week*
+## 3. Titles/moments the studio should clip **this week**
 
-| Priority | Source | Moment (timestamp-ready) | Why it fits the pattern |
-|----------|--------|--------------------------|-------------------------|
-| **1** | **Avengers: Doomsday** (in theaters, Wikipedia 1.5M views, Google Trends spiking in US/UK/Philippines/Canada) | RDJ/Doom’s first full helmet reveal → cut to him smiling “I’ll hug everyone I’m gonna kill” (trailer beat) | Mirrors Hulks Homie’s 33M-view Short; actor-breaking-villain hook; `#avengersdoomsday #robertdowneyjr #doom` tags already proven. |
-| **2** | **Dune: Part Three** (188K Wiki views, “Part Three” confirmed) | Chani’s “Long live the fighters” speech → hard cut to Paul’s blue-eyes close-up | “Eye color = power” visual = anime-edit template (rtr’s 3.2M Short). |
-| **3** | **The Apothecary Diaries S3** (AniList trending 91, ep 12 airs 12/18) | Maomao’s “poison taste-test” montage (ep 11–12) | Hidden-mechanic reveal + satisfying ASMR sounds; `#theapothecarydiaries #maomao #animeedit`. |
-| **4** | **Black Clover S2** (MAL 196K, airs Sat 23:00 JST) | Asta’s “Black Divider” first use (ep 11–12) | High-contrast silhouette + aura burst = “Generational lock in” energy; `#blackclover #asta #anime`. |
-| **5** | **GTA 6** (Twitch #2, Steam/Ed
+### 🎬 Movies — Marvel/MCU (highest search + view velocity)
+| Source | Moment | Why now | Suggested Short title |
+|--------|--------|---------|------------------------|
+| **Avengers: Doomsday** (trailer/leaks) | RDD as Doctor Doom *first mask reveal* or *hugging heroes* | Wiki: 1.37M views yesterday; Hulks Homie short at 33.7M views | `Or maybe he just hugs everyone he's gonna kill 🤷‍♂️ #doomsday #robertdowneyjr` |
+| **Avengers: Doomsday** | Chris Evans *breaking prop Mjolnir* on set with Hemsworth | Cine Vault YT: 15.1M views, 310K/hr | `Chris Evans Breaks a Real Flying Mjolnir 😭 #avengers #chrisevans` |
+| **Spider-Man: Brand New Day** | Tom Holland *unmasking* or *first suit-up* | Wiki: 41K views yesterday; Phase 6 buzz | `Wait for the suit reveal at the end 🕷️ #spiderman #brandnewday` |
+| **Dune: Part Three** | Timothée Chalamet *riding sandworm* (practical effect shot) | Wiki: 199K views; "hero to despot" arc trending | `He actually rode the worm 🏜️ #dune #partthree` |
+
+### 🎮 Games — Evergreen IP + new release adjacency
+| Source | Moment | Why now | Suggested Short title |
+|--------|--------|---------|------------------------|
+| **Elden Ring** (Shadow of the Erdtree) | *Malenia phase 2 transition* — clean, no UI | Steam top seller; no short in chart = white space | `Wait for the waterfowl dance 🦢 #eldenring #malenia` |
+| **Baldur's Gate 3** | *Karlach's engine heart scene* (emotional peak) | Steam top seller; high emotional retention | `This CANNOT be good parenting 💔🙏 #baldursgate3 #karl
