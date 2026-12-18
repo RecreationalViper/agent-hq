@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://www.the-ai.news/en/mistral-launches-mistral-5-nano-flash-open-weight-models-agents/",
+    "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+    "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+    "https://arxiv.org/abs/2612.29390v1",
+    "https://arxiv.org/abs/2612.29384v1",
+    "https://canarics.com/blog/google-suspended-our-gcp-project",
+    "https://arxiv.org/abs/2612.29341v1",
+    "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
     "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -385,6 +396,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-16",
-  "lastNotion": "2026-12-16"
+  "lastRun": "2026-12-18",
+  "lastNotion": "2026-12-18"
 }
