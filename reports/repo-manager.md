@@ -1,21 +1,44 @@
 # Repo Manager
 
-_2026-12-18 18:23 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-18 22:27 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
+### Web Developer
 
-**What broke:** Google sign-in failed: invalid_grant – the refresh token is wrong, expired or revoked
+**What broke:** Git clone/fetch failed with RPC error and HTTP 503 responses
 
-**Fix:** Owner must generate a new OAuth refresh token (testing-mode tokens last 7 days) via the Google OAuth Playground and update the corresponding repository secret used by the workflow
+**Fix:** No code change needed; the runner could not reach GitHub due to a transient service outage. Wait and re‑run the workflow when GitHub is reachable, or add a retry step if desired.
 
-_category `missing-secret` · confidence `high` · you: Create a new refresh token in the OAuth Playground and replace the existing secret in the repository settings_
+_category `network` · confidence `high` · you: None required – just re‑run the workflow after the service recovers_
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50338350384)
+_Worth re-running once — this looks transient._
+
+Briefed to Mechanic: [#62](https://github.com/RecreationalViper/agent-hq/issues/62)
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50378470349)
+
+### HQ Audit
+
+**What broke:** Failed to connect to github.com and TLS errors during git operations
+
+**Fix:** Check the runner's network connectivity and firewall settings; ensure it can reach https://github.com on port 443, and retry the job when connectivity is restored
+
+_category `network` · confidence `high` · you: Verify that the self‑hosted runner (or GitHub hosted runner) has outbound internet access to github.com, no proxy or firewall blocks, and that GitHub's status page shows no incidents; then re‑run the workflow_
+
+_Worth re-running once — this looks transient._
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50377220453)
+
+## Hiring
+
+- **Network Specialist** — [#63](https://github.com/RecreationalViper/agent-hq/pull/63) · `network` has failed 3 times with no owner. Issue #54.
+
+_The hire is a pull request because `manager/` is protected. Mark it ready, read the charter, then merge._
 
 ## Waiting on you
 
+- **#63** Hire: Network Specialist — draft — a draft is never merged by a robot
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **7 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **9 days old**
