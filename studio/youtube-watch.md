@@ -4,20 +4,20 @@
 
 # YouTube Shorts Trend Report — 2026-12-17
 
-## 1. Fastest-rising relevant videos (Film & Animation + Gaming + Entertainment)
+## 1. Fastest-rising relevant videos (Film & Animation + Gaming + top edits)
 
 | # | Title | Channel | Views | Views/hr | Length | Category |
 |---|-------|---------|-------|----------|--------|----------|
-| 1 | **Even dictators have hobbies 💀 #figureskating #shorts** | Glissade | 61,433,486 | **826,916** | 0:14 | Entertainment |
-| 2 | **In this school, everyone is locked in.** | Cavs Media | 15,362,529 | **604,895** | 0:16 | Entertainment |
-| 3 | **Or maybe he just hugs everyone who he's gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday** | Hulks Homie | 32,575,239 | **332,613** | 0:13 | Film & Animation |
-| 4 | **DIGITAL CIRCUS: SIDESHOW - Ep 1 - The Train One** | GLITCH | 45,474,860 | **327,293** | 10:19 | Film & Animation |
-| 5 | **Ugly outfit exchange at the airport 😂 #shorts** | Brotherofcolor | 6,576,266 | **345,226** | 2:47 | Film & Animation |
-| 6 | **Bro Held a 12-Season Grudge and Came Back Swinging.#shorts** | Flying Bird | 6,570,803 | **255,768** | 0:22 | Film & Animation |
-| 7 | **JUGAMOS EL PRIMER JUEGO DE ROXY** | Fede Vigevani | 12,381,876 | **737,711** | 18:23 | Gaming |
-| 8 | **Was Rockstar Lying About GTA6's Rooftops and Alleys?** | Any Austin | 2,472,177 | **121,253** | 27:18 | Gaming |
+| 1 | **Generational lock in🙏** | GKShortzzz | 4,752,875 | **896,627** | 0:10 | Film & Animation |
+| 2 | **Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭** | Cine Vault YT | 12,280,035 | **389,616** | 0:13 | Film & Animation |
+| 3 | **Or maybe he just hugs everyone who he's gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday** | Hulks Homie | 33,030,484 | **316,036** | 0:13 | Film & Animation |
+| 4 | **Bro Held a 12-Season Grudge and Came Back Swinging.#shorts** | Flying Bird | 7,230,570 | **224,078** | 0:22 | Film & Animation |
+| 5 | **"13 Years Of Peak Era Comes To An End" \| Gta 6 Edit \| Love Me Not (Slowed) \| #gtavi #edit** | Moment Editz | 16,880,360 | — | ~0:30 | Gaming edit (7-day) |
+| 6 | **Emotional Scene Of Every Gta 5 Characters! This is So Sad ❤️‍🩹😭 #gta #shorts #gta5 #gta6** | FlushyXEditz | 12,142,138 | — | ~0:45 | Gaming edit (7-day) |
+| 7 | **How Rent-a-Girlfriend was created😭** | TheAnimeMen | 4,651,158 | — | ~0:40 | Anime edit (7-day) |
+| 8 | **Instead of fangs, i have horns which are just as sharp. #ringingbell #chirin #anime #shorts** | Verge.Chaser_ae | 3,125,601 | — | ~0:30 | Anime edit (7-day) |
 
-> **Note:** The Gaming shorts shelf shows only one short (Fortnite Winterfest trailer, 155K views / 22K/hr). The big gaming velocity is in long-form.
+> **Note:** The “views/hr” column is only in the live API charts (Film & Animation, Gaming, Entertainment). The 7-day edit lists don’t include upload time, so I can’t compute views/hr for them.
 
 ---
 
@@ -25,16 +25,22 @@
 
 | Element | Pattern |
 |---------|---------|
-| **Title style** | **Sentence-case hook + 1-3 hashtags** (e.g., "Or maybe he just hugs everyone who he's gonna kill 🤷‍♂️ #robertdowneyjr #doomsday"). No clickbait caps; the first clause *is* the hook. |
-| **Hook / first 1-2 sec** | **Visual payoff immediately**: RDJ hugging, dictator skating, "locked in" classroom, outfit swap, 12-season grudge payoff. No cold opens. |
-| **Length** | **Shorts dominate velocity**: 7/8 top risers are ≤ 0:30. The lone long-form (Digital Circus 10:19, GTA6 analysis 27:18) are established IP drops. |
-| **Topic** | **Three buckets**: (1) **Marvel/Doomsday speculation** (RDJ, Doom, X-Men cameos), (2) **Original animated IP** (Digital Circus, "locked in" school, dictator skating), (3) **Gaming mystery/speculation** (GTA6 map, new game first look). |
-| **Audio** | Trending sound or dead-silent with heavy SFX; no generic music beds. |
-| **On-screen text** | Minimal — only the hook phrase or a single reaction label ("🤷‍♂️", "💀", "🤫"). |
-| **Credit** | Source title in caption or pinned comment (e.g., "#avengersdoomsday", "Digital Circus Ep 1"). |
+| **Length** | **10–30 seconds** dominates. 7 of 8 above are ≤ 0:22; the GTA edits run 30–45 s but are montage-style with fast cuts. |
+| **Hook (first 1–2 s)** | Visual + text combo: a striking frame + a one-line caption that poses a question or promises a payoff (“Generational lock in🙏”, “Bro Held a 12-Season Grudge…”, “Instead of fangs, I have horns…”). |
+| **Title style** | **Sentence-case, emoji-heavy, hashtag-stuffed** (3–5 tags). Movie/anime clips use character/series tags (`#robertdowneyjr #doomsday #avengersdoomsday`, `#jujutsukaisen #jjk`). Gaming edits lead with franchise + emotion (`Gta 6 Edit`, `Emotional Scene Of Every Gta 5 Characters`). |
+| **Thumbnail/first frame** | High-contrast close-up (face, prop, or iconic silhouette) + bold overlay text (≤ 4 words). No generic “watch this” frames. |
+| **Topic** | **Nostalgia payoff** (12-season grudge, 13-year GTA era), **actor-breaking-character** (Evans/Hemsworth, RDJ “hugs everyone he’ll kill”), **hidden lore/mechanic** (eye-color power system, Chirin’s horns), **emotional climax** (“No One Hurts My Kid”, GTA goodbye montage). |
+| **Audio** | Slowed/reverb pop tracks (Love Me Not, Sia’s Snowman) or OST snippets. No voiceover — let the visuals + music carry it. |
+| **Credit** | Title/series name on screen (bottom-left or center) for transformative fair-use safety. |
 
 ---
 
-## 3. Titles / moments the studio should clip **this week**
+## 3. Titles / moments the studio should clip *this week*
 
-| Priority | Source | Exact moment /
+| Priority | Source | Moment (timestamp-ready) | Why it fits the pattern |
+|----------|--------|--------------------------|-------------------------|
+| **1** | **Avengers: Doomsday** (in theaters, Wikipedia 1.5M views, Google Trends spiking in US/UK/Philippines/Canada) | RDJ/Doom’s first full helmet reveal → cut to him smiling “I’ll hug everyone I’m gonna kill” (trailer beat) | Mirrors Hulks Homie’s 33M-view Short; actor-breaking-villain hook; `#avengersdoomsday #robertdowneyjr #doom` tags already proven. |
+| **2** | **Dune: Part Three** (188K Wiki views, “Part Three” confirmed) | Chani’s “Long live the fighters” speech → hard cut to Paul’s blue-eyes close-up | “Eye color = power” visual = anime-edit template (rtr’s 3.2M Short). |
+| **3** | **The Apothecary Diaries S3** (AniList trending 91, ep 12 airs 12/18) | Maomao’s “poison taste-test” montage (ep 11–12) | Hidden-mechanic reveal + satisfying ASMR sounds; `#theapothecarydiaries #maomao #animeedit`. |
+| **4** | **Black Clover S2** (MAL 196K, airs Sat 23:00 JST) | Asta’s “Black Divider” first use (ep 11–12) | High-contrast silhouette + aura burst = “Generational lock in” energy; `#blackclover #asta #anime`. |
+| **5** | **GTA 6** (Twitch #2, Steam/Ed

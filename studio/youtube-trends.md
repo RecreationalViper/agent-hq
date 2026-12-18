@@ -1,56 +1,56 @@
-# YouTube trends, US (2026-12-17)
+# YouTube trends, US (2026-12-18)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 6,576,266 views · 345,226/hr · 463,357 likes · 6,914 comments · 2:47
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 32,575,239 views · 332,613/hr · 426,471 likes · 3,214 comments · 0:13
-- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 45,474,860 views · 327,293/hr · 1,821,516 likes · 150,673 comments · 10:19
-- [Bro Held a 12-Season Grudge and Came Back Swinging.#shorts](https://youtu.be/wFHbgQcd3nk) · Flying Bird · 6,570,803 views · 255,768/hr · 79,558 likes · 509 comments · 0:22
-- [How a Roller Coaster Becomes a Secret Hideout 🤫](https://youtu.be/SJjQ6UnwgRU) · i8Gaming · 5,024,353 views · 201,144/hr · 36,318 likes · 33 comments · 1:18
-- [She couldn’t pay the lights. #kindness #ai #animation](https://youtu.be/92Z1rx2neKU) · Denys Reach · 8,720,240 views · 188,712/hr · 44,647 likes · 192 comments · 0:24
-- [he did everything wrong bro 💀😭](https://youtu.be/UOc-EQps3FI) · SuperCaliver · 4,140,935 views · 172,998/hr · 76,334 likes · 1,326 comments · 0:18
-- [They Are Scarier Then Ghosts 🤣👻](https://youtu.be/Li7CMj2BMA8) · Daily Tales · 3,750,406 views · 170,907/hr · 37,946 likes · 61 comments · 0:16
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,627/hr · 94,156 likes · 317 comments · 0:10
+- [Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭](https://youtu.be/523xhoxFyx8) · Cine Vault YT · 12,280,035 views · 389,616/hr · 176,633 likes · 1,116 comments · 0:13
+- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 9,814,409 views · 382,976/hr · 637,360 likes · 9,563 comments · 2:47
+- [DIGITAL CIRCUS: SIDESHOW - Ep 1 -  The Train One](https://youtu.be/HiV4mL3h-eg) · GLITCH · 46,179,389 views · 317,341/hr · 1,830,534 likes · 151,072 comments · 10:19
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 33,030,484 views · 316,036/hr · 433,587 likes · 3,249 comments · 0:13
+- [Bro Held a 12-Season Grudge and Came Back Swinging.#shorts](https://youtu.be/wFHbgQcd3nk) · Flying Bird · 7,230,570 views · 224,078/hr · 88,971 likes · 586 comments · 0:22
+- [How a Roller Coaster Becomes a Secret Hideout 🤫](https://youtu.be/SJjQ6UnwgRU) · i8Gaming · 5,932,748 views · 188,005/hr · 40,953 likes · 35 comments · 1:18
+- [She couldn’t pay the lights. #kindness #ai #animation](https://youtu.be/92Z1rx2neKU) · Denys Reach · 9,495,225 views · 179,879/hr · 47,010 likes · 204 comments · 0:24
 
 ## Film & Animation: short videos (3 min or less)
-- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 6,576,266 views · 345,226/hr · 463,357 likes · 6,914 comments · 2:47
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 32,575,239 views · 332,613/hr · 426,471 likes · 3,214 comments · 0:13
-- [Bro Held a 12-Season Grudge and Came Back Swinging.#shorts](https://youtu.be/wFHbgQcd3nk) · Flying Bird · 6,570,803 views · 255,768/hr · 79,558 likes · 509 comments · 0:22
-- [How a Roller Coaster Becomes a Secret Hideout 🤫](https://youtu.be/SJjQ6UnwgRU) · i8Gaming · 5,024,353 views · 201,144/hr · 36,318 likes · 33 comments · 1:18
-- [She couldn’t pay the lights. #kindness #ai #animation](https://youtu.be/92Z1rx2neKU) · Denys Reach · 8,720,240 views · 188,712/hr · 44,647 likes · 192 comments · 0:24
-- [he did everything wrong bro 💀😭](https://youtu.be/UOc-EQps3FI) · SuperCaliver · 4,140,935 views · 172,998/hr · 76,334 likes · 1,326 comments · 0:18
-- [They Are Scarier Then Ghosts 🤣👻](https://youtu.be/Li7CMj2BMA8) · Daily Tales · 3,750,406 views · 170,907/hr · 37,946 likes · 61 comments · 0:16
-- [POV: Me if anyone spoils Doomsday…😠 #theboys #viral #shorts #doomsday #avengers](https://youtu.be/EjT4t5t4gMw) · The Johnson Brothers · 11,299,695 views · 165,650/hr · 344,060 likes · 2,817 comments · 1:00
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,627/hr · 94,156 likes · 317 comments · 0:10
+- [Chris Evans Breaks a Real Flying Mjolnir in Front of Chris Hemsworth 😭](https://youtu.be/523xhoxFyx8) · Cine Vault YT · 12,280,035 views · 389,616/hr · 176,633 likes · 1,116 comments · 0:13
+- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 9,814,409 views · 382,976/hr · 637,360 likes · 9,563 comments · 2:47
+- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 33,030,484 views · 316,036/hr · 433,587 likes · 3,249 comments · 0:13
+- [Bro Held a 12-Season Grudge and Came Back Swinging.#shorts](https://youtu.be/wFHbgQcd3nk) · Flying Bird · 7,230,570 views · 224,078/hr · 88,971 likes · 586 comments · 0:22
+- [How a Roller Coaster Becomes a Secret Hideout 🤫](https://youtu.be/SJjQ6UnwgRU) · i8Gaming · 5,932,748 views · 188,005/hr · 40,953 likes · 35 comments · 1:18
+- [She couldn’t pay the lights. #kindness #ai #animation](https://youtu.be/92Z1rx2neKU) · Denys Reach · 9,495,225 views · 179,879/hr · 47,010 likes · 204 comments · 0:24
+- [When Santa Showed Up To An Army Base In A Bomb Suit 🎅💣](https://youtu.be/QKb40dHoB3A) · Military Exposed Shorts · 4,953,293 views · 155,919/hr · 195,046 likes · 1,594 comments · 0:36
 
 ## Gaming: fastest-rising
-- [JUGAMOS EL PRIMER JUEGO DE ROXY](https://youtu.be/BTKSfwDOd0A) · Fede Vigevani · 12,381,876 views · 737,711/hr · 493,240 likes · 41,429 comments · 18:23
-- [Was Rockstar Lying About GTA6's Rooftops and Alleys?](https://youtu.be/mTolQeOISoA) · Any Austin · 2,472,177 views · 121,253/hr · 55,111 likes · 4,320 comments · 27:18
-- [🔴LIVE | ABIOTIC FACTOR | FIRST TIME PLAYING | Winnie x HutchMF | WACKADOODLE WEDNESDAY | #BUNGULATE](https://youtu.be/iCNepqUaRlo) · TheBurntPeanut · 1,186,509 views · 117,057/hr · 8,369 likes · 97 comments · 449:04
-- [We Played A Game About Shoveling Snow...](https://youtu.be/7hPAIutpPJI) · SMii7Y · 1,885,468 views · 86,800/hr · 58,725 likes · 1,649 comments · 27:55
-- [JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS](https://youtu.be/RLFX7CncawA) · GothamChess · 1,468,533 views · 64,659/hr · 27,382 likes · 1,915 comments · 68:06
-- [🔴DR DISRESPECT - VIBE CODING MY OWN GAME WITH AI](https://youtu.be/IxGn4EVIKSw) · DrDisRespect · 891,882 views · 56,855/hr · 13,821 likes · 524 comments · 454:41
-- [How did we end up in this situation again?](https://youtu.be/0FOHZp891ao) · SMii7Yplus · 2,257,591 views · 51,936/hr · 68,243 likes · 1,203 comments · 40:03
-- [What is an Unscripted Manhunt Actually Like?](https://youtu.be/6-8tYIPjvgY) · TheobaldTheBird · 1,229,068 views · 46,485/hr · 36,706 likes · 1,850 comments · 21:49
+- [JUGAMOS EL PRIMER JUEGO DE ROXY](https://youtu.be/BTKSfwDOd0A) · Fede Vigevani · 16,085,061 views · 688,523/hr · 545,527 likes · 44,747 comments · 18:23
+- [NEW FORTNITE UPDATE W/ CLOAKZY & TIMTHETATMAN 🔥](https://youtu.be/DBQrFoIXCPs) · NICKMERCS · 308,307 views · 264,758/hr · 2,336 likes · 0 comments · 557:51
+- [Speed Chess Championship XI: World #1 Magnus vs. Upcoming Star Sina Movahed | Ro16](https://youtu.be/5uMMmaB7WXE) · Chess.com · 1,243,366 views · 181,262/hr · 6,800 likes · 42 comments · 226:28
+- [An AI game just blew up on Steam..](https://youtu.be/tKg6ab54hhI) · Asmongold TV   · 1,022,405 views · 169,771/hr · 39,384 likes · 3,322 comments · 13:01
+- [Was Rockstar Lying About GTA6's Rooftops and Alleys?](https://youtu.be/mTolQeOISoA) · Any Austin · 2,938,041 views · 108,953/hr · 62,380 likes · 4,745 comments · 27:18
+- [never invite a trapper to your minecraft server](https://youtu.be/keB27GK61cQ) · JudeLow · 431,424 views · 88,090/hr · 21,276 likes · 3,321 comments · 239:59
+- [The Doomsday Disaster](https://youtu.be/-J8fq9oKkOY) · Dolan Darkest · 514,635 views · 85,558/hr · 10,876 likes · 2,198 comments · 3:15
+- [We Played A Game About Shoveling Snow...](https://youtu.be/7hPAIutpPJI) · SMii7Y · 2,164,617 views · 76,490/hr · 65,093 likes · 1,717 comments · 27:55
 
 ## Gaming: short videos (3 min or less)
-- [Winterfest 2026 | Gameplay Trailer](https://youtu.be/M6yf0So6L34) · Fortnite · 155,153 views · 22,363/hr · 6,401 likes · 390 comments · 0:39
+- [Winterfest 2026 | Gameplay Trailer](https://youtu.be/M6yf0So6L34) · Fortnite · 208,745 views · 15,445/hr · 7,202 likes · 437 comments · 0:39
 
 ## Entertainment: fastest-rising
-- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 61,433,486 views · 826,916/hr · 617,821 likes · 8,410 comments · 0:14
-- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 15,362,529 views · 604,895/hr · 444,288 likes · 5,290 comments · 0:16
-- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 25,812,817 views · 541,697/hr · 0 likes · 347 comments · 0:23
-- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 30,835,717 views · 534,555/hr · 202,510 likes · 4,078 comments · 0:31
-- [IShowSpeed Was Shocked Seeing Jamal Randomly Dancing In China! 😭](https://youtu.be/zOSZU8GE-bo) · PluggedUp · 13,434,559 views · 494,250/hr · 262,605 likes · 2,049 comments · 0:21
-- [this is how megan got concussed #katseye #gnarly #katseyefan #eyekon #besties #trio](https://youtu.be/rUspnBxCZ48) · pierre-anton · 17,494,120 views · 448,733/hr · 275,882 likes · 1,172 comments · 0:19
-- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 6,576,266 views · 345,225/hr · 463,357 likes · 6,914 comments · 2:47
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 32,575,239 views · 332,612/hr · 426,471 likes · 3,214 comments · 0:13
+- [Rumi and Jinu drew each other, but there was #kpop #rumi #jinu](https://youtu.be/FG5IsroW-ew) · CubiChaos · 26,540,949 views · 1,852,438/hr · 144,844 likes · 303 comments · 0:31
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,615/hr · 94,156 likes · 317 comments · 0:10
+- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 62,425,531 views · 771,926/hr · 628,577 likes · 8,501 comments · 0:14
+- [This CANNOT be good parenting 💔🙏](https://youtu.be/uKSCqPKc15Y) · Sir Gronk · 7,162,524 views · 578,034/hr · 98,816 likes · 1,534 comments · 0:13
+- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 17,894,263 views · 559,641/hr · 496,083 likes · 5,919 comments · 0:16
+- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 32,839,027 views · 511,015/hr · 212,380 likes · 4,270 comments · 0:31
+- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 27,199,758 views · 501,570/hr · 0 likes · 365 comments · 0:23
+- [IShowSpeed Was Shocked Seeing Jamal Randomly Dancing In China! 😭](https://youtu.be/zOSZU8GE-bo) · PluggedUp · 14,706,464 views · 435,628/hr · 287,288 likes · 2,231 comments · 0:21
 
 ## Entertainment: short videos (3 min or less)
-- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 61,433,486 views · 826,916/hr · 617,821 likes · 8,410 comments · 0:14
-- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 15,362,529 views · 604,895/hr · 444,288 likes · 5,290 comments · 0:16
-- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 25,812,817 views · 541,697/hr · 0 likes · 347 comments · 0:23
-- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 30,835,717 views · 534,555/hr · 202,510 likes · 4,078 comments · 0:31
-- [IShowSpeed Was Shocked Seeing Jamal Randomly Dancing In China! 😭](https://youtu.be/zOSZU8GE-bo) · PluggedUp · 13,434,559 views · 494,250/hr · 262,605 likes · 2,049 comments · 0:21
-- [this is how megan got concussed #katseye #gnarly #katseyefan #eyekon #besties #trio](https://youtu.be/rUspnBxCZ48) · pierre-anton · 17,494,120 views · 448,733/hr · 275,882 likes · 1,172 comments · 0:19
-- [Ugly outfit exchange at the airport 😂 #shorts](https://youtu.be/LFjwIjW_5EU) · Brotherofcolor · 6,576,266 views · 345,225/hr · 463,357 likes · 6,914 comments · 2:47
-- [Or maybe he just hugs everyone who he’s gonna kill 🤷‍♂️ #robertdowneyjr #doomsday #avengersdoomsday](https://youtu.be/vwJpfEQa_hw) · Hulks Homie · 32,575,239 views · 332,612/hr · 426,471 likes · 3,214 comments · 0:13
+- [Rumi and Jinu drew each other, but there was #kpop #rumi #jinu](https://youtu.be/FG5IsroW-ew) · CubiChaos · 26,540,949 views · 1,852,438/hr · 144,844 likes · 303 comments · 0:31
+- [Generational lock in🙏](https://youtu.be/FRPzos4159I) · GKShortzzz · 4,752,875 views · 896,615/hr · 94,156 likes · 317 comments · 0:10
+- [Even dictators have hobbies 💀 #figureskating #shorts #sports #ironlotus #bladesofglory](https://youtu.be/l0conXCyog0) · Glissade · 62,425,531 views · 771,926/hr · 628,577 likes · 8,501 comments · 0:14
+- [This CANNOT be good parenting 💔🙏](https://youtu.be/uKSCqPKc15Y) · Sir Gronk · 7,162,524 views · 578,034/hr · 98,816 likes · 1,534 comments · 0:13
+- [In this school, everyone is locked in.](https://youtu.be/W2bz0jdnCzk) · Cavs Media · 17,894,263 views · 559,641/hr · 496,083 likes · 5,919 comments · 0:16
+- [He Got A New Friend And Girlfriend 😭💔](https://youtu.be/t_FMOmQQ-mI) · WayUp · 32,839,027 views · 511,015/hr · 212,380 likes · 4,270 comments · 0:31
+- [He Has A Challenge For His Mole 😂 #animalshorts](https://youtu.be/1an7hcOMqlM) · LunelleShorts · 27,199,758 views · 501,570/hr · 0 likes · 365 comments · 0:23
+- [IShowSpeed Was Shocked Seeing Jamal Randomly Dancing In China! 😭](https://youtu.be/zOSZU8GE-bo) · PluggedUp · 14,706,464 views · 435,628/hr · 287,288 likes · 2,231 comments · 0:21

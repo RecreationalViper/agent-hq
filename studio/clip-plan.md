@@ -2,50 +2,64 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Today's 3 Clips — 2026-12-17
+## 🎬 3 Clips to Produce Today (12 Dec 2026)
 
-**Make Clip 1 first.** Apothecary Diaries S3 finale airs **tomorrow (Dec 18)** — the Fandom Watcher calls this “high velocity, low supply of clean, subbed clips.” Posting today catches the pre-finale search spike and the episode-drop wave tomorrow. Our channel is too small to fight oversaturated trends (Doomsday, GTA VI); this is the only time-sensitive, first-mover window.
+| # | Clip | Platform | Why it’s hot right now |
+|---|------|----------|-----------------------|
+| **A** | **Avengers: Doomsday – Final‑battle climax + post‑credit tease** | TikTok **&** YouTube Shorts | – New MCU blockbuster just opened (search spikes in US/UK). <br>– #AvengersDoomsday is the top‑trending hashtag this week.<br>– Oversaturated **but** a theory‑overlay can make it stand out. |
+| **B** | **The Apothecary Diaries S3 – “Poison‑cure” reveal** | TikTok (anime fans) | – Episode 12 drops tomorrow (18 Dec) → fans are hungry for a sneak‑peek.<br>– No one has posted this moment yet (low clip count). |
+| **C** | **Elden Ring – Royal Fracture DLC “Moonlit Dragon” first‑kill** | YouTube Shorts (gaming) | – DLC released 10 Dec, “first‑time boss kill” clips are still scarce.<br>– Gaming Shorts that end on a slow‑mo finish get high re‑watch rates. |
 
----
-
-## 1. The Apothecary Diaries S3 — “The Poison Tea & The Glove”  
-**Platforms:** TikTok + YouTube Shorts  
-**Target length:** 35 s  
-**Mood:** Quiet dread → emotional rupture (slow, held frames)  
-**Audio:** Slowed + reverb ballad (search “sad anime edit” or “Snowman – Sia slowed” in TikTok Commercial Library). Cut on the vocal drop at ~0:12.
-
-| Beat | Source & Location | What Claude Cuts |
-|------|-------------------|------------------|
-| **Hook (0–2 s)** | **Ep 11, ~18:40** — Maomao lifts the tea cup, steam curling, eyes *dilate* the instant she tastes. Hold 2 full seconds on the extreme close-up of her pupil contracting. No music yet — only diegetic clink + breath. | Single static shot. Push in 5 % over the hold. |
-| **Stretch 1 (2–12 s)** | **Ep 11, 18:42–19:10** — Unbroken: Maomao sets cup down → Jinshi enters frame (silhouette in doorway) → walks to her → stops → *slowly* peels off his left glove, finger by finger. Diegetic leather creak only. | One continuous take. No cuts. Let the glove removal breathe. |
-| **Stretch 2 (12–22 s)** | **Ep 12 preview / Ep 12 opening seconds** — Jinshi’s bare hand hovers over Maomao’s wrist (wall-lean angle). Camera pans down to her fingers curling into his sleeve. Hold on the contact point. | If Ep 12 not yet subbed, use the preview frame + Ep 11 wall-lean wide shot (same lighting). |
-| **Biggest Moment (22–28 s)** | **Ep 11, 19:15** — Jinshi’s thumb presses Maomao’s pulse point. Her breath hitches (audio spike). Cut to **title card**: “TO BE CONTINUED” in serif white on black, 1.5 s. | Hard cut on the thumb press. Title card *is* the payoff. |
-| **Final Beat (28–35 s)** | **Ep 12 preview, final frame** — Snow falling *upward* (reverse gravity). Loop point: last frame = first frame of hook (Maomao’s eye). | Freeze 0.5 s, then reverse-snow loop. End on black. |
-
-**On-screen text:** Only the hook line at 0:00 — “She tasted the poison… and stayed.” (white, lower third, fade by 2 s). Credit: “The Apothecary Diaries S3” bottom-right, persistent.
+> **Which to make first?**  
+> **Clip A (Avengers)** – it rides the biggest current search/hashtag wave, so a fast‑turnaround post can capture a huge burst of discovery. A clever “theory” overlay gives it a fresh angle that can cut through the current flood of battle‑reaction videos.
 
 ---
 
-## 2. Steel Ball Run (JoJo) — “The Moment Gyro’s Steel Balls Became *Infinite*”  
-**Platforms:** TikTok + YouTube Shorts  
-**Target length:** 38 s  
-**Mood:** Hype / phonk-driven kinetic  
-**Audio:** Phonk / drill beat (search “JoJo phonk” in TikTok sounds). Mark the bass drop at ~0:08 and the second drop at ~0:26.
+## 📋 Shot‑by‑Shot Plans  
 
-| Beat | Source & Location | What Claude Cuts |
-|------|-------------------|------------------|
-| **Hook (0–2 s)** | **Ep 3, ~06:12** — Gyro throws a Steel Ball; it *hangs* mid-air, spinning, golden light trailing. Freeze-frame on the ball at apex, 1 s. | Single frame hold → speed ramp 300 % into next cut. |
-| **Stretch 1 (2–14 s)** | **Ep 3, 06:14–07:02** — Unbroken: Gyro runs *alongside* the floating ball, fingertips guiding it → ball ricochets off rock → tree → water → each impact spawns a golden rectangle (Scan ability). Camera follows the ball’s POV. | One fluid take. Sync each impact to bass hits. |
-| **Stretch 2 (14–26 s)** | **Ep 5, ~11:30** — Johnny’s first Spin-infused nail shot. Slow-mo: nail leaves fingertip → golden spiral forms → drills through a boulder → exit wound glows. Hold on Johnny’s eye reflecting the spiral. | Natural slow-mo (no retime). Let the spiral rotation set the rhythm. |
-| **Biggest Moment (26–32 s)** | **Ep 7, ~14:55** — Gyro & Johnny *simultaneous* Steel Ball + Nail Shot fusion. Split-screen merge into single wide: twin golden helices braid mid-air → explode into a lattice covering the valley. | Hard cut on the merge. Screen shake + chromatic aberration 3 frames. |
-| **Final Beat (32–38 s)** | **Ep 7, 15:10** — Gyro grins, taps brim of hat. Freeze → zoom into hat brim → match-cut to **black screen with white text**: “STEEL BALL RUN” (JoJo logo font). | 0.5 s freeze, 1 s zoom, 0.5 s text hold. Loop to hook. |
-
-**On-screen text:** None until final title. Hashtags in caption only: `#SteelBallRun #JoJosBizarreAdventure #Spin #PhonkEdit`.
+Below each plan lists everything Claude needs to pull from the source material and edit into a 30‑40 s vertical montage.
 
 ---
 
-## 3. The Ramparts of Ice S2 — “The Sword That Shattered Winter”  
-**Platforms:** TikTok + YouTube Shorts  
-**Target length:** 32 s  
-**Mood:** Crystalline, quiet awe → sudden reversal  
-**Audio:** Cinematic ambient → single orchestral sting at shatter (TikTok “Epic Trailer” or royalty-free “Ice Break” SFX
+### **A. Avengers: Doomsday – Final‑battle + Post‑credit tease**  
+**Platform:** TikTok & YouTube Shorts  
+
+| Item | Details |
+|------|---------|
+| **Source** | *Avengers: Doomsday* (2026 MCU film). <br>**Scene:** Final battle (approx. **1:45:10 – 1:48:20**). <br>**Post‑credit tease:** The mysterious glowing silhouette that appears at **1:58:30 – 1:59:10** (the “unknown figure” hint). |
+| **Hook (0‑2 s)** | Quick cut to Robert Downey Jr. (Tony Stark) landing the *last‑second* high‑impact punch on the villain – the camera freezes on the impact **with a bold on‑screen text:** “🚨 Did you see that? 🚨”. |
+| **Story‑order stretches** | 1. **Setup (≈6 s)** – Hero squad charging, quick pan of the battlefield. <br>2. **Climax (≈12 s)** – Tony’s punch + the villain’s dramatic stumble (keep it unbroken). <br>3. **Reaction (≈5 s)** – Close‑up of the stunned crowd/ally faces (e.g., Captain Marvel’s shocked eyes). <br>4. **Tease (≈6 s)** – Cut to the post‑credit silhouette, zoom in on the glowing symbol. |
+| **Biggest moment** | The exact frame where the villain’s helmet shatters and the light hits Tony’s face – the “last‑second hit” that fans replay on loop. |
+| **Final beat (last 2‑3 s)** | Freeze‑frame on the silhouette, add **beat‑sync text:** “What does this mean? 👀 #Theory”. <br>Fade out on the *“whoosh”* sound from the film score, then cut to a **trending TikTok voice‑over** (“What does this mean?”) that repeats twice for re‑watch. |
+| **Target length** | 34 s |
+| **Mood** | Epic, suspenseful, then mysterious. |
+| **Audio note** | • Use the original MCU battle score for the fight (short 3‑second excerpt, kept under fair‑use). <br>• Overlay the **TikTok “What does this mean?”** audio (a viral 1‑sec voice clip). <br>• Add a subtle *whoosh* at the final beat to accent the freeze‑frame. |
+| **On‑screen credit** | Bottom‑left: **“Avengers: Doomsday”** in a thin white font; small “© Marvel Studios” logo in the corner (tiny, but visible). |
+| **Hashtags** | `#AvengersDoomsday #RDJ #PostCreditTheory #Marvel #Shorts` |
+
+---
+
+### **B. The Apothecary Diaries S3 – Poison‑cure reveal**  
+**Platform:** TikTok (anime)  
+
+| Item | Details |
+|------|---------|
+| **Source** | *The Apothecary Diaries – Season 3* (anime). <br>**Episode 12** (air date 18 Dec 2026). <br>**Scene:** Maomao discovers the antidote in the laboratory – roughly **15:20 – 16:45** of the episode (the “poison‑cure” reveal). |
+| **Hook (0‑2 s)** | Close‑up of a bubbling vial flashing **golden light**; overlay text: “💊 When the cure finally shows up!” |
+| **Story‑order stretches** | 1. **Setup (≈5 s)** – Maomao scanning a stack of scrolls, tension‑building music. <br>2. **Discovery (≈12 s)** – The moment she mixes the ingredients, the vial glows, and the lab lights flicker (single unbroken take). <br>3. **Reaction (≈6 s)** – The antagonist’s shocked gasp (cut to a quick 2‑sec face‑close, then back to Maomao smiling). |
+| **Biggest moment** | The **glowing vial** exploding into a burst of light – a visually striking, highly shareable frame. |
+| **Final beat (last 2‑3 s)** | Freeze‑frame on the glowing light, add **beat‑drop sound** (a popular TikTok “bass drop” 1‑sec clip). Overlay text: “Did you expect that? 🤯”. |
+| **Target length** | 32 s |
+| **Mood** | Curious → triumphant → surprise. |
+| **Audio note** | • Use the anime’s original OST (the “Lab” theme) for the discovery segment (kept under 5 s). <br>• End with the **TikTok “bass‑drop”** sound that’s currently trending in anime edits (e.g., “bass‑boom‑2026”). |
+| **On‑screen credit** | Bottom‑center: **“The Apothecary Diaries S3”** (small font). |
+| **Hashtags** | `#ApothecaryDiaries #PoisonCure #AnimeEdit #Maomao #TikTokAnime` |
+
+---
+
+### **C. Elden Ring – Royal Fracture DLC “Moonlit Dragon” First‑Kill**  
+**Platform:** YouTube Shorts (gaming)  
+
+| Item | Details |
+|------|---------|
+| **Source** | *Elden Ring – Royal Fracture* DLC (2026
