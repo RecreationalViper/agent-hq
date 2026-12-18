@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:39:51.415Z",
+  "generatedAt": "2026-12-18T13:05:27.371Z",
   "date": "2026-12-18",
   "token": true,
   "searches": {
@@ -9,102 +9,41 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 22,
-  "rateRemaining": 7,
-  "newItems": 3,
+  "apiCalls": 20,
+  "rateRemaining": 10,
+  "newItems": 1,
   "blockedToday": 0,
   "shortlist": [],
   "watched": [
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26217,
-      "forks": 2171,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T03:52:15Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/artifact-registry-troubleshooting/SKILL.md",
-        "26,217 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/artifact-registry-troubleshooting/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/1e8630bf5fe8696d46c786df52b66ad46bb7220c"
-    },
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26217,
-      "forks": 2171,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-18T03:52:15Z",
-      "category": "skills",
-      "score": 100,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
-        "26,217 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/cloud/assuredworkloads-violation-assessor/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/1e8630bf5fe8696d46c786df52b66ad46bb7220c"
-    }
-  ],
-  "newborn": [
-    {
-      "name": "HyunSeob/droidpod",
-      "url": "https://github.com/HyunSeob/droidpod",
-      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "stars": 538,
-      "forks": 86,
-      "language": "Java",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42245,
+      "forks": 5606,
+      "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-18T05:36:03Z",
+      "pushedAt": "2026-12-18T03:41:00Z",
       "category": "skills",
-      "score": 84,
-      "tier": "watch",
+      "score": 94,
+      "tier": "adopt",
       "reasons": [
-        "filed under skills",
-        "538 stars",
+        "new skill file: skills/receipts/SKILL.md",
+        "42,245 stars",
         "updated this week",
         "MIT license",
-        "new repo, 8 days old",
-        "early traction",
-        "contains SKILL.md skill files"
+        "first-party / well-known maintainer",
+        "well established"
       ],
-      "flags": [
-        "newborn",
-        "self-host-required"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/receipts/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/b90a917abab5938d6769ccc57ac4d4ef5dfc1172"
     }
   ],
+  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
@@ -135,6 +74,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -147,17 +93,10 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 2
+    "newSkillFiles": 1
   }
 }
