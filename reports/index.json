@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-18-trading-desk.md",
+    "agent": "trading-desk",
+    "name": "Trading Desk",
+    "date": "2026-12-18"
+  },
+  {
     "file": "2026-12-18-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-29-github-radar.md",
     "agent": "github-radar",
     "name": "GitHub Radar",
-    "date": "2026-11-29"
-  },
-  {
-    "file": "2026-11-29-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
     "date": "2026-11-29"
   }
 ]

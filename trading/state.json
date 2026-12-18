@@ -1,6 +1,50 @@
 {
-  "realizedUsd": -0.43,
+  "realizedUsd": -0.55,
   "log": [
+    {
+      "date": "2026-12-18",
+      "side": "buy",
+      "symbol": "QQQ",
+      "usd": 3,
+      "stopPct": 5,
+      "invalidation": "price falls below the 20‑day moving average",
+      "reason": "Index momentum (+5.7% 5‑day) and needed to raise index exposure to target.",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-18-QQQ-buy-3-mxtex41w"
+    },
+    {
+      "date": "2026-12-18",
+      "side": "buy",
+      "symbol": "AMZN",
+      "usd": 3,
+      "stopPct": 5,
+      "invalidation": "price closes below its 20‑day moving average",
+      "reason": "Momentum leader (+5.6% 5‑day), positive news, aligns with stock allocation goal.",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-18-AMZN-buy-2-mxtex0mw"
+    },
+    {
+      "date": "2026-12-18",
+      "side": "buy",
+      "symbol": "META",
+      "usd": 3,
+      "stopPct": 5,
+      "invalidation": "price closes below its 20‑day moving average",
+      "reason": "Top momentum rank, strong 20‑day gain (+19.8%) and RSI 69.9; fits stock target.",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-18-META-buy-1-mxtewxu5"
+    },
+    {
+      "date": "2026-12-18",
+      "side": "sell",
+      "symbol": "GLD",
+      "usd": null,
+      "stopPct": null,
+      "invalidation": null,
+      "reason": "Holding is down 2.4% and exceeds target commodity allocation; trimming frees cash for higher‑momentum ideas.",
+      "resultPct": -0.0236,
+      "client_order_id": "ahq-2026-12-18-GLD-sell-0-mxtewvao"
+    },
     {
       "date": "2026-12-17",
       "side": "buy",
@@ -116,16 +160,10 @@
   "spyStart": 752.72,
   "stops": {
     "AMZN": {
-      "stopPct": 8,
-      "price": 241.62,
-      "invalidation": "default 8% stop (bought before stops existed)",
-      "set": "2026-11-09"
-    },
-    "GLD": {
-      "stopPct": 10,
-      "price": 308.55,
-      "invalidation": "price falls below its 50‑day SMA",
-      "set": "2026-12-03"
+      "stopPct": 5,
+      "price": 253.15,
+      "invalidation": "price closes below its 20‑day moving average",
+      "set": "2026-12-18"
     },
     "IEF": {
       "stopPct": 10,
@@ -134,10 +172,10 @@
       "set": "2026-12-03"
     },
     "QQQ": {
-      "stopPct": 10,
-      "price": 606.45,
-      "invalidation": "5‑day momentum turns negative and RSI >70",
-      "set": "2026-12-03"
+      "stopPct": 5,
+      "price": 643.23,
+      "invalidation": "price falls below the 20‑day moving average",
+      "set": "2026-12-18"
     },
     "PLD": {
       "stopPct": 8,
@@ -146,10 +184,10 @@
       "set": "2026-12-17"
     },
     "META": {
-      "stopPct": 7,
-      "price": 656.31,
-      "invalidation": "RSI drops below 50 and price breaks below 50‑day moving average",
-      "set": "2026-12-17"
+      "stopPct": 5,
+      "price": 678.42,
+      "invalidation": "price closes below its 20‑day moving average",
+      "set": "2026-12-18"
     },
     "VWO": {
       "stopPct": 9,
