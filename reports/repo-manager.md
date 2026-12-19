@@ -1,40 +1,10 @@
 # Repo Manager
 
-_2026-12-18 22:27 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-19 01:40 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Web Developer
-
-**What broke:** Git clone/fetch failed with RPC error and HTTP 503 responses
-
-**Fix:** No code change needed; the runner could not reach GitHub due to a transient service outage. Wait and re‑run the workflow when GitHub is reachable, or add a retry step if desired.
-
-_category `network` · confidence `high` · you: None required – just re‑run the workflow after the service recovers_
-
-_Worth re-running once — this looks transient._
-
-Briefed to Mechanic: [#62](https://github.com/RecreationalViper/agent-hq/issues/62)
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50378470349)
-
-### HQ Audit
-
-**What broke:** Failed to connect to github.com and TLS errors during git operations
-
-**Fix:** Check the runner's network connectivity and firewall settings; ensure it can reach https://github.com on port 443, and retry the job when connectivity is restored
-
-_category `network` · confidence `high` · you: Verify that the self‑hosted runner (or GitHub hosted runner) has outbound internet access to github.com, no proxy or firewall blocks, and that GitHub's status page shows no incidents; then re‑run the workflow_
-
-_Worth re-running once — this looks transient._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50377220453)
-
-## Hiring
-
-- **Network Specialist** — [#63](https://github.com/RecreationalViper/agent-hq/pull/63) · `network` has failed 3 times with no owner. Issue #54.
-
-_The hire is a pull request because `manager/` is protected. Mark it ready, read the charter, then merge._
+None since the last check.
 
 ## Waiting on you
 
