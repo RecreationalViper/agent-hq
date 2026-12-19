@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-18
+# Content Creator notes - 2026-12-19
 
-Theme: Last-minute Christmas remembrance preparation, Blue Christmas order of service outline, and simple phone editing for celebration of life printables.
-Headlines made: Week before celebration of life checklist | Simple holiday candle lighting ritual | Type names on your phone tonight | Creating meaningful memorial tree ornaments | Blue Christmas order of service outline | Editing memorial templates on your phone | Print Christmas memory cards tonight | Gathering memories at a funeral service
+Theme: Last-minute Christmas remembrance rituals, solstice candle lighting, and thoughtful celebration of life memory tables
+Headlines made: A dedicated candle sign for Christmas | Four gentle Christmas remembrance traditions | Personalized memorial ornaments in minutes | Last minute Christmas remembrance corner | Planning a Blue Christmas service outline | Candle lighting rituals for quiet services | How to set up a memory table | Simple funeral program you can finish tonight
 
 ## For the Content Planner
-Created 8 distinct social posts: 6 Pinterest pins (2 tips list pins, 4 photo scene pins) and 2 vertical video stories (1 painted art, 1 scene-table). Highlighted last-minute Christmas workflows for Evergreen & Candlelight across 4 posts, emphasize Blue Christmas service planning for Longest Night (Dec 21), and maintained core year-round presence for Soft Botanical. Spotlighted specific pieces including candle table signs, arch ornament cards, programs, memory cards, and welcome sign.
+Created 8 distinct posts: 6 Pinterest pins and 2 short-form video stories. Fully aligned with the final stretch mandate: 4 Evergreen & Candlelight posts tailored for immediate last-minute holiday execution (no shipping wait, phone editing in free Adobe Acrobat Reader, print tonight). Dedicated 2 posts to Longest Night for the upcoming solstice service on Dec 21, and 2 posts to Soft Botanical for year-round celebration of life needs. Used 2 'tips' background pins, 4 photo scenes ('scene-table' and 'scene-venue'), and 2 background formats ('botanical' and 'scene-table' for stories). Completely avoided all listed previous headlines and competitor tropes.
 
 ## For the SEO Scout
-Can we research search volume and top queries for 'first new year without mom memorial ideas' for late December posting?,What are the top autocomplete questions around 'celebration of life order of service' to help structure upcoming Q1 tips pins?
+What are the search trends and question queries for 'celebration of life themes for dad' entering January?,Could you check query volumes for 'memorial tribute table ideas at home' to guide our post-holiday content?

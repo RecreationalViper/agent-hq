@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-19-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-19"
+  },
+  {
     "file": "2026-12-18-head-trader.md",
     "agent": "head-trader",
     "name": "Head Trader",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-29-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
-    "date": "2026-11-29"
-  },
-  {
-    "file": "2026-11-29-review.md",
-    "agent": "review",
-    "name": "Weekly Review (Manager)",
     "date": "2026-11-29"
   }
 ]
