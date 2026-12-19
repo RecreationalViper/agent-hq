@@ -1,18 +1,18 @@
 # Repo Manager
 
-_2026-12-19 18:24 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-19 21:51 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
+### HQ Audit
 
-**What broke:** Google sign-in failed with invalid_grant because the OAuth refresh token for Account 1 is expired, revoked, or invalid.
+**What broke:** Step . / 0_audit exited with code 1 because the audit script treats HTTP 403 responses from Payhip links as fatal errors
 
-**Fix:** Re-authorize Account 1 in Google OAuth Playground to generate a new refresh token and update the repository secret for Account 1's refresh token.
+**Fix:** Update the audit script to treat 403 responses from Payhip URLs as non‑fatal (e.g., skip or log them) and ensure the script exits 0 when only Payhip links are blocked
 
-_category `missing-secret` · confidence `high` · you: Generate a new OAuth refresh token for Account 1 via Google OAuth Playground and update the Account 1 refresh token secret in GitHub Actions secrets._
+_category `code-bug` · confidence `high`_
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50505693142)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50528719882)
 
 ## Waiting on you
 
