@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:27:27.456Z",
+  "generatedAt": "2026-12-19T21:30:47.684Z",
   "date": "2026-12-19",
   "token": true,
   "searches": {
@@ -9,42 +9,74 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 19,
-  "rateRemaining": 9,
-  "newItems": 1,
+  "apiCalls": 18,
+  "rateRemaining": 8,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [],
-  "watched": [
+  "watched": [],
+  "newborn": [
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26262,
-      "forks": 2175,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-19T00:10:39Z",
+      "name": "51bodila/101-percent-of-astra-6.3",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "stars": 1260,
+      "forks": 63,
+      "language": "PowerShell",
+      "license": "MIT",
+      "pushedAt": "2026-12-18T17:55:35Z",
       "category": "skills",
-      "score": 100,
-      "tier": "adopt",
+      "score": 85,
+      "tier": "watch",
       "reasons": [
-        "new skill file: skills/ads/google-ads-ios-app-promotion-developer/SKILL.md",
-        "26,262 stars",
+        "filed under skills",
+        "1,260 stars",
         "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
-        "well established",
+        "MIT license",
+        "new repo, 2 days old",
+        "early traction",
         "contains SKILL.md skill files"
       ],
-      "flags": [],
+      "flags": [
+        "newborn"
+      ],
       "skillFiles": true,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/ads/google-ads-ios-app-promotion-developer/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/4f45609398939b38c39045e4c1d0a184b99838ac"
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "stars": 1008,
+      "forks": 64,
+      "language": "Go",
+      "license": null,
+      "pushedAt": "2026-12-19T21:28:36Z",
+      "category": "skills",
+      "score": 74,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "1,008 stars",
+        "updated this week",
+        "new repo, 3 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "no-license",
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
     }
   ],
-  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
@@ -75,6 +107,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -87,17 +126,10 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }
