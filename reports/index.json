@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-19-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-19"
+  },
+  {
     "file": "2026-12-19-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1791,12 +1797,6 @@
     "file": "2026-11-29-tiktok-sounds.md",
     "agent": "tiktok-sounds",
     "name": "TikTok Sound Watcher",
-    "date": "2026-11-29"
-  },
-  {
-    "file": "2026-11-29-studio-scout.md",
-    "agent": "studio-scout",
-    "name": "Trend Scout",
     "date": "2026-11-29"
   }
 ]

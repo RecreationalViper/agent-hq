@@ -1,5 +1,18 @@
 {
   "covered": [
+    "https://ai.info/news/prime-intellect-intellect-4-284b-model-release",
+    "https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/",
+    "https://github.com/V3sr/chonk.cpp",
+    "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+    "https://dev.to/mohsenfallahnjd/bun-15-adds-a-native-compiler-and-type-checker-2b2h",
+    "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+    "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+    "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "https://github.com/anthropics/rattle",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
     "https://openai.com/index/introducing-gpt-live-1-2",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
     "https://www.the-ai.news/en/mistral-launches-mistral-5-nano-flash-open-weight-models-agents/",
@@ -396,6 +409,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-18",
-  "lastNotion": "2026-12-18"
+  "lastRun": "2026-12-19",
+  "lastNotion": "2026-12-19"
 }
