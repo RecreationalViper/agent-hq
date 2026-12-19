@@ -476,7 +476,7 @@ async function openAiStyle(url, key, model, system, history, extra = {}) {
 async function groqChat(env, system, history) {
   if (!env.GROQ_API_KEY) throw new Error("no key");
   const errs = [];
-  for (const [model, extra] of [["openai/gpt-oss-120b", { reasoning_effort: "low" }], ["llama-3.3-70b-versatile", {}], ["openai/gpt-oss-20b", { reasoning_effort: "low" }], ["meta-llama/llama-4-scout-17b-16e-instruct", {}], ["qwen/qwen3-32b", { reasoning_effort: "none" }]]) {
+  for (const [model, extra] of [["openai/gpt-oss-120b", { reasoning_effort: "low" }], ["llama-3.3-70b-versatile", {}], ["openai/gpt-oss-20b", { reasoning_effort: "low" }], ["llama-3.1-8b-instant", {}], ["qwen/qwen3-32b", { reasoning_effort: "none" }]]) {
     try { const t = await openAiStyle("https://api.groq.com/openai/v1/chat/completions", env.GROQ_API_KEY, model, system, history, extra); if (t) return t; }
     catch (e) { errs.push(e.message.slice(0, 60)); if (!/HTTP (429|413|404|5\d\d)/.test(e.message)) throw e; }
   }
@@ -486,7 +486,7 @@ async function geminiChat(env, system, history) {
   if (!env.GEMINI_API_KEY) throw new Error("no key");
   const contents = history.map((m) => ({ role: m.role === "assistant" ? "model" : "user", parts: [{ text: m.content }] }));
   let last = "gemini: no model answered";
-  for (const model of ["gemini-flash-latest", "gemini-3.8-flash", "gemini-flash-lite-latest"]) {
+  for (const model of ["gemini-flash-latest", "gemini-2.5-flash", "gemini-flash-lite-latest"]) {
     // newer flash models reject thinkingBudget (HTTP 400): ask once with it, once without
     for (const thinking of [{ thinkingBudget: 0 }, null]) {
       const generationConfig = { maxOutputTokens: 1400, temperature: 0.5, ...(thinking ? { thinkingConfig: thinking } : {}) };
@@ -783,7 +783,7 @@ async function fridayFacts(env, now = new Date(), owner = false) {
 // Live mode: real-time voice-to-voice with Gemini Live (interruptible, like talking to JARVIS).
 // /friday/live mints a single-use, 30-minute Gemini token locked to the Live model and hands the app its setup.
 // /friday/tool runs Friday's tools for the live session (status, agent runs, memory). Phone actions run on the phone.
-const FRIDAY_LIVE_MODELS = ["models/gemini-3.8-live", "models/gemini-3.1-flash-live-preview", "models/gemini-2.5-flash-native-audio-preview-12-2025"];
+const FRIDAY_LIVE_MODELS = ["models/gemini-2.0-flash-exp", "models/gemini-2.5-flash"];
 async function fridayLive(req, env, isTool) {
   const origin = req.headers.get("origin") || "";
   const cors = /^https:\/\/recreationalviper\.github\.io$/i.test(origin) ? { "access-control-allow-origin": origin, "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type, x-friday-key", vary: "origin" } : {};
@@ -1184,7 +1184,7 @@ async function seePhoto(env, dataUrl, question = "") {
   if (!b64) return "";
   const errs = [];
   const ask = `Describe this photo in detail for an assistant who can't see it. Copy every piece of readable text exactly (prices, totals, dates, names, numbers). ${question ? `He asked: "${question.slice(0, 300)}". Focus on what helps answer that.` : ""} Plain text, under 250 words.`;
-  if (env.GEMINI_API_KEY) for (const model of ["gemini-flash-latest", "gemini-3.8-flash"]) {
+  if (env.GEMINI_API_KEY) for (const model of ["gemini-flash-latest", "gemini-2.5-flash"]) {
     try {
       const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: "POST", signal: AbortSignal.timeout(25000),
         headers: { "x-goog-api-key": env.GEMINI_API_KEY, "content-type": "application/json" },
@@ -1337,9 +1337,7 @@ async function fridayLookup(env, a = {}) {
       const month = new Date().toISOString().slice(0, 7);
       const spent = Number(await env.SALES.get("friday:claude:" + month) || 0);
       if (spent >= CLAUDE_FRIDAY_CAP) return `I've used this month's $${CLAUDE_FRIDAY_CAP} Claude budget. Answer it yourself as best you can, and say so.`;
-      const ms = ((await (await fetch("https://api.anthropic.com/v1/models?limit=100", { signal: timeout(), headers: { "x-api-key": env.CLAUDE_API_KEY, "anthropic-version": "2023-06-01" } })).json()).data || []).map((m) => m.id);
-      const model = ms.find((m) => /sonnet/i.test(m)) || ms.find((m) => /haiku/i.test(m));
-      if (!model) return deep();
+      const model = "claude-3-5-sonnet-latest";
       const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", signal: AbortSignal.timeout(90000), headers: { "x-api-key": env.CLAUDE_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
         body: JSON.stringify({ model, max_tokens: 900, system: "You're helping FRIDAY, Josiah's personal voice assistant, think through a hard question for him. Be accurate, practical and specific. Say what you're unsure of. Under 250 words, plain text.", messages: [{ role: "user", content: `${q}${a.context ? `\n\nContext: ${String(a.context).slice(0, 3000)}` : ""}` }] }) });
       const j = await r.json().catch(() => ({}));
