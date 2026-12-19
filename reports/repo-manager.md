@@ -1,6 +1,6 @@
 # Repo Manager
 
-_2026-12-19 01:40 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-19 07:48 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
@@ -12,7 +12,7 @@ None since the last check.
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **7 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **9 days old**
-- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **11 days old**
+- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **12 days old**
 
 ## The org
 
