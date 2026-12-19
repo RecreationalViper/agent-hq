@@ -2,5 +2,6 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**TikTok Sounds Rising – Movie / Game / Anime Edit Guide**  
-*Data snapshot: 2026-12-19. All entries cited from fresh public coverage/scans
+This key only spends Quest balance. This request needs about $0.0016 available. [Complete a Quest](<https://enter.pollinations.ai/quests?ref=agent_quest_pollen_only_quests>) or [allow paid balance](<https://enter.pollinations.ai/edit-key?id=8qW5Ri1ZMUB7gsfoc7hR7XJeYbhS1pg3&ref=agent_quest_pollen_only>) for this key.
+
+If this isn’t your Pollinations account, contact whoever runs the app or service you’re using.
