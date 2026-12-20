@@ -1,15 +1,19 @@
 # GitHub Radar — 2026-12-20
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 15 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (0)
 
-- **[microsoft/promptflow](https://github.com/microsoft/promptflow)** 🟢 ADOPT · score 75/100 · ⭐ 11,296 · MIT · updated 27d ago
-  - Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.
-  - Why: 11,296 stars; updated this month; MIT license; first-party / well-known maintainer; well established
-- **[0sec-labs/0security](https://github.com/0sec-labs/0security)** 🟡 WATCH · score 60/100 · ⭐ 1,999 · Apache-2.0 · updated 0d ago
-  - Open-source testing, prompt optimization and security for code, AI applications and agents.
-  - Why: 1,999 stars; updated this week; Apache-2.0 license
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+
+## Just launched — new repos (1)
+
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** 🟡 WATCH · score 82/100 · ⭐ 6,190 · Apache-2.0 · updated 0d ago
+  - ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decode…
+  - Why: filed under enhancement; 6,190 stars; updated this week; Apache-2.0 license; new repo, 9 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 

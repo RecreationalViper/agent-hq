@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:21:23.349Z",
+  "generatedAt": "2026-12-20T12:40:08.968Z",
   "date": "2026-12-20",
   "token": true,
   "searches": {
@@ -9,118 +9,46 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 16,
+  "apiCalls": 15,
   "rateRemaining": 4997,
-  "newItems": 2,
+  "newItems": 1,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [],
+  "newborn": [
     {
-      "name": "microsoft/promptflow",
-      "url": "https://github.com/microsoft/promptflow",
-      "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
-      "stars": 11296,
-      "forks": 1125,
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 6190,
+      "forks": 318,
       "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-11-22T21:33:23Z",
-      "category": "enhancement",
-      "score": 75,
-      "tier": "adopt",
-      "reasons": [
-        "11,296 stars",
-        "updated this month",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "0sec-labs/0security",
-      "url": "https://github.com/0sec-labs/0security",
-      "description": "Open-source testing, prompt optimization and security for code, AI applications and agents.",
-      "stars": 1999,
-      "forks": 307,
-      "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-20T00:20:20Z",
+      "pushedAt": "2026-12-20T11:58:41Z",
       "category": "enhancement",
-      "score": 60,
+      "score": 82,
       "tier": "watch",
       "reasons": [
-        "1,999 stars",
+        "filed under enhancement",
+        "6,190 stars",
         "updated this week",
-        "Apache-2.0 license"
+        "Apache-2.0 license",
+        "new repo, 9 days old",
+        "early traction"
       ],
-      "flags": [],
+      "flags": [
+        "newborn"
+      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": false,
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
-      {
-        "name": "microsoft/promptflow",
-        "url": "https://github.com/microsoft/promptflow",
-        "description": "Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.",
-        "stars": 11296,
-        "forks": 1125,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2026-11-22T21:33:23Z",
-        "category": "enhancement",
-        "score": 75,
-        "tier": "adopt",
-        "reasons": [
-          "11,296 stars",
-          "updated this month",
-          "MIT license",
-          "first-party / well-known maintainer",
-          "well established"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "0sec-labs/0security",
-        "url": "https://github.com/0sec-labs/0security",
-        "description": "Open-source testing, prompt optimization and security for code, AI applications and agents.",
-        "stars": 1999,
-        "forks": 307,
-        "language": "TypeScript",
-        "license": "Apache-2.0",
-        "pushedAt": "2026-12-20T00:20:20Z",
-        "category": "enhancement",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "1,999 stars",
-          "updated this week",
-          "Apache-2.0 license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
