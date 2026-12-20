@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://compute.cheap/models/deepseek-v4-1-flash",
+    "https://timesofindia.indiatimes.com/technology/tech-news/google-releases-gemini-decision-2-an-ai-model-that-answers-hundreds-of-yes/no-questions-in-milliseconds/articleshow/136898168.cms",
+    "https://aiweekly.co/alerts/noetra-ships-japans-110b-and-226b-sovereign-ai-models-early",
+    "https://daily.dev/posts/mistral-5-nemochonks-drop-as-a-magnet-link-and-a-dare-z3shwnksj",
+    "https://colinhacks.com/essays/typescript-content-mappers",
+    "https://thenewstack.io/bun-javascript-aot-compiler/",
+    "https://tech-insider.org/google-adk-java-2-0-graph-workflows-four-security-defaults/",
+    "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "https://dev.to/myusernameis_ai/5-free-llm-api-tiers-that-actually-work-for-developers-in-2026-no-credit-card-needed-3hj",
+    "https://dev.to/champzzang77/an-open-machine-readable-ai-pricing-layer-json-csv-llmstxt-and-a-stdio-mcp-server-2ne",
+    "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "https://www.anthropic.com/news/safeguards",
     "https://ai.info/news/prime-intellect-intellect-4-284b-model-release",
     "https://www.ghacks.net/2026/12/19/mistral-5-nano-and-flash-open-weight/",
     "https://github.com/V3sr/chonk.cpp",
@@ -409,6 +423,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-19",
-  "lastNotion": "2026-12-19"
+  "lastRun": "2026-12-20",
+  "lastNotion": "2026-12-20"
 }
