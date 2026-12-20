@@ -1,10 +1,18 @@
 # Repo Manager
 
-_2026-12-20 12:51 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-20 17:44 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-None since the last check.
+### Gmail Junk Sweeper + Customer Care
+
+**What broke:** Google sign-in failed with invalid_grant: the refresh token for Account 1 is expired, revoked, or invalid (often happens when Google OAuth app is in testing mode where tokens expire after 7 days).
+
+**Fix:** Re-generate a valid OAuth refresh token for Account 1 via Google OAuth Playground and update the corresponding repository secret.
+
+_category `missing-secret` · confidence `high` · you: Generate a new refresh token for Account 1 in Google OAuth Playground (or publish the GCP OAuth app to prevent 7-day expiration) and update the Account 1 Google refresh token secret in GitHub repository settings._
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50646043165)
 
 ## Waiting on you
 

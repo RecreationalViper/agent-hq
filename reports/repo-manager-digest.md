@@ -1,11 +1,11 @@
 # Repo Manager — weekly digest
 
-_2026-12-20 12:51 UTC_
+_2026-12-20 17:44 UTC_
 
 ## The week in the repo
-- Runs diagnosed: **39** · merged pull requests: **0**
+- Runs diagnosed: **40** · merged pull requests: **0**
 - Briefs filed for employees: **10** · hires proposed: **5**
-- AI calls this month: **39** / 200
+- AI calls this month: **40** / 200
 
 ## The org
 - **Mechanic** (`mechanic`) — Investigate code-bug, network and flaky failures; create the smallest clear repair and a draft PR. _(on-failure)_
