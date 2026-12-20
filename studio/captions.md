@@ -1,4 +1,4 @@
-# Social Strategist (updated 2026-12-19)
+# Social Strategist (updated 2026-12-20)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
