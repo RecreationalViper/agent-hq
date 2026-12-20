@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-19
+# Content Creator notes - 2026-12-20
 
-Theme: Last-minute Christmas remembrance rituals, solstice candle lighting, and thoughtful celebration of life memory tables
-Headlines made: A dedicated candle sign for Christmas | Four gentle Christmas remembrance traditions | Personalized memorial ornaments in minutes | Last minute Christmas remembrance corner | Planning a Blue Christmas service outline | Candle lighting rituals for quiet services | How to set up a memory table | Simple funeral program you can finish tonight
+Theme: Last-minute Christmas remembrance cards, solstice service preparation, and gentle celebration of life keepsakes
+Headlines made: A holiday memory card for each guest | Hang their favorite memory this year | Ways to toast absent loved ones | Include them on your holiday table | Welcoming church guests in deep grief | Gentle cards for quiet candle lighting | Preserving handwritten stories in keepsake boxes | Helping a grieving friend with printing
 
 ## For the Content Planner
-Created 8 distinct posts: 6 Pinterest pins and 2 short-form video stories. Fully aligned with the final stretch mandate: 4 Evergreen & Candlelight posts tailored for immediate last-minute holiday execution (no shipping wait, phone editing in free Adobe Acrobat Reader, print tonight). Dedicated 2 posts to Longest Night for the upcoming solstice service on Dec 21, and 2 posts to Soft Botanical for year-round celebration of life needs. Used 2 'tips' background pins, 4 photo scenes ('scene-table' and 'scene-venue'), and 2 background formats ('botanical' and 'scene-table' for stories). Completely avoided all listed previous headlines and competitor tropes.
+Created 8 distinct posts: 6 Pinterest pins and 2 short-form video stories. Fully delivered on the final stretch mandate: 4 posts for Evergreen & Candlelight targeting last-minute Christmas needs (instant download, phone editing in free Adobe Acrobat Reader, fast home/shop printing); 2 posts for Longest Night ahead of the Dec 21 solstice; and 2 posts for Soft Botanical covering practical support and memory preservation. Used 2 'tips' background pins, 5 photo scenes ('scene-table'), and 1 'botanical' art style for stories. Checked against all historical headlines to ensure 100% fresh phrasing.
 
 ## For the SEO Scout
-What are the search trends and question queries for 'celebration of life themes for dad' entering January?,Could you check query volumes for 'memorial tribute table ideas at home' to guide our post-holiday content?
+Could you check search trends for 'first new year without you' and 'new year grief quotes/reflections' for next week's post-Christmas transition?
