@@ -1,25 +1,15 @@
-# GitHub Radar — 2026-12-19
+# GitHub Radar — 2026-12-20
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (2)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
-
-## Just launched — new repos (2)
-
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3)** 🟡 WATCH · score 85/100 · ⭐ 1,260 · MIT · updated 1d ago
-  - unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install
-  - Why: filed under skills; 1,260 stars; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
-- **[web-casa/divemakeup](https://github.com/web-casa/divemakeup)** 🟡 WATCH · score 74/100 · ⭐ 1,008 · no license · updated 0d ago
-  - Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by…
-  - Why: filed under skills; 1,008 stars; updated this week; new repo, 3 days old; early traction; contains SKILL.md skill files
-  - Watch out: no license — check before reusing; brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
+- **[microsoft/promptflow](https://github.com/microsoft/promptflow)** 🟢 ADOPT · score 75/100 · ⭐ 11,296 · MIT · updated 27d ago
+  - Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.
+  - Why: 11,296 stars; updated this month; MIT license; first-party / well-known maintainer; well established
+- **[0sec-labs/0security](https://github.com/0sec-labs/0security)** 🟡 WATCH · score 60/100 · ⭐ 1,999 · Apache-2.0 · updated 0d ago
+  - Open-source testing, prompt optimization and security for code, AI applications and agents.
+  - Why: 1,999 stars; updated this week; Apache-2.0 license
 
 ## Agent skills you could install (0)
 
