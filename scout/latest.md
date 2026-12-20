@@ -1,19 +1,13 @@
 # GitHub Radar — 2026-12-20
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 15 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
-
-## Just launched — new repos (1)
-
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** 🟡 WATCH · score 82/100 · ⭐ 6,190 · Apache-2.0 · updated 0d ago
-  - ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decode…
-  - Why: filed under enhancement; 6,190 stars; updated this week; Apache-2.0 license; new repo, 9 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
+- **[rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)** 🟡 WATCH · score 70/100 · ⭐ 2,920 · Apache-2.0 · updated 0d ago
+  - The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP…
+  - Why: 2,920 stars; updated this week; Apache-2.0 license; contains SKILL.md skill files
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 
