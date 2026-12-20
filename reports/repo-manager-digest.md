@@ -1,6 +1,6 @@
 # Repo Manager — weekly digest
 
-_2026-12-20 00:53 UTC_
+_2026-12-20 06:13 UTC_
 
 ## The week in the repo
 - Runs diagnosed: **39** · merged pull requests: **0**
@@ -15,9 +15,9 @@ _2026-12-20 00:53 UTC_
 - **Quartermaster** (`quartermaster`) — Review the org chart, stale employee tasks, stale PRs, repeated incidents and weekly metrics; suggest what to hire next. _(weekly:sun)_
 
 ## Open briefs
-- [#52](https://github.com/RecreationalViper/agent-hq/issues/52) [mechanic] Web Developer failed (code-bug) — 12d old
-- [#45](https://github.com/RecreationalViper/agent-hq/issues/45) [mechanic] Deep Researcher failed (code-bug) — 14d old
-- [#44](https://github.com/RecreationalViper/agent-hq/issues/44) [mechanic] Competitor Scout silent since 2026-11-24 (HQ Audit signal) — 14d old
+- [#52](https://github.com/RecreationalViper/agent-hq/issues/52) [mechanic] Web Developer failed (code-bug) — 13d old
+- [#45](https://github.com/RecreationalViper/agent-hq/issues/45) [mechanic] Deep Researcher failed (code-bug) — 15d old
+- [#44](https://github.com/RecreationalViper/agent-hq/issues/44) [mechanic] Competitor Scout silent since 2026-11-24 (HQ Audit signal) — 15d old
 
 ## Waiting on you
 - #63 Hire: Network Specialist — draft — a draft is never merged by a robot
