@@ -2,41 +2,47 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-### TikTok/Shorts Format Report (2026-12-20)
+## TikTok/Shorts Format Report (2026-12-20)
 
-Based on current trending data and high-performing shorts, here are the formats working right now.
+Current trends are shifting away from generic "velocity" cuts toward **story-driven hooks** and **emotional archetypes** (Aura, Legacy, Premise). Since it's late December, "Year-End Nostalgia" is peaking.
 
-#### 1. "Aura" Rankings
-*   **What makes it work:** Taps into "Main Character Energy." It creates high engagement in the comments as viewers argue over the ranking.
-*   **Studio Application:** **Steel Ball Run (JoJo)**. Rank the top 3 "Highest Aura" entries/moments from the current season.
+### 1. The "Premise Hook" (Exposition)
+*   **What makes it work:** Starts with a text overlay that explains the high-concept plot in 1 sentence. It converts non-fans by giving them a reason to care immediately.
+*   **Studio Example:** *Black Clover Season 2*. 
+    *   **Hook:** "In a world where everyone has magic, he was born with zero." 
+    *   **Edit:** Quick cuts of Asta struggling, followed by a long, unbroken stretch of him landing a massive hit.
+*   **Source:** [Every student at this school has superpowers...](https://youtu.be/iWacbx0Q3QE)
+
+### 2. The "Aura" Ranking
+*   **What makes it work:** Uses the "Aura" meme (measuring coolness/presence). Ranking formats keep viewers watching until the #1 spot.
+*   **Studio Example:** *Steel Ball Run: JoJo's Bizarre Adventure*. 
+    *   **Edit:** Top 3 "Coldest Moments." Use high-contrast filters and a "heavy" phonk beat. #1 should be the most visually striking "aura" shot.
 *   **Source:** [Ranking the MOST LEGENDARY 100% AURA MOMENTS](https://youtu.be/S9QuFdcWr3I)
 
-#### 2. The "Emotional Sacrifice" Hook
-*   **What makes it work:** High emotional stakes in the first 2 seconds. These edits usually use a slow, melodic song (e.g., "Snowman - Sia") to pull at heartstrings, ensuring high retention.
-*   **Studio Application:** **Avengers: Doomsday**. A montage focusing on Robert Downey Jr.'s character, highlighting a moment of loss or sacrifice.
-*   **Source:** [He sacrificed his life to save his son](https://youtu.be/vzTB-4iGdHU)
+### 3. The "Legacy/Farewell" Transition
+*   **What makes it work:** Leverages the emotional weight of a long-running era ending to make room for a sequel. Massive engagement for "end of an era" sentiment.
+*   **Studio Example:** *GTA V* $\rightarrow$ *GTA VI*.
+    *   **Edit:** Start with a slow-motion shot of Michael, Franklin, and Trevor. Transition on a beat-drop to the high-energy visuals of *GTA VI*. Text: "13 years of memories."
+*   **Source:** [13 Years Of Peak Era Comes To An End](https://youtu.be/sPOW1Gixxv0)
 
-#### 3. Enemies $\rightarrow$ Allies (Dynamic Shift)
-*   **What makes it work:** A clear narrative arc in <40 seconds. It starts with conflict (hook) and ends with a satisfying "team-up" beat.
-*   **Studio Application:** **Black Clover Season 2**. Contrast shots of Asta fighting a rival, transitioning into a shot of them fighting side-by-side.
-*   **Source:** [Ненавидели друг друга, но пришлось стать командой](https://youtu.be/WFyMr28HU74)
+### 4. The "Thematic Emotional" Arc
+*   **What makes it work:** Focuses on a universal theme (Loyalty, Motherhood, Grief) rather than the plot. Often paired with a specific "sad/sweet" trending song.
+*   **Studio Example:** *The Apothecary Diaries Season 3*.
+    *   **Edit:** Theme: "The loneliness of being the smartest person in the room." Montage of Maomao's observant expressions paired with a slowed-down melodic track.
+*   **Source:** [A Mother's LOVE! | Snowman - Sia](https://youtu.be/zDSH2jX6vCI)
 
-#### 4. Year-End Nostalgia (Seasonal)
-*   **What makes it work:** Extremely time-sensitive. Since it's Dec 20, "looking back at the year" overlays trigger a strong emotional response and sharing.
-*   **Studio Application:** **One Piece**. A fast-cut montage of the biggest 2026 episodes with the text overlay: *"One Day, We'll Miss 2026 Too 💔"*.
+### 5. The "One-Man Army" (Competence Porn)
+*   **What makes it work:** High-satisfaction montage of a character being overwhelmingly efficient or powerful. Focuses on "clean" action.
+*   **Studio Example:** *Jason Statham* (Trending search).
+    *   **Edit:** A "no-nonsense" montage. Hook: "He doesn't talk, he just finishes it." Rapid-fire cuts of Statham's most efficient takedowns.
+*   **Source:** [He’s One-Man Army](https://youtu.be/_xYHC8_ikRE)
+
+### 6. The "Year-End Reflection"
+*   **What makes it work:** Seasonal relevance. People are nostalgic for the year that just passed.
+*   **Studio Example:** *Avengers: Doomsday / MCU Phase 6*.
+    *   **Edit:** "2026 gave us the most insane reveals." A montage of the biggest movie/game teasers of the year, ending on a "Who's ready for 2027?" beat.
 *   **Source:** [One Day, We'll Miss 2026 Too](https://youtu.be/LOzS1do2ApE)
-
-#### 5. Character "Reaction" Loops
-*   **What makes it work:** Focuses on expressive animation or acting. It's punchy, often funny, and highly loopable.
-*   **Studio Application:** **Dandadan Movie**. Cut a sequence of the most exaggerated/funny reaction faces from the trailer/film.
-*   **Source:** [I love when zenitsu makes those faces](https://youtu.be/OdnkcB4flRA)
-
-#### 6. Gaming "Emotional Arc"
-*   **What makes it work:** Humanizes digital characters. It moves away from "gameplay" and toward "cinema," which performs better on Shorts.
-*   **Studio Application:** **GTA VI**. Contrast a high-intensity crime scene with a quiet, vulnerable character moment.
-*   **Source:** [Emotional Scene Of Every Gta 5 Characters](https://youtu.be/rv23CX3M9Zo)
 
 ***
 
-**🚩 Fading Formats:** 
-Generic **Velocity Edits** (fast cuts to a beat without a story or "aura" hook) are seeing lower engagement compared to the narrative-driven "Aura" and "Emotional" styles listed above.
+**🚩 Fading Format:** **Basic Velocity Edits.** Simple "fast-slow-fast" cuts to music without a narrative hook or thematic text are seeing lower retention. Viewers now prefer "Aura" or "Premise" contexts over pure technical editing.
