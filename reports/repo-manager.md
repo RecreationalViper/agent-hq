@@ -1,18 +1,10 @@
 # Repo Manager
 
-_2026-12-20 21:30 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-21 00:43 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### HQ Audit
-
-**What broke:** The audit script failed with exit code 1 after detecting 8 Payhip links returning HTTP 403 (Cloudflare/bot protection), which the script flagged as failing automated checks despite noting it is normal behavior.
-
-**Fix:** Update the link-checking logic in the audit script to treat Payhip 403 responses as warnings or allowlist payhip.com domains so they do not trigger a non-zero exit code.
-
-_category `code-bug` · confidence `high` · you: Review and approve a draft PR from mechanic updating the audit script's Payhip link-handling policy._
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/50670319356)
+None since the last check.
 
 ## Waiting on you
 
