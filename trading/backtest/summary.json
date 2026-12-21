@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-21",
   "period": {
-    "from": "2025-02-03",
-    "to": "2026-12-14",
-    "tradingDays": 469
+    "from": "2025-02-07",
+    "to": "2026-12-21",
+    "tradingDays": 470
   },
   "strategy": "Every 5 trading days, hold the top 5 assets by momentum score (0.6×20-day + 0.4×5-day return, trend bonus, RSI>75 penalty) that are above their 50-day average; max 2 single stocks; equal slots; the rest in cash.",
   "strategyResult": {
-    "total": 0.24337179371575512,
-    "annual": 0.12444704102737014,
-    "maxDrawdown": -0.2050821302201843,
-    "sharpe": 0.6708113193650713
+    "total": -0.010101334276769736,
+    "annual": -0.005440329041368264,
+    "maxDrawdown": -0.26283363672063775,
+    "sharpe": 0.08662913321836534
   },
   "benchmarkSPY": {
-    "total": 0.1897775351439881,
-    "annual": 0.09808361593376547,
-    "maxDrawdown": -0.18737314922641835,
-    "sharpe": 0.6282459560187106
+    "total": 0.24559431986514801,
+    "annual": 0.12524512121953357,
+    "maxDrawdown": -0.1873654343653508,
+    "sharpe": 0.7629751304011781
   },
-  "trades": 487,
-  "roundTrips": 241,
-  "winRate": 0.45228215767634855,
-  "profitFactor": 1.325166025056383,
+  "trades": 507,
+  "roundTrips": 251,
+  "winRate": 0.46215139442231074,
+  "profitFactor": 1.0011871328678987,
   "assumptions": {
     "start": "$50",
     "fills": "next day's open",
@@ -32,6 +32,6 @@
   "data": {
     "symbols": 36,
     "pages": 2,
-    "sha256": "a75286509befcf8a5e87b1f23a188e94e474e120350313ab9654f12e8f32735e"
+    "sha256": "f94914f7e4e1059ef8d454a9fd0f04fb6dcb648b37d2301ba0c439e49df2a08f"
   }
 }
