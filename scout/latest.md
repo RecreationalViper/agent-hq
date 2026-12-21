@@ -1,13 +1,12 @@
-# GitHub Radar — 2026-12-20
+# GitHub Radar — 2026-12-21
 
 > Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (1)
 
-- **[rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit)** 🟡 WATCH · score 70/100 · ⭐ 2,920 · Apache-2.0 · updated 0d ago
-  - The most comprehensive toolkit for Claude Code -- 135 agents, 35 curated skills, 42 commands, 176+ plugins, 20 hooks, 15 rules, 7 templates, 14 MCP…
-  - Why: 2,920 stars; updated this week; Apache-2.0 license; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
+- **[NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)** 🟡 WATCH · score 68/100 · ⭐ 6,026 · MIT · updated 0d ago
+  - A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regr…
+  - Why: 6,026 stars; updated this week; MIT license; well established
 
 ## Agent skills you could install (0)
 
