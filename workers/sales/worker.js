@@ -166,14 +166,15 @@ async function status() {
 async function ask(env, question) {
   const index = await teamIndex(), seen = new Set(), picks = [];
   for (const r of index) if (!seen.has(r.agent) && picks.length < 7) { seen.add(r.agent); picks.push(r); }
-  let context = "";
-  for (const r of picks) {
-    const t = await fetch(`${RAW}/reports/${encodeURIComponent(r.file)}`).then((x) => (x.ok ? x.text() : "")).catch(() => "");
-    context += `\n\n### ${r.name} (${r.date})\n${t.slice(0, 2500)}`;
-  }
-  const sales = await salesSummary(env).catch(() => "");
+  const [context, sales] = await Promise.all([
+    Promise.all(picks.map(async (r) => {
+      const t = await fetch(`${RAW}/reports/${encodeURIComponent(r.file)}`).then((x) => (x.ok ? x.text() : "")).catch(() => "");
+      return `\n\n### ${r.name} (${r.date})\n${t.slice(0, 2500)}`;
+    })).then((a) => a.join("")),
+    salesSummary(env).catch(() => "")
+  ]);
   const out = await env.AI.run("@cf/openai/gpt-oss-120b", {
-    instructions: "You are the Agent HQ team lead for Forever Held (editable printable memorial kits sold on Payhip as fill-in PDFs typed in the free Adobe Acrobat Reader app; never Canva). Answer the owner's question in under 1500 characters, plainly and concretely, using the team's latest reports and sales below. Say which agent's report a point comes from. If the reports don't cover it, say so.",
+    instructions: "You are the Agent HQ team lead for Forever Held (editable printable memorial kits sold on Payhip as fill-in PDFs typed in the free Adobe Acrobat Reader app; never Canva). Answer the owner's question plainly and concretely, using the team's latest reports and sales below. Match the length asked for: if the question says one line or a short answer, reply in one line and nothing else. Otherwise stay under 1500 characters. Say which agent's report a point comes from. If the reports don't cover it, say so.",
     input: `Question: ${question}\n\n## Sales\n${sales}\n\n## Latest team reports${context}`
   });
   const text = typeof out === "string" ? out : out?.output_text || out?.response || (out?.output || []).flatMap((o) => o.content || []).map((c) => c.text || "").join("") || "";
