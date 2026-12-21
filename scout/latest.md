@@ -1,12 +1,23 @@
 # GitHub Radar — 2026-12-21
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 22 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution)** 🟡 WATCH · score 68/100 · ⭐ 6,026 · MIT · updated 0d ago
-  - A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regr…
-  - Why: 6,026 stars; updated this week; MIT license; well established
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+
+## Just launched — new repos (2)
+
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)** 🟡 WATCH · score 74/100 · ⭐ 335 · MIT · updated 1d ago
+  - Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, ma…
+  - Why: filed under skills; 335 stars; updated this week; MIT license; new repo, 3 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting; unofficial/scraping based — may break or breach terms
+- **[lonely-dance-lab/viral-topic-distill](https://github.com/lonely-dance-lab/viral-topic-distill)** 🟡 WATCH · score 73/100 · ⭐ 544 · MIT · updated 3d ago
+  - 找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://topic.aigce.com
+  - Why: filed under skills; 544 stars; updated this week; MIT license; new repo, 11 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 

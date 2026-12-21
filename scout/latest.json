@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:32:12.895Z",
+  "generatedAt": "2026-12-21T10:59:38.177Z",
   "date": "2026-12-21",
   "token": true,
   "searches": {
@@ -9,68 +9,76 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 16,
-  "rateRemaining": 4992,
-  "newItems": 1,
+  "apiCalls": 22,
+  "rateRemaining": 10,
+  "newItems": 2,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [],
+  "newborn": [
     {
-      "name": "NousResearch/hermes-agent-self-evolution",
-      "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
-      "description": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
-      "stars": 6026,
-      "forks": 742,
+      "name": "JoasASantos/artex-arsenal-kit",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "stars": 335,
+      "forks": 119,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-20T21:49:11Z",
-      "category": "enhancement",
-      "score": 68,
+      "pushedAt": "2026-12-20T19:33:29Z",
+      "category": "skills",
+      "score": 74,
       "tier": "watch",
       "reasons": [
-        "6,026 stars",
+        "filed under skills",
+        "335 stars",
         "updated this week",
         "MIT license",
-        "well established"
+        "new repo, 3 days old",
+        "early traction"
       ],
-      "flags": [],
+      "flags": [
+        "newborn",
+        "tos-risk"
+      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": false,
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "lonely-dance-lab/viral-topic-distill",
+      "url": "https://github.com/lonely-dance-lab/viral-topic-distill",
+      "description": "找爆款、出选题、复刻同款：搜集 YouTube、TikTok、Reddit、X、小红书、抖音的爆款和热评，一键出带依据的选题；看中的爆款粘贴链接就能复刻。网页版 + Agent skill。在线使用：https://topic.aigce.com",
+      "stars": 544,
+      "forks": 81,
+      "language": "HTML",
+      "license": "MIT",
+      "pushedAt": "2026-12-18T13:49:29Z",
+      "category": "skills",
+      "score": 73,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "544 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 11 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
-      {
-        "name": "NousResearch/hermes-agent-self-evolution",
-        "url": "https://github.com/NousResearch/hermes-agent-self-evolution",
-        "description": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
-        "stars": 6026,
-        "forks": 742,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2026-12-20T21:49:11Z",
-        "category": "enhancement",
-        "score": 68,
-        "tier": "watch",
-        "reasons": [
-          "6,026 stars",
-          "updated this week",
-          "MIT license",
-          "well established"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
