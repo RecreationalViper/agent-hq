@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:31:56.250Z",
+  "generatedAt": "2026-12-22T19:38:05.347Z",
   "date": "2026-12-22",
   "token": true,
   "searches": {
@@ -9,104 +9,41 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 25,
-  "rateRemaining": 8,
-  "newItems": 4,
+  "apiCalls": 22,
+  "rateRemaining": 10,
+  "newItems": 1,
   "blockedToday": 0,
   "shortlist": [],
-  "watched": [],
-  "newborn": [
+  "watched": [
     {
-      "name": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "stars": 1909,
-      "forks": 144,
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "stars": 5099,
+      "forks": 441,
       "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-21T21:27:56Z",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-22T07:05:50Z",
       "category": "skills",
-      "score": 88,
-      "tier": "watch",
+      "score": 90,
+      "tier": "adopt",
       "reasons": [
-        "filed under skills",
-        "1,909 stars",
+        "new skill file: examples/receivables-aging/SKILL.md",
+        "5,099 stars",
         "updated this week",
-        "MIT license",
-        "new repo, 6 days old",
-        "early traction",
-        "contains SKILL.md skill files"
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
       ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "Jonnyhlkw/free-home-line",
-      "url": "https://github.com/Jonnyhlkw/free-home-line",
-      "description": "家宽自由 · Free home-broadband lines, zero budget — screened residential exits, relay entries, one subscription with speed/account split and self-healing patrols",
-      "stars": 443,
-      "forks": 94,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-16T07:41:10Z",
-      "category": "skills",
-      "score": 74,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "443 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 13 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn",
-        "third-party-proxy"
-      ],
+      "flags": [],
       "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "Jasper1277/muse-video-replica",
-      "url": "https://github.com/Jasper1277/muse-video-replica",
-      "description": "用 Meta Muse Video 1:1 复刻参考视频的 Agent skill：ffprobe/ffmpeg 量数、10% 网格读构图、两套提示词模板、5 个硬坑与定向返工",
-      "stars": 144,
-      "forks": 21,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-12-13T06:00:31Z",
-      "category": "skills",
-      "score": 72,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "144 stars",
-        "updated this month",
-        "MIT license",
-        "new repo, 9 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "examples/receivables-aging/SKILL.md",
+      "commitUrl": "https://github.com/NVIDIA/SkillEvaluator/commits/54511aaf6cc45d29ba01c19478c536e8de55355c"
     }
   ],
+  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
@@ -160,6 +97,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 1
   }
 }
