@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://www.tokenpost.com/news/technology/80082",
+    "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+    "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+    "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+    "https://openai.com/index/voyager",
+    "https://www.theverge.com/ai-artificial-intelligence/1060860/chinas-moonshot-ai-releases-an-affordable-kimi-k3-model",
+    "https://technode.com/2026/12/22/tencent-opens-hy4-1-flash-beta-claiming-better-performance-at-one-twelfth-the-cost-of-hy4/",
+    "https://dev.to/kiyoru365/groq-vs-siliconflow-vs-openrouter-december-2026-free-open-weight-llm-inference-apis-compared-240i",
+    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+    "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "https://sparcero.com/apis/eu-uk-exchanges/",
     "https://compute.cheap/models/deepseek-v4-1-flash",
     "https://timesofindia.indiatimes.com/technology/tech-news/google-releases-gemini-decision-2-an-ai-model-that-answers-hundreds-of-yes/no-questions-in-milliseconds/articleshow/136898168.cms",
     "https://aiweekly.co/alerts/noetra-ships-japans-110b-and-226b-sovereign-ai-models-early",
@@ -423,6 +434,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-20",
-  "lastNotion": "2026-12-20"
+  "lastRun": "2026-12-22",
+  "lastNotion": "2026-12-22"
 }
