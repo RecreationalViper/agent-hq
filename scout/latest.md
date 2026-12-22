@@ -1,15 +1,29 @@
 # GitHub Radar — 2026-12-22
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 20 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 25 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (0)
 
 _Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
-## New inside repos you watch (1)
+## Just launched — new repos (3)
 
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 42,326 · MIT
-  - Added: [skills/3d-printing/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/3d-printing/SKILL.md)
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)** 🟡 WATCH · score 88/100 · ⭐ 1,909 · MIT · updated 1d ago
+  - Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
+  - Why: filed under skills; 1,909 stars; updated this week; MIT license; new repo, 6 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[Jonnyhlkw/free-home-line](https://github.com/Jonnyhlkw/free-home-line)** 🟡 WATCH · score 74/100 · ⭐ 443 · MIT · updated 6d ago
+  - 家宽自由 · Free home-broadband lines, zero budget — screened residential exits, relay entries, one subscription with speed/account split and self-heali…
+  - Why: filed under skills; 443 stars; updated this week; MIT license; new repo, 13 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting; your prompts pass through their server — never paste your own key
+- **[Jasper1277/muse-video-replica](https://github.com/Jasper1277/muse-video-replica)** 🟡 WATCH · score 72/100 · ⭐ 144 · MIT · updated 9d ago
+  - 用 Meta Muse Video 1:1 复刻参考视频的 Agent skill：ffprobe/ffmpeg 量数、10% 网格读构图、两套提示词模板、5 个硬坑与定向返工
+  - Why: filed under skills; 144 stars; updated this month; MIT license; new repo, 9 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 
