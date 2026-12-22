@@ -1,12 +1,15 @@
-# GitHub Radar — 2026-12-21
+# GitHub Radar — 2026-12-22
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 20 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[EverMind-AI/EverOS](https://github.com/EverMind-AI/EverOS)** 🟡 WATCH · score 70/100 · ⭐ 14,126 · Apache-2.0 · updated 0d ago
-  - Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, Cursor, OpenClaw, and 30+ more.
-  - Why: 14,126 stars; updated this week; Apache-2.0 license; well established
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+
+## New inside repos you watch (1)
+
+- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** 🟢 ADOPT · ⭐ 42,326 · MIT
+  - Added: [skills/3d-printing/SKILL.md](https://github.com/github/awesome-copilot/blob/HEAD/skills/3d-printing/SKILL.md)
 
 ## Agent skills you could install (0)
 
