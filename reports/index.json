@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-23-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-23"
+  },
+  {
     "file": "2026-12-22-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-03-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
-    "date": "2026-12-03"
-  },
-  {
-    "file": "2026-12-03-webdev.md",
-    "agent": "webdev",
-    "name": "Web Developer",
     "date": "2026-12-03"
   }
 ]
