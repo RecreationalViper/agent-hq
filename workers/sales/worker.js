@@ -14,6 +14,7 @@ const json = (o, status = 200) => new Response(JSON.stringify(o), { status, head
 
 export default {
   async fetch(req, env, ctx) {
+    const fkey = env.FKEY;
     const url = new URL(req.url);
     if (req.method === "POST" && url.pathname === "/payhip") {
       let e;
