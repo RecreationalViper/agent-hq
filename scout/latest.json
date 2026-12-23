@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T19:38:05.347Z",
-  "date": "2026-12-22",
+  "generatedAt": "2026-12-23T01:31:44.850Z",
+  "date": "2026-12-23",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,38 +9,39 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 22,
-  "rateRemaining": 10,
+  "apiCalls": 21,
+  "rateRemaining": 9,
   "newItems": 1,
   "blockedToday": 0,
   "shortlist": [],
   "watched": [
     {
-      "name": "NVIDIA/SkillEvaluator",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "stars": 5099,
-      "forks": 441,
+      "name": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26748,
+      "forks": 2231,
       "language": "Python",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-22T07:05:50Z",
+      "pushedAt": "2026-12-22T15:50:31Z",
       "category": "skills",
-      "score": 90,
+      "score": 100,
       "tier": "adopt",
       "reasons": [
-        "new skill file: examples/receivables-aging/SKILL.md",
-        "5,099 stars",
+        "new skill file: skills/cloud/mldiagnostics-run-analysis/SKILL.md",
+        "26,748 stars",
         "updated this week",
         "Apache-2.0 license",
         "first-party / well-known maintainer",
-        "well established"
+        "well established",
+        "contains SKILL.md skill files"
       ],
       "flags": [],
-      "skillFiles": null,
+      "skillFiles": true,
       "source": "watched",
       "newborn": false,
-      "skillPath": "examples/receivables-aging/SKILL.md",
-      "commitUrl": "https://github.com/NVIDIA/SkillEvaluator/commits/54511aaf6cc45d29ba01c19478c536e8de55355c"
+      "skillPath": "skills/cloud/mldiagnostics-run-analysis/SKILL.md",
+      "commitUrl": "https://github.com/google/skills/commits/800a8dc94c0853ddf23b9efd788eb95390b3f8e6"
     }
   ],
   "newborn": [],
@@ -74,13 +75,6 @@
       "first": "2026-11-06"
     },
     {
-      "name": "google/skills",
-      "score": 94,
-      "tier": "adopt",
-      "category": "skills",
-      "first": "2026-11-06"
-    },
-    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -93,6 +87,13 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
+    },
+    {
+      "name": "agentes-chat/agentes-chat",
+      "score": 90,
+      "tier": "watch",
+      "category": "skills",
+      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {

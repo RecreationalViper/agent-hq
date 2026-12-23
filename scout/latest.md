@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-22
+# GitHub Radar — 2026-12-23
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 22 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 21 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (0)
 
@@ -8,8 +8,8 @@ _Nothing new cleared the quality bar this scan. That is a normal, healthy result
 
 ## New inside repos you watch (1)
 
-- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** 🟢 ADOPT · ⭐ 5,099 · Apache-2.0
-  - Added: [examples/receivables-aging/SKILL.md](https://github.com/NVIDIA/SkillEvaluator/blob/HEAD/examples/receivables-aging/SKILL.md)
+- **[google/skills](https://github.com/google/skills)** 🟢 ADOPT · ⭐ 26,748 · Apache-2.0
+  - Added: [skills/cloud/mldiagnostics-run-analysis/SKILL.md](https://github.com/google/skills/blob/HEAD/skills/cloud/mldiagnostics-run-analysis/SKILL.md)
 
 ## Agent skills you could install (0)
 
@@ -32,9 +32,9 @@ _Nothing else new here this scan._
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — score 96, first seen 2026-11-06, adopt
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) — score 96, first seen 2026-11-06, adopt
 - [obra/superpowers](https://github.com/obra/superpowers) — score 94, first seen 2026-11-06, adopt
-- [google/skills](https://github.com/google/skills) — score 94, first seen 2026-11-06, adopt
 - [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) — score 92, first seen 2026-12-08, watch
 - [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — score 91, first seen 2026-12-10, adopt
+- [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) — score 90, first seen 2026-11-17, watch
 
 ## How to read this
 
