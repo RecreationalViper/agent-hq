@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:31:44.850Z",
+  "generatedAt": "2026-12-23T10:32:01.292Z",
   "date": "2026-12-23",
   "token": true,
   "searches": {
@@ -9,42 +9,206 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 21,
+  "apiCalls": 38,
   "rateRemaining": 9,
-  "newItems": 1,
+  "newItems": 7,
   "blockedToday": 0,
   "shortlist": [],
   "watched": [
     {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26748,
-      "forks": 2231,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-22T15:50:31Z",
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42376,
+      "forks": 5631,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-23T05:51:00Z",
       "category": "skills",
-      "score": 100,
+      "score": 94,
       "tier": "adopt",
       "reasons": [
-        "new skill file: skills/cloud/mldiagnostics-run-analysis/SKILL.md",
-        "26,748 stars",
+        "new skill file: skills/ios-accessibility-localization/SKILL.md",
+        "42,376 stars",
         "updated this week",
-        "Apache-2.0 license",
+        "MIT license",
         "first-party / well-known maintainer",
-        "well established",
-        "contains SKILL.md skill files"
+        "well established"
       ],
       "flags": [],
-      "skillFiles": true,
+      "skillFiles": null,
       "source": "watched",
       "newborn": false,
-      "skillPath": "skills/cloud/mldiagnostics-run-analysis/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/800a8dc94c0853ddf23b9efd788eb95390b3f8e6"
+      "skillPath": "skills/ios-accessibility-localization/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42376,
+      "forks": 5631,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-23T05:51:00Z",
+      "category": "skills",
+      "score": 94,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/ios-app-architecture/SKILL.md",
+        "42,376 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/ios-app-architecture/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42376,
+      "forks": 5631,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-23T05:51:00Z",
+      "category": "skills",
+      "score": 94,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: skills/ios-platform-features/SKILL.md",
+        "42,376 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "skills/ios-platform-features/SKILL.md",
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
+    },
+    {
+      "name": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
+      "stars": 42376,
+      "forks": 5631,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-23T05:51:00Z",
+      "category": "skills",
+      "score": 76,
+      "tier": "watch",
+      "reasons": [
+        "6 more new skill file(s) in this repo"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
     }
   ],
-  "newborn": [],
+  "newborn": [
+    {
+      "name": "cayden970207/nb3-pixel-character-craft",
+      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+      "stars": 1557,
+      "forks": 181,
+      "language": "Python",
+      "license": null,
+      "pushedAt": "2026-12-18T11:12:10Z",
+      "category": "skills",
+      "score": 72,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "1,557 stars",
+        "updated this week",
+        "new repo, 10 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "no-license",
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "chen9965/skillblock",
+      "url": "https://github.com/chen9965/skillblock",
+      "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+      "stars": 250,
+      "forks": 52,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-22T22:54:05Z",
+      "category": "skills",
+      "score": 71,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "250 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 6 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "DASungta/mannequin-master",
+      "url": "https://github.com/DASungta/mannequin-master",
+      "description": "白模制作：把电影/视频片段做成红白模绿幕动作母版（agent skill + 脚本）",
+      "stars": 367,
+      "forks": 54,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-20T11:18:19Z",
+      "category": "skills",
+      "score": 71,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "367 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 13 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "byCategory": {
     "skills": [],
     "enhancement": [],
@@ -75,6 +239,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -87,17 +258,10 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 9
   }
 }
