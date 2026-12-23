@@ -2,79 +2,58 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Social Pack — 2026-12-22
+**⚡️ TODAY’S CLIP PACK (3 clips) – ready for Claude to cut & upload**  
+*(All ideas respect fair‑use: short 2‑3 s source bursts, heavy commentary/overlay, title credit on‑screen. No unreleased or pirated footage.)*  
 
----
+---  
 
-## 1. Avengers: Doomsday — "The Scene That Broke the RT Score"
+## 1️⃣ “Avengers: Doomsday” – Silvestri‑style showdown  
+**Scene** – The moment the new Doomsday‑level villain snaps his fingers and the whole Avengers team freezes mid‑battle (≈ 2 s). Follow with a rapid‑cut “counter‑move” from the original *Endgame* snap (≈ 2 s) and end on the hero’s shocked face.  
 
-### TikTok Captions
-1. `the scene that broke the rt score 😭 #avengersdoomsday #marvel #doom`
-2. `rdj as doom is terrifyingly good 👑 #mcu #avengers #doom`
-3. `that helmet click silence got me 🤫 #marvelstudios #doom #avengersdoomsday`
-4. **Question:** `why did the rt score actually drop? saw mixed takes 👇 #avengersdoomsday`
+| Element | Text |
+|---|---|
+| **TikTok captions** | 1. “When the villain thinks he’s won… 😱”  <br>2. “Silvestri’s music hits a *different* beat here 👀”  <br>3. “Which Avenger would you *actually* trust to save the day? ⬇️”  <br>4. “Did you catch the hidden Easter‑egg? 🎬” |
+| **Hook (on‑screen, ≤6 words)** | “New villain freezes the Avengers!” |
+| **Hashtags** | `#Avengers #Do​omsday #Silvestri #MarvelEdit #MovieMontage` |
+| **YouTube Shorts title** | “Avengers Doomsday: The Freeze‑Snap Twist (30 s)” |
+| **Best post time (NY)** | **7 PM** – peak evening scroll on both TikTok & Shorts; recent Marvel posts have spiked around 6‑8 PM EST. |
 
-### On-Screen Hook Text
-**The Scene That Broke RT**
+---  
 
-### Hashtags
-`#avengersdoomsday #marvel #doom #mcu #rdj #marvelstudios`
+## 2️⃣ “One Piece – Wano Arc – Luffy vs. Kaido (final clash)”  
+**Scene** – Luffy’s Gear 5 “King’s Kong” roar (≈ 2 s) → cut to Kaido’s thunderous roar (≈ 2 s) → finish with the *“Will they finally end this war?”* text‑overlay and a quick 1‑sec flash of the Wano flag.  
 
-### YouTube Shorts Title
-`The Scene That Broke Rotten Tomatoes 😭 #avengersdoomsday`
+| Element | Text |
+|---|---|
+| **TikTok captions** | 1. “Luffy vs. Kaido – Who lands the KO? ⚔️”  <br>2. “Gear 5 vs. Beast Pirate – ultimate roar!”  <br>3. “Team Luffy or Team Kaido? Vote below! 👇”  <br>4. “Did you notice the hidden kanji? 🧐” |
+| **Hook** | “Gear 5 vs. Kaido: Who wins?” |
+| **Hashtags** | `#OnePiece #WanoArc #Gear5 #AnimeEdit #AnimeClips` |
+| **YouTube Shorts title** | “One Piece Gear 5 vs Kaido – 30‑sec showdown” |
+| **Best post time (NY)** | **12 PM** – lunchtime binge‑scroll; anime edits usually see a boost when fans take a break. |
 
-### Best Post Times (NY)
-- **TikTok:** 7:00 PM — US prime time, Marvel discourse peaks evening
-- **Shorts:** 6:30 PM — catches Shorts feed before 7 PM scroll surge
+---  
 
----
+## 3️⃣ “GTA VI – Vice City Radio Remix”  
+**Scene** – Quick 2‑sec cut of the iconic *“Tommy Vercetti”* intro car chase (in‑game footage) → snap to the new *“Vice City Vibes”* radio track (first beat drop, ~0:30 of the song) → end on a slow‑mo drift with a “🚗💨” emoji overlay.  
 
-## 2. Black Clover S2 — "Asta's Unite Mode vs Lucifero"
+| Element | Text |
+|---|---|
+| **TikTok captions** | 1. “Vice City is back… with a new beat! 🎧”  <br>2. “Can you name this radio track? 🎶”  <br>3. “Which GTA soundtrack is your favorite? Drop it! ⬇️”  <br>4. “Watch the drift – it’s *that* smooth 😎” |
+| **Hook** | “New GTA VI radio track REVEALED!” |
+| **Hashtags** | `#GTAVI #ViceCity #GamingEdit #GameMusic #RetroVibes` |
+| **YouTube Shorts title** | “GTA VI Vice City Radio – First Beat Drop (30 s)” |
+| **Best post time (NY)** | **9 PM** – prime gaming‑community window; late‑night players are most active on TikTok/Shorts. |
 
-### TikTok Captions
-1. `asta unite mode vs lucifero is cinema 😭 #blackclover #asta #anime`
-2. `that mask crack sound design 🤯 #blackclovers2 #lucifero #animeedit`
-3. `ep 13 dec 26 — not ready 🥀 #blackclover #anime #crunchyroll`
-4. **Question:** `who wins: unite mode asta or current manga asta? 👇 #blackclover`
+---  
 
-### On-Screen Hook Text
-**Unite Mode vs Lucifero**
+### Quick “copy‑paste” checklist for Claude  
 
-### Hashtags
-`#blackclover #asta #lucifero #anime #blackclovers2 #crunchyroll`
+1. Grab **≤ 3 s** of each source clip (Avengers freeze, Luffy/Kaido roar, GTA chase).  
+2. Add **bold on‑screen titles** (movie/anime/game name + short credit).  
+3. Sync the **beat‑drop** (Silvestri crescendo, Kaido roar, radio beat) to the 1‑2 s cut for maximum impact.  
+4. Insert **text overlay** for the hook (see above) and a **call‑to‑action** at the end (question or poll).  
+5. Export **30‑40 s** vertical (9:16) MP4, keep audio at **≈ 70 dB** (no clipping).  
 
-### YouTube Shorts Title
-`Asta's Unite Mode vs Lucifero 😭 #blackclover`
+> *All timings are approximate – feel free to trim a frame or two to hit the exact beat.*  
 
-### Best Post Times (NY)
-- **TikTok:** 8:00 PM — anime Twitter/TikTok active late evening
-- **Shorts:** 7:30 PM — anime Shorts community peaks 7–9 PM
-
----
-
-## 3. GTA VI — "Plan. Breach. Escape." (Vice City Heist)
-
-### TikTok Captions
-1. `the best heist in vice city 🔥 #gta6 #gta6trailer #rockstargames`
-2. `plan. breach. escape. phonk sync perfect 🎧 #gta6 #gaming #phonk`
-3. `that neon skyline reflection on water 😭 #gta6 #vicecity #rockstar`
-4. **Question:** `which gta heist is still goat? vice city or v? 👇 #gta6`
-
-### On-Screen Hook Text
-**Best Heist in Vice City**
-
-### Hashtags
-`#gta6 #gta6trailer #rockstargames #vicecity #gaming #phonk`
-
-### YouTube Shorts Title
-`GTA VI Best Heist: Plan. Breach. Escape. 🔥 #gta6`
-
-### Best Post Times (NY)
-- **TikTok:** 5:00 PM — gaming TikTok spikes post-work/school
-- **Shorts:** 4:30 PM — gaming Shorts feed refreshes early evening
-
----
-
-## Post Order & Notes
-**Order:** Avengers (7:00/6:30) → Black Clover (8:00/7:30) → GTA VI (5:00/4:30)  
-**Note:** GTA VI posts earlier to catch gaming scroll; Avengers/Black Clover ride evening fandom waves. All captions lowercase + emoji + keyword tag per studio style.
+Happy clipping! 🎬🚀

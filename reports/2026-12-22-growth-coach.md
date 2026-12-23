@@ -2,66 +2,70 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Growth Coach — MotionVault Daily Brief (2026-12-22)
+## 1️⃣ Where we stand vs. the money goals  
+
+| Platform | Current stats (12‑23‑2026) | **Typical payout‑eligibility requirements** *(may change – double‑check in‑app)* | Gap to hit |
+|----------|----------------------------|--------------------------------------------|------------|
+| **YouTube Shorts (YPP)** | • 0 subscribers  <br>• 211 total views (≈ 40 views / day) <br>• 51 Shorts uploaded | • **1 000 subscribers**  **+**  **10 M Shorts views in the last 90 days** (or 4 K watch‑hours for regular videos) | Need **+1 000 subs** and **massive view surge** – roughly **10 M / 90 ≈ 111 k views per day**.  Far off. |
+| **TikTok Creator Rewards / Fund** | • 61 followers  <br>• 50 videos <br>• Best recent video: 2 597 views (Dec 07) | • **10 k followers**  **+**  **10 k video views in the last 30 days** (plus 18 y/o, good standing) | Need **+9 939 followers** and **steady 10 k‑view day**. |
+
+> **Bottom line:** Both programs are still a ways away.  Focus first on scaling audience & view counts; revenue will follow once thresholds are met.
 
 ---
 
-## 1. Where We Stand vs. Money Goals
+## 2️⃣ Three highest‑impact actions for **today**  
 
-| Platform | Current | Requirement* | Gap | Reality Check |
-|----------|---------|--------------|-----|---------------|
-| **YouTube Partner Program (Shorts route)** | 0 subs, 211 total views (all-time) | 1,000 subs **+** 10M valid public Shorts views / 90 days | **Subs: 1,000** • **Views: ~9.98M** | At current ~63 views/week, you’d hit 10M views in ~3,000 years. Subs are the harder gate. |
-| **TikTok Creator Rewards** | 60 followers, ~3.5k views/week (est.) | 10,000 followers **+** 100k views / 30 days | **Followers: 9,940** • **Views: ~96.5k** | Followers are the blocker. At +6/week, 10k takes ~32 years. |
+| # | Action | When to post (EST) | Hook (first 2‑3 s) | What to test |
+|---|--------|-------------------|--------------------|--------------|
+| **1** | **YouTube Shorts edit – “Avengers: Doomsday”** | 12 pm (peak lunchtime) | *“Villain slams gauntlet – Avengers gasp”* – the exact 2‑s burst from the official trailer (villain’s gauntlet hit + shocked faces). | • Add **on‑screen title** “Avengers: Doomsday (2026)”. <br>• Overlay a **short voice‑over**: “What if the villain wins?” <br>• Use a **copyright‑safe music snippet** (e.g., royalty‑free epic hit) for the final beat. |
+| **2** | **TikTok – “Sand‑worm reveal + Snowman (Sia) slowed”** | 6 pm (after‑work scroll) | *“The ground shakes – a massive worm erupts”* – first 3 s of Dune Part Three teaser. | • Pair with **Sia – “Snowman” slowed** (commercial‑safe sound). <br>• Add **text overlay**: “When the desert fights back 😱”. <br>• Test **caption** with two hashtags: `#DunePart3 #Snowman`. |
+| **3** | **TikTok “Versus Battle” – GTA VI chase vs. classic GTA V heist** | 9 pm (night‑owl binge) | *“Police helicopter flashes – car roars”* – first 2 s of Rockstar’s GTA VI live‑city trailer. | • Split‑screen: GTA VI chase on left, iconic GTA V heist moment on right. <br>• Sync each big acceleration to the **same phonk drop** (find a commercial‑safe phonk clip). <br>• End with **“Which era wins? Drop your vote!”** (poll sticker). <br>• Test **different thumbnail text** (“Old vs New”) to see which draws more clicks. |
 
-\* **Requirements change** — confirm in-app (YouTube Studio → Earn, TikTok Creator Center → Rewards) before banking on these numbers.
-
-**Bottom line:** Neither platform is close. You’re in **audience-building mode**, not monetization mode. Every decision should maximize *discovery* (views → followers → subs), not revenue.
-
----
-
-## 2. Three Highest-Impact Actions for Today
-
-### 🎯 Action 1: Post the **Avengers: Doomsday** clip **NOW** (best slot: 11 AM–1 PM EST)
-- **Why:** 879K Wikipedia views yesterday, “RT score drop” trending on Google. Controversy = comments = algorithm push.
-- **Hook (0–1.5s):** Doom’s throne room reveal — RDJ helmet off, *"You call this peace?"* Freeze 0.3s on eyes. Text: `"the scene that broke the rt score 😭"`
-- **Test:** Pin comment `"RT score dropped *why*? 👇"` to seed replies.
-- **Post to:** TikTok **first**, then YouTube Shorts 30 min later (cross-post penalty is real).
-
-### 🎯 Action 2: **Pivot — Cut a Zelda Movie Trailer clip TODAY** (post 3–5 PM EST)
-- **Why:** Nintendo just dropped the official trailer. **4.7M views, 895k views/hr** — the biggest Film & Animation spike right now. Director’s plan didn’t catch this; trends did.
-- **Hook (0–1s):** Silent black → Link draws Master Sword in fog (trailer ~0:18). Text: `"first look 😭 #zeldamovie"`
-- **Format:** 25 sec max. Orchestral swell → title logo → `"2027?"` end card. Credit `"Nintendo Direct 12.22.26"` last frame.
-- **Source:** Nintendo of America YouTube (official, fair-use transformative).
-
-### 🎯 Action 3: Post **Black Clover S2 Ep 12** clip **tonight 7–9 PM EST** (anime crowd prime time)
-- **Why:** Ep 13 airs Dec 26 (4-day hype window). AniList trending 150, MAL 8.9.
-- **Hook (0–1.5s):** Black screen → anti-magic sword ignites, Asta’s grin, one eye. Text: `"ep 13 dec 26 🔥"`
-- **Test A/B sound:** Original OST **vs** instrumental “Snowman – Sia” (7M+ views on Blue Box edits). Upload two versions (TikTok + Shorts) and compare 24h retention.
+**Why these three?**  
+* They hit the three biggest trend spikes in our data (Marvel, Dune, GTA VI).  
+* Each uses a **strong visual hook** in the first 2 s – the single most important factor for Shorts/TikTok virality.  
+* They add a **transformative element** (voice‑over, text, split‑screen) to stay safe on copyright and boost watch‑time.
 
 ---
 
-## 3. One Risk to Fix This Week
+## 3️⃣ One risk to fix **right now**
 
-**Reused-content / low-transformative flag risk on YouTube Shorts.**  
-- 51 Shorts uploaded, 211 total views, near-zero engagement. YouTube’s classifier sees “trailer reuploads” not “transformative montages.”  
-- **Fix:** Every upload must have **visible transformative work** in the first 3 seconds: freeze-frame + text overlay, audio swap, reaction cut, or narrative reorder. The Director’s shot plans do this — **Claude must execute the text overlays, silence beats, and loop points exactly as written.** No raw trailer chunks.
+**Risk:** *Repeated use of long, unaltered trailer clips → “reused‑content” or copyright strikes.*  
+- Many of our videos are ≥ 60 s of straight trailer footage (e.g., “Superman Is the Villain AGAIN?!”).  
+- TikTok’s Creator Fund and YouTube’s Shorts algorithm penalise **non‑transformative** content, and repeated strikes can demonetise the channel.
 
----
+**Fix (quick win):**  
+1. **Add a 5‑second commentary overlay** (voice‑over or on‑screen text) at the start and/or end of every edit.  
+2. **Cut any single source stretch longer than 5 seconds** – keep the longest uninterrupted clip ≤ 4 s.  
+3. **Insert a royalty‑free SFX or music bed** that runs under the whole edit (mix low enough not to drown original audio).  
+4. **Credit the source** on screen (e.g., “From *Avengers: Doomsday* trailer”) to satisfy fair‑use “purpose & character” factors.
 
-## 4. One Metric to Watch This Week
-
-**TikTok 7-day average views per video** (target: **>1,000**).  
-- Last 7 days: 181, 146, 345, 893, 321, 720, 328 → **avg ~419**.  
-- If the Avengers + Zelda + Black Clover clips don’t push the 7-day avg above 1k, the content mix or hook execution needs rework — not more volume.
-
----
-
-## Quick Setup Checklist (if you haven’t already)
-- [ ] YouTube Studio → **Shorts Remix** enabled (lets others use your audio → free distribution)
-- [ ] TikTok Creator Tools → **Analytics** turned on (30-day view/follower graphs)
-- [ ] Link.me bio updated with **TikTok + YouTube handles** (cross-funnel the 60 TikTok followers)
-- [ ] CapCut template saved: **title card frame 1, credit frame last, 9:16 safe zones burned in**
+Implement this on the next three uploads and monitor for any strike alerts.
 
 ---
 
-**Next check-in:** Tomorrow 2026-12-23 — we’ll compare 24h stats on the three clips and decide whether to double down or pivot.
+## 4️⃣ One metric to watch **this week**
+
+**Metric:** **Average Shorts view‑through rate (VTR) → total views ÷ total impressions** on YouTube Shorts *and* **TikTok video‑completion rate** (percentage of viewers who watch ≥ 75 % of the video).  
+
+- **Why?** High VTR/completion signals the algorithm that the content is engaging, which directly drives the view surge needed for YPP and TikTok rewards.  
+- **Goal for the week:** Reach **≥ 30 % VTR** on YouTube Shorts and **≥ 45 % completion** on TikTok for the three new posts above.  
+
+**How to track:**  
+- YouTube Studio → “Reach” tab → “Impressions” & “Watch time” for each Short.  
+- TikTok Analytics → “Video performance” → “Average watch time” & “Completion rate”.  
+
+If VTR/completion drops below target, tweak the **hook timing** (move the most shocking beat earlier) or **add stronger on‑screen text** to keep viewers.
+
+---  
+
+### Quick checklist for today (copy‑paste to Notes)
+
+- [ ] Pull the **official Avengers: Doomsday trailer** (first 2 s) → send to Claude with hook note.  
+- [ ] Download **Dune Part Three teaser** (sand‑worm emergence) → add Sia “Snowman” slowed (if cleared).  
+- [ ] Grab **GTA VI live‑city trailer** (helicopter flash) → prepare split‑screen vs GTA V heist.  
+- [ ] Write 1‑sentence voice‑over script for each edit.  
+- [ ] Schedule uploads: 12 pm (YT), 6 pm (TikTok), 9 pm (TikTok).  
+- [ ] After publishing, log VTR/completion in a spreadsheet daily.  
+
+Good luck – the next 48 h are the biggest lever for moving toward the partner thresholds! 🚀
