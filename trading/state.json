@@ -1,6 +1,28 @@
 {
-  "realizedUsd": -0.55,
+  "realizedUsd": -0.52,
   "log": [
+    {
+      "date": "2026-12-23",
+      "side": "buy",
+      "symbol": "VTI",
+      "usd": 2,
+      "stopPct": 8,
+      "invalidation": "price falls below its 50‑day SMA",
+      "reason": "Increase broad‑market index exposure toward 30% target.",
+      "resultPct": null,
+      "client_order_id": "ahq-2026-12-23-VTI-buy-1-my0m1yno"
+    },
+    {
+      "date": "2026-12-23",
+      "side": "sell",
+      "symbol": "AMZN",
+      "usd": 1,
+      "stopPct": null,
+      "invalidation": null,
+      "reason": "Trim overweight stock to move toward 30% target; position is profitable.",
+      "resultPct": 0.0327,
+      "client_order_id": "ahq-2026-12-23-AMZN-sell-0-my0m1w4g"
+    },
     {
       "date": "2026-12-18",
       "side": "buy",
@@ -200,6 +222,12 @@
       "price": 76.49,
       "invalidation": "yields rise sharply and price drops below 20‑day low",
       "set": "2026-12-17"
+    },
+    "VTI": {
+      "stopPct": 8,
+      "price": 333.04,
+      "invalidation": "price falls below its 50‑day SMA",
+      "set": "2026-12-23"
     }
   }
 }
