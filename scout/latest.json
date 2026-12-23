@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T10:32:01.292Z",
+  "generatedAt": "2026-12-23T19:40:44.246Z",
   "date": "2026-12-23",
   "token": true,
   "searches": {
@@ -9,209 +9,66 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 38,
-  "rateRemaining": 9,
-  "newItems": 7,
+  "apiCalls": 17,
+  "rateRemaining": 4992,
+  "newItems": 1,
   "blockedToday": 0,
-  "shortlist": [],
-  "watched": [
+  "shortlist": [
     {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42376,
-      "forks": 5631,
-      "language": "JavaScript",
+      "name": "loysger/Antigravity",
+      "url": "https://github.com/loysger/Antigravity",
+      "description": "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude 5.5.",
+      "stars": 1233,
+      "forks": 7,
+      "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-12-23T05:51:00Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/ios-accessibility-localization/SKILL.md",
-        "42,376 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/ios-accessibility-localization/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42376,
-      "forks": 5631,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-23T05:51:00Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/ios-app-architecture/SKILL.md",
-        "42,376 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/ios-app-architecture/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42376,
-      "forks": 5631,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-23T05:51:00Z",
-      "category": "skills",
-      "score": 94,
-      "tier": "adopt",
-      "reasons": [
-        "new skill file: skills/ios-platform-features/SKILL.md",
-        "42,376 stars",
-        "updated this week",
-        "MIT license",
-        "first-party / well-known maintainer",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": "skills/ios-platform-features/SKILL.md",
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
-    },
-    {
-      "name": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "stars": 42376,
-      "forks": 5631,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-23T05:51:00Z",
-      "category": "skills",
-      "score": 76,
+      "pushedAt": "2026-12-23T10:49:18Z",
+      "category": "enhancement",
+      "score": 60,
       "tier": "watch",
       "reasons": [
-        "6 more new skill file(s) in this repo"
+        "1,233 stars",
+        "updated this week",
+        "MIT license"
       ],
       "flags": [],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": "https://github.com/github/awesome-copilot/commits/72b50b3a8e3730d0d4f715cb8202740894414f74"
-    }
-  ],
-  "newborn": [
-    {
-      "name": "cayden970207/nb3-pixel-character-craft",
-      "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-      "stars": 1557,
-      "forks": 181,
-      "language": "Python",
-      "license": null,
-      "pushedAt": "2026-12-18T11:12:10Z",
-      "category": "skills",
-      "score": 72,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "1,557 stars",
-        "updated this week",
-        "new repo, 10 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "no-license",
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "chen9965/skillblock",
-      "url": "https://github.com/chen9965/skillblock",
-      "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
-      "stars": 250,
-      "forks": 52,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-22T22:54:05Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "250 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 6 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "DASungta/mannequin-master",
-      "url": "https://github.com/DASungta/mannequin-master",
-      "description": "白模制作：把电影/视频片段做成红白模绿幕动作母版（agent skill + 脚本）",
-      "stars": 367,
-      "forks": 54,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-20T11:18:19Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "367 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 13 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
+      "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
+  "watched": [],
+  "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [],
+    "enhancement": [
+      {
+        "name": "loysger/Antigravity",
+        "url": "https://github.com/loysger/Antigravity",
+        "description": "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude 5.5.",
+        "stars": 1233,
+        "forks": 7,
+        "language": "Rust",
+        "license": "MIT",
+        "pushedAt": "2026-12-23T10:49:18Z",
+        "category": "enhancement",
+        "score": 60,
+        "tier": "watch",
+        "reasons": [
+          "1,233 stars",
+          "updated this week",
+          "MIT license"
+        ],
+        "flags": [],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "free-tokens": [],
     "efficiency": []
   },
@@ -262,6 +119,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 9
+    "newSkillFiles": 0
   }
 }
