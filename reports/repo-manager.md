@@ -1,18 +1,30 @@
 # Repo Manager
 
-_2026-12-22 20:50 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-23 01:20 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
+### Web Developer
 
-**What broke:** Google sign-in failed with invalid_grant because the OAuth refresh token for Account 1 is expired, wrong, or revoked.
+**What broke:** The guide generation step failed validation checks because the generated or selected guide slug already exists in the repository.
 
-**Fix:** Generate a new Google OAuth refresh token in OAuth Playground and update the Account 1 refresh token secret in repository secrets.
+**Fix:** Update the guide generator logic to check existing slugs before creation and ensure unique slugs, or handle collisions gracefully.
 
-_category `missing-secret` · confidence `high` · you: Generate a new refresh token using the Google OAuth Playground for Account 1 and update the corresponding repository secret._
+_category `code-bug` · confidence `high` · you: Review the generated guide topic or slug conflict and ensure the generator filters out existing guide slugs._
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/51125626130)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/51169438217)
+
+### Trading Desk
+
+**What broke:** Unexpected token '*', "**Quick ma"... is not valid JSON
+
+**Fix:** Correct the truncated command in the "Save results" step – close the quote and provide a valid argument (e.g., `bash tools/save.sh "Trading Desk"`). This prevents the script from receiving malformed input that leads to JSON parsing errors.
+
+_category `config` · confidence `high` · you: Edit the workflow file to fix the `run:` line of the "Save results" step so it reads: `run: | bash tools/save.sh "Trading Desk"`_
+
+Briefed to Config Keeper: [#65](https://github.com/RecreationalViper/agent-hq/issues/65)
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/51168342205)
 
 ## Waiting on you
 
