@@ -1,59 +1,80 @@
-# Product Builder (updated 2026-12-17)
+# Product Builder (updated 2026-12-24)
 
-# Build Spec: Classic Elegance — Valentine's Remembrance Duo
+**Product Build Spec – “Memory‑Candle Card” (4.25 × 5.5 in, single card)**  
 
-**Product name:** Classic Elegance Valentine's Remembrance Duo  
-**Why now:** Seasonal Planner identifies Valentine's (Feb 14) as the next major remembrance window with `marketFrom: 2026-12-26` for Forever in My Heart. Product Ideas agent notes a gap for low-cost sympathy-gift printables buyers can give immediately. Classic Elegance is **built but unlisted** — adding a seasonal duo gives it a launch hook, pairs with the year-round style, and creates a $6.99 entry product for the 50-day Valentine's window (Dec 26–Feb 14). No new style work needed; reuses Classic Elegance fonts/assets.
-
----
-
-## Pages & Exact Sizes (US Letter only)
-
-| # | Piece | Size | Qty/US Letter sheet | File name |
-|---|-------|------|---------------------|-----------|
-| 1 | **Spouse/Partner Photo Bookmark** | 2 × 7 in | 4 per sheet (landscape, 0.125″ bleed) | `classic-valentine-bookmark.pdf` |
-| 2 | **Empty-Chair Place Card (Valentine edition)** | 3.5 × 2 in folded (flat 7 × 2 in) | 4 per sheet (landscape) | `classic-valentine-placecard.pdf` |
-| 3 | **Start Here Guide** | 8.5 × 11 in (portrait) | 1 | `classic-valentine-guide.pdf` |
-
-All PDFs are fill-in, editable in free Adobe Acrobat Reader on phone/tablet/computer.
+**Why now?** – Suggested by the **Product Ideas** report (see “Memory‑candle card” under Longest Night). The seasonal planner (Dec 21 – Dec 27) shows a gap: the Longest Night suite already has a table sign, program, and candle‑lighting cards, but families often want a *single* keepsake card that they can attach to a printed candle or place in a memory box. Adding this card now gives a complete “candle‑memory” offering for Blue‑Christmas services and will be ready for the Dec 21 launch window.
 
 ---
 
-## Fill-In Fields (gentle voice, sample text)
-
-### 1. Bookmark (front only; back prints lined for handwriting)
-| Field name | Sample text | Lines | Notes |
-|---|---|---|---|
-| `photo` | [photo slot] | — | 1.8 × 2.2 in frame, centered top |
-| `nameLine` | In loving memory of **Elizabeth** | 1 | Cormorant Garamond Italic, 18 pt, centered |
-| `datesLine` | 1952 – 2025 | 1 | Inter Light, 12 pt, centered |
-| `heartLine` | Forever in my heart | 1 | Cormorant Garamond Italic, 14 pt, gold accent |
-
-### 2. Place Card (folded tent; outside only)
-| Field name | Sample text | Lines | Notes |
-|---|---|---|---|
-| `topLine` | In loving memory | 1 | Editable; default “In loving memory” |
-| `nameLine` | **Elizabeth** | 1 | Cormorant Garamond Italic, 20 pt, centered |
-| `bottomLine` | You’re still at this table | 1 | Inter Light, 11 pt, centered |
-
-### 3. Start Here Guide
-No editable fields. One-page printable: printing tips (cardstock 80–100 lb, double-sided for bookmark), cutting lines, folding place card, suggested paper, “You can edit on your phone in the free Adobe Acrobat Reader app.”
+### 1. Overall Package
+- **Title (Payhip listing):** *Memory‑Candle Card – Soft Botanical – 4.25 × 5.5 in Fill‑in PDF*  
+- **Price:** **$3.99** (stand‑alone) – also offered as an **add‑on** to the existing *Soft Botanical* bundle (suggested bundle price $15.99, i.e., $12.99 + $3.99).  
+- **Collection:** Soft Botanical (fits the gentle watercolor‑leaf style).  
+- **Season:** Longest Night (Dec 21 – Dec 31) and evergreen for any candle‑remembrance moment.  
 
 ---
 
-## Artwork Needed per Page
+### 2. PDF Layout (single‑page, portrait)
 
-| Piece | Artwork |
-|---|---|
-| Bookmark | Classic Elegance border: thin gold keyline (0.5 pt) around card; single gold heart-line divider (two hearts as one continuous line) under `datesLine`; cream background. |
-| Place Card | Same gold keyline border; gold heart-line divider centered between `nameLine` and `bottomLine`; cream background. Ink-saver version: keyline only, no gold fill (owner toggles via layer). |
-| Guide | Classic Elegance header (logo + “Valentine's Remembrance Duo”), numbered steps with tiny gold heart bullets. |
+| Page | Size (in) | Artwork needed | Fill‑in fields (name – sample text – lines) |
+|------|-----------|----------------|--------------------------------------------|
+| Front | 4.25 × 5.5 | • Soft Botanical background: pale teal watercolor wash with faint leaf veins (reuse existing Soft Botanical texture).<br>• Small illustration of a lit candle centered at bottom.<br>• Light decorative border (thin, white). | 1. **Header (optional)** – *“In Loving Memory”* – 1 line (pre‑filled, not editable).<br>2. **Name line** – *“[Name of Loved One]”* – 1 line.<br>3. **Date line** – *“[Date of Birth – Date of Passing]”* – 1 line.<br>4. **Memory line** – *“A gentle light for the moments we shared…”* – up to **3 lines** of user‑typed text.<br>5. **Candle dedication** – *“This candle is lit in your honor”* – 1 line (pre‑filled). |
+| Back (optional, blank) | 4.25 × 5.5 | Same background (no text). | No fields – left blank for personal doodle or photo paste. |
 
-Fonts: **Cormorant Garamond Italic** (headlines) + **Inter Light** (body) — fill-in text renders in system Times/Helvetica per PDF spec.
+*All fields are text boxes compatible with free Adobe Acrobat Reader on phone, tablet, or computer.*
 
 ---
 
-## Pricing & Bundle
+### 3. Artwork Details
+- **Background PNG** (transparent) – 300 dpi, size 4.25 × 5.5 in.  
+- **Candle illustration** – simple line‑art candle with soft glow, placed 0.75 in from bottom edge, centered horizontally.  
+- **Typography:** Use the existing Soft Botanical font pair (elegant serif for header, clean sans‑serif for fill‑in). Keep font size legible on phone screens (minimum 12 pt).  
+- **Color palette:** Soft teal (#A8D5E2), muted sage (#C7D9B5), warm ivory (#F9F7F1) for text.
 
-- **Standalone price:** **$6.99** (impulse-buy, matches Forever in My Heart $8.99 suite)
-- **Bundle option:** Add to Classic Elegance full suite (when listed) as “+
+---
+
+### 4. Pricing & Bundling
+| Offering | Price | Description |
+|----------|------|-------------|
+| **Memory‑Candle Card (stand‑alone)** | $3.99 | One printable card, perfect for candle‑lighting ceremonies or personal memory boxes. |
+| **Soft Botanical + Memory‑Candle Card Bundle** | $15.99 | Existing Soft Botanical suite ($12.99) + this card. Saves $0.99 and gives a complete candle‑memory set. |
+| **Coupon (owner approval needed)** | *PEACE25* (25 % off) can be applied to the bundle for a limited holiday promotion (Dec 21‑31). |
+
+---
+
+### 5. Payhip Listing Details
+- **Title:** *Memory‑Candle Card – Soft Botanical – 4.25 × 5.5 in Fill‑in PDF*  
+- **Short description (max 200 chars):** “A gentle, printable candle‑memory card in our Soft Botanical style. Fill in on any device, print, and attach to a candle or keep in a memory box.”  
+- **Long description (bullet style, phone‑friendly):**  
+  - Calm, respectful design – perfect for Blue‑Christmas/Longest Night services.  
+  - Editable on any device with free Adobe Acrobat Reader – no Canva needed.  
+  - Includes front and blank back page (optional photo or doodle).  
+  - Instant PDF download – print at home or at a print shop.  
+  - Works beautifully with the existing Soft Botanical program and welcome sign.  
+
+- **Checkout URL:** (to be created by owner) – placeholder `https://payhip.com/b/XXXXX` (owner to generate).  
+
+---
+
+### 6. Preview Image Ideas (for Payhip & Pinterest)
+1. **Front view mock‑up** – card placed on a simple wooden table beside a lit candle; Soft Botanical background visible.  
+2. **Close‑up of fill‑in fields** – screenshot of the PDF with sample text entered (“Jane Doe”, “1965 – 2023”, “Your laughter still echoes in our hearts.”).  
+3. **Back side blank** – card shown with a small family photo taped to the back, illustrating personal use.
+
+All images should be 1200 × 1800 px (2:3) for Pinterest and 800 × 800 px for Payhip thumbnail.
+
+---
+
+### 7. Production Checklist (for Claude)
+- [ ] Create background PNG (reuse Soft Botanical texture).  
+- [ ] Design candle illustration (vector, 300 dpi).  
+- [ ] Set up PDF with two pages, correct dimensions, fill‑in fields (Acrobat form fields).  
+- [ ] Test on iPhone (free Adobe Acrobat Reader) to confirm editability and readability.  
+- [ ] Export PDF (optimized for web, under 2 MB).  
+- [ ] Generate three preview images per spec above.  
+- [ ] Prepare Payhip listing copy (title, short & long description).  
+- [ ] Add product to Soft Botanical collection page (owner to insert link).  
+
+---
+
+**Owner: approve this spec and Claude will build the PDFs.**
