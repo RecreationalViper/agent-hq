@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-24-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-24"
+  },
+  {
     "file": "2026-12-24-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-04-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
-    "date": "2026-12-04"
-  },
-  {
-    "file": "2026-12-04-trading-desk.md",
-    "agent": "trading-desk",
-    "name": "Trading Desk",
     "date": "2026-12-04"
   }
 ]

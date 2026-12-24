@@ -1,5 +1,17 @@
 {
   "covered": [
+    "https://huggingnews.com/ai/tencent-releases-hy41-flash-open-weights-model-with-749percent-success-r-826354d1",
+    "https://daily.dev/posts/intellect-4-launches-with-day-0-vllm-support-284b-total-parameters-13b-active-mit-license-s3ep07eo2",
+    "https://maccus.fr/en/glm-5-4-license-change/",
+    "https://alphasignal.ai/news/opencode-gives-developers-free-access-to-tencent-s-220b-hy4-1-flash",
+    "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "https://news.ycombinator.com/item?id=51019938",
+    "https://www.anthropic.com/news/updating-claudes-constitution",
+    "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "https://arxiv.org/abs/2612.39690v1",
+    "https://arxiv.org/abs/2612.39676v1",
+    "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+    "https://github.com/erfanzar/inferrex",
     "https://www.tokenpost.com/news/technology/80082",
     "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
     "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
@@ -434,6 +446,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-22",
-  "lastNotion": "2026-12-22"
+  "lastRun": "2026-12-24",
+  "lastNotion": "2026-12-24"
 }
