@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:37:36.719Z",
+  "generatedAt": "2026-12-24T10:43:24.678Z",
   "date": "2026-12-24",
   "token": true,
   "searches": {
@@ -9,30 +9,87 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 20,
-  "rateRemaining": 10,
-  "newItems": 2,
+  "apiCalls": 19,
+  "rateRemaining": 9,
+  "newItems": 4,
   "blockedToday": 0,
-  "shortlist": [],
+  "shortlist": [
+    {
+      "name": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 85650,
+      "forks": 7036,
+      "language": "Python",
+      "license": null,
+      "pushedAt": "2026-12-24T10:12:58Z",
+      "category": "skills",
+      "score": 56,
+      "tier": "watch",
+      "reasons": [
+        "85,650 stars",
+        "updated this week"
+      ],
+      "flags": [
+        "no-license"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "watched": [],
   "newborn": [
     {
-      "name": "chuongmep/bim-skills",
-      "url": "https://github.com/chuongmep/bim-skills",
-      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "stars": 96,
-      "forks": 37,
+      "name": "jiajinchen211320-alt/muse-hot-dance-director",
+      "url": "https://github.com/jiajinchen211320-alt/muse-hot-dance-director",
+      "description": "Muse 热舞短片导演 Skill：参考图+一句话生成10秒竖屏热舞提示词，构图锁死、五锚点、抽帧验收。抖音1.36万粉、9.87万赞、单条最高36.2万播放的真实方法论。",
+      "stars": 147,
+      "forks": 27,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-19T06:23:40Z",
+      "pushedAt": "2026-12-18T13:06:48Z",
       "category": "skills",
-      "score": 67,
+      "score": 77,
       "tier": "watch",
       "reasons": [
         "filed under skills",
+        "147 stars",
         "updated this week",
         "MIT license",
-        "new repo, 7 days old",
+        "new repo, 6 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "YILING0013/character-rig-craft",
+      "url": "https://github.com/YILING0013/character-rig-craft",
+      "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
+      "stars": 263,
+      "forks": 23,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-22T02:53:16Z",
+      "category": "enhancement",
+      "score": 62,
+      "tier": "watch",
+      "reasons": [
+        "filed under enhancement",
+        "263 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 2 days old",
         "early traction"
       ],
       "flags": [
@@ -45,26 +102,26 @@
       "commitUrl": null
     },
     {
-      "name": "gmidave/ai-motion-studio",
-      "url": "https://github.com/gmidave/ai-motion-studio",
-      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
-      "stars": 495,
-      "forks": 66,
-      "language": "Shell",
-      "license": null,
-      "pushedAt": "2026-12-17T21:52:35Z",
+      "name": "googlecreativelab/agent-skills",
+      "url": "https://github.com/googlecreativelab/agent-skills",
+      "description": "A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab.",
+      "stars": 237,
+      "forks": 12,
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-14T20:03:25Z",
       "category": "skills",
-      "score": 60,
+      "score": 61,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "495 stars",
-        "updated this week",
-        "new repo, 6 days old",
+        "237 stars",
+        "updated this month",
+        "Apache-2.0 license",
+        "new repo, 13 days old",
         "early traction"
       ],
       "flags": [
-        "no-license",
         "newborn"
       ],
       "skillFiles": null,
@@ -75,7 +132,33 @@
     }
   ],
   "byCategory": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "stars": 85650,
+        "forks": 7036,
+        "language": "Python",
+        "license": null,
+        "pushedAt": "2026-12-24T10:12:58Z",
+        "category": "skills",
+        "score": 56,
+        "tier": "watch",
+        "reasons": [
+          "85,650 stars",
+          "updated this week"
+        ],
+        "flags": [
+          "no-license"
+        ],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []

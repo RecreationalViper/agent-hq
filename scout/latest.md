@@ -1,23 +1,31 @@
 # GitHub Radar — 2026-12-24
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 20 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 19 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+- **[opendatalab/MinerU](https://github.com/opendatalab/MinerU)** 🟡 WATCH · score 56/100 · ⭐ 85,650 · no license · updated 0d ago
+  - Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
+  - Why: 85,650 stars; updated this week
+  - Watch out: no license — check before reusing
 
-## Just launched — new repos (2)
+## Just launched — new repos (3)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[chuongmep/bim-skills](https://github.com/chuongmep/bim-skills)** 🟡 WATCH · score 67/100 · ⭐ 96 · MIT · updated 5d ago
-  - Turned a whole BIM team's know-how into skills for AI agents. Free and open source.
-  - Why: filed under skills; updated this week; MIT license; new repo, 7 days old; early traction
+- **[jiajinchen211320-alt/muse-hot-dance-director](https://github.com/jiajinchen211320-alt/muse-hot-dance-director)** 🟡 WATCH · score 77/100 · ⭐ 147 · MIT · updated 6d ago
+  - Muse 热舞短片导演 Skill：参考图+一句话生成10秒竖屏热舞提示词，构图锁死、五锚点、抽帧验收。抖音1.36万粉、9.87万赞、单条最高36.2万播放的真实方法论。
+  - Why: filed under skills; 147 stars; updated this week; MIT license; new repo, 6 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
-- **[gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio)** 🟡 WATCH · score 60/100 · ⭐ 495 · no license · updated 6d ago
-  - All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
-  - Why: filed under skills; 495 stars; updated this week; new repo, 6 days old; early traction
-  - Watch out: no license — check before reusing; brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[YILING0013/character-rig-craft](https://github.com/YILING0013/character-rig-craft)** 🟡 WATCH · score 62/100 · ⭐ 263 · MIT · updated 2d ago
+  - 给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本
+  - Why: filed under enhancement; 263 stars; updated this week; MIT license; new repo, 2 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[googlecreativelab/agent-skills](https://github.com/googlecreativelab/agent-skills)** 🟡 WATCH · score 61/100 · ⭐ 237 · Apache-2.0 · updated 10d ago
+  - A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab.
+  - Why: filed under skills; 237 stars; updated this month; Apache-2.0 license; new repo, 13 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 
