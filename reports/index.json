@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-24-webdev.md",
+    "agent": "webdev",
+    "name": "Web Developer",
+    "date": "2026-12-24"
+  },
+  {
     "file": "2026-12-24-trading-desk.md",
     "agent": "trading-desk",
     "name": "Trading Desk",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-05-tiktok-formats.md",
     "agent": "tiktok-formats",
     "name": "TikTok Format Watcher",
-    "date": "2026-12-05"
-  },
-  {
-    "file": "2026-12-05-tiktok-sounds.md",
-    "agent": "tiktok-sounds",
-    "name": "TikTok Sound Watcher",
     "date": "2026-12-05"
   }
 ]
