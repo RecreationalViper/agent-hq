@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:43:24.678Z",
+  "generatedAt": "2026-12-24T19:06:44.252Z",
   "date": "2026-12-24",
   "token": true,
   "searches": {
@@ -9,30 +9,29 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 19,
-  "rateRemaining": 9,
-  "newItems": 4,
+  "apiCalls": 15,
+  "rateRemaining": 4992,
+  "newItems": 1,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 85650,
-      "forks": 7036,
+      "name": "O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "stars": 1444,
+      "forks": 17,
       "language": "Python",
-      "license": null,
-      "pushedAt": "2026-12-24T10:12:58Z",
-      "category": "skills",
-      "score": 56,
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-23T20:01:13Z",
+      "category": "enhancement",
+      "score": 60,
       "tier": "watch",
       "reasons": [
-        "85,650 stars",
-        "updated this week"
+        "1,444 stars",
+        "updated this week",
+        "Apache-2.0 license"
       ],
-      "flags": [
-        "no-license"
-      ],
+      "flags": [],
       "skillFiles": null,
       "source": "search",
       "newborn": false,
@@ -41,117 +40,28 @@
     }
   ],
   "watched": [],
-  "newborn": [
-    {
-      "name": "jiajinchen211320-alt/muse-hot-dance-director",
-      "url": "https://github.com/jiajinchen211320-alt/muse-hot-dance-director",
-      "description": "Muse 热舞短片导演 Skill：参考图+一句话生成10秒竖屏热舞提示词，构图锁死、五锚点、抽帧验收。抖音1.36万粉、9.87万赞、单条最高36.2万播放的真实方法论。",
-      "stars": 147,
-      "forks": 27,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-18T13:06:48Z",
-      "category": "skills",
-      "score": 77,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "147 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 6 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "YILING0013/character-rig-craft",
-      "url": "https://github.com/YILING0013/character-rig-craft",
-      "description": "给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本",
-      "stars": 263,
-      "forks": 23,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-22T02:53:16Z",
-      "category": "enhancement",
-      "score": 62,
-      "tier": "watch",
-      "reasons": [
-        "filed under enhancement",
-        "263 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "googlecreativelab/agent-skills",
-      "url": "https://github.com/googlecreativelab/agent-skills",
-      "description": "A collection of reusable AI agent skills, workflows, and creative tooling developed by Google Creative Lab.",
-      "stars": 237,
-      "forks": 12,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-14T20:03:25Z",
-      "category": "skills",
-      "score": 61,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "237 stars",
-        "updated this month",
-        "Apache-2.0 license",
-        "new repo, 13 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "newborn": [],
   "byCategory": {
-    "skills": [
+    "skills": [],
+    "enhancement": [
       {
-        "name": "opendatalab/MinerU",
-        "url": "https://github.com/opendatalab/MinerU",
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "stars": 85650,
-        "forks": 7036,
+        "name": "O2eg/prompt-and-agent-engineering",
+        "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+        "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+        "stars": 1444,
+        "forks": 17,
         "language": "Python",
-        "license": null,
-        "pushedAt": "2026-12-24T10:12:58Z",
-        "category": "skills",
-        "score": 56,
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-23T20:01:13Z",
+        "category": "enhancement",
+        "score": 60,
         "tier": "watch",
         "reasons": [
-          "85,650 stars",
-          "updated this week"
+          "1,444 stars",
+          "updated this week",
+          "Apache-2.0 license"
         ],
-        "flags": [
-          "no-license"
-        ],
+        "flags": [],
         "skillFiles": null,
         "source": "search",
         "newborn": false,
@@ -159,7 +69,6 @@
         "commitUrl": null
       }
     ],
-    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
