@@ -1,12 +1,23 @@
-# GitHub Radar — 2026-12-23
+# GitHub Radar — 2026-12-24
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 17 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 20 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[loysger/Antigravity](https://github.com/loysger/Antigravity)** 🟡 WATCH · score 60/100 · ⭐ 1,233 · MIT · updated 0d ago
-  - Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт.…
-  - Why: 1,233 stars; updated this week; MIT license
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+
+## Just launched — new repos (2)
+
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[chuongmep/bim-skills](https://github.com/chuongmep/bim-skills)** 🟡 WATCH · score 67/100 · ⭐ 96 · MIT · updated 5d ago
+  - Turned a whole BIM team's know-how into skills for AI agents. Free and open source.
+  - Why: filed under skills; updated this week; MIT license; new repo, 7 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
+- **[gmidave/ai-motion-studio](https://github.com/gmidave/ai-motion-studio)** 🟡 WATCH · score 60/100 · ⭐ 495 · no license · updated 6d ago
+  - All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.
+  - Why: filed under skills; 495 stars; updated this week; new repo, 6 days old; early traction
+  - Watch out: no license — check before reusing; brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 

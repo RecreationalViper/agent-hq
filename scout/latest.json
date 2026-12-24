@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T19:40:44.246Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T01:37:36.719Z",
+  "date": "2026-12-24",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,66 +9,74 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 17,
-  "rateRemaining": 4992,
-  "newItems": 1,
+  "apiCalls": 20,
+  "rateRemaining": 10,
+  "newItems": 2,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [],
+  "newborn": [
     {
-      "name": "loysger/Antigravity",
-      "url": "https://github.com/loysger/Antigravity",
-      "description": "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude 5.5.",
-      "stars": 1233,
-      "forks": 7,
-      "language": "Rust",
+      "name": "chuongmep/bim-skills",
+      "url": "https://github.com/chuongmep/bim-skills",
+      "description": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "stars": 96,
+      "forks": 37,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-23T10:49:18Z",
-      "category": "enhancement",
+      "pushedAt": "2026-12-19T06:23:40Z",
+      "category": "skills",
+      "score": 67,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "updated this week",
+        "MIT license",
+        "new repo, 7 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "gmidave/ai-motion-studio",
+      "url": "https://github.com/gmidave/ai-motion-studio",
+      "description": "All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave.",
+      "stars": 495,
+      "forks": 66,
+      "language": "Shell",
+      "license": null,
+      "pushedAt": "2026-12-17T21:52:35Z",
+      "category": "skills",
       "score": 60,
       "tier": "watch",
       "reasons": [
-        "1,233 stars",
+        "filed under skills",
+        "495 stars",
         "updated this week",
-        "MIT license"
+        "new repo, 6 days old",
+        "early traction"
       ],
-      "flags": [],
+      "flags": [
+        "no-license",
+        "newborn"
+      ],
       "skillFiles": null,
       "source": "search",
-      "newborn": false,
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
-      {
-        "name": "loysger/Antigravity",
-        "url": "https://github.com/loysger/Antigravity",
-        "description": "Google Antigravity в России: запуск IDE, 2.0 и CLI (agy) БЕЗ VPN на Windows, macOS, Linux и WSL2. Решение ошибок 400 / 403 / 429 и входа в аккаунт. Доступ к Gemini 4 (Neon, Carbon, Hydrogen) и Claude 5.5.",
-        "stars": 1233,
-        "forks": 7,
-        "language": "Rust",
-        "license": "MIT",
-        "pushedAt": "2026-12-23T10:49:18Z",
-        "category": "enhancement",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "1,233 stars",
-          "updated this week",
-          "MIT license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
