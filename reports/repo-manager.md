@@ -1,18 +1,10 @@
 # Repo Manager
 
-_2026-12-24 21:36 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-25 01:46 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
-
-**What broke:** Google sign-in failed: invalid_grant — the refresh token is wrong, expired or revoked
-
-**Fix:** Create a new OAuth refresh token (testing-mode tokens last 7 days) via the Google OAuth Playground and update the repository secret that stores this token (e.g., GMAIL_REFRESH_TOKEN) with the new value
-
-_category `missing-secret` · confidence `high` · you: Generate a fresh refresh token in the OAuth Playground and replace the existing secret in the repository settings_
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/51634064070)
+None since the last check.
 
 ## Waiting on you
 
