@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T19:06:44.252Z",
-  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T01:29:03.845Z",
+  "date": "2026-12-25",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,66 +9,107 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 15,
-  "rateRemaining": 4992,
-  "newItems": 1,
+  "apiCalls": 21,
+  "rateRemaining": 6,
+  "newItems": 7,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [],
+  "newborn": [
     {
-      "name": "O2eg/prompt-and-agent-engineering",
-      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "stars": 1444,
-      "forks": 17,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-23T20:01:13Z",
-      "category": "enhancement",
-      "score": 60,
+      "name": "qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "stars": 1090,
+      "forks": 163,
+      "language": "Rust",
+      "license": "MIT",
+      "pushedAt": "2026-12-24T09:39:44Z",
+      "category": "skills",
+      "score": 90,
       "tier": "watch",
       "reasons": [
-        "1,444 stars",
+        "filed under skills",
+        "1,090 stars",
         "updated this week",
-        "Apache-2.0 license"
+        "MIT license",
+        "new repo, 4 days old",
+        "early traction",
+        "contains SKILL.md skill files"
       ],
-      "flags": [],
-      "skillFiles": null,
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
       "source": "search",
-      "newborn": false,
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "stars": 1324,
+      "forks": 239,
+      "language": "Go",
+      "license": "MIT",
+      "pushedAt": "2026-12-25T01:16:22Z",
+      "category": "skills",
+      "score": 87,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "1,324 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 1 day old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "A7s-AI/a7s-builder",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
+      "stars": 867,
+      "forks": 383,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-24T13:35:35Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "867 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 10 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [],
   "byCategory": {
     "skills": [],
-    "enhancement": [
-      {
-        "name": "O2eg/prompt-and-agent-engineering",
-        "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-        "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-        "stars": 1444,
-        "forks": 17,
-        "language": "Python",
-        "license": "Apache-2.0",
-        "pushedAt": "2026-12-23T20:01:13Z",
-        "category": "enhancement",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "1,444 stars",
-          "updated this week",
-          "Apache-2.0 license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "enhancement": [],
     "free-tokens": [],
     "efficiency": []
   },
