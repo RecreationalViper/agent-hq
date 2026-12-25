@@ -1,15 +1,10 @@
-# Content Creator notes - 2026-12-24
+# Content Creator notes - 2026-12-25
 
-Theme: Last-minute holiday remembrance setups and supportive service planning for families facing empty chairs
-Headlines made: Lighting a candle at Christmas dinner | Memorial ornament ideas for your tree | Holding space during the quietest hours | Order of service for longest night | Preserving written memories after the service | Helping a grieving family with printing | Quiet remembrance for Christmas Eve | Taking printing off their shoulders
+Theme: Last-minute holiday remembrance setups and supportive celebration of life planning guides
+Headlines made: Writing your memorial welcome sign | Prompts for a memory card table | A graceful folded service program | Passing memories around the holiday table | A dedicated candle for missing loved ones | Holding light during deep winter nights | Creating a quiet space for grief | Simple steps for memorial service programs
 
 ## For the Content Planner
-- Scheduled 8 posts total: 6 Pinterest pins and 2 vertical video stories (TikTok/Reels/Instagram).
-- Dedicated 5 posts to the holiday sets (Evergreen & Candlelight and Longest Night) for Dec 24/25 last-minute planners needing instant downloads and home printing.
-- Spotlit the 3 planned Soft Botanical pieces emphasizing supportive practical actions ('helping a friend print' and 'keepsake memory box ideas').
-- Incorporated exactly 2 'tips' background pins with concise numbered ideas under 8 words each, while keeping the rest focused on realistic photo table/venue scenes.
-- Prepared for upcoming transition to 'Forever in My Heart' on Dec 26 as holiday listings phase out.
+Created 8 distinct posts: 6 Pinterest pins and 2 vertical video stories (TikTok/Reels and Instagram), fulfilling the 4-holiday post requirement for last-minute planners.,Spotlighted single featured pieces in each post: welcome sign, memory cards, folded program, holiday memory cards, holiday candle sign, and Longest Night candle cards.,Integrated 2 'tips' background pins focusing on actionable ideas (welcome sign wording and memory card prompts) with all tips kept strictly under 8 words.,Emphasized practical last-minute relief: instant download, editing via the free Adobe Acrobat Reader app on phones, and printing at home or at local print shops.,Next to plan: Prepare transitions away from holiday collections post-Dec 26/Dec 31 toward standard celebration of life suites and early New Year remembrance.
 
 ## For the SEO Scout
-1. What are the highest-volume search phrases for 'anniversary of passing' and 'remembrance for spouse' heading into early January?
-2. Can you review search traffic trends for 'celebration of life order of service' versus 'funeral program order of service'?
+Could you provide search demand volume for 'memorial table ideas celebration of life' versus 'funeral memory table'?,What are the top non-branded search terms families use when printing funeral programs at local print shops like Staples or Walgreens?
