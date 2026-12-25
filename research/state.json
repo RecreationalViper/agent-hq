@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://forklog.com/en/tencent-releases-weights-for-ai-model-hy4-1-flash/",
+    "https://www.slate.co.il/en/news/2026-12-25-google-doubles-gemini-flash-api-prices-in-january",
+    "https://www.fermionresearch.com/research/neutrino-2/",
+    "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "https://arxiv.org/abs/2612.41397v1",
+    "https://arxiv.org/abs/2612.41368v1",
+    "https://github.com/yetone/alma",
+    "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "https://www.prisma.io/changelog/2026-12-25",
+    "https://foundermag.co/launches/nitro-v3/",
+    "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+    "https://arxiv.org/abs/2612.41450v1",
+    "https://arxiv.org/abs/2612.41421v1",
+    "https://arxiv.org/abs/2612.41338v1",
     "https://huggingnews.com/ai/tencent-releases-hy41-flash-open-weights-model-with-749percent-success-r-826354d1",
     "https://daily.dev/posts/intellect-4-launches-with-day-0-vllm-support-284b-total-parameters-13b-active-mit-license-s3ep07eo2",
     "https://maccus.fr/en/glm-5-4-license-change/",
@@ -446,6 +460,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-24",
-  "lastNotion": "2026-12-24"
+  "lastRun": "2026-12-25",
+  "lastNotion": "2026-12-25"
 }

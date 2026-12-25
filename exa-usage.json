@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "spent": 3.199,
-  "calls": 457,
+  "spent": 3.22,
+  "calls": 460,
   "byAgent": {
     "content-creator": 0.35,
-    "researcher": 0.483,
+    "researcher": 0.504,
     "credit-scout": 0.063,
     "github-radar": 0.504,
     "studio-scout": 0.686,
