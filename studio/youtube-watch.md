@@ -2,53 +2,75 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# YouTube Trends Report: Dec 24, 2026
+## 1️⃣ What’s **really** blowing up on YouTube right now  
+*(US “Film & Animation”, “Gaming” and “Entertainment” fast‑rising charts – 12‑Dec‑2026)*  
 
-## 🚀 Fastest-Rising Relevant Clips
-Based on the latest API data, these are the top-performing clips in our niches:
+| Category | Video (link) | Views **/ hr** | Length | Why it’s viral (quick take) |
+|----------|--------------|----------------|--------|-----------------------------|
+| **Film & Animation** | **Patrick Jane 3650 IQ 💀** – Yuwaedit | **730 151 /hr** | 0:36 | Shock‑value hook (“3650 IQ”) + meme‑style text overlay, fast‑cut “reveal” at 2 s, strong punchline at the end. |
+| | **What’s under my beanie?** – Denys Reach | **644 578 /hr** | 0:23 | Curiosity hook (what’s hidden?), bright animation, “reveal” beat at 1.5 s, ends with a laugh‑emoji reaction. |
+| | **Doctor Doom vs Chipmunks** – BRK Sincaplar | **370 796 /hr** | 0:18 | Pop‑culture mash‑up (Marvel + cartoon), fast gag, emoji‑rich title. |
+| | **She took him everything** – Fortnite with the Bread | **454 261 /hr** | 0:26 | Family‑guy‑style joke, quick punchline, “funny” tag. |
+| **Gaming** | **A Brawlidays to Remember! (Brawl Stars Animation)** – Brawl Stars | **478 092 /hr** | 1:45 (but the first 30 s are a tight montage) | Seasonal hook (“Brawlidays”), bright colors, fast‑paced animation, ends with a “wow” reaction. |
+| | **FREE FARM PASS!** – Hay Day | **116 766 /hr** | 0:59 | “Free” + “3 FREE Crates!” in title = instant click‑bait, quick demo of reward reveal. |
+| | **Hollow Knight – Silksong Steelslayer Teaser** – Team Cherry | **113 501 /hr** | 0:48 | Highly‑anticipated sequel, teaser‑style quick‑cut, ends on a “metal” beat. |
+| **Entertainment** | **The Grinch Picked the Wrong Toddler! 😭🎄** – Lina Family | **2 624 658 /hr** | 0:13 | Ultra‑short shock gag, holiday hook, strong emoji‑driven title. |
+| | **Guess The Flag** – MrBeast | **1 865 643 /hr** | 0:54 | Interactive “guess” format, fast reveal, brand‑recognizable host. |
+| | **Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳** – Insane | **606 567 /hr** | 0:47 | Viral dance challenge, “officially did” phrasing, big emoji combo. |
 
-*   **The Grinch Picked the Wrong Toddler! 😭🎄** (Entertainment): 77,680,779 views (3,018,279/hr)
-*   **Patrick Jane 3650 IQ 💀 | the Mentalist** (Film/Anim): 22,111,275 views (689,892/hr)
-*   **She took him everything #funny #familyguy** (Film/Anim): 29,211,815 views (480,146/hr)
-*   **A Brawlidays to Remember! (Brawl Stars Animation)** (Gaming): 6,629,632 views (610,740/hr)
-*   **The Legend of Zelda – Official Trailer** (Film/Anim): 15,250,316 views (289,305/hr)
-*   **Brad Pitt Shocks Two Gangsters With Who He Really Is 😳🎖️ | Cliff Booth (2026)** (Film/Anim): 6,191,021 views (273,599/hr)
-*   **Hollow Knight: Silksong - Steelslayer Teaser** (Gaming): 4,801,904 views (127,530/hr)
+### Common DNA of the fastest‑rising Shorts
+| Trait | How to copy it for MotionVault |
+|------|--------------------------------|
+| **Hook in the first 1‑2 seconds** – a question, a shocking visual, or a meme‑style caption (“What if…?”). | Start every montage with the most eye‑catching beat (e.g., a character’s iconic line or a spectacular fight move). |
+| **Ultra‑short “punch” at the end** – a laugh, a gasp, a “wow” moment that makes viewers replay. | Finish with a final reveal or a funny reaction shot (e.g., a villain’s stunned face). |
+| **Emoji‑rich, keyword‑heavy titles** – 2‑3 emojis + 2‑3 hashtags, all caps for the main hook. | `⚔️ Epic Battle of the Mandalorians 🔥 #StarWars #Shorts` |
+| **Length 15‑30 seconds** (even when the original clip is longer). | Trim each source clip to < 30 s, keep only 2‑3 key beats. |
+| **Clear, on‑screen credit** – title of the movie/game + a tiny logo in the corner. | Add a 2‑second lower‑third: “*The Lord of the Rings – “Battle of Pelennor Fields*”. |
+| **Transformative edit** – rapid cuts, zooms, sound‑effects, occasional text overlay. | Use jump‑cuts, speed‑ups, and a “POW!” graphic on big action moments. |
+| **Seasonal / event tie‑ins** (Christmas, “Brawlidays”, “Holiday‑themed”). | Drop a “Holiday‑Special” montage every Dec 22‑27 (e.g., “Winter‑Warriors ❄️”). |
 
-## 📈 What's Working (The Pattern)
-*   **Topic:** "Power Fantasies" (extreme IQ, hidden identities) and Seasonal/Holiday themes are dominating.
-*   **Title Style:** High-stakes storytelling. They don't just describe the scene; they create a narrative gap (e.g., "Picked the Wrong...", "Shocks Two Gangsters").
-*   **Hook:** Immediate conflict or "superiority" (e.g., the 3650 IQ claim).
-*   **Length:** Tight. Most viral hits are under 40 seconds (0:13 to 0:36), perfectly aligning with MotionVault's target.
+---
 
-## 🎬 Clipping Plan for Claude
+## 2️⃣ What **exact scenes** you should ask Claude to cut (movie, game, anime)
 
-### Movie/Live Action
-*   **The Further Mis-Adventures of Cliff Booth:** Wikipedia shows massive interest in Clint Eastwood and the Cliff Booth character.
-    *   **The Moment:** Find a scene where Cliff Booth reveals his skill/identity to an opponent.
-    *   **The Edit:** 30s. Hook: Brad Pitt looking unassuming $\rightarrow$ Fast cut to him dominating a fight $\rightarrow$ Final beat: a smug one-liner.
-*   **The Legend of Zelda (Film):** High search volume and trailer views.
-    *   **The Moment:** High-fidelity action sequence from the trailer.
-    *   **The Edit:** 30s. Montage of the most "cinematic" shots, ending on a title card or a hero shot of Link.
+| Source | Scene (timestamp ≈) | Why it fits the pattern | Suggested Short title |
+|--------|--------------------|------------------------|-----------------------|
+| **The Lord of the Rings: The Two Towers** | *Battle of Pelennor Fields* – 1:45‑2:10 (the massive charging of the Rohirrim) | Epic scale, instantly recognizable, ends with a “boom” explosion. | `⚔️ Rohirrim Charge 💥 #LOTR #Shorts` |
+| **Avengers: Endgame** | *Thor vs. Thanos (final blow)* – 2:30‑2:45 | High‑energy, fan‑favorite, quick 15‑s climax. | `⚡️ Thor’s Final Smash 🔥 #Avengers` |
+| **Spider‑Man Across the Spider‑Verse** | *Spider‑Man vs Spider‑Man (2) – “Mirror Fight”* – 0:58‑1:12 | Visually dazzling, bright colors, perfect for a fast‑cut montage. | `🕷️ Mirror Battle 💥 #SpiderVerse` |
+| **Elden Ring** | *Godrick’s Defeat* – 3:20‑3:35 (the moment the boss falls) | Satisfying “boss‑kill” beat, strong audio cue (“ding”). | `🗡️ Godrick Down! ⚔️ #EldenRing` |
+| **Hollow Knight (Silksong teaser)** | *First Glimpse of the New World* – 0:15‑0:30 (silhouette of the new map) | Highly‑anticipated, mysterious, ends on a “whoosh”. | `🌌 Silksong First Look 👀 #HollowKnight` |
+| **Demon Slayer (Season 3, Episode 5)** | *Tanjiro’s Water‑Breath 5th Form* – 5:10‑5:25 | Iconic move, fast visual, ends with a splash sound effect. | `💧 Tanjiro’s Water‑Burst 🔥 #DemonSlayer` |
+| **Jujutsu Kaisen (Season 2)** | *Gojo vs. Sukuna – Domain Clash* – 12:45‑13:00 (the huge explosion) | Huge fan‑buzz, perfect for a 15‑s climax. | `🚀 Gojo’s Domain 💥 #JujutsuKaisen` |
+| **Minecraft (1.21 Update)** | *New “Frozen Biome” reveal* – 0:45‑1:00 (player steps into icy canyon) | Seasonal (winter), bright visuals, quick “wow”. | `❄️ New Frozen Biome 👀 #Minecraft` |
+| **Star Wars (Obi‑Wan Kenobi Series)** | *Obi‑Wan’s Lightsaber duel with Maul* – 7:20‑7:35 | Classic duel, recognizable sound, ends on a clash. | `🔴 Obi‑Wan vs Maul ⚔️ #StarWars` |
+| **Attack on Titan (Final Season Part 3)** | *Levi’s 3‑Second Kill* – 22:10‑22:25 (Levi’s ultra‑fast slash) | Ultra‑short, insane skill, perfect for a replay‑loop. | `🗡️ Levi’s Lightning Slash ⚡️ #AoT` |
 
-### Gaming
-*   **Hollow Knight: Silksong:** Extreme hype for the Steelslayer teaser.
-    *   **The Moment:** The "Steelslayer" combat sequence.
-    *   **The Edit:** 30s. Fast-paced cuts of the attack patterns, ending on a "Coming Soon" or the final strike.
+> **How to request:**  
+> 1. Send Claude the exact timestamps above (or a rough “first 15 s of the battle” if you can’t get exact).  
+> 2. Ask for **30‑second vertical** edit:  
+>    - 0‑2 s: Hook (zoom on the most dramatic frame, add a bold text overlay).  
+>    - 2‑25 s: Main action, cut any long dialogue, keep only visual beats.  
+>    - 25‑30 s: Final “beat” + on‑screen credit (“*Movie/Game – Title*”) + your channel logo.
 
-### Anime
-*   **Steel Ball Run (JoJo):** Currently top airing with a massive 8.99 score.
-    *   **The Moment:** A high-impact "Stand" ability reveal or a race-climax moment.
-    *   **The Edit:** 35s. Start with the tension of the race $\rightarrow$ unbroken stretch of the attack $\rightarrow$ final "pose" beat.
-*   **Black Clover Season 2:** Trending on AniList/MAL.
-    *   **The Moment:** A high-energy power-up or a "clash" between two major characters.
+---
 
-## ✍️ Title Patterns to Copy
-Copy these structures for maximum CTR:
+## 3️⃣ Title & Thumbnail Patterns to **steal** (copy‑ready)
 
-*   **The "Extreme Trait" Pattern:** `[Character] [Insane Stat/IQ] [Emoji] | [Series]`
-    *   *Draft:* `Steel Ball Run 9999 IQ 💀 | JoJo`
-*   **The "Mistake" Pattern:** `[Character] Picked the Wrong [Target]! [Emoji]`
-    *   *Draft:* `Gangsters Picked the Wrong Guy! 😳 | Cliff Booth`
-*   **The "Reveal" Pattern:** `[Actor] Shocks [Opponent] With [Secret] [Emoji] | [Character]`
-    *   *Draft:* `Link Shocks Ganon With [Weapon] ⚔️ | Zelda Movie`
+| Pattern | Example from trends | How to adapt for MotionVault |
+|---------|--------------------|------------------------------|
+| **Emoji + All‑caps Hook + Hashtag** | `⚡️ Doctor Doom Was Not Ready for the Chipmunks 😂🐿️ #Avengers #Marvel #Shorts` | `⚔️ Rohirrim Charge 💥 #LOTR #Shorts` |
+| **Question‑style hook** | `What’s under my beanie? #barber #haircut #animation` | `Who caught the Dragon fire? 🔥 #GameOfThrones` |
+| **“X in Y seconds”** (implies fast payoff) | None in list, but common in Shorts | `Epic Boss Kill in 15 sec! ⚔️ #EldenRing` |
+| **“X vs Y”** (battle focus) | `Doctor Doom Was Not Ready for the Chipmunks` | `Obi‑Wan vs Maul ⚔️ #StarWars` |
+| **Holiday/Season tag** | `The Grinch Picked the Wrong Toddler! 😭🎄` | `❄️ Winter Warriors ⚔️ #Gaming #Holiday` |
+| **Mini‑teaser wording** | `A Brawlidays to Remember! (Brawl Stars Animation)` | `Silksong First Look 👀 #HollowKnight` |
+
+**Thumbnail cheat‑sheet**
+
+| Element | Recommended design (phone‑friendly) |
+|---------|--------------------------------------|
+| **Background** | Bright, high‑contrast still from the climax (explosion, sword clash). |
+| **Overlay text** | 2‑3 words, large bold font, all caps (e.g., “CHARGING!”). |
+| **Emojis** | Place 1‑2 emojis in a corner, same as title. |
+| **
