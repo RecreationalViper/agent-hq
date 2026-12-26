@@ -1,58 +1,58 @@
-# YouTube trends, US (2026-12-25)
+# YouTube trends, US (2026-12-26)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 126,809,867 views · 4,295,031/hr · 1,439,672 likes · 3,936 comments · 0:29
-- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 38,330,324 views · 684,802/hr · 701,340 likes · 2,423 comments · 0:36
-- [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports](https://youtu.be/pcKk-mR0Cr0) · Coach John XC  · 77,223,365 views · 538,018/hr · 524,877 likes · 5,839 comments · 0:17
-- [Wrong mom💀 #tattoo #mom #animation](https://youtu.be/gTakFmuJXJ0) · Denys Reach · 7,356,588 views · 379,302/hr · 36,169 likes · 44 comments · 0:22
-- [She took him everything #funny #familyguy #foryou #viral](https://youtu.be/PdjlwlNF4M4) · Fortnite with the Bread · 31,715,844 views · 374,175/hr · 301,518 likes · 3,104 comments · 0:26
-- [Doctor Doom Was Not Ready for the Chipmunks 😂🐿️ #Avengers #Marvel #Shorts](https://youtu.be/3CCPXz5zERg) · BRK Sincaplar · 21,942,171 views · 321,371/hr · 193,862 likes · 2,179 comments · 0:18
-- [He Let Her Paint It 🥹](https://youtu.be/JleSvlhHYa8) · ZMakesStuff · 33,322,769 views · 303,207/hr · 201,202 likes · 730 comments · 0:29
-- [That smart trade was a massive win 😭🥀](https://youtu.be/O-QoLRJHSV4) · ᴄᴀᴘ...ʜᴏᴏᴅ · 25,353,104 views · 276,277/hr · 176,242 likes · 3,534 comments · 0:20
+- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 132,073,196 views · 3,679,280/hr · 1,477,032 likes · 4,085 comments · 0:29
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 19,291,135 views · 1,355,129/hr · 129,261 likes · 260 comments · 0:24
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 40,970,973 views · 657,170/hr · 746,331 likes · 2,615 comments · 0:36
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 4,974,818 views · 602,251/hr · 237,422 likes · 6,946 comments · 0:59
+- [Green skittle](https://youtu.be/78xuq4Ao8LA) · Tiggify · 9,666,373 views · 521,987/hr · 105,176 likes · 990 comments · 2:29
+- [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports](https://youtu.be/pcKk-mR0Cr0) · Coach John XC  · 77,623,344 views · 517,818/hr · 526,451 likes · 5,859 comments · 0:17
+- [She took him everything #funny #familyguy #foryou #viral](https://youtu.be/PdjlwlNF4M4) · Fortnite with the Bread · 31,911,686 views · 350,163/hr · 303,014 likes · 3,121 comments · 0:26
+- [Moms are the best](https://youtu.be/axjB9V1OHlw) · K Prezzi · 6,690,891 views · 290,304/hr · 199,352 likes · 1,163 comments · 0:20
 
 ## Film & Animation: short videos (3 min or less)
-- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 126,809,867 views · 4,295,031/hr · 1,439,672 likes · 3,936 comments · 0:29
-- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 38,330,324 views · 684,802/hr · 701,340 likes · 2,423 comments · 0:36
-- [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports](https://youtu.be/pcKk-mR0Cr0) · Coach John XC  · 77,223,365 views · 538,018/hr · 524,877 likes · 5,839 comments · 0:17
-- [Wrong mom💀 #tattoo #mom #animation](https://youtu.be/gTakFmuJXJ0) · Denys Reach · 7,356,588 views · 379,302/hr · 36,169 likes · 44 comments · 0:22
-- [She took him everything #funny #familyguy #foryou #viral](https://youtu.be/PdjlwlNF4M4) · Fortnite with the Bread · 31,715,844 views · 374,175/hr · 301,518 likes · 3,104 comments · 0:26
-- [Doctor Doom Was Not Ready for the Chipmunks 😂🐿️ #Avengers #Marvel #Shorts](https://youtu.be/3CCPXz5zERg) · BRK Sincaplar · 21,942,171 views · 321,371/hr · 193,862 likes · 2,179 comments · 0:18
-- [He Let Her Paint It 🥹](https://youtu.be/JleSvlhHYa8) · ZMakesStuff · 33,322,769 views · 303,207/hr · 201,202 likes · 730 comments · 0:29
-- [That smart trade was a massive win 😭🥀](https://youtu.be/O-QoLRJHSV4) · ᴄᴀᴘ...ʜᴏᴏᴅ · 25,353,104 views · 276,277/hr · 176,242 likes · 3,534 comments · 0:20
+- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 132,073,196 views · 3,679,280/hr · 1,477,032 likes · 4,085 comments · 0:29
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 19,291,135 views · 1,355,129/hr · 129,261 likes · 260 comments · 0:24
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 40,970,973 views · 657,170/hr · 746,331 likes · 2,615 comments · 0:36
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 4,974,818 views · 602,251/hr · 237,422 likes · 6,946 comments · 0:59
+- [Green skittle](https://youtu.be/78xuq4Ao8LA) · Tiggify · 9,666,373 views · 521,987/hr · 105,176 likes · 990 comments · 2:29
+- [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports](https://youtu.be/pcKk-mR0Cr0) · Coach John XC  · 77,623,344 views · 517,818/hr · 526,451 likes · 5,859 comments · 0:17
+- [She took him everything #funny #familyguy #foryou #viral](https://youtu.be/PdjlwlNF4M4) · Fortnite with the Bread · 31,911,686 views · 350,163/hr · 303,014 likes · 3,121 comments · 0:26
+- [Moms are the best](https://youtu.be/axjB9V1OHlw) · K Prezzi · 6,690,891 views · 290,304/hr · 199,352 likes · 1,163 comments · 0:20
 
 ## Gaming: fastest-rising
-- [A Brawlidays to Remember! (Brawl Stars Animation)](https://youtu.be/OrifKP5qt3c) · Brawl Stars · 10,201,760 views · 293,343/hr · 273,312 likes · 6,213 comments · 1:45
-- [gta6](https://youtu.be/-KjUZqqNExA) · Bootleg · 976,479 views · 139,739/hr · 1,115 likes · 0 comments · 259:33
-- [🔴LIVE | CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE](https://youtu.be/8cbSFm5uvUE) · TheBurntPeanut · 1,188,321 views · 106,294/hr · 12,110 likes · 121 comments · 423:31
-- [🔴LIVE! TRACKING SANTA 2026 (CHRISTMAS EVE)](https://youtu.be/ZHWHarIo5-8) · KreekCraft · 1,126,456 views · 91,087/hr · 10,153 likes · 175 comments · 362:22
-- [FUNNIEST GUESS THE ELO OF ALL TIME](https://youtu.be/MjadgkqoWzs) · GothamChess · 2,126,528 views · 88,266/hr · 66,003 likes · 4,819 comments · 47:23
-- [SIDEMEN AMONG US DOOMSDAY](https://youtu.be/y5Bs4Wzvc2U) · MoreSidemen · 3,096,948 views · 67,669/hr · 64,956 likes · 4,120 comments · 91:31
-- [Ruining a youtuber SMP with an AI Data Center](https://youtu.be/lU4T7kBpYC8) · JudeLow · 3,062,064 views · 64,724/hr · 137,985 likes · 9,888 comments · 38:36
-- [Chasing My Monkey Friends Around as a Monkey](https://youtu.be/SZQ571WLAXU) · SMii7Y · 2,378,959 views · 51,112/hr · 80,297 likes · 2,399 comments · 29:47
+- [Catching Hackers On Balsmp](https://youtu.be/ZUc_3WQdA3Q) · ikeacpvp · 2,326,116 views · 756,428/hr · 1,779 likes · 0 comments · 76:33
+- [A Brawlidays to Remember! (Brawl Stars Animation)](https://youtu.be/OrifKP5qt3c) · Brawl Stars · 10,621,300 views · 258,116/hr · 276,377 likes · 6,276 comments · 1:45
+- [[4/10] 🔴 HELIOPOLIS 80%x4, 79%x4, 78%x2 || 27-100% x2](https://youtu.be/N7NVb04i3EA) · Zoink · 334,503 views · 195,125/hr · 4,786 likes · 56 comments · 153:22
+- [I Can't Stop Playing This](https://youtu.be/EOEVYQpW7Ko) · penguinz0 · 1,131,187 views · 148,226/hr · 28,529 likes · 3,521 comments · 27:00
+- [GREEN BAY PACKERS vs CHICAGO BEARS LIVE | Christmas Day | Play by Play & Reaction](https://youtu.be/g9E5O4jczjA) · Football Nation · 409,648 views · 111,888/hr · 5,256 likes · 3 comments · 230:11
+- [FUNNIEST GUESS THE ELO OF ALL TIME](https://youtu.be/MjadgkqoWzs) · GothamChess · 2,472,507 views · 81,162/hr · 73,061 likes · 5,094 comments · 47:23
+- [Krillion But Every Plankton = Punishment](https://youtu.be/Cu2Le1GsOzM) · Joe Bart Games · 852,804 views · 74,581/hr · 17,688 likes · 788 comments · 69:26
+- [🔴LIVE | CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | #BUNGULATE](https://youtu.be/8cbSFm5uvUE) · TheBurntPeanut · 1,245,710 views · 70,976/hr · 12,419 likes · 157 comments · 423:31
 
 ## Gaming: short videos (3 min or less)
-- [A Brawlidays to Remember! (Brawl Stars Animation)](https://youtu.be/OrifKP5qt3c) · Brawl Stars · 10,201,760 views · 293,343/hr · 273,312 likes · 6,213 comments · 1:45
-- [[Limbus Company - Teaser] Chapter 10.5 -  Raindrops Keep Falling on My Head](https://youtu.be/1qPGECn5Ds8) · ProjectMoon Official · 437,307 views · 44,786/hr · 19,866 likes · 1,459 comments · 1:08
-- [Silent Night? Not a Chance. | Clashmas Lights](https://youtu.be/ync1jbonE2o) · Clash Royale · 1,118,192 views · 40,272/hr · 41,555 likes · 1,192 comments · 1:14
+- [A Brawlidays to Remember! (Brawl Stars Animation)](https://youtu.be/OrifKP5qt3c) · Brawl Stars · 10,621,300 views · 258,116/hr · 276,377 likes · 6,276 comments · 1:45
+- [Forsaken: The Stalker | Launch Trailer](https://youtu.be/pVize-DsyzA) · ForsakenRBLX · 316,961 views · 34,693/hr · 19,726 likes · 2,179 comments · 0:56
+- [Lord of the Rings journeys into Fortnite!](https://youtu.be/7XP6_0TC_hk) · Fortnite · 204,125 views · 25,090/hr · 7,657 likes · 601 comments · 0:46
 
 ## Entertainment: fastest-rising
-- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 126,809,867 views · 4,295,020/hr · 1,439,672 likes · 3,936 comments · 0:29
-- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 101,942,939 views · 2,052,847/hr · 402,764 likes · 661 comments · 0:13
-- [Guess The Flag](https://youtu.be/_ZUqEla8nko) · MrBeast · 243,259,617 views · 1,668,875/hr · 3,622,739 likes · 24,035 comments · 0:54
-- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 38,330,324 views · 684,801/hr · 701,340 likes · 2,423 comments · 0:36
-- [Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳](https://youtu.be/9C3BXHhxUz8) · Insane · 104,627,506 views · 557,772/hr · 2,347,812 likes · 13,160 comments · 0:47
-- [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports](https://youtu.be/pcKk-mR0Cr0) · Coach John XC  · 77,223,365 views · 538,017/hr · 524,877 likes · 5,839 comments · 0:17
-- [Ranking The Funniest Christmas Family Games 🎄🎅](https://youtu.be/ST-o40iW7p8) · MaxiRanks · 22,509,476 views · 491,895/hr · 404,245 likes · 536 comments · 0:30
-- [😂😂😂😂😂😂](https://youtu.be/0kLlR3F3eCA) · Christian "Mister" McCartney · 30,628,164 views · 452,703/hr · 373,227 likes · 2,846 comments · 0:11
+- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 132,073,196 views · 3,679,271/hr · 1,477,032 likes · 4,085 comments · 0:29
+- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 104,893,942 views · 1,872,069/hr · 414,013 likes · 680 comments · 0:13
+- [Guess The Flag](https://youtu.be/_ZUqEla8nko) · MrBeast · 244,281,418 views · 1,605,695/hr · 3,638,521 likes · 24,228 comments · 0:54
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 19,291,135 views · 1,355,121/hr · 129,261 likes · 260 comments · 0:24
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 40,970,973 views · 657,169/hr · 746,331 likes · 2,615 comments · 0:36
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 4,974,818 views · 602,245/hr · 237,422 likes · 6,946 comments · 0:59
+- [Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳](https://youtu.be/9C3BXHhxUz8) · Insane · 105,154,957 views · 542,167/hr · 2,353,993 likes · 13,211 comments · 0:47
+- [Green skittle](https://youtu.be/78xuq4Ao8LA) · Tiggify · 9,666,373 views · 521,984/hr · 105,176 likes · 990 comments · 2:29
 
 ## Entertainment: short videos (3 min or less)
-- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 126,809,867 views · 4,295,020/hr · 1,439,672 likes · 3,936 comments · 0:29
-- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 101,942,939 views · 2,052,847/hr · 402,764 likes · 661 comments · 0:13
-- [Guess The Flag](https://youtu.be/_ZUqEla8nko) · MrBeast · 243,259,617 views · 1,668,875/hr · 3,622,739 likes · 24,035 comments · 0:54
-- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 38,330,324 views · 684,801/hr · 701,340 likes · 2,423 comments · 0:36
-- [Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳](https://youtu.be/9C3BXHhxUz8) · Insane · 104,627,506 views · 557,772/hr · 2,347,812 likes · 13,160 comments · 0:47
-- [do you make the team? 😭 #crosscountry #trackandfield #running #coach #highschoolsports](https://youtu.be/pcKk-mR0Cr0) · Coach John XC  · 77,223,365 views · 538,017/hr · 524,877 likes · 5,839 comments · 0:17
-- [Ranking The Funniest Christmas Family Games 🎄🎅](https://youtu.be/ST-o40iW7p8) · MaxiRanks · 22,509,476 views · 491,895/hr · 404,245 likes · 536 comments · 0:30
-- [😂😂😂😂😂😂](https://youtu.be/0kLlR3F3eCA) · Christian "Mister" McCartney · 30,628,164 views · 452,703/hr · 373,227 likes · 2,846 comments · 0:11
+- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 132,073,196 views · 3,679,271/hr · 1,477,032 likes · 4,085 comments · 0:29
+- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 104,893,942 views · 1,872,069/hr · 414,013 likes · 680 comments · 0:13
+- [Guess The Flag](https://youtu.be/_ZUqEla8nko) · MrBeast · 244,281,418 views · 1,605,695/hr · 3,638,521 likes · 24,228 comments · 0:54
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 19,291,135 views · 1,355,121/hr · 129,261 likes · 260 comments · 0:24
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 40,970,973 views · 657,169/hr · 746,331 likes · 2,615 comments · 0:36
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 4,974,818 views · 602,245/hr · 237,422 likes · 6,946 comments · 0:59
+- [Jamal Officially Did The CHINA DANCE In China! 🤣🇨🇳](https://youtu.be/9C3BXHhxUz8) · Insane · 105,154,957 views · 542,167/hr · 2,353,993 likes · 13,211 comments · 0:47
+- [Green skittle](https://youtu.be/78xuq4Ao8LA) · Tiggify · 9,666,373 views · 521,984/hr · 105,176 likes · 990 comments · 2:29
