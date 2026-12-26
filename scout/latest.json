@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:30:30.430Z",
+  "generatedAt": "2026-12-26T22:07:53.300Z",
   "date": "2026-12-26",
   "token": true,
   "searches": {
@@ -9,52 +9,28 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 27,
+  "apiCalls": 22,
   "rateRemaining": 9,
-  "newItems": 7,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "stars": 12946,
-      "forks": 802,
-      "language": "TypeScript",
+      "name": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "stars": 178224,
+      "forks": 29156,
+      "language": "Shell",
       "license": "MIT",
-      "pushedAt": "2026-12-19T21:40:49Z",
+      "pushedAt": "2026-12-26T21:52:58Z",
       "category": "skills",
-      "score": 72,
+      "score": 73,
       "tier": "adopt",
       "reasons": [
-        "12,946 stars",
+        "178,224 stars",
         "updated this week",
         "MIT license",
         "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "algorithmicsuperintelligence/optillm",
-      "url": "https://github.com/algorithmicsuperintelligence/optillm",
-      "description": "OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required",
-      "stars": 4374,
-      "forks": 404,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-25T15:48:26Z",
-      "category": "efficiency",
-      "score": 60,
-      "tier": "watch",
-      "reasons": [
-        "4,374 stars",
-        "updated this week",
-        "Apache-2.0 license"
       ],
       "flags": [],
       "skillFiles": null,
@@ -67,81 +43,22 @@
   "watched": [],
   "newborn": [
     {
-      "name": "nocodehack/animation-engine",
-      "url": "https://github.com/nocodehack/animation-engine",
-      "description": "Free skill for Claude Code or Codex that makes animated 9:16 Shorts in Python + ModernGL: story, voice with word times, camera, checks.",
-      "stars": 269,
-      "forks": 55,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-17T03:01:18Z",
-      "category": "skills",
-      "score": 72,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "269 stars",
-        "updated this month",
-        "Apache-2.0 license",
-        "new repo, 9 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "atharva557/teach-me-everything",
-      "url": "https://github.com/atharva557/teach-me-everything",
-      "description": "A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for phone and PC.",
-      "stars": 232,
-      "forks": 31,
-      "language": "HTML",
+      "name": "ESRHENG/ai-ugc-realism-skill",
+      "url": "https://github.com/ESRHENG/ai-ugc-realism-skill",
+      "description": "Agent skill for photorealistic phone-shot UGC-style AI video: six realism rules, character sheet, product references, ten-block prompt structure.",
+      "stars": 97,
+      "forks": 17,
+      "language": "",
       "license": "MIT",
-      "pushedAt": "2026-12-25T18:25:36Z",
+      "pushedAt": "2026-12-24T17:08:44Z",
       "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "232 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 11 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "gkpacker/skills",
-      "url": "https://github.com/gkpacker/skills",
-      "description": "Audit, product and engineering skills for coding agents. Works with any stack, with extras for Elixir and Phoenix",
-      "stars": 42,
-      "forks": 7,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-26T01:06:19Z",
-      "category": "skills",
-      "score": 70,
+      "score": 73,
       "tier": "watch",
       "reasons": [
         "filed under skills",
         "updated this week",
         "MIT license",
-        "new repo, 1 day old",
+        "new repo, 2 days old",
         "early traction",
         "contains SKILL.md skill files"
       ],
@@ -158,19 +75,19 @@
   "byCategory": {
     "skills": [
       {
-        "name": "Leonxlnx/cinetic",
-        "url": "https://github.com/Leonxlnx/cinetic",
-        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "stars": 12946,
-        "forks": 802,
-        "language": "TypeScript",
+        "name": "msitarzewski/agency-agents",
+        "url": "https://github.com/msitarzewski/agency-agents",
+        "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+        "stars": 178224,
+        "forks": 29156,
+        "language": "Shell",
         "license": "MIT",
-        "pushedAt": "2026-12-19T21:40:49Z",
+        "pushedAt": "2026-12-26T21:52:58Z",
         "category": "skills",
-        "score": 72,
+        "score": 73,
         "tier": "adopt",
         "reasons": [
-          "12,946 stars",
+          "178,224 stars",
           "updated this week",
           "MIT license",
           "well established"
@@ -185,32 +102,7 @@
     ],
     "enhancement": [],
     "free-tokens": [],
-    "efficiency": [
-      {
-        "name": "algorithmicsuperintelligence/optillm",
-        "url": "https://github.com/algorithmicsuperintelligence/optillm",
-        "description": "OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required",
-        "stars": 4374,
-        "forks": 404,
-        "language": "Python",
-        "license": "Apache-2.0",
-        "pushedAt": "2026-12-25T15:48:26Z",
-        "category": "efficiency",
-        "score": 60,
-        "tier": "watch",
-        "reasons": [
-          "4,374 stars",
-          "updated this week",
-          "Apache-2.0 license"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ]
+    "efficiency": []
   },
   "blocked": [],
   "watching": [

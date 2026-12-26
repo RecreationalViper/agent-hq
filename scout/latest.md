@@ -1,32 +1,20 @@
 # GitHub Radar — 2026-12-26
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 27 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 22 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (1)
 
-- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** 🟢 ADOPT · score 72/100 · ⭐ 12,946 · MIT · updated 6d ago
-  - Cinematic launch films and motion design from code, directed by your coding agent.
-  - Why: 12,946 stars; updated this week; MIT license; well established
-- **[algorithmicsuperintelligence/optillm](https://github.com/algorithmicsuperintelligence/optillm)** 🟡 WATCH · score 60/100 · ⭐ 4,374 · Apache-2.0 · updated 0d ago
-  - OpenAI-compatible inference proxy that improves LLM reasoning accuracy with 20+ techniques, no training required
-  - Why: 4,374 stars; updated this week; Apache-2.0 license
+- **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** 🟢 ADOPT · score 73/100 · ⭐ 178,224 · MIT · updated 0d ago
+  - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent i…
+  - Why: 178,224 stars; updated this week; MIT license; well established
 
-## Just launched — new repos (3)
+## Just launched — new repos (1)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[nocodehack/animation-engine](https://github.com/nocodehack/animation-engine)** 🟡 WATCH · score 72/100 · ⭐ 269 · Apache-2.0 · updated 9d ago
-  - Free skill for Claude Code or Codex that makes animated 9:16 Shorts in Python + ModernGL: story, voice with word times, camera, checks.
-  - Why: filed under skills; 269 stars; updated this month; Apache-2.0 license; new repo, 9 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
-- **[atharva557/teach-me-everything](https://github.com/atharva557/teach-me-everything)** 🟡 WATCH · score 71/100 · ⭐ 232 · MIT · updated 0d ago
-  - A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for phone and PC.
-  - Why: filed under skills; 232 stars; updated this week; MIT license; new repo, 11 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[gkpacker/skills](https://github.com/gkpacker/skills)** 🟡 WATCH · score 70/100 · ⭐ 42 · MIT · updated 0d ago
-  - Audit, product and engineering skills for coding agents. Works with any stack, with extras for Elixir and Phoenix
-  - Why: filed under skills; updated this week; MIT license; new repo, 1 day old; early traction; contains SKILL.md skill files
+- **[ESRHENG/ai-ugc-realism-skill](https://github.com/ESRHENG/ai-ugc-realism-skill)** 🟡 WATCH · score 73/100 · ⭐ 97 · MIT · updated 2d ago
+  - Agent skill for photorealistic phone-shot UGC-style AI video: six realism rules, character sheet, product references, ten-block prompt structure.
+  - Why: filed under skills; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
 
