@@ -5,6 +5,8 @@ import { shiftBlock } from "./ploy-state.mjs";
 import { flushUsage } from "./usage-log.mjs";
 import fs from "node:fs/promises";
 import { hasGroq, groqChat } from "./ai-fallback.mjs";
+import { isProviderNotice } from "./notice.mjs";
+import { slotDue } from "./schedule.mjs";
 import { hasGoogle, addUpdate, mdToLines } from "./gdocs.mjs";
 import { salesSummary } from "./sales.mjs";
 import { seoResearch } from "./seo.mjs";
@@ -32,7 +34,7 @@ function today() {
   return { date: `${get("year")}-${get("month")}-${get("day")}`, dow: get("weekday").toLowerCase().slice(0, 3) };
 }
 
-function isDue(agent, dow, date = "") {
+function isDue(agent, dow, date = "", lastReport = "") {
   if (agent.enabled === false) return false;
   // "group:studio" = the extra afternoon run: only that group's agents marked twiceDaily.
   if (MODE.startsWith("group:")) return agent.group === MODE.slice(6) && agent.twiceDaily === true;
@@ -42,10 +44,7 @@ function isDue(agent, dow, date = "") {
   if (MODE === "all") return true;
   if (s === "daily") return true;
   if (s === "weekdays") return !["sat", "sun"].includes(dow);
-  const m = s.match(/^weekly:([a-z]{3}(?:,[a-z]{3})*)$/); // e.g. weekly:mon or weekly:mon,thu
-  if (m) return m[1].split(",").includes(dow);
-  const mo = s.match(/^monthly:(\d{1,2})$/); // e.g. monthly:1 = the 1st of each month
-  return Boolean(mo && Number(date.slice(8, 10)) === Number(mo[1]));
+  return slotDue(s, date, lastReport); // weekly:mon, weekly:mon,thu or monthly:1, with catch-up for missed days
 }
 
 async function api(path, init = {}, key = KEY) {
@@ -114,6 +113,7 @@ async function weekOfReports(index, date, skip = new Set()) {
   let text = "";
   for (const r of recent) {
     const body = await fs.readFile(`reports/${r.file}`, "utf8").catch(() => "");
+    if (isProviderNotice(body)) continue; // not a real report
     text += `\n\n### ${r.name} (${r.date})\n${body.slice(0, 4000)}`;
   }
   return text.slice(0, 40000) || "\n\n(No reports from the team this week yet.)";
@@ -124,7 +124,9 @@ async function main() {
   const cfg = await readJson("agents.json", null);
   if (!cfg || !Array.isArray(cfg.agents)) throw new Error("agents.json is missing or broken.");
   const { date, dow } = today();
-  const due = cfg.agents.filter((a) => isDue(a, dow, date));
+  const files = await fs.readdir("reports").catch(() => []);
+  const last = (id) => files.filter((f) => f.slice(10) === `-${id}.md`).map((f) => f.slice(0, 10)).sort().at(-1) || "";
+  const due = cfg.agents.filter((a) => isDue(a, dow, date, last(a.id)));
   console.log(`Date ${date} (${dow}), mode "${MODE}": ${due.length} agent(s) due -> ${due.map((a) => a.id).join(", ") || "none"}`);
   if (!due.length) return;
 
@@ -246,6 +248,7 @@ async function main() {
     if (!data && !backupText) throw lastErr || new Error("no model answered");
     let text = backupText || (data.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
     if (!text) throw new Error("empty reply");
+    if (isProviderNotice(text)) throw new Error("the AI sent an account notice instead of a report");
     let sources = "";
     const seen = new Set();
     for (const c of data?.candidates?.[0]?.groundingMetadata?.groundingChunks || []) {

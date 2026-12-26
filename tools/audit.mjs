@@ -16,6 +16,7 @@
 //   node tools/audit.mjs                  full audit
 //   AUDIT_NO_NETWORK=1 node tools/audit.mjs   offline checks only (fast, used in tests)
 
+import { isProviderNotice } from "../notice.mjs";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -49,8 +50,12 @@ for (const agent of cfg?.agents || []) {
   if (schedule === "manual") continue;
 
   const grace = schedule.startsWith("weekly:") ? 9 : GRACE[schedule] ?? 9;
-  const mine = reportFiles
-    .filter((f) => f.endsWith(`-${agent.id}.md`))
+  const own = reportFiles.filter((f) => f.slice(10) === `-${agent.id}.md`).sort();
+  // A saved billing notice is not a report: only real ones prove the agent is working.
+  const real = own.filter((f) => !isProviderNotice(read(`reports/${f}`) || ""));
+  const latest = own.at(-1);
+  if (latest && latest !== real.at(-1)) bad("agents", `${agent.name} (${agent.id}) saved an AI account notice instead of its report on ${latest.slice(0, 10)}`);
+  const mine = real
     .map((f) => (f.match(/^(\d{4}-\d{2}-\d{2})/) || [])[1])
     .filter(Boolean)
     .sort();
