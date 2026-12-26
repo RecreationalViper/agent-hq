@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-26-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-26"
+  },
+  {
     "file": "2026-12-25-head-trader.md",
     "agent": "head-trader",
     "name": "Head Trader",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-06-studio-writer.md",
     "agent": "studio-writer",
     "name": "Social Strategist",
-    "date": "2026-12-06"
-  },
-  {
-    "file": "2026-12-06-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
     "date": "2026-12-06"
   }
 ]
