@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:03:48.768Z",
+  "generatedAt": "2026-12-27T13:40:50.939Z",
   "date": "2026-12-27",
   "token": true,
   "searches": {
@@ -9,13 +9,43 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 15,
-  "rateRemaining": 4992,
-  "newItems": 0,
+  "apiCalls": 16,
+  "rateRemaining": 4997,
+  "newItems": 1,
   "blockedToday": 0,
   "shortlist": [],
   "watched": [],
-  "newborn": [],
+  "newborn": [
+    {
+      "name": "pedrambuilds/youtube-agent-skill",
+      "url": "https://github.com/pedrambuilds/youtube-agent-skill",
+      "description": "Twelve Claude skills that run your YouTube channel with you: scripts, titles, thumbnails, Shorts, replies, chapters, and a Studio trick that finds where people stop watching.",
+      "stars": 111,
+      "forks": 36,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-15T03:38:22Z",
+      "category": "skills",
+      "score": 61,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "111 stars",
+        "updated this month",
+        "MIT license",
+        "new repo, 13 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "byCategory": {
     "skills": [],
     "enhancement": [],

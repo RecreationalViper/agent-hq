@@ -1,10 +1,19 @@
 # GitHub Radar — 2026-12-27
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 15 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (0)
 
 _Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+
+## Just launched — new repos (1)
+
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[pedrambuilds/youtube-agent-skill](https://github.com/pedrambuilds/youtube-agent-skill)** 🟡 WATCH · score 61/100 · ⭐ 111 · MIT · updated 12d ago
+  - Twelve Claude skills that run your YouTube channel with you: scripts, titles, thumbnails, Shorts, replies, chapters, and a Studio trick that finds …
+  - Why: filed under skills; 111 stars; updated this month; MIT license; new repo, 13 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 
