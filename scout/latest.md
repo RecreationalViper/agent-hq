@@ -1,22 +1,10 @@
-# GitHub Radar — 2026-12-26
+# GitHub Radar — 2026-12-27
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 22 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 15 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents)** 🟢 ADOPT · score 73/100 · ⭐ 178,224 · MIT · updated 0d ago
-  - A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent i…
-  - Why: 178,224 stars; updated this week; MIT license; well established
-
-## Just launched — new repos (1)
-
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[ESRHENG/ai-ugc-realism-skill](https://github.com/ESRHENG/ai-ugc-realism-skill)** 🟡 WATCH · score 73/100 · ⭐ 97 · MIT · updated 2d ago
-  - Agent skill for photorealistic phone-shot UGC-style AI video: six realism rules, character sheet, product references, ten-block prompt structure.
-  - Why: filed under skills; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
 ## Agent skills you could install (0)
 

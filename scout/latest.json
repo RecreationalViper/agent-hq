@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T22:07:53.300Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-27T06:03:48.768Z",
+  "date": "2026-12-27",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,97 +9,15 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 22,
-  "rateRemaining": 9,
-  "newItems": 2,
+  "apiCalls": 15,
+  "rateRemaining": 4992,
+  "newItems": 0,
   "blockedToday": 0,
-  "shortlist": [
-    {
-      "name": "msitarzewski/agency-agents",
-      "url": "https://github.com/msitarzewski/agency-agents",
-      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "stars": 178224,
-      "forks": 29156,
-      "language": "Shell",
-      "license": "MIT",
-      "pushedAt": "2026-12-26T21:52:58Z",
-      "category": "skills",
-      "score": 73,
-      "tier": "adopt",
-      "reasons": [
-        "178,224 stars",
-        "updated this week",
-        "MIT license",
-        "well established"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "shortlist": [],
   "watched": [],
-  "newborn": [
-    {
-      "name": "ESRHENG/ai-ugc-realism-skill",
-      "url": "https://github.com/ESRHENG/ai-ugc-realism-skill",
-      "description": "Agent skill for photorealistic phone-shot UGC-style AI video: six realism rules, character sheet, product references, ten-block prompt structure.",
-      "stars": 97,
-      "forks": 17,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-12-24T17:08:44Z",
-      "category": "skills",
-      "score": 73,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "updated this week",
-        "MIT license",
-        "new repo, 2 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
+  "newborn": [],
   "byCategory": {
-    "skills": [
-      {
-        "name": "msitarzewski/agency-agents",
-        "url": "https://github.com/msitarzewski/agency-agents",
-        "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-        "stars": 178224,
-        "forks": 29156,
-        "language": "Shell",
-        "license": "MIT",
-        "pushedAt": "2026-12-26T21:52:58Z",
-        "category": "skills",
-        "score": 73,
-        "tier": "adopt",
-        "reasons": [
-          "178,224 stars",
-          "updated this week",
-          "MIT license",
-          "well established"
-        ],
-        "flags": [],
-        "skillFiles": null,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
