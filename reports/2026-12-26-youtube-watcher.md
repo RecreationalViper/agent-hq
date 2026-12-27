@@ -2,57 +2,48 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# YouTube Trend Report: 2026-12-26
+### Fastest-Rising Relevant Videos
 
-## 📈 What's Working Now
-The fastest-rising relevant videos are leaning heavily into "Aura" edits, character intelligence tropes, and seasonal irony.
+The fastest-rising videos on YouTube right now for movie, game, and anime clips are:
 
-**Top 6 Relevant Rising Videos:**
-* **"Difine Wolf Aura Protection 🐺👑"** (135,503,194 views | 2,582,075/hr) - 0:29
-* **"The Grinch Picked the Wrong Toddler! 😭🎄"** (111,669,246 views | 1,537,870/hr) - 0:13
-* **"This is what happens when you steal Christmas #Grinch"** (62,297,540 views | 2,331,586/hr) - 0:52
-* **"Patrick Jane 3650 IQ 💀 | the Mentalist"** (46,277,939 views | 586,343/hr) - 0:36
-* **"PoV winter 😂"** (43,403,909 views | 1,727,323/hr) - 0:10
-* **"Lee was shocked... | Frisco King"** (23,001,283 views | 925,892/hr) - 0:59
+* ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp"](https://youtu.be/PlgCUgGKKb0) with 136,525,352 views and 2,296,034 views per hour
+* ["This is what happens when you steal Christmas #Grinch #Christmas #Shorts"](https://youtu.be/uqs7iCA2Aho) with 68,112,668 views and 2,021,031 views per hour
+* ["PoV winter 😂"](https://youtu.be/ZUmMU4XMf58) with 49,839,235 views and 1,552,101 views per hour
+* ["Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking"](https://youtu.be/8i94ua2oGpw) with 28,922,557 views and 908,792 views per hour
+* ["My mom made it🥺 #mom #sweater #animation"](https://youtu.be/QgsI7j4iLMs) with 31,729,589 views and 839,395 views per hour
 
-**Commonalities:**
-* **Title Style:** Use of "Aura," "IQ 💀," and "POV." High use of emotive emojis (🐺, 👑, 💀, 😭).
-* **Hook:** Immediate conflict or a "power move" (e.g., the "Wrong Toddler" or "3650 IQ" framing).
-* **Length:** Extremely tight. The most viral are 0:10 to 0:36.
-* **Topic:** "Power/Status" edits (Aura) and "Genius/Outsmarting" moments.
+### Common Patterns
 
----
+These videos have some common patterns:
 
-## 🎬 Clipping Plan for MotionVault
+* They are all short, with most under 1 minute long
+* They have attention-grabbing titles and thumbnails
+* They use relevant hashtags to reach a wider audience
+* They are all related to popular culture, such as movies, games, and anime
 
-Based on current search spikes (Google Trends/Wikipedia) and anime trends (AniList/MAL), here is what Claude should cut:
+### Title Patterns to Copy
 
-### 1. Anime: Black Clover Season 2 (High Priority)
-* **The Moment:** Asta's most visually explosive power-up or a high-speed combat sequence.
-* **The Edit:** "Aura" style. Fast cuts synced to a cinematic beat, ending on a frame of Asta looking dominant.
-* **Hook:** 0-2s: The exact moment the power peaks/eyes glow.
+Some title patterns to copy include:
 
-### 2. Anime: Steel Ball Run (JoJo)
-* **The Moment:** A high-stakes horse race stretch with a strong final beat (a spin attack landing).
-* **The Edit:** Story order. Build the tension of the race, then a hard cut to the impact.
-* **Hook:** A close-up of a character's determined face or the starting gun.
+* Using emojis to make the title more attention-grabbing
+* Including relevant hashtags to reach a wider audience
+* Creating a sense of intrigue or surprise in the title
+* Using keywords related to popular culture, such as movie or game titles
 
-### 3. Movie: King (2026)
-* **The Moment:** The most visually "regal" or intimidating scene (given the 617,898 Wikipedia views).
-* **The Edit:** Cinematic montage. Slow-motion walks or commanding dialogue.
-* **Hook:** A wide shot of the lead character entering a room.
+### Clips to Use
 
-### 4. Movie: Tulsa King (Season 5 Hype)
-* **The Moment:** A "badass" dialogue exchange where the lead outsmarts an opponent.
-* **The Edit:** "IQ" style. Focus on the reaction of the opponent to emphasize the lead's dominance.
-* **Hook:** The lead saying something shocking or dismissive.
+Some clips to use for YouTube Shorts include:
 
----
+* Scenes from popular movies or games
+* Funny or relatable moments from anime or TV shows
+* Clips that showcase impressive gameplay or skills
+* Heartwarming or inspirational moments from movies or TV shows
 
-## ✍️ Title Patterns to Copy
-Copy these structures for the uploads:
+### Tips for Success
 
-* **The "Aura" Frame:** `[Character] Aura is unmatched 🐺👑 #auraedit #[Title]`
-* **The "Genius" Frame:** `[Character] [Number] IQ 💀 | #[Title]` (e.g., *Asta 5000 IQ 💀*)
-* **The "Consequence" Frame:** `This is what happens when you [Action] [Character]... #shorts`
-* **The "POV" Frame:** `POV: You just encountered [Character] 😂`
+To create successful YouTube Shorts, focus on:
+
+* Creating attention-grabbing titles and thumbnails
+* Using relevant hashtags to reach a wider audience
+* Keeping the video short and engaging
+* Using clips that are relevant to popular culture and trending topics.
