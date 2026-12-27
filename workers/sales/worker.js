@@ -476,7 +476,7 @@ async function openAiStyle(url, key, model, system, history, extra = {}) {
 async function groqChat(env, system, history) {
   if (!env.GROQ_API_KEY) throw new Error("no key");
   const errs = [];
-  for (const [model, extra] of [["openai/gpt-oss-120b", { reasoning_effort: "low" }], ["llama-3.3-70b-versatile", {}], ["openai/gpt-oss-20b", { reasoning_effort: "low" }], ["meta-llama/llama-4-scout-17b-16e-instruct", {}], ["qwen/qwen3-32b", { reasoning_effort: "none" }]]) {
+  for (const [model, extra] of [["llama-3.3-70b-versatile", {}], ["llama-3.1-8b-instant", {}], ["mixtral-8x7b-32768", {}], ["gemma2-9b-it", {}]]) {
     try { const t = await openAiStyle("https://api.groq.com/openai/v1/chat/completions", env.GROQ_API_KEY, model, system, history, extra); if (t) return t; }
     catch (e) { errs.push(e.message.slice(0, 60)); if (!/HTTP (429|413|404|5\d\d)/.test(e.message)) throw e; }
   }
@@ -1200,7 +1200,7 @@ async function seePhoto(env, dataUrl, question = "") {
   let groqVision = [];
   if (env.GROQ_API_KEY) try {
     const m = await fetch("https://api.groq.com/openai/v1/models", { headers: { Authorization: `Bearer ${env.GROQ_API_KEY}` }, signal: AbortSignal.timeout(6000) }).then((r) => r.json());
-    groqVision = (m.data || []).map((x) => x.id).filter((i) => /vision|scout|maverick|[-/]vl|gemma-?4|omni|kimi-k2\.?[5-9]/i.test(i) && !/guard|whisper|tts/i.test(i)).slice(0, 3);
+    groqVision = (m.data || []).map((x) => x.id).filter((i) => /vision|[-/]vl|gemma-?4|omni/i.test(i) && !/guard|whisper|tts/i.test(i)).slice(0, 3);
   } catch {}
   const tries = [
     ...groqVision.map((m) => [env.GROQ_API_KEY, "https://api.groq.com/openai/v1/chat/completions", m]),
@@ -1268,7 +1268,7 @@ async function memAdd(env, items) {
     const vecs = await memEmbed(env, items.map((i) => i.text));
     const at = new Date().toISOString();
     await env.MEMVEC.upsert(items.map((it, n) => ({ id: `${it.kind}-${Date.now().toString(36)}-${n}-${Math.random().toString(36).slice(2, 6)}`, values: vecs[n], metadata: { text: String(it.text).slice(0, 900), kind: it.kind, at } })));
-  } catch (e) { await fridayLog(env, "memory", `save failed: ${e.message}`); }
+  } catch (e) { if (!/4006|10,?000 neurons/i.test(e.message)) await fridayLog(env, "memory", `save failed: ${e.message}`); }
 }
 async function memRecall(env, q, k = 6) {
   if (!env.MEMVEC || !env.AI || !q) return [];
@@ -1276,7 +1276,7 @@ async function memRecall(env, q, k = 6) {
     const [v] = await memEmbed(env, [q]);
     const r = await env.MEMVEC.query(v, { topK: k, returnMetadata: "all" });
     return (r.matches || []).filter((m) => m.score > 0.55 && m.metadata?.text).map((m) => `${String(m.metadata.at || "").slice(0, 10)} ${m.metadata.kind}: ${m.metadata.text}`);
-  } catch (e) { await fridayLog(env, "memory", `recall failed: ${e.message}`); return []; }
+  } catch (e) { if (!/4006|10,?000 neurons/i.test(e.message)) await fridayLog(env, "memory", `recall failed: ${e.message}`); return []; }
 }
 
 
