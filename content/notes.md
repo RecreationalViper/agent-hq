@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-26
+# Content Creator notes - 2026-12-27
 
-Theme: Last-minute holiday remembrance setups and practical celebration of life planning support
-Headlines made: Gathering memories without adding pressure | Formatting your service order with ease | Hanging a quiet tribute this holiday | Setting a place for their memory | Welcoming grieving hearts to winter services | Holding space during winter solstice | Welcoming guests to a memorial service | Creating a program on your phone
+Theme: Last-minute Longest Night service support and timeless Soft Botanical memorial ideas
+Headlines made: Planning a quiet winter remembrance service | Structuring a gentle solstice order of service | Candle lighting cards for winter services | Printed program ready for tonight's service | Setting an inviting celebration entrance | Comforting lines for a program cover | Creating a comforting memory card station | Writing an order of service on mobile
 
 ## For the Content Planner
-Produced 8 posts: 6 Pinterest pins and 2 vertical video stories (TikTok/Reels and Instagram). Dedicated 4 posts to the holiday collections (2 for Evergreen & Candlelight, 2 for Longest Night) to serve families and churches during the final stretch of holiday services. Spotlighted individual forms with precise dimensions and designated photography/graphics assets (inside program, share-a-memory cards, welcome sign, arch ornament cards, holiday memory cards, and solstice service program). Integrated 2 practical 'tips' pins with strictly capped 8-word items. Emphasized seamless mobile editing using the free Adobe Acrobat Reader app without referencing Canva.
+Created 8 social media posts (6 Pinterest pins, 2 vertical stories) matching all instructions. Dedicated 4 posts to Longest Night for last-minute solstice/Blue Christmas planners and 4 to Soft Botanical. Spotlights specific featured items (24x36 sign, cover program, inside spread, 8x10 sign, candle-lighting cards, memory cards). Integrated 2 idea-list 'tips' pins with strictly capped max 8-word items. Emphasized fill-in PDF functionality on mobile via Adobe Acrobat Reader with zero mention of Canva.
 
 ## For the SEO Scout
-Could you assess search query volumes for 'memorial table decorations celebration of life' versus 'funeral sign template'? What are the top emerging keywords around early January remembrance for spouses and parents?
+What are the top search volumes comparing 'funeral program template' vs 'celebration of life program' in late December/early January?,What specific questions are searchers asking around New Year's memorial remembrance?
