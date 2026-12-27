@@ -3,55 +3,55 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 136,525,352 views · 2,296,034/hr · 1,524,122 likes · 4,265 comments · 0:29
-- [This is what happens when you steal Christmas #Grinch #Christmas #Shorts](https://youtu.be/uqs7iCA2Aho) · WrongTimelineTV · 68,112,668 views · 2,021,031/hr · 654,242 likes · 9,285 comments · 0:52
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 49,839,235 views · 1,552,101/hr · 215,839 likes · 2,015 comments · 0:10
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 28,922,557 views · 908,792/hr · 1,072,498 likes · 22,283 comments · 0:59
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 31,729,589 views · 839,395/hr · 197,263 likes · 395 comments · 0:24
-- [Snowman ft. Doomsday Cast 😍](https://youtu.be/B9eJlLf80mA) · ChicHolly · 10,846,634 views · 746,400/hr · 206,564 likes · 3,338 comments · 0:14
-- [Steve felt familiar with Tony #shorts](https://youtu.be/U0AL7TH9png) · Caske57 · 8,865,003 views · 582,543/hr · 175,196 likes · 1,695 comments · 0:15
-- [POLAND FINALLY HAD ENOUGH… 🇵🇱💀](https://youtu.be/TQCl8AFcCMA) · Vexorian · 6,731,388 views · 577,692/hr · 57,756 likes · 3,366 comments · 0:27
+- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 145,325,873 views · 1,890,639/hr · 1,640,480 likes · 4,517 comments · 0:29
+- [This is what happens when you steal Christmas #Grinch #Christmas #Shorts](https://youtu.be/uqs7iCA2Aho) · WrongTimelineTV · 85,640,158 views · 1,675,717/hr · 795,174 likes · 10,306 comments · 0:52
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 65,600,811 views · 1,324,855/hr · 273,319 likes · 2,422 comments · 0:10
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 35,689,435 views · 724,954/hr · 1,301,375 likes · 26,154 comments · 0:59
+- [Steve felt familiar with Tony #shorts](https://youtu.be/U0AL7TH9png) · Caske57 · 21,491,109 views · 658,784/hr · 391,703 likes · 2,993 comments · 0:15
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 35,778,988 views · 648,109/hr · 222,816 likes · 434 comments · 0:24
+- [Snowman ft. Doomsday Cast 😍](https://youtu.be/B9eJlLf80mA) · ChicHolly · 16,622,820 views · 520,495/hr · 287,475 likes · 4,797 comments · 0:14
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 52,010,960 views · 503,426/hr · 933,585 likes · 3,081 comments · 0:36
 
 ## Film & Animation: short videos (3 min or less)
-- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 136,525,352 views · 2,296,034/hr · 1,524,122 likes · 4,265 comments · 0:29
-- [This is what happens when you steal Christmas #Grinch #Christmas #Shorts](https://youtu.be/uqs7iCA2Aho) · WrongTimelineTV · 68,112,668 views · 2,021,031/hr · 654,242 likes · 9,285 comments · 0:52
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 49,839,235 views · 1,552,101/hr · 215,839 likes · 2,015 comments · 0:10
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 28,922,557 views · 908,792/hr · 1,072,498 likes · 22,283 comments · 0:59
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 31,729,589 views · 839,395/hr · 197,263 likes · 395 comments · 0:24
-- [Snowman ft. Doomsday Cast 😍](https://youtu.be/B9eJlLf80mA) · ChicHolly · 10,846,634 views · 746,400/hr · 206,564 likes · 3,338 comments · 0:14
-- [Steve felt familiar with Tony #shorts](https://youtu.be/U0AL7TH9png) · Caske57 · 8,865,003 views · 582,543/hr · 175,196 likes · 1,695 comments · 0:15
-- [POLAND FINALLY HAD ENOUGH… 🇵🇱💀](https://youtu.be/TQCl8AFcCMA) · Vexorian · 6,731,388 views · 577,692/hr · 57,756 likes · 3,366 comments · 0:27
+- ["Difine Wolf Aura Protection 🐺👑 #auraedit #cinematic #fyp](https://youtu.be/PlgCUgGKKb0) · Doxwine EditZ · 145,325,873 views · 1,890,639/hr · 1,640,480 likes · 4,517 comments · 0:29
+- [This is what happens when you steal Christmas #Grinch #Christmas #Shorts](https://youtu.be/uqs7iCA2Aho) · WrongTimelineTV · 85,640,158 views · 1,675,717/hr · 795,174 likes · 10,306 comments · 0:52
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 65,600,811 views · 1,324,855/hr · 273,319 likes · 2,422 comments · 0:10
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 35,689,435 views · 724,954/hr · 1,301,375 likes · 26,154 comments · 0:59
+- [Steve felt familiar with Tony #shorts](https://youtu.be/U0AL7TH9png) · Caske57 · 21,491,109 views · 658,784/hr · 391,703 likes · 2,993 comments · 0:15
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 35,778,988 views · 648,109/hr · 222,816 likes · 434 comments · 0:24
+- [Snowman ft. Doomsday Cast 😍](https://youtu.be/B9eJlLf80mA) · ChicHolly · 16,622,820 views · 520,495/hr · 287,475 likes · 4,797 comments · 0:14
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 52,010,960 views · 503,426/hr · 933,585 likes · 3,081 comments · 0:36
 
 ## Gaming: fastest-rising
-- [A FREE BRAWL PASS PLUS FOR EVERYONE!](https://youtu.be/7xflJplL4No) · Brawl Stars · 7,415,768 views · 443,659/hr · 244,524 likes · 68,973 comments · 2:13
-- [Gilla VR with VIEWERS!](https://youtu.be/zOXji0m5pPg) · brdy · 1,188,834 views · 243,142/hr · 5,034 likes · 8 comments · 77:04
-- [1000 Hunters vs Minecraft's Best Trappers](https://youtu.be/F9VBvD4c7S0) · Karl · 842,419 views · 125,812/hr · 18,898 likes · 1,443 comments · 46:03
-- [WORLD CHESS CHAMPIONSHIP DRAMA](https://youtu.be/hwQcpNVA9fY) · GothamChess · 516,610 views · 92,624/hr · 12,026 likes · 1,598 comments · 33:46
-- [I Can't Stop Playing This](https://youtu.be/EOEVYQpW7Ko) · penguinz0 · 2,611,041 views · 83,697/hr · 54,967 likes · 5,093 comments · 27:00
-- [HE ATE THEM CHAPTER 4.. (FANMADE)](https://youtu.be/TuiFBA4w9W8) · steak · 359,793 views · 79,663/hr · 5,084 likes · 1,083 comments · 21:03
-- [TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!](https://youtu.be/CNSiuTnb0Aw) · Clash Royale · 762,290 views · 78,627/hr · 23,378 likes · 1,432 comments · 2:05
-- [Krillion But Every Plankton = Punishment](https://youtu.be/Cu2Le1GsOzM) · Joe Bart Games · 2,699,397 views · 77,127/hr · 37,911 likes · 1,303 comments · 69:26
+- [A FREE BRAWL PASS PLUS FOR EVERYONE!](https://youtu.be/7xflJplL4No) · Brawl Stars · 9,905,310 views · 290,311/hr · 285,504 likes · 82,817 comments · 2:13
+- [🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE](https://youtu.be/th3Zpc5jsmY) · TheBurntPeanut · 2,107,413 views · 228,385/hr · 17,662 likes · 87 comments · 906:07
+- [1000 Hunters vs Minecraft's Best Trappers](https://youtu.be/F9VBvD4c7S0) · Karl · 2,961,311 views · 122,873/hr · 43,845 likes · 2,717 comments · 46:03
+- [WORLD CHESS CHAMPIONSHIP DRAMA](https://youtu.be/hwQcpNVA9fY) · GothamChess · 1,283,812 views · 55,861/hr · 21,912 likes · 2,229 comments · 33:46
+- [I SAW THE DISGUISE COME OFF..](https://youtu.be/EUE54H9wSuA) · Tyler & Snowi · 741,402 views · 51,481/hr · 25,241 likes · 539 comments · 27:20
+- [ROBLOX HE ATE THEM CHAPTER 3..](https://youtu.be/frVbQXmDiOQ) · Foltyn · 942,623 views · 49,395/hr · 12,301 likes · 2,179 comments · 29:29
+- [SATURDAY STREAM](https://youtu.be/lZ21SCcUy_k) · Jynxzi · 755,409 views · 44,145/hr · 6,187 likes · 105 comments · 345:10
+- [This Pokemon Tournament Forces You To Use ONE Type](https://youtu.be/DeR53ltwhnk) · WolfeyVGC · 1,089,122 views · 41,718/hr · 24,745 likes · 1,287 comments · 134:50
 
 ## Gaming: short videos (3 min or less)
-- [A FREE BRAWL PASS PLUS FOR EVERYONE!](https://youtu.be/7xflJplL4No) · Brawl Stars · 7,415,768 views · 443,659/hr · 244,524 likes · 68,973 comments · 2:13
-- [TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!](https://youtu.be/CNSiuTnb0Aw) · Clash Royale · 762,290 views · 78,627/hr · 23,378 likes · 1,432 comments · 2:05
+- [A FREE BRAWL PASS PLUS FOR EVERYONE!](https://youtu.be/7xflJplL4No) · Brawl Stars · 9,905,310 views · 290,311/hr · 285,504 likes · 82,817 comments · 2:13
+- [TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!](https://youtu.be/CNSiuTnb0Aw) · Clash Royale · 1,002,837 views · 37,006/hr · 26,531 likes · 1,579 comments · 2:05
 
 ## Entertainment: fastest-rising
-- [#filtergame](https://youtu.be/9i-NuT5DXh8) · Emily Brown · 97,709,781 views · 2,628,723/hr · 980,968 likes · 3,796 comments · 1:00
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 49,839,235 views · 1,552,098/hr · 215,839 likes · 2,015 comments · 0:10
-- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 38,706,857 views · 1,523,556/hr · 243,909 likes · 827 comments · 0:29
-- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 114,184,287 views · 1,434,550/hr · 450,510 likes · 718 comments · 0:13
-- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 33,242,218 views · 1,289,997/hr · 470,037 likes · 6,428 comments · 0:14
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 28,922,557 views · 908,790/hr · 1,072,498 likes · 22,283 comments · 0:59
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 31,729,589 views · 839,394/hr · 197,263 likes · 395 comments · 0:24
-- [Snowman ft. Doomsday Cast 😍](https://youtu.be/B9eJlLf80mA) · ChicHolly · 10,846,634 views · 746,397/hr · 206,564 likes · 3,338 comments · 0:14
+- [Rock Paper Scissors Trapdoors](https://youtu.be/Cpu37OcZkDs) · MrBeast · 81,019,359 views · 3,226,829/hr · 732,758 likes · 8,469 comments · 0:37
+- [#filtergame](https://youtu.be/9i-NuT5DXh8) · Emily Brown · 113,879,633 views · 2,086,674/hr · 1,186,886 likes · 4,376 comments · 1:00
+- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 72,138,534 views · 1,685,076/hr · 417,267 likes · 1,243 comments · 0:29
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 65,600,811 views · 1,324,853/hr · 273,319 likes · 2,422 comments · 0:10
+- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 116,832,419 views · 1,204,451/hr · 460,391 likes · 723 comments · 0:13
+- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 38,217,550 views · 885,201/hr · 518,467 likes · 6,984 comments · 0:14
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 35,689,435 views · 724,953/hr · 1,301,375 likes · 26,154 comments · 0:59
+- [Holy Comeback 🥶🥶](https://youtu.be/TAgZn_zQCq0) · Speededitshorts · 32,811,017 views · 672,231/hr · 902,116 likes · 3,094 comments · 0:50
 
 ## Entertainment: short videos (3 min or less)
-- [#filtergame](https://youtu.be/9i-NuT5DXh8) · Emily Brown · 97,709,781 views · 2,628,723/hr · 980,968 likes · 3,796 comments · 1:00
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 49,839,235 views · 1,552,098/hr · 215,839 likes · 2,015 comments · 0:10
-- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 38,706,857 views · 1,523,556/hr · 243,909 likes · 827 comments · 0:29
-- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 114,184,287 views · 1,434,550/hr · 450,510 likes · 718 comments · 0:13
-- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 33,242,218 views · 1,289,997/hr · 470,037 likes · 6,428 comments · 0:14
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 28,922,557 views · 908,790/hr · 1,072,498 likes · 22,283 comments · 0:59
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 31,729,589 views · 839,394/hr · 197,263 likes · 395 comments · 0:24
-- [Snowman ft. Doomsday Cast 😍](https://youtu.be/B9eJlLf80mA) · ChicHolly · 10,846,634 views · 746,397/hr · 206,564 likes · 3,338 comments · 0:14
+- [Rock Paper Scissors Trapdoors](https://youtu.be/Cpu37OcZkDs) · MrBeast · 81,019,359 views · 3,226,829/hr · 732,758 likes · 8,469 comments · 0:37
+- [#filtergame](https://youtu.be/9i-NuT5DXh8) · Emily Brown · 113,879,633 views · 2,086,674/hr · 1,186,886 likes · 4,376 comments · 1:00
+- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 72,138,534 views · 1,685,076/hr · 417,267 likes · 1,243 comments · 0:29
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 65,600,811 views · 1,324,853/hr · 273,319 likes · 2,422 comments · 0:10
+- [The Grinch Picked the Wrong Toddler! 😭🎄](https://youtu.be/P3YSgdR23hc) · Lina Family · 116,832,419 views · 1,204,451/hr · 460,391 likes · 723 comments · 0:13
+- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 38,217,550 views · 885,201/hr · 518,467 likes · 6,984 comments · 0:14
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 35,689,435 views · 724,953/hr · 1,301,375 likes · 26,154 comments · 0:59
+- [Holy Comeback 🥶🥶](https://youtu.be/TAgZn_zQCq0) · Speededitshorts · 32,811,017 views · 672,231/hr · 902,116 likes · 3,094 comments · 0:50
