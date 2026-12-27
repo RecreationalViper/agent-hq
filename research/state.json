@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://www.panews.io/articles/01a2b51a-b286-7460-bb0b-deb0db40d35e",
+    "https://gmteight.com/flash/detail/1600748",
+    "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "https://www.anthropic.com/news/model-hardware-standard-arm",
+    "https://fosswire.org/news/fastapi-01690-adds-built-in-mcp-server-support-via-appmcp-an",
+    "https://unicornapi.net/blog/google-doubles-gemini-3-8-and-3-6-flash-api-prices-january-1",
+    "https://futurumgroup.com/insights/fireworks-ai-cuts-agent-inference-costs-75-with-flex-and-spot-ga/",
+    "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+    "https://blog.python.org/2026/12/spe-refresh/",
+    "https://appdevelopermagazine.com/apache-flink-2.4.0-released/",
+    "https://tech-insider.org/typescript-7-1-stable-up-to-54-percent-faster-type-checks-compiler-api/",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "https://eprint.iacr.org/2026/3595",
+    "https://pulsetech.news/article.php?id=5487",
     "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
     "https://www.antgroup.com/en/news-media/press-releases/1798263000000",
     "https://ai.info/news/vercel-ai-gateway-kimi-k3-2-flash",
@@ -474,6 +488,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-26",
-  "lastNotion": "2026-12-26"
+  "lastRun": "2026-12-27",
+  "lastNotion": "2026-12-27"
 }
