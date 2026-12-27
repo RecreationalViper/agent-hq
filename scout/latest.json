@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:40:50.939Z",
+  "generatedAt": "2026-12-27T19:57:13.436Z",
   "date": "2026-12-27",
   "token": true,
   "searches": {
@@ -9,37 +9,64 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 16,
-  "rateRemaining": 4997,
-  "newItems": 1,
+  "apiCalls": 22,
+  "rateRemaining": 9,
+  "newItems": 2,
   "blockedToday": 0,
-  "shortlist": [],
+  "shortlist": [
+    {
+      "name": "feder-cr/Jobs_Applier_AI_Agent",
+      "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+      "description": "AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You read each one and press send.",
+      "stars": 32957,
+      "forks": 4807,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-27T15:01:57Z",
+      "category": "skills",
+      "score": 78,
+      "tier": "adopt",
+      "reasons": [
+        "32,957 stars",
+        "updated this week",
+        "MIT license",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": false,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "watched": [],
   "newborn": [
     {
-      "name": "pedrambuilds/youtube-agent-skill",
-      "url": "https://github.com/pedrambuilds/youtube-agent-skill",
-      "description": "Twelve Claude skills that run your YouTube channel with you: scripts, titles, thumbnails, Shorts, replies, chapters, and a Studio trick that finds where people stop watching.",
-      "stars": 111,
-      "forks": 36,
-      "language": "Python",
+      "name": "Motionsites-AI/cinematic-scroll",
+      "url": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "description": "Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, with ten scroll designs and their build prompts. By MotionSites.",
+      "stars": 379,
+      "forks": 46,
+      "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-15T03:38:22Z",
+      "pushedAt": "2026-12-25T05:06:46Z",
       "category": "skills",
-      "score": 61,
+      "score": 84,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "111 stars",
-        "updated this month",
+        "379 stars",
+        "updated this week",
         "MIT license",
-        "new repo, 13 days old",
-        "early traction"
+        "new repo, 3 days old",
+        "early traction",
+        "contains SKILL.md skill files"
       ],
       "flags": [
         "newborn"
       ],
-      "skillFiles": null,
+      "skillFiles": true,
       "source": "search",
       "newborn": true,
       "skillPath": null,
@@ -47,7 +74,33 @@
     }
   ],
   "byCategory": {
-    "skills": [],
+    "skills": [
+      {
+        "name": "feder-cr/Jobs_Applier_AI_Agent",
+        "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+        "description": "AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You read each one and press send.",
+        "stars": 32957,
+        "forks": 4807,
+        "language": "TypeScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-27T15:01:57Z",
+        "category": "skills",
+        "score": 78,
+        "tier": "adopt",
+        "reasons": [
+          "32,957 stars",
+          "updated this week",
+          "MIT license",
+          "well established"
+        ],
+        "flags": [],
+        "skillFiles": false,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []

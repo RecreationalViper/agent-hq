@@ -1,19 +1,22 @@
 # GitHub Radar — 2026-12-27
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 16 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 22 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+- **[feder-cr/Jobs_Applier_AI_Agent](https://github.com/feder-cr/Jobs_Applier_AI_Agent)** 🟢 ADOPT · score 78/100 · ⭐ 32,957 · MIT · updated 0d ago
+  - AIHawk: AI job application bot. Finds jobs that match your resume and fills in the applications. You read each one and press send.
+  - Why: 32,957 stars; updated this week; MIT license; well established
 
 ## Just launched — new repos (1)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[pedrambuilds/youtube-agent-skill](https://github.com/pedrambuilds/youtube-agent-skill)** 🟡 WATCH · score 61/100 · ⭐ 111 · MIT · updated 12d ago
-  - Twelve Claude skills that run your YouTube channel with you: scripts, titles, thumbnails, Shorts, replies, chapters, and a Studio trick that finds …
-  - Why: filed under skills; 111 stars; updated this month; MIT license; new repo, 13 days old; early traction
+- **[Motionsites-AI/cinematic-scroll](https://github.com/Motionsites-AI/cinematic-scroll)** 🟡 WATCH · score 84/100 · ⭐ 379 · MIT · updated 3d ago
+  - Cinematic Scroll Websites: make your AI agent build cinematic websites that play as you scroll. A free skill for Claude Code, Codex and Cursor, wit…
+  - Why: filed under skills; 379 stars; updated this week; MIT license; new repo, 3 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 
