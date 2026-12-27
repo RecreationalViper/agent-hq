@@ -1,11 +1,11 @@
 # Repo Manager — weekly digest
 
-_2026-12-20 21:30 UTC_
+_2026-12-27 05:34 UTC_
 
 ## The week in the repo
-- Runs diagnosed: **41** · merged pull requests: **0**
-- Briefs filed for employees: **10** · hires proposed: **5**
-- AI calls this month: **41** / 200
+- Runs diagnosed: **53** · merged pull requests: **0**
+- Briefs filed for employees: **12** · hires proposed: **5**
+- AI calls this month: **53** / 200
 
 ## The org
 - **Mechanic** (`mechanic`) — Investigate code-bug, network and flaky failures; create the smallest clear repair and a draft PR. _(on-failure)_
@@ -15,11 +15,12 @@ _2026-12-20 21:30 UTC_
 - **Quartermaster** (`quartermaster`) — Review the org chart, stale employee tasks, stale PRs, repeated incidents and weekly metrics; suggest what to hire next. _(weekly:sun)_
 
 ## Open briefs
-- [#52](https://github.com/RecreationalViper/agent-hq/issues/52) [mechanic] Web Developer failed (code-bug) — 13d old
-- [#45](https://github.com/RecreationalViper/agent-hq/issues/45) [mechanic] Deep Researcher failed (code-bug) — 15d old
-- [#44](https://github.com/RecreationalViper/agent-hq/issues/44) [mechanic] Competitor Scout silent since 2026-11-24 (HQ Audit signal) — 15d old
+- [#52](https://github.com/RecreationalViper/agent-hq/issues/52) [mechanic] Web Developer failed (code-bug) — 20d old
+- [#45](https://github.com/RecreationalViper/agent-hq/issues/45) [mechanic] Deep Researcher failed (code-bug) — 22d old
+- [#44](https://github.com/RecreationalViper/agent-hq/issues/44) [mechanic] Competitor Scout silent since 2026-11-24 (HQ Audit signal) — 22d old
 
 ## Waiting on you
+- #66 Fix junk reports and skipped weekly/monthly agents — no "manager:merge" label
 - #63 Hire: Network Specialist — draft — a draft is never merged by a robot
 - #60 Hire: Code Bug Specialist — draft — a draft is never merged by a robot
 - #58 Hire: Missing Secret Specialist — draft — a draft is never merged by a robot
