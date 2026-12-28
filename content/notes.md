@@ -1,10 +1,13 @@
-# Content Creator notes - 2026-12-27
+# Content Creator notes - 2026-12-28
 
-Theme: Last-minute Longest Night service support and timeless Soft Botanical memorial ideas
-Headlines made: Planning a quiet winter remembrance service | Structuring a gentle solstice order of service | Candle lighting cards for winter services | Printed program ready for tonight's service | Setting an inviting celebration entrance | Comforting lines for a program cover | Creating a comforting memory card station | Writing an order of service on mobile
+Theme: Last-minute Longest Night solstice services and practical Soft Botanical support
+Headlines made: Ideas for a quiet candle lighting | What to include in winter programs | Setting a quiet memory table tonight | Ready for your service tomorrow | How friends can ease service planning | Preserving shared stories after services | Welcoming guests with gentle clarity | Thoughtful choices for a memorial program
 
 ## For the Content Planner
-Created 8 social media posts (6 Pinterest pins, 2 vertical stories) matching all instructions. Dedicated 4 posts to Longest Night for last-minute solstice/Blue Christmas planners and 4 to Soft Botanical. Spotlights specific featured items (24x36 sign, cover program, inside spread, 8x10 sign, candle-lighting cards, memory cards). Integrated 2 idea-list 'tips' pins with strictly capped max 8-word items. Emphasized fill-in PDF functionality on mobile via Adobe Acrobat Reader with zero mention of Canva.
+- Created 8 posts: 6 Pinterest pins and 2 vertical video stories, balancing 4 posts for Longest Night (final stretch before Dec 31) and 4 for Soft Botanical.
+- Utilized the Content Planner's angle on last-minute speed/phone editing and Blue Christmas support, highlighting filling in PDFs via free Adobe Acrobat Reader without mentioning Canva.
+- Dedicated 2 pins to the 'tips' layout with actionable, short idea lists, and spotlighted specific pieces (candle cards, program spread, table sign, memory card, welcome sign, cover).
+- Incorporated high-intent SEO queries from fresh autocomplete data (e.g. 'blue christmas service ideas', 'share a memory card template', 'funeral program order of service examples').
 
 ## For the SEO Scout
-What are the top search volumes comparing 'funeral program template' vs 'celebration of life program' in late December/early January?,What specific questions are searchers asking around New Year's memorial remembrance?
+What are top search trends for 'New Year's memorial' or 'remembrance cards' in early January?,Which long-tail questions around 'celebration of life program template' convert best for print-at-home buyers?
