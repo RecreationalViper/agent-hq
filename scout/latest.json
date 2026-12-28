@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T11:56:20.760Z",
+  "generatedAt": "2026-12-28T22:51:41.257Z",
   "date": "2026-12-28",
   "token": true,
   "searches": {
@@ -9,105 +9,143 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 21,
-  "rateRemaining": 9,
-  "newItems": 4,
+  "apiCalls": 24,
+  "rateRemaining": 10,
+  "newItems": 3,
   "blockedToday": 0,
-  "shortlist": [],
-  "watched": [],
-  "newborn": [
+  "shortlist": [
     {
-      "name": "imagine-art/CreativeWorkshop-for-Agents",
-      "url": "https://github.com/imagine-art/CreativeWorkshop-for-Agents",
-      "description": "Creative tools for Claude and AI agents: a free, offline MCP server for image and video editing, background removal, audio, PDF, SVG, 3D and fonts.",
-      "stars": 132,
-      "forks": 53,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-28T11:53:56Z",
-      "category": "skills",
-      "score": 79,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "132 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "new repo, 10 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "8toy/antigravity-skills",
-      "url": "https://github.com/8toy/antigravity-skills",
-      "description": "Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.",
-      "stars": 110,
-      "forks": 47,
-      "language": "Rust",
+      "name": "brycewang-stanford/Awesome-Journal-Skills",
+      "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+      "description": "Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submission, referee responses. ｜ 740 本期刊与会议的投稿 Skill：选题、识别、写作、投稿到回复审稿，输入刊名即可找到安装命令。",
+      "stars": 1647,
+      "forks": 203,
+      "language": "Stata",
       "license": "MIT",
-      "pushedAt": "2026-12-26T05:38:22Z",
+      "pushedAt": "2026-12-28T19:10:17Z",
       "category": "skills",
-      "score": 71,
+      "score": 64,
       "tier": "watch",
       "reasons": [
-        "filed under skills",
-        "110 stars",
+        "1,647 stars",
         "updated this week",
-        "MIT license",
-        "new repo, 3 days old",
-        "early traction"
+        "MIT license"
       ],
-      "flags": [
-        "newborn"
-      ],
+      "flags": [],
       "skillFiles": null,
       "source": "search",
-      "newborn": true,
+      "newborn": false,
       "skillPath": null,
       "commitUrl": null
     },
     {
-      "name": "khang99kl/claude-skills-zh",
-      "url": "https://github.com/khang99kl/claude-skills-zh",
-      "description": "中文 Claude Code / Codex / Cursor skills 合集",
-      "stars": 335,
-      "forks": 13,
+      "name": "agentscope-ai/ReMe",
+      "url": "https://github.com/agentscope-ai/ReMe",
+      "description": "ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",
+      "stars": 3969,
+      "forks": 385,
       "language": "Python",
-      "license": null,
-      "pushedAt": "2026-12-28T00:18:23Z",
-      "category": "skills",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-28T11:53:51Z",
+      "category": "enhancement",
       "score": 60,
       "tier": "watch",
       "reasons": [
-        "filed under skills",
-        "335 stars",
+        "3,969 stars",
         "updated this week",
-        "new repo, 8 days old",
-        "early traction"
+        "Apache-2.0 license"
       ],
-      "flags": [
-        "no-license",
-        "newborn"
-      ],
+      "flags": [],
       "skillFiles": null,
       "source": "search",
-      "newborn": true,
+      "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
+  "watched": [
+    {
+      "name": "google/adk-recipes",
+      "url": "https://github.com/google/adk-recipes",
+      "description": "A collection of agent recipes, reference patterns, and vertical plugins built with Agent Development Kit (ADK)",
+      "stars": 10848,
+      "forks": 3013,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-28T22:48:08Z",
+      "category": "skills",
+      "score": 90,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: core/go/computer-use/skills/computer-use/SKILL.md",
+        "10,848 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established"
+      ],
+      "flags": [],
+      "skillFiles": null,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "core/go/computer-use/skills/computer-use/SKILL.md",
+      "commitUrl": "https://github.com/google/adk-recipes/commits/f950adc284d6e7e83fd3ceb34ec87c2de80d9e7f"
+    }
+  ],
+  "newborn": [],
   "byCategory": {
-    "skills": [],
-    "enhancement": [],
+    "skills": [
+      {
+        "name": "brycewang-stanford/Awesome-Journal-Skills",
+        "url": "https://github.com/brycewang-stanford/Awesome-Journal-Skills",
+        "description": "Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submission, referee responses. ｜ 740 本期刊与会议的投稿 Skill：选题、识别、写作、投稿到回复审稿，输入刊名即可找到安装命令。",
+        "stars": 1647,
+        "forks": 203,
+        "language": "Stata",
+        "license": "MIT",
+        "pushedAt": "2026-12-28T19:10:17Z",
+        "category": "skills",
+        "score": 64,
+        "tier": "watch",
+        "reasons": [
+          "1,647 stars",
+          "updated this week",
+          "MIT license"
+        ],
+        "flags": [],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
+    "enhancement": [
+      {
+        "name": "agentscope-ai/ReMe",
+        "url": "https://github.com/agentscope-ai/ReMe",
+        "description": "ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.",
+        "stars": 3969,
+        "forks": 385,
+        "language": "Python",
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-28T11:53:51Z",
+        "category": "enhancement",
+        "score": 60,
+        "tier": "watch",
+        "reasons": [
+          "3,969 stars",
+          "updated this week",
+          "Apache-2.0 license"
+        ],
+        "flags": [],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ],
     "free-tokens": [],
     "efficiency": []
   },
@@ -158,6 +196,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 1
   }
 }
