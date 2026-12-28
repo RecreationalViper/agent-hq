@@ -1,6 +1,6 @@
 # Repo Manager
 
-_2026-12-28 02:22 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-28 10:21 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
@@ -11,9 +11,9 @@ None since the last check.
 - **#66** Fix junk reports and skipped weekly/monthly agents — no "manager:merge" label
 - **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **9 days old**
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **15 days old**
-- **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **16 days old**
+- **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **17 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **18 days old**
-- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **20 days old**
+- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **21 days old**
 
 ## The org
 
