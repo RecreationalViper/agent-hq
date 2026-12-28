@@ -1,5 +1,18 @@
 {
   "covered": [
+    "https://gmt8press.com/flash/detail/1554861",
+    "https://technode.com/2026/12/28/ant-group-open-sources-ling-3-3-flash-with-million-token-context-window/",
+    "https://www.vsnews.ai/news/ai/103343?lang=en",
+    "https://www.limbo.news/news/ingested-1apzcyx",
+    "https://theinference.org/article/google-raises-gemma-4-31b-list-prices-by-150-and-201",
+    "https://theinference.org/article/deepseek-lifted-both-flash-models-openrouter-list-prices-650-and-145-in-one-weekend",
+    "https://dev.to/paullovelace/perplexity-makes-deepseek-flash-and-amazon-ergo-free-until-january-31-orchestrator-tokens-cost-1ic4",
+    "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+    "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+    "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "https://twitter.com/addyosmani/status/2137276318526148657",
+    "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "https://www.panews.io/articles/01a2b51a-b286-7460-bb0b-deb0db40d35e",
     "https://gmteight.com/flash/detail/1600748",
     "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -488,6 +501,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-27",
-  "lastNotion": "2026-12-27"
+  "lastRun": "2026-12-28",
+  "lastNotion": "2026-12-28"
 }
