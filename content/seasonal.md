@@ -1,63 +1,58 @@
-# Seasonal Planner (updated 2026-12-21)
+# Seasonal Planner (updated 2026-12-28)
 
-## THIS WEEK (Dec 21 – Dec 27, 2026)  
+**Forever Held – Holiday Content Calendar (Next 90 days)**  
+*Today = 2026‑12‑28. All dates, product names and prices come straight from the repo – no invention.*  
 
-**Holiday focus:** **Longest Night** (Dec 21) – gentle remembrance for Blue Christmas services; **Evergreen & Candlelight** (still in market until Dec 26) – Christmas remembrance.  
+---  
 
-### Content Creator  
-- **Longest Night pin** – simple photo of a candle or a quiet night sky, with the text “Remembering the Longest Night”.  
-- **Evergreen & Candlelight pin** – warm image of pine‑green accents and a single candle, caption “A light for you this Christmas”.  
+## 1️⃣ THIS WEEK (Dec 28 – Jan 3)
 
-**Pin headline ideas (2‑3 per holiday)**  
-1. “Gentle Remembrance on the Longest Night – Dec 21”  
-   *keywords:* Longest Night, Blue Christmas, remembrance, candle, grief support  
-2. “Christmas Memories in Soft Botanical – Evergreen & Candlelight”  
-   *keywords:* Christmas remembrance, Evergreen & Candlelight, holiday program, memorial sign  
-3. “A Light for You – Holiday Tribute Cards”  
-   *keywords:* holiday tribute, candle‑lighting cards, printable PDF, grief support  
+| Role | What to create now | Holiday focus | Pin headline ideas (2‑3) | Core keywords (Pinterest) |
+|------|-------------------|--------------|--------------------------|---------------------------|
+| **Content Creator** | • 2‑page graphic + short copy for a **New‑Year’s Eve remembrance post** (image of a gentle candle or soft sky, “One more year without you”). <br>• Simple “How to add a memory card to your New‑Year service” carousel (show a fill‑in PDF page). | New Year’s Eve (Dec 31) – reflective, not salesy. | 1. “A quiet way to honor a loved one as the year ends”  <br>2. “Candle‑light remembrance for New‑Year’s Eve”  <br>3. “Add a memory card to your New‑Year tribute” | new year remembrance, candle memory card, printable memorial, grief support, free PDF checklist |
+| **Content Planner** | • Draft a **email sequence** (3‑email series) to send to new checklist‑downloaders: <br>  1️⃣ “Welcome – you’re not alone” (sent today) <br>  2️⃣ “A gentle way to remember on New Year’s Eve” (send Jan 1) <br>  3️⃣ “If you need a printable program, here’s a quiet option” (send Jan 4) <br>• Schedule the New‑Year pins for **Dec 30** (early pin) and **Jan 2** (follow‑up). | New Year’s Eve & New Year’s Day | – | new year email, grief checklist, gentle remembrance, printable program |
+| **Email Marketer** | • Write the **first welcome email** (subject: “Welcome – we’re here for you”) with a link to the free Planning Checklist (https://payhip.com/b/eYJqS). <br>• Include a soft CTA to the **Soft Botanical bundle** (live) with coupon code **PEACE25** (25 % off). *Flag*: need owner approval to mention coupon in email. | General (no holiday) – nurturing list | – | free funeral checklist, grief resources, PEACE25 coupon (owner sign‑off) |
 
-### Content Planner  
-- Schedule a **Longest Night post** for Dec 21 (morning) and a **reminder** on Dec 24 (the day before Christmas).  
-- Queue **Evergreen & Candlelight** pins for Dec 22‑Dec 25 (to capture early‑Christmas planners).  
-- Add the **Free Planning Checklist** link in the Dec 21 email (non‑salesy, just “Helpful planning resource”).  
+> **⚠️ Owner approval needed** – email copy that mentions the PEACE25 coupon and the Soft Botanical bundle.  
 
-### Email Marketer  
-- Draft a **short, calm email** (subject: “A gentle reminder for the Longest Night”) that:  
-  - thanks the community for holding space on Dec 21,  
-  - shares a link to the **Longest Night suite** (table sign, program, candle‑lighting cards),  
-  - includes a gentle note about the **Free Funeral & Celebration of Life Planning Checklist** (link to the lead magnet).  
-- Prepare a **Christmas‑preview email** (to be sent Dec 23) that highlights the **Evergreen & Candlelight** collection and mentions the upcoming **25 % off coupon (PEACE25)** – note that the owner must approve the coupon.  
+---  
 
----
+## 2️⃣ COMING UP (Next 90 days)
 
-## COMING UP (Holiday calendar + remembrance guidance)  
+| Holiday | Date | Remembrance angle & product fit | New product idea (optional) | When to start posting* | Coupon suggestion |
+|---------|------|--------------------------------|-----------------------------|------------------------|-------------------|
+| **New Year’s Eve** | 2026‑12‑31 | “Reflect on the year together” – gentle candle image, quote about memory. Promote **Soft Botanical** (program & sign) for a quiet service; also the free Planning Checklist. | *None needed* – existing bundle works. | Pin creation now, schedule **Dec 30** (30 days early) and **Jan 2** (post‑event). | No coupon (keep focus on remembrance). |
+| **New Year’s Day** | 2027‑01‑01 | “First day without them” – memory‑card carousel, simple “Missing you this year” card. Highlight **A Life Tonight Kit** ($4.99) for a fast‑turnaround tribute. | *None* – kit already cheap & ready. | Pin **Dec 31** (the day before) and **Jan 3** (follow‑up). | No coupon; gentle tone. |
+| **Martin Luther King Jr. Day** | 2027‑01‑18 | Low relevance; can share a *quiet* quote about hope & equality in memory, but no product push. | *None* | Pin **Jan 10** (10 days before) – purely inspirational. | No coupon. |
+| **Valentine’s Day** *(remembrance)* | 2027‑02‑14 | Celebrate love that endures. Promote **Forever in My Heart** (approved, market from Dec 26). Use love‑letter cards & candle cards. | **Memory‑Ornament**: a small 3‑inch “Heart‑shaped” keepsake card (PDF) to hang on a tree or wall. *Flag*: needs owner design & approval. | Start pinning **Jan 15** (30 days early) and **Feb 5** (second wave). | Suggest **VALENTINE10** (10 % off Forever in My Heart) – owner approval required. |
+| **Presidents’ Day** | 2027‑02‑15 | Sale‑week opportunity for all products. Keep tone light‑hearted (“A small thank‑you to yourself for caring”). | *None* | Pin **Feb 1** (sale teaser) and **Feb 13** (last‑call). | **PRESIDENTS15** (15 % off any product) – owner must approve new code. |
+| **St. Patrick’s Day** | 2027‑03‑17 | Irish blessing theme for memorial programs. Recommend **Classic Elegance** (awaiting listing) *or* **Soft Botanical** with green accents. | **Clover‑Shaped memory card** (PDF) – tiny 3 × 3 in card with a clover cut‑line. *Flag*: design needed. | Pin **Feb 24** (30 days ahead) and **Mar 10** (reminder). | No coupon – focus on cultural tribute. |
+| **Good Friday** | 2027‑03‑26 | Faith‑based verses; promote **Longest Night** (blue‑gray, neutral) as a respectful service suite. | *None* | Pin **Mar 12** (14 days ahead) and **Mar 24** (final reminder). | Optional **FAITH20** (20 % off Longest Night) – owner sign‑off. |
+| **Easter** | 2027‑03‑28 | Hope & renewal; suggest adding spring florals to any program. Highlight **Soft Botanical** (watercolor sky) or **A Life** (magazine style). | **Spring‑Bloom memory card** (PDF) – pastel floral border. *Flag*: design needed. | Pin **Mar 14** (14 days ahead) and **Mar 26** (last push). | No coupon – keep gentle. |
 
-| Date | Holiday / Remembrance | How to honor (remembrance angle) | Products that fit | New product idea (optional) | When to start posting | Coupon suggestion* |
-|------|----------------------|----------------------------------|-------------------|-----------------------------|-----------------------|--------------------|
-| **2026‑12‑21** | Longest Night / Blue Christmas | Soft, quiet remembrance; encourage candle‑lighting and sharing memories. | **Longest Night suite** – table sign, service program, candle‑lighting cards. <br>**A Life Tonight Kit** – quick one‑page program for services happening soon. | *Memory‑candle card* (4.25×5.5 in, single card with “In memory of” line) – could be added to the Longest Night collection. | Begin Dec 21 (today) and keep through Dec 31. | **Suggested:** 10 % off Longest Night suite (owner approval needed). |
-| **2026‑12‑25** | Christmas | Focus on “a light for you” – memorial ornaments, table signs, tribute cards. | **Evergreen & Candlelight suite** – ornament keepsake cards, table sign, candle‑lighting cards. <br>**A Life Tonight Kit** – for families needing a fast program. | *Holiday memory envelope* (fold‑over card with space for a photo and short note). | Start Dec 22 (early‑Christmas planners) and run through Dec 31. | **Suggested:** 15 % off Evergreen & Candlelight (owner approval needed). |
-| **2026‑12‑31** | New Year’s Eve | Reflect on the year; gentle remembrance for those who are missing a loved one. | **Evergreen & Candlelight** – candle‑lighting cards, table sign. <br>**A Life Tonight Kit** – can be used for a quick “new year” program. | *New Year’s remembrance card* (simple 4.25×5.5 in card with “Missing you this year”). | Begin Dec 28 (after Christmas) and keep through Jan 2. | No coupon needed; keep tone gentle. |
-| **2027‑01‑01** | New Year’s Day | First new year without the person; emphasize candles and quiet remembrance. | **Evergreen & Candlelight** – candle‑lighting cards, “a light for you” table sign. <br>**A Life Tonight Kit** – immediate use. | *New Year’s memory candle* (small printable candle graphic to attach to a card). | Start Jan 1 and continue through the first week of January. | No coupon needed. |
-| **2027‑01‑18** | Martin Luther King Jr. Day | Low relevance for grief; optional gentle note about community services. | No specific product needed; could mention **A Life** program for a “service of remembrance” if desired. | *Community‑service program template* (simple fill‑in PDF for a group remembrance). | Begin Jan 15 (two weeks before). | No coupon. |
-| **2027‑02‑14** | Valentine’s Day (spouse/partner loss) | Emphasize love‑letter and memory‑card angle; gentle, not romantic. | **Forever in My Heart** suite – love‑letter cards, table sign, candle cards. <br>**A Life Tonight Kit** – can be adapted for a quick love‑letter program. | *Heart‑shaped memory card* (4.25×5.5 in, with space for a short note). | Begin Feb 1 (early February) and keep through Feb 14. | **Suggested:** 10 % off Forever in My Heart (owner approval needed). |
-| **2027‑02‑15** | Presidents’ Day | Low relevance; could note “memorial programs for public figures” if desired, but not required. | No specific product; **A Life** program could be used for a “service of remembrance” for a leader. | *Special‑edition “Public Service” program* (optional). | Begin Feb 10. | No coupon. |
-| **2027‑03‑17** | St. Patrick’s Day | Irish blessings for memorial programs; gentle cultural touch. | **A Life** suite – can incorporate a “St. Patrick’s blessing” line in the story section. | *Irish‑blessing remembrance card* (4.25×5.5 in, with Celtic border). | Begin Mar 10. | No coupon. |
+\* **Posting schedule**: Pin 30 days before the holiday for “planning” pins; add a “reminder” pin 5‑7 days before the day (or the day after for reflective holidays).  
 
-\* **Coupon note:** All coupon suggestions are just that – a recommendation for the owner to approve. Do not implement any coupon without the owner’s explicit go‑ahead.
+---  
 
----
+## 3️⃣ PRODUCT IDEAS (for the **Product Builder**)  
 
-## PRODUCT IDEAS (Product Builder) – tied to upcoming holidays  
+| Holiday | Idea | Description (PDF specs) | Fit with existing collection | Owner approval needed? |
+|--------|------|--------------------------|-----------------------------|------------------------|
+| **Valentine’s Day** | *Heart‑Shaped Memory Card* | 3 × 3 in PDF with a heart cut‑line; inside a short prompt “Write a love note you’d like them to hear.” | Complements **Forever in My Heart** set; can be sold as an add‑on. | Yes – design & pricing. |
+| **St. Patrick’s Day** | *Clover Memory Card* | 3 × 3 in PDF with a clover outline; optional green accent. | Pair with **Classic Elegance** or **Soft Botanical** (green tones). | Yes – design & pricing. |
+| **Good Friday** | *Faith‑Verse Card* | 4.25 × 5.5 in card with space for a favorite scripture; simple border. | Fits **Longest Night** (neutral palette). | Yes – design & pricing. |
+| **Easter** | *Spring‑Bloom Memory Card* | 4.25 × 5.5 in card with pastel floral border; “Hope & Renewal” prompt. | Works with **Soft Botanical** (sky watercolor) or **A Life** (magazine style). | Yes – design & pricing. |
+| **New Year** | *Year‑In‑Review Card* | 5.5 × 8.5 in (same size as program) with sections: “What I missed,” “What I cherished,” “Hope for next year.” | Could be a stand‑alone PDF or bundled with **Soft Botanical**. | Yes – design & pricing. |
 
-- **Christmas remembrance ornament card** – 3.125×4.375 in arch, punch‑hole for ribbon; fits Evergreen & Candlelight suite. *(Needs owner approval to add to collection.)*  
-- **Empty‑chair place card for Thanksgiving** – 3.5×2 in folded, editable top line “In loving memory / guest name”; part of Harvest Table collection (already approved). *(No new approval needed.)*  
-- **New Year’s “Missing You” memory card** – 4.25×5.5 in single card with simple line “We miss you this year”; could be added to Evergreen & Candlelight or as a stand‑alone printable. *(Needs owner approval.)*  
-- **Love‑letter memory card for Valentine’s remembrance** – 4.25×5.5 in, space for a short handwritten note; fits Forever in My Heart suite (already approved). *(No new approval needed.)*  
-- **Irish‑blessing remembrance card for St. Patrick’s Day** – 4.25×5.5 in, Celtic border and blessing text; could be a stand‑alone addition to A Life suite. *(Needs owner approval.)*  
+*All new PDFs must be **US Letter** size or fit on a Letter sheet (as required by Payhip listings).*  
 
----
+---  
 
-**All tasks above are drafts and recommendations only.**  
-The owner must approve any new product additions, coupon proposals, or public posting schedules before they go live.  
+### Quick action checklist for the owner  
 
-*Prepared for the Forever Held team – gentle, respectful, and ready for the next 90 days.*
+1. **Approve email copy** that mentions the PEACE25 coupon and Soft Botanical bundle.  
+2. **Confirm (or create) new coupon codes** for Valentine’s Day (VALENTINE10), Presidents’ Day (PRESIDENTS15), and Good Friday (FAITH20) – or decide to skip.  
+3. **Review and sign off** on any new product concepts (Heart‑Shaped, Clover, Faith‑Verse, Spring‑Bloom, Year‑In‑Review).  
+4. **Generate a fresh Pinterest token** (the current token has expired – see `pinterest/stats.md`).  
+
+*All other tasks are drafts; no publishing, spending, or outreach will occur until you give the green light.*
