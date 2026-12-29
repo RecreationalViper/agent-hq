@@ -1,5 +1,17 @@
 {
   "covered": [
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "https://github.com/simeronAI/marlin",
+    "https://www.tao.media/ant-group-releases-ling-3-3-flash-with-mit-licensed-weights-and-a-1m-token-context/",
+    "https://www.xix.ai/ainews/alibaba-unveils-open-source-qwen35-small-model-series-with-multimodal-agent-for-edge-devices.html",
+    "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+    "https://thenewstack.io/opencode-code-mode-api/",
+    "https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m",
+    "https://arxiv.org/abs/2612.45357v1",
+    "https://arxiv.org/abs/2612.45306v1",
+    "https://arxiv.org/abs/2612.45280v1",
     "https://gmt8press.com/flash/detail/1554861",
     "https://technode.com/2026/12/28/ant-group-open-sources-ling-3-3-flash-with-million-token-context-window/",
     "https://www.vsnews.ai/news/ai/103343?lang=en",
@@ -501,6 +513,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-28",
-  "lastNotion": "2026-12-28"
+  "lastRun": "2026-12-29",
+  "lastNotion": "2026-12-29"
 }

@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-29-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2026-12-29"
+  },
+  {
     "file": "2026-12-29-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-09-studio-director.md",
     "agent": "studio-director",
     "name": "Director",
-    "date": "2026-12-09"
-  },
-  {
-    "file": "2026-12-09-youtube-watcher.md",
-    "agent": "youtube-watcher",
-    "name": "YouTube Shorts Watcher",
     "date": "2026-12-09"
   }
 ]
