@@ -1,16 +1,24 @@
 # Repo Manager
 
-_2026-12-29 12:24 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-29 20:27 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-None since the last check.
+### Gmail Junk Sweeper + Customer Care
+
+**What broke:** Google sign-in failed: invalid_grant – the refresh token is wrong, expired or revoked
+
+**Fix:** Generate a new OAuth refresh token (testing-mode tokens last 7 days) in the Google OAuth Playground and update the repository secret used for Gmail authentication
+
+_category `missing-secret` · confidence `high` · you: Create a new refresh token in the OAuth Playground and replace the existing secret in the repo's Settings → Secrets_
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/52583639358)
 
 ## Waiting on you
 
 - **#66** Fix junk reports and skipped weekly/monthly agents — no "manager:merge" label
 - **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **10 days old**
-- **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **16 days old**
+- **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **17 days old**
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **18 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **20 days old**
 - **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **22 days old**
