@@ -1,20 +1,10 @@
-# GitHub Radar — 2026-12-28
+# GitHub Radar — 2026-12-29
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 24 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 17 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (0)
 
-- **[brycewang-stanford/Awesome-Journal-Skills](https://github.com/brycewang-stanford/Awesome-Journal-Skills)** 🟡 WATCH · score 64/100 · ⭐ 1,647 · MIT · updated 0d ago
-  - Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, i…
-  - Why: 1,647 stars; updated this week; MIT license
-- **[agentscope-ai/ReMe](https://github.com/agentscope-ai/ReMe)** 🟡 WATCH · score 60/100 · ⭐ 3,969 · Apache-2.0 · updated 0d ago
-  - ReMe: Memory Management Kit for Agents - Remember Me, Refine Me.
-  - Why: 3,969 stars; updated this week; Apache-2.0 license
-
-## New inside repos you watch (1)
-
-- **[google/adk-recipes](https://github.com/google/adk-recipes)** 🟢 ADOPT · ⭐ 10,848 · Apache-2.0
-  - Added: [core/go/computer-use/skills/computer-use/SKILL.md](https://github.com/google/adk-recipes/blob/HEAD/core/go/computer-use/skills/computer-use/SKILL.md)
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
 ## Agent skills you could install (0)
 
