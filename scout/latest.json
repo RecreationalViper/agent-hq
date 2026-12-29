@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T07:26:43.377Z",
+  "generatedAt": "2026-12-29T17:26:55.611Z",
   "date": "2026-12-29",
   "token": true,
   "searches": {
@@ -9,18 +9,163 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 17,
-  "rateRemaining": 4997,
-  "newItems": 0,
+  "apiCalls": 22,
+  "rateRemaining": 9,
+  "newItems": 4,
   "blockedToday": 0,
-  "shortlist": [],
+  "shortlist": [
+    {
+      "name": "GetBusbar/busbar",
+      "url": "https://github.com/GetBusbar/busbar",
+      "description": "The self-hosted execution boundary for AI systems. Govern models (6 native LLM protocols, 36 pairs), MCP tools, A2A agents, and realtime streams in one fast Rust binary.",
+      "stars": 751,
+      "forks": 38,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-29T16:03:08Z",
+      "category": "efficiency",
+      "score": 60,
+      "tier": "watch",
+      "reasons": [
+        "751 stars",
+        "updated this week",
+        "Apache-2.0 license",
+        "directly cuts AI spend"
+      ],
+      "flags": [
+        "self-host-required"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "watched": [],
-  "newborn": [],
+  "newborn": [
+    {
+      "name": "paipiange2/ai-minigame-publisher",
+      "url": "https://github.com/paipiange2/ai-minigame-publisher",
+      "description": "One-click multi-platform AI mini-game publisher Agent Skill covering 13 platforms (Douyin, Bilibili Toy, TapTap, Xiaohongshu, YouTube Playables, Roblox, etc.)",
+      "stars": 422,
+      "forks": 56,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-26T08:23:21Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "422 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 3 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "Aaryan6/ai-video-library",
+      "url": "https://github.com/Aaryan6/ai-video-library",
+      "description": "Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes, code backgrounds, synthesized SFX, and AI instrumental music built for AI video workflows.",
+      "stars": 135,
+      "forks": 41,
+      "language": "HTML",
+      "license": "MIT",
+      "pushedAt": "2026-12-29T14:25:34Z",
+      "category": "skills",
+      "score": 71,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "135 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 4 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "binkljinokef/claude-code-skills",
+      "url": "https://github.com/binkljinokef/claude-code-skills",
+      "description": "A pack of Claude Code skills for AI drama and comic production",
+      "stars": 331,
+      "forks": 9,
+      "language": "Python",
+      "license": null,
+      "pushedAt": "2026-12-28T00:17:02Z",
+      "category": "skills",
+      "score": 60,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "331 stars",
+        "updated this week",
+        "new repo, 9 days old",
+        "early traction"
+      ],
+      "flags": [
+        "no-license",
+        "newborn"
+      ],
+      "skillFiles": null,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    }
+  ],
   "byCategory": {
     "skills": [],
     "enhancement": [],
     "free-tokens": [],
-    "efficiency": []
+    "efficiency": [
+      {
+        "name": "GetBusbar/busbar",
+        "url": "https://github.com/GetBusbar/busbar",
+        "description": "The self-hosted execution boundary for AI systems. Govern models (6 native LLM protocols, 36 pairs), MCP tools, A2A agents, and realtime streams in one fast Rust binary.",
+        "stars": 751,
+        "forks": 38,
+        "language": "Rust",
+        "license": "Apache-2.0",
+        "pushedAt": "2026-12-29T16:03:08Z",
+        "category": "efficiency",
+        "score": 60,
+        "tier": "watch",
+        "reasons": [
+          "751 stars",
+          "updated this week",
+          "Apache-2.0 license",
+          "directly cuts AI spend"
+        ],
+        "flags": [
+          "self-host-required"
+        ],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ]
   },
   "blocked": [],
   "watching": [
