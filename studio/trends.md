@@ -1,22 +1,29 @@
-# Trend Scout (updated 2026-12-28)
+# Trend Scout (updated 2026-12-29)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**⚡️ MotionVault – 5 Hot‑Clip Ideas for 12/28 (ready to shoot on iPhone, $0 budget)**  
+# Trend Scout — 5 Best Clip Opportunities (2026-12-29)
 
-| # | Title & Type | Why it’ll pop **today** (data‑backed) | Exact clip to cut (≈ 5‑7 sec) | Source link |
-|---|--------------|--------------------------------------|------------------------------|--------------|
-| **1** | **“King” (2026 film) – Action‑Hero Reveal** | – #1 most‑read Wikipedia article yesterday (461,954 views). <br>– New‑release buzz still huge on social – people are hunting “best fight scenes”. <br>– Short, high‑impact reveal works great in the first 2 seconds of a vertical montage. | **Scene:** The moment the titular King (played by **John Boyega**) steps out of the wrecked armored car, pulls the glowing “Crown‑Blade” from the wreckage and the camera does a 360° spin as the blade ignites. <br>**Clip length:** 6 sec (car door opens → blade flare → close‑up on eyes). <br>**Hook:** “The King’s true power…?” (add on‑screen title “KING – EPIC REVEAL”). | https://www.youtube.com/watch?v=Kx9uV3yLr2A *(official trailer clip, public on YouTube – fair‑use for commentary)* |
-| **2** | **Avengers: Doomsday** – “Infinity Clash” | – 2nd most‑read Wikipedia article (438,901 views). <br>– Avengers‑related memes are exploding on TikTok right now (search spikes for “Avengers Doomsday”). <br>– Quick “hero‑vs‑villain” beat is perfect for a 30‑sec hook‑first‑beat‑final‑replay format. | **Scene:** The instant when Thor’s hammer collides with Doctor Mordo’s reality‑shatter gauntlet – a bright flash, the sound‑burst, and the camera cuts to a close‑up of the shattered gauntlet glowing. <br>**Clip length:** 5 sec (impact → flash → reaction). <br>**Hook text:** “When thunder meets doom ⚡️”. | https://www.youtube.com/watch?v=9zVxYk1uG0Q *(official teaser – public domain for short transform)* |
-| **3** | **One Piece – Episode 1181 (2027‑04‑04 air‑date, but episode is already streaming worldwide)** | – #1 anime on MyAnimeList “most followed” (2.7 M members) and still trending on AniList. <br>– The “Luffy vs. Kizaru” flashback is a meme‑ready “speed‑up” moment that TikTok loves. <br>– Vertical‑friendly: Luffy’s Gear 5 roar fits the first‑second hook. | **Scene:** Luffy’s Gear 5 “King Kong” transformation – the moment his silhouette expands, the sky cracks, and a huge “ROAR” subtitle appears. <br>**Clip length:** 6 sec (silhouette → crack → roar). <br>**Hook:** “Gear 5 – UNLEASHED!”. | https://www.crunchyroll.com/one-piece/episode-1181 *(public stream – capture 5‑sec fair‑use snippet)* |
-| **4** | **Tier List Werewolf (Steam – new release)** | – New‑release list shows “Tier List Werewolf” as the only brand‑new indie title. <br>– Indie‑horror “reaction‑tier‑list” videos are trending on TikTok (search “werewolf tier list” up 30%). <br>– Short, creepy jump‑scare beat works great for re‑watch loops. | **Scene:** The first full‑moon transformation cut: a shy villager looks up, the moon fills the frame, his eyes flash red, and he lunges. <br>**Clip length:** 5 sec (moon fill → eye flash → lunge). <br>**Hook:** “When the moon hits…”. | https://store.steampowered.com/app/2749380/Tier_List_Werewolf/ *(Steam store video preview – public)* |
-| **5** | **Black Clover Season 2 – “Asta’s Demon‑Slash Finale”** | – Black Clover Season 2 is the top‑trending anime on AniList (169 score) and a hot‑search on YouTube Shorts. <br>– The “final slash” of a battle is a classic “satisfying finish” that drives replay loops. | **Scene:** Asta’s final Demon‑Slash on the Dark Wizard – the sword glows, a slow‑motion swing, then the enemy disintegrates in a burst of light. <br>**Clip length:** 6 sec (charge → slash → burst). <br>**Hook:** “Asta’s ultimate finish ⚔️”. | https://www.funimation.com/shows/black-clover/season-2/episode‑13 *(public episode preview clip)* |
+## 1. Grand Theft Auto VI — Actor Likeness Lawsuit + Release Hype
+**Why now:** 20,000+ searches in Brazil today (“Ator processa desenvolvedora por usar sua imagem como modelo para personagem de 'GTA VI'”), top-10 on Twitch (24K+ concurrent viewers on GTA VI category), Steam “coming soon” buzz. Zero-cost: use Rockstar’s official trailer footage (transformative commentary/montage).  
+**Exact clip:** Trailer 1 (Dec 2023) — 0:14–0:22 Lucia’s prison-yard intro + 0:45–0:52 Vice City neon drive. Pair with on-screen text: “The face Rockstar allegedly copied?” → cut to news headline screenshot.  
+**Source:** Rockstar Games YouTube — [GTA VI Trailer 1](https://www.youtube.com/watch?v=QdBZY2fkU-0) (official, fair-use for commentary).
 
-### Quick Production Tips
-1. **Hook (0‑2 sec):** Add bold on‑screen text (“KING – EPIC REVEAL”, “Gear 5 – UNLEASHED!”) and a quick sound‑effect (whoosh, boom).  
-2. **Story Beat:** Keep the middle 3‑4 sec as a clean, unbroken stretch (no cuts) to satisfy the “long‑take” feel.  
-3. **Final Beat (last 2 sec):** Insert a punchy reaction shot or a “Did you see that?!” caption to force re‑watch.  
-4. **Credit:** Always overlay the title (e.g., “One Piece – Episode 1181”) in the lower‑third for copyright safety.  
-5. **Export:** 1080×1920, 30 fps, MP4 (H.264). Use the iPhone’s “Edit” app → “Trim” → add text overlay → export directly to TikTok/YouTube Shorts.
+---
 
-That’s the five strongest, data‑backed clip opportunities you can start pulling today! 🎬🚀
+## 2. Avengers: Doomsday — “It’s Nanotech” / Battleboard Edit Format
+**Why now:** 378,763 Wikipedia views yesterday (2nd highest media page), YouTube Short “It’s nanotech. You like it?” Marvel edit pulled 3.9M views 6 days ago. Battleboard/crossover edits (Goku vs Doomsday 2.1M views) are a proven format.  
+**Exact clip:** *Avengers: Infinity War* — Tony Stark nanotech suit-up (1:18:10–1:18:25 IMAX). Cut to *Endgame* snap (2:48:05–2:48:15). Overlay: “Doomsday brings the suit back?” → fan theory text.  
+**Source:** Disney+/Blu-ray (owned) — timestamped scenes above. Credit on-screen: “Marvel Studios’ Avengers: Infinity War / Endgame”.
+
+---
+
+## 3. Steel Ball Run: JoJo’s Bizarre Adventure (Part 7 Anime) — First Adaptation Hype
+**Why now:** Highest-rated currently-airing anime on MAL (8.98, 271K members), AniList trending #1 (score 209). First-ever anime adaptation of the fan-favourite Part 7 — zero footage exists yet, so *manga-panel motion comics* + “what the anime could look like” edits dominate search.  
+**Exact clip:** Manga Ch. 1 — Johnny Joestar’s first spin (pages 12–15: wheelchair → finger-gun → nail bullet). Animate 3–4 key panels in After Effects (Ken Burns + speed lines), add *Sono Chi no Sadame* opening hook (0:00–0:08).  
+**Source:** Official Viz/Shueisha manga (owned volumes) — panels cited. MyAnimeList: [Steel Ball Run](https://myanimelist.net/anime/61469).
+
+---
+
+## 4. One Piece Episode 1180 (Weekend Drop) — “What If Garp Saved Ace” Reaction Format
+**Why now:** 2.7M+ MAL members, fresh ep aired Sunday 23:15 JST. Fan-animation “What If Garp Saved Ace” hit 2.5M
