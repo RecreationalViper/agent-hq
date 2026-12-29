@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-28-backtest.md",
+    "agent": "backtest",
+    "name": "Backtest Analyst",
+    "date": "2026-12-28"
+  },
+  {
     "file": "2026-12-28-competitor-radar.md",
     "agent": "competitor-radar",
     "name": "Competitor Radar",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-09-tiktok-formats.md",
     "agent": "tiktok-formats",
     "name": "TikTok Format Watcher",
-    "date": "2026-12-09"
-  },
-  {
-    "file": "2026-12-09-tiktok-sounds.md",
-    "agent": "tiktok-sounds",
-    "name": "TikTok Sound Watcher",
     "date": "2026-12-09"
   }
 ]
