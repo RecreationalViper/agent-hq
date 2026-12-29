@@ -1,29 +1,5 @@
 [
   {
-    "file": "2026-12-28-trading-desk.md",
-    "agent": "trading-desk",
-    "name": "Trading Desk",
-    "date": "2026-12-28"
-  },
-  {
-    "file": "2026-12-28-backtest.md",
-    "agent": "backtest",
-    "name": "Backtest Analyst",
-    "date": "2026-12-28"
-  },
-  {
-    "file": "2026-12-28-competitor-radar.md",
-    "agent": "competitor-radar",
-    "name": "Competitor Radar",
-    "date": "2026-12-28"
-  },
-  {
-    "file": "2026-12-28-studio-producer.md",
-    "agent": "studio-producer",
-    "name": "Producer",
-    "date": "2026-12-28"
-  },
-  {
     "file": "2026-12-28-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -75,6 +51,30 @@
     "file": "2026-12-28-studio-scout.md",
     "agent": "studio-scout",
     "name": "Trend Scout",
+    "date": "2026-12-28"
+  },
+  {
+    "file": "2026-12-28-trading-desk.md",
+    "agent": "trading-desk",
+    "name": "Trading Desk",
+    "date": "2026-12-28"
+  },
+  {
+    "file": "2026-12-28-backtest.md",
+    "agent": "backtest",
+    "name": "Backtest Analyst",
+    "date": "2026-12-28"
+  },
+  {
+    "file": "2026-12-28-competitor-radar.md",
+    "agent": "competitor-radar",
+    "name": "Competitor Radar",
+    "date": "2026-12-28"
+  },
+  {
+    "file": "2026-12-28-studio-producer.md",
+    "agent": "studio-producer",
+    "name": "Producer",
     "date": "2026-12-28"
   },
   {
