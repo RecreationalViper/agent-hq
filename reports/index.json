@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-29-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-29"
+  },
+  {
     "file": "2026-12-28-growth-coach.md",
     "agent": "growth-coach",
     "name": "Growth Coach",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-09-youtube-watcher.md",
     "agent": "youtube-watcher",
     "name": "YouTube Shorts Watcher",
-    "date": "2026-12-09"
-  },
-  {
-    "file": "2026-12-09-tiktok-fandoms.md",
-    "agent": "tiktok-fandoms",
-    "name": "TikTok Fandom Watcher",
     "date": "2026-12-09"
   }
 ]
