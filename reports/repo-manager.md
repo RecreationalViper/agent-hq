@@ -1,18 +1,10 @@
 # Repo Manager
 
-_2026-12-30 01:35 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-30 08:39 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### HQ Audit
-
-**What broke:** The audit script exited with code 1 because it treats Payhip 403 responses as fatal errors
-
-**Fix:** Update the audit script to treat Payhip 403 responses as non‑fatal (e.g., skip them or continue without failing)
-
-_category `code-bug` · confidence `high` · you: Modify the audit script to ignore 403 errors from Payhip links and ensure it exits with code 0 on successful completion_
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/52622086242)
+None since the last check.
 
 ## Waiting on you
 
@@ -21,7 +13,7 @@ _category `code-bug` · confidence `high` · you: Modify the audit script to ign
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **17 days old**
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **18 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **20 days old**
-- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **22 days old**
+- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **23 days old**
 
 ## The org
 
