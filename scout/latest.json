@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T23:49:39.443Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-30T06:54:08.621Z",
+  "date": "2026-12-30",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,25 +9,25 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 19,
-  "rateRemaining": 10,
-  "newItems": 1,
+  "apiCalls": 23,
+  "rateRemaining": 7,
+  "newItems": 5,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "HKUDS/DeepTutor",
-      "url": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-      "stars": 69872,
-      "forks": 8484,
-      "language": "Python",
+      "name": "vAPI-Network/vapi-network",
+      "url": "https://github.com/vAPI-Network/vapi-network",
+      "description": "Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy model access. CLI, MCP server and TypeScript SDK with one local, non-custodial wallet.",
+      "stars": 6875,
+      "forks": 249,
+      "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-29T16:06:23Z",
-      "category": "skills",
-      "score": 78,
-      "tier": "adopt",
+      "pushedAt": "2026-12-29T22:37:43Z",
+      "category": "efficiency",
+      "score": 70,
+      "tier": "watch",
       "reasons": [
-        "69,872 stars",
+        "6,875 stars",
         "updated this week",
         "Apache-2.0 license",
         "well established"
@@ -40,24 +40,135 @@
       "commitUrl": null
     }
   ],
-  "watched": [],
+  "watched": [
+    {
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31672,
+      "forks": 5334,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-30T06:21:19Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: examples/plugins/assets/conference/skills/directions/SKILL.md",
+        "31,672 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "examples/plugins/assets/conference/skills/directions/SKILL.md",
+      "commitUrl": "https://github.com/openai/openai-agents-python/commits/8d6b3618f1620d71b77ff612833da445468f124d"
+    },
+    {
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31672,
+      "forks": 5334,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-30T06:21:19Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: examples/plugins/assets/conference/skills/sessions/SKILL.md",
+        "31,672 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "examples/plugins/assets/conference/skills/sessions/SKILL.md",
+      "commitUrl": "https://github.com/openai/openai-agents-python/commits/8d6b3618f1620d71b77ff612833da445468f124d"
+    },
+    {
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31672,
+      "forks": 5334,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-30T06:21:19Z",
+      "category": "skills",
+      "score": 100,
+      "tier": "adopt",
+      "reasons": [
+        "new skill file: examples/plugins/assets/returns/skills/policy/SKILL.md",
+        "31,672 stars",
+        "updated this week",
+        "MIT license",
+        "first-party / well-known maintainer",
+        "well established",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "examples/plugins/assets/returns/skills/policy/SKILL.md",
+      "commitUrl": "https://github.com/openai/openai-agents-python/commits/8d6b3618f1620d71b77ff612833da445468f124d"
+    },
+    {
+      "name": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "description": "A lightweight, powerful framework for multi-agent workflows",
+      "stars": 31672,
+      "forks": 5334,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-30T06:21:19Z",
+      "category": "skills",
+      "score": 84,
+      "tier": "adopt",
+      "reasons": [
+        "7 more new skill file(s) in this repo",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [],
+      "skillFiles": true,
+      "source": "watched",
+      "newborn": false,
+      "skillPath": null,
+      "commitUrl": "https://github.com/openai/openai-agents-python/commits/8d6b3618f1620d71b77ff612833da445468f124d"
+    }
+  ],
   "newborn": [],
   "byCategory": {
-    "skills": [
+    "skills": [],
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": [
       {
-        "name": "HKUDS/DeepTutor",
-        "url": "https://github.com/HKUDS/DeepTutor",
-        "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
-        "stars": 69872,
-        "forks": 8484,
-        "language": "Python",
+        "name": "vAPI-Network/vapi-network",
+        "url": "https://github.com/vAPI-Network/vapi-network",
+        "description": "Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy model access. CLI, MCP server and TypeScript SDK with one local, non-custodial wallet.",
+        "stars": 6875,
+        "forks": 249,
+        "language": "TypeScript",
         "license": "Apache-2.0",
-        "pushedAt": "2026-12-29T16:06:23Z",
-        "category": "skills",
-        "score": 78,
-        "tier": "adopt",
+        "pushedAt": "2026-12-29T22:37:43Z",
+        "category": "efficiency",
+        "score": 70,
+        "tier": "watch",
         "reasons": [
-          "69,872 stars",
+          "6,875 stars",
           "updated this week",
           "Apache-2.0 license",
           "well established"
@@ -69,10 +180,7 @@
         "skillPath": null,
         "commitUrl": null
       }
-    ],
-    "enhancement": [],
-    "free-tokens": [],
-    "efficiency": []
+    ]
   },
   "blocked": [],
   "watching": [
@@ -121,6 +229,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 10
   }
 }
