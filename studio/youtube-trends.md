@@ -1,56 +1,56 @@
-# YouTube trends, US (2026-12-29)
+# YouTube trends, US (2026-12-30)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,149,632 views · 745,512/hr · 300,573 likes · 2,648 comments · 0:10
-- [What competition is next?](https://youtu.be/DOGMGsxKkUs) · BOBI · 43,359,052 views · 721,689/hr · 662,155 likes · 5,346 comments · 0:46
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 18,720,918 views · 434,422/hr · 267,679 likes · 1,355 comments · 0:13
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 42,920,290 views · 432,770/hr · 1,581,399 likes · 29,511 comments · 0:59
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 42,585,174 views · 404,991/hr · 262,483 likes · 515 comments · 0:24
-- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 57,128,186 views · 372,754/hr · 1,019,738 likes · 3,282 comments · 0:36
-- [The Doomsday Cast Had No Chance Against RDJ's Entrance](https://youtu.be/6ExOwtCpSAA) · Creative Celebs · 10,586,883 views · 357,918/hr · 230,890 likes · 2,063 comments · 0:42
-- [THEY THOUGHT AMERICA WAS OUTNUMBERED… 🇺🇸💀](https://youtu.be/LZiwpNRk1b8) · Vexorian · 10,048,790 views · 334,397/hr · 88,941 likes · 4,604 comments · 0:25
+- [My paint fell on his car cover. Now it’s priceless 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 10,130,311 views · 1,029,397/hr · 60,505 likes · 176 comments · 0:27
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,747,557 views · 710,049/hr · 301,766 likes · 2,656 comments · 0:10
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 26,255,001 views · 536,874/hr · 358,198 likes · 1,927 comments · 0:13
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 33,150,914 views · 530,809/hr · 292,488 likes · 1,699 comments · 0:41
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 43,154,255 views · 411,050/hr · 1,590,525 likes · 29,612 comments · 0:59
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 42,892,904 views · 386,559/hr · 263,821 likes · 515 comments · 0:24
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 57,800,641 views · 363,367/hr · 1,028,153 likes · 3,316 comments · 0:36
+- [The Doomsday Cast Had No Chance Against RDJ's Entrance](https://youtu.be/6ExOwtCpSAA) · Creative Celebs · 11,163,613 views · 315,456/hr · 239,708 likes · 2,155 comments · 0:42
 
 ## Film & Animation: short videos (3 min or less)
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,149,632 views · 745,512/hr · 300,573 likes · 2,648 comments · 0:10
-- [What competition is next?](https://youtu.be/DOGMGsxKkUs) · BOBI · 43,359,052 views · 721,689/hr · 662,155 likes · 5,346 comments · 0:46
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 18,720,918 views · 434,422/hr · 267,679 likes · 1,355 comments · 0:13
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 42,920,290 views · 432,770/hr · 1,581,399 likes · 29,511 comments · 0:59
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 42,585,174 views · 404,991/hr · 262,483 likes · 515 comments · 0:24
-- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 57,128,186 views · 372,754/hr · 1,019,738 likes · 3,282 comments · 0:36
-- [The Doomsday Cast Had No Chance Against RDJ's Entrance](https://youtu.be/6ExOwtCpSAA) · Creative Celebs · 10,586,883 views · 357,918/hr · 230,890 likes · 2,063 comments · 0:42
-- [THEY THOUGHT AMERICA WAS OUTNUMBERED… 🇺🇸💀](https://youtu.be/LZiwpNRk1b8) · Vexorian · 10,048,790 views · 334,397/hr · 88,941 likes · 4,604 comments · 0:25
+- [My paint fell on his car cover. Now it’s priceless 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 10,130,311 views · 1,029,397/hr · 60,505 likes · 176 comments · 0:27
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,747,557 views · 710,049/hr · 301,766 likes · 2,656 comments · 0:10
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 26,255,001 views · 536,874/hr · 358,198 likes · 1,927 comments · 0:13
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 33,150,914 views · 530,809/hr · 292,488 likes · 1,699 comments · 0:41
+- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 43,154,255 views · 411,050/hr · 1,590,525 likes · 29,612 comments · 0:59
+- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 42,892,904 views · 386,559/hr · 263,821 likes · 515 comments · 0:24
+- [Patrick Jane 3650 IQ 💀 | the Mentalist #thementalist #patrickjane](https://youtu.be/-lGMGp4dTs8) · Yuwaedit · 57,800,641 views · 363,367/hr · 1,028,153 likes · 3,316 comments · 0:36
+- [The Doomsday Cast Had No Chance Against RDJ's Entrance](https://youtu.be/6ExOwtCpSAA) · Creative Celebs · 11,163,613 views · 315,456/hr · 239,708 likes · 2,155 comments · 0:42
 
 ## Gaming: fastest-rising
-- [Elevator horror game LIVE #horror #shorts #vertical](https://youtu.be/nuxqaRZ2t3M) · GG HORROR GAMERS  · 7,616,645 views · 6,382,775/hr · 8,337 likes · 0 comments · 106:56
-- [What If You Were Born as a Pawn?](https://youtu.be/o303KKBQHQ8) · Hypo Room · 3,297,326 views · 165,744/hr · 19,878 likes · 916 comments · 22:07
-- [Testing SCARY Mario Myths You Should NEVER Try...](https://youtu.be/YagxtgrUlIo) · Manx Ninja Pig · 593,040 views · 98,507/hr · 9,335 likes · 1,144 comments · 32:00
-- [🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE](https://youtu.be/sf1AS70qWNk) · TheBurntPeanut · 1,216,759 views · 88,898/hr · 11,418 likes · 77 comments · 399:01
-- [MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP](https://youtu.be/vi3Kq_F83WQ) · GothamChess · 2,236,111 views · 84,115/hr · 27,675 likes · 3,016 comments · 29:54
-- [WILL I REACH 700 ELO IN CHESS?](https://youtu.be/zfU8zVKO7Ko) · Jynxzi · 1,420,702 views · 76,144/hr · 12,287 likes · 304 comments · 368:42
-- [I cheated..](https://youtu.be/fXqaqTuPmTY) · Asmongold TV   · 511,513 views · 72,555/hr · 42,319 likes · 2,633 comments · 92:26
-- [Reacting To IN THIS WORLD Stories..](https://youtu.be/l6N6eoXAn9s) · Foltyn · 817,079 views · 67,252/hr · 29,360 likes · 3,432 comments · 24:54
+- [PLAYING GAMES ON ROBLOX *LIVE*](https://youtu.be/gU9QrH2l_zg) · Shrekyou21 · 1,764,440 views · 541,113/hr · 5,849 likes · 5 comments · 66:57
+- [Catching Hackers On Balsmp](https://youtu.be/6ZM5oFvKdUQ) · ikeacpvp · 2,138,695 views · 335,895/hr · 2,270 likes · 1 comments · 77:09
+- [What If You Were Born as a Pawn?](https://youtu.be/o303KKBQHQ8) · Hypo Room · 3,875,617 views · 150,780/hr · 22,762 likes · 1,024 comments · 22:07
+- [Game So Horrible I Had to Yap About It](https://youtu.be/4Lkpgza2qpM) · penguinz0 · 1,016,899 views · 114,735/hr · 21,788 likes · 2,095 comments · 20:19
+- [Gilla VR with VIEWERS!](https://youtu.be/jf_sgkyQ6Q4) · brdy · 729,465 views · 110,201/hr · 3,344 likes · 16 comments · 40:26
+- [Testing SCARY Mario Myths You Should NEVER Try...](https://youtu.be/YagxtgrUlIo) · Manx Ninja Pig · 1,063,228 views · 89,876/hr · 12,383 likes · 1,580 comments · 32:00
+- [What Was Playstation Thinking](https://youtu.be/Fyg-VCukuF4) · Dolan Darkest · 663,227 views · 81,640/hr · 14,652 likes · 2,115 comments · 2:11
+- [RIDICULOUS Blitz Chess World Championship](https://youtu.be/n4jMZCtSCz4) · GothamChess · 551,074 views · 75,401/hr · 10,772 likes · 1,149 comments · 39:01
 
 ## Gaming: short videos (3 min or less)
-- none in the chart today
+- [What Was Playstation Thinking](https://youtu.be/Fyg-VCukuF4) · Dolan Darkest · 663,227 views · 81,640/hr · 14,652 likes · 2,115 comments · 2:11
 
 ## Entertainment: fastest-rising
-- [Rock Paper Scissors Trapdoors](https://youtu.be/Cpu37OcZkDs) · MrBeast · 107,336,215 views · 1,430,122/hr · 990,532 likes · 11,820 comments · 0:37
-- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 88,407,783 views · 953,121/hr · 504,854 likes · 1,464 comments · 0:29
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,149,632 views · 745,512/hr · 300,573 likes · 2,648 comments · 0:10
-- [What competition is next?](https://youtu.be/DOGMGsxKkUs) · BOBI · 43,359,052 views · 721,689/hr · 662,155 likes · 5,346 comments · 0:46
-- [Where do pilots sleep on long flights?](https://youtu.be/XjRJi1rlemk) · That British Guy · 26,207,751 views · 523,652/hr · 610,089 likes · 1,692 comments · 2:14
-- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 26,483,658 views · 507,139/hr · 681,664 likes · 1,544 comments · 1:15
-- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 43,459,553 views · 466,706/hr · 596,653 likes · 7,672 comments · 0:14
-- [Holy Comeback 🥶🥶](https://youtu.be/TAgZn_zQCq0) · Speededitshorts · 44,087,275 views · 446,431/hr · 1,230,183 likes · 4,076 comments · 0:50
+- [Rock Paper Scissors Trapdoors](https://youtu.be/Cpu37OcZkDs) · MrBeast · 108,465,069 views · 1,341,334/hr · 1,003,212 likes · 12,030 comments · 0:37
+- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 89,400,961 views · 907,018/hr · 510,676 likes · 1,477 comments · 0:29
+- [She left herself a line😅](https://youtu.be/yg-xb0LeN3Y) · ReLike Vibes · 14,571,495 views · 715,899/hr · 130,742 likes · 1,268 comments · 0:11
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,747,557 views · 710,048/hr · 301,766 likes · 2,656 comments · 0:10
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 26,255,001 views · 536,873/hr · 358,198 likes · 1,927 comments · 0:13
+- [Where do pilots sleep on long flights?](https://youtu.be/XjRJi1rlemk) · That British Guy · 27,721,883 views · 496,294/hr · 639,997 likes · 1,774 comments · 2:14
+- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 27,948,839 views · 481,616/hr · 722,866 likes · 1,621 comments · 1:15
+- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 43,998,486 views · 444,746/hr · 604,831 likes · 7,740 comments · 0:14
 
 ## Entertainment: short videos (3 min or less)
-- [Rock Paper Scissors Trapdoors](https://youtu.be/Cpu37OcZkDs) · MrBeast · 107,336,215 views · 1,430,122/hr · 990,532 likes · 11,820 comments · 0:37
-- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 88,407,783 views · 953,121/hr · 504,854 likes · 1,464 comments · 0:29
-- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,149,632 views · 745,512/hr · 300,573 likes · 2,648 comments · 0:10
-- [What competition is next?](https://youtu.be/DOGMGsxKkUs) · BOBI · 43,359,052 views · 721,689/hr · 662,155 likes · 5,346 comments · 0:46
-- [Where do pilots sleep on long flights?](https://youtu.be/XjRJi1rlemk) · That British Guy · 26,207,751 views · 523,652/hr · 610,089 likes · 1,692 comments · 2:14
-- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 26,483,658 views · 507,139/hr · 681,664 likes · 1,544 comments · 1:15
-- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 43,459,553 views · 466,706/hr · 596,653 likes · 7,672 comments · 0:14
-- [Holy Comeback 🥶🥶](https://youtu.be/TAgZn_zQCq0) · Speededitshorts · 44,087,275 views · 446,431/hr · 1,230,183 likes · 4,076 comments · 0:50
+- [Rock Paper Scissors Trapdoors](https://youtu.be/Cpu37OcZkDs) · MrBeast · 108,465,069 views · 1,341,334/hr · 1,003,212 likes · 12,030 comments · 0:37
+- [The Simpsons Unwrapping Christmas Gifts in Real Life 🎄🎁](https://youtu.be/PRpQCBNKwZ0) · RealCartoonGPT · 89,400,961 views · 907,018/hr · 510,676 likes · 1,477 comments · 0:29
+- [She left herself a line😅](https://youtu.be/yg-xb0LeN3Y) · ReLike Vibes · 14,571,495 views · 715,899/hr · 130,742 likes · 1,268 comments · 0:11
+- [PoV winter 😂](https://youtu.be/ZUmMU4XMf58) · Mikikalafe · 74,747,557 views · 710,048/hr · 301,766 likes · 2,656 comments · 0:10
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 26,255,001 views · 536,873/hr · 358,198 likes · 1,927 comments · 0:13
+- [Where do pilots sleep on long flights?](https://youtu.be/XjRJi1rlemk) · That British Guy · 27,721,883 views · 496,294/hr · 639,997 likes · 1,774 comments · 2:14
+- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 27,948,839 views · 481,616/hr · 722,866 likes · 1,621 comments · 1:15
+- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 43,998,486 views · 444,746/hr · 604,831 likes · 7,740 comments · 0:14
