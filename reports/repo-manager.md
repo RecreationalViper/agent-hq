@@ -1,23 +1,23 @@
 # Repo Manager
 
-_2026-12-29 20:27 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2026-12-30 01:35 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Gmail Junk Sweeper + Customer Care
+### HQ Audit
 
-**What broke:** Google sign-in failed: invalid_grant – the refresh token is wrong, expired or revoked
+**What broke:** The audit script exited with code 1 because it treats Payhip 403 responses as fatal errors
 
-**Fix:** Generate a new OAuth refresh token (testing-mode tokens last 7 days) in the Google OAuth Playground and update the repository secret used for Gmail authentication
+**Fix:** Update the audit script to treat Payhip 403 responses as non‑fatal (e.g., skip them or continue without failing)
 
-_category `missing-secret` · confidence `high` · you: Create a new refresh token in the OAuth Playground and replace the existing secret in the repo's Settings → Secrets_
+_category `code-bug` · confidence `high` · you: Modify the audit script to ignore 403 errors from Payhip links and ensure it exits with code 0 on successful completion_
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/52583639358)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/52622086242)
 
 ## Waiting on you
 
 - **#66** Fix junk reports and skipped weekly/monthly agents — no "manager:merge" label
-- **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **10 days old**
+- **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **11 days old**
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **17 days old**
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **18 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **20 days old**
