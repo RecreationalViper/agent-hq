@@ -1,5 +1,16 @@
 {
   "covered": [
+    "https://aiscoutdaily.com/news/gemini-flash-price-doubles-1-january-old-model-names-caching",
+    "https://theinference.org/article/deepseek-raises-v4-1-flash-1214-input-price-tenfold-to-0-15-per-million-tokens",
+    "https://www.airadar.tv/ai-radar/pricing/zz-pricing-2026-12-30-4",
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "https://tech.yahoo.com/ai/meta-ai/articles/openbmb-releases-minicpm-o-5-005049429.html",
+    "https://alternativeto.net/news/2026/12/gitea-29-released-with-merge-queues-code-suggestions-actions-oidc-and-150-security-fixes/",
+    "https://arxiv.org/abs/2612.47041v1",
+    "https://arxiv.org/abs/2612.47105v1",
+    "https://arxiv.org/abs/2612.47039v1",
     "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
     "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
     "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
@@ -513,6 +524,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-29",
-  "lastNotion": "2026-12-29"
+  "lastRun": "2026-12-30",
+  "lastNotion": "2026-12-30"
 }
