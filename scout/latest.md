@@ -2,22 +2,34 @@
 
 > Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 23 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (1)
+## Start here (0)
 
-- **[vAPI-Network/vapi-network](https://github.com/vAPI-Network/vapi-network)** 🟡 WATCH · score 70/100 · ⭐ 6,875 · Apache-2.0 · updated 0d ago
-  - Open-source client for AI agents on vAPI: post tasks, do work and get paid from USDC escrow, pay x402 APIs and buy model access. CLI, MCP server an…
-  - Why: 6,875 stars; updated this week; Apache-2.0 license; well established
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
-## New inside repos you watch (4)
+## New inside repos you watch (1)
 
-- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** 🟢 ADOPT · ⭐ 31,672 · MIT
-  - Added: [examples/plugins/assets/conference/skills/directions/SKILL.md](https://github.com/openai/openai-agents-python/blob/HEAD/examples/plugins/assets/conference/skills/directions/SKILL.md)
-- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** 🟢 ADOPT · ⭐ 31,672 · MIT
-  - Added: [examples/plugins/assets/conference/skills/sessions/SKILL.md](https://github.com/openai/openai-agents-python/blob/HEAD/examples/plugins/assets/conference/skills/sessions/SKILL.md)
-- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** 🟢 ADOPT · ⭐ 31,672 · MIT
-  - Added: [examples/plugins/assets/returns/skills/policy/SKILL.md](https://github.com/openai/openai-agents-python/blob/HEAD/examples/plugins/assets/returns/skills/policy/SKILL.md)
-- **[openai/openai-agents-python](https://github.com/openai/openai-agents-python)** 🟢 ADOPT · ⭐ 31,672 · MIT
-  - Added: [see the commit](https://github.com/openai/openai-agents-python/commits/8d6b3618f1620d71b77ff612833da445468f124d)
+- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** 🟢 ADOPT · ⭐ 5,217 · Apache-2.0
+  - Added: [examples/shared-answer-key/SKILL.md](https://github.com/NVIDIA/SkillEvaluator/blob/HEAD/examples/shared-answer-key/SKILL.md)
+
+## Just launched — new repos (3)
+
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[paipiange2/easygame](https://github.com/paipiange2/easygame)** 🟡 WATCH · score 84/100 · ⭐ 520 · MIT · updated 0d ago
+  - 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）\| Visual studio & one-click publisher…
+  - Why: filed under skills; 520 stars; updated this week; MIT license; new repo, 4 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[Motionsites-AI/walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill)** 🟡 WATCH · score 84/100 · ⭐ 370 · MIT · updated 4d ago
+  - Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in s…
+  - Why: filed under skills; 370 stars; updated this week; MIT license; new repo, 10 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion)** 🟡 WATCH · score 84/100 · ⭐ 324 · Apache-2.0 · updated 0d ago
+  - Hyperframes alternative, written in blood language, HTML to video engine, without a browser
+  - Why: filed under skills; 324 stars; updated this week; Apache-2.0 license; new repo, 4 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 
