@@ -1,13 +1,10 @@
-# Content Creator notes - 2026-12-29
+# Content Creator notes - 2026-12-30
 
-Theme: Last-minute winter remembrance and thoughtful memorial stationery basics
-Headlines made: Ways churches support quiet winter grief | Simple cards for candle lighting services | A quiet sign for winter remembrance | Writing names for the longest night | Gentle prompts for memory cards | Clear wording for memorial welcome signs | Meaningful covers for celebration programs | Filling in your program from home
+Theme: Last-minute winter service planning and gentle celebration stationery solutions
+Headlines made: Setting up a sanctuary quiet space | Structuring a quiet candle lighting service | Ready to print on your phone | Completing service booklets from your phone | Essential steps for celebration service week | Gathering stories from family and friends | Personalizing memorial stationery in minutes | Creating a warm memorial entry table
 
 ## For the Content Planner
-- Built 8 posts: exactly 4 for Longest Night (addressing the critical Dec 29-31 final window) and 4 for Soft Botanical.
-- Included 6 Pinterest pins and 2 vertical video stories (one for TikTok/Reels and one for Instagram).
-- Maintained the strict rule of no Canva mentions, explaining Adobe Acrobat Reader workflows clearly for phone and computer users.
-- Used two 'tips' format pins with practical guidance for hosting quiet services and memory tables, while ensuring no repetition of recent headlines.
+Allocated exactly 4 posts to Longest Night ($9.99) to capitalize on the final window (Dec 30–31) and 4 posts to Soft Botanical ($12.99).,Addressed last-minute planners with clear mobile Adobe Acrobat Reader editing steps without using fake urgency or restricted claims.,Used 6 Pinterest pins and 2 vertical video scripts (TikTok/Reels and Instagram), keeping backgrounds focused on photo scenes and 2 tips graphics.,Next week (Jan 1-7), pivot away from holiday sets entirely toward generic celebration of life planning and free checklist lead capture.
 
 ## For the SEO Scout
-What are early January search volumes for 'celebration of life order of service examples' vs 'memorial program outline'?,Are searches for 'New Year memorial ideas' steady through mid-January or do they drop off immediately after Jan 1?
+Are searches for 'celebration of life program template' spiking in early January due to post-holiday service planning?,What are top search terms surrounding 'new year memorial service' vs 'january memorial planning'?
