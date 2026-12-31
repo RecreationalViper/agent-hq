@@ -68,6 +68,9 @@ for (const agent of cfg?.agents || []) {
   }
 }
 
+// Friday's app was once overwritten by a stub and sat blank for weeks (Dec 13-31, 2026).
+if (!/id="orb"/.test(read("friday/index.html") || "")) bad("friday", "friday/index.html is not the real app (blank or a stub): restore it from git history");
+
 // ---------------------------------------------------------------- 2. products are real
 
 const collections = readJson("products/collections.json")?.collections || [];
