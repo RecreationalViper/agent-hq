@@ -28,6 +28,9 @@ collaborate without stepping on each other. Read it before your first change.
 5. **Don't rename or remove** another team's agents, workflows or files without asking in the PR.
 
 ## Ground rules (non-negotiable)
+
+- **Friday changes go through a pull request, always.** That covers `friday/index.html` and `workers/sales/worker.js`.
+  Friday Guard undoes anything pushed straight to main. Never save a placeholder or part of a file to fill in later.
 - **$0 budget.** Free tiers only. Never add anything that bills the owner without his approval.
 - **No secrets in files.** Keys live in GitHub Actions secrets only. The repo is public.
 - **Public store copy:** never mention AI, AI tools, agents or automation; no invented reviews, testimonials, statistics or customer stories.

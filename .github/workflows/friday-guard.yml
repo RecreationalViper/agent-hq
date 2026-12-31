@@ -1,0 +1,59 @@
+name: Friday Guard
+# Tests every change to Friday on its pull request. On main, puts back her last approved working version
+# if something broken or unapproved lands. Checks that she is up every 30 minutes. See tools/friday-guard.mjs.
+on:
+  pull_request:
+    paths: ["friday/**", "workers/sales/worker.js", "tools/friday-guard.mjs", ".github/workflows/friday-guard.yml"]
+  push:
+    branches: [main]
+    paths: ["friday/**", "workers/sales/worker.js"]
+  schedule:
+    - cron: "4,34 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: friday-guard-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm i --no-save --no-package-lock playwright-core@1.49.1
+      - name: Open Friday and send her a message
+        run: node tools/friday-guard.mjs --check
+  guard:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: read
+      actions: write # to publish her brain again after restoring it
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+          filter: blob:none
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm i --no-save --no-package-lock playwright-core@1.49.1
+      - name: Put back the last approved working version if needed
+        id: restore
+        run: node tools/friday-guard.mjs --restore
+      - name: Is Friday up?
+        if: always() && github.event_name != 'push' # right after a push the page is still publishing
+        run: node tools/friday-guard.mjs --live
+      - name: Tell Discord if the guard itself failed
+        if: always() && steps.restore.outcome == 'failure'
+        run: node tools/discord-alert.mjs "Friday Guard couldn't finish its check"
