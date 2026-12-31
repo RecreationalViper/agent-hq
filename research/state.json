@@ -1,5 +1,17 @@
 {
   "covered": [
+    "https://thespecialtynews.com/article/google-doubles-gemini-flash-api-prices-january-1",
+    "https://dev.to/j8c2026/i-turned-which-ai-apis-are-actually-free-into-a-dataset-and-an-mcp-server-36g2",
+    "https://www.lainyzine.com/ja/@lznews/gemini-3-8-flash-3-6-flash-api-price-doubled/",
+    "https://twitter.com/casper_hansen_/status/2138353458055131327",
+    "https://biz.chosun.com/en/en-it/2026/12/31/S7UD46CH35GHFG2HAQ2CPV6PYM/",
+    "https://news.lavx.hu/article/alibaba-ships-top-ranked-qwen-image-3-5-and-qwen-audio-4-without-open-weights",
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+    "https://blockvision.news/2026/12/31/storybook-11-adds-four-coding-agent-skills-and-makes-csf-4-stable/",
+    "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
     "https://aiscoutdaily.com/news/gemini-flash-price-doubles-1-january-old-model-names-caching",
     "https://theinference.org/article/deepseek-raises-v4-1-flash-1214-input-price-tenfold-to-0-15-per-million-tokens",
     "https://www.airadar.tv/ai-radar/pricing/zz-pricing-2026-12-30-4",
@@ -524,6 +536,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-30",
-  "lastNotion": "2026-12-30"
+  "lastRun": "2026-12-31",
+  "lastNotion": "2026-12-31"
 }
