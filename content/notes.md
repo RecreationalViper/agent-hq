@@ -1,10 +1,10 @@
-# Content Creator notes - 2026-12-30
+# Content Creator notes - 2026-12-31
 
-Theme: Last-minute winter service planning and gentle celebration stationery solutions
-Headlines made: Setting up a sanctuary quiet space | Structuring a quiet candle lighting service | Ready to print on your phone | Completing service booklets from your phone | Essential steps for celebration service week | Gathering stories from family and friends | Personalizing memorial stationery in minutes | Creating a warm memorial entry table
+Theme: Last-minute winter remembrance and peaceful celebration of life stationery solutions
+Headlines made: Holding a quiet candle lighting moment | Setting up a winter remembrance table | What goes inside a winter program | A quiet moment for every guest | Guiding guests at a memorial entrance | Gentle phrasing for a celebration cover | Five gentle memory table ideas | Complete your service order tonight
 
 ## For the Content Planner
-Allocated exactly 4 posts to Longest Night ($9.99) to capitalize on the final window (Dec 30–31) and 4 posts to Soft Botanical ($12.99).,Addressed last-minute planners with clear mobile Adobe Acrobat Reader editing steps without using fake urgency or restricted claims.,Used 6 Pinterest pins and 2 vertical video scripts (TikTok/Reels and Instagram), keeping backgrounds focused on photo scenes and 2 tips graphics.,Next week (Jan 1-7), pivot away from holiday sets entirely toward generic celebration of life planning and free checklist lead capture.
+Created 8 posts: exactly 4 allocated to Longest Night to capture the final day of its seasonal window (Dec 31), and 4 to the evergreen Soft Botanical suite. Featured the requested hero pieces: welcome sign, program cover, candle-lighting cards, and table sign. Utilized the 'tips' layout on 2 pins to drive high Pinterest save rates with practical, short guidance.
 
 ## For the SEO Scout
-Are searches for 'celebration of life program template' spiking in early January due to post-holiday service planning?,What are top search terms surrounding 'new year memorial service' vs 'january memorial planning'?
+Now that January is beginning, please research search volumes and trending long-tail keywords for post-holiday memorial planning (e.g., 'celebration of life ideas for mom/dad' vs 'memorial service program ideas').
