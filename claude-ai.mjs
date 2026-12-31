@@ -11,8 +11,8 @@ const FILE = "claude-usage.json";
 const API = "https://api.anthropic.com/v1";
 export const CLAUDE_MONTHLY_CAP = Number(process.env.CLAUDE_MONTHLY_CAP || 3); // dollars per month
 const key = () => (process.env.CLAUDE_API_KEY || process.env.ANTHROPIC_API_KEY || "").trim();
-// $ per million tokens [input, output]; unknown models are priced like the most expensive (safe side)
-const PRICE = [[/haiku/i, 1, 5], [/sonnet/i, 3, 15], [/opus/i, 5, 25]];
+// $ per million tokens [input, output]; first match wins, unknown models are priced like the most expensive (safe side)
+const PRICE = [[/haiku-5-5/i, 0.1, 0.5], [/haiku/i, 1, 5], [/sonnet-5-6/i, 2, 10], [/sonnet/i, 3, 15], [/opus/i, 5, 25]];
 const price = (m) => { const p = PRICE.find(([r]) => r.test(m)); return p ? [p[1], p[2]] : [15, 75]; };
 let models, out = false;
 
@@ -50,7 +50,7 @@ export async function claudeModels() {
 }
 
 // Returns the reply text. Throws when Claude can't (or shouldn't) answer, so callers fall back.
-export async function claudeChat(system, user, { json = false, temperature = 0.5, maxTokens = 3000, who = "agent" } = {}) {
+export async function claudeChat(system, user, { json = false, maxTokens = 3000, who = "agent" } = {}) {
   if (!key()) throw new Error("Claude: no CLAUDE_API_KEY");
   const u = usage();
   if (u.spent >= CLAUDE_MONTHLY_CAP) throw new Error(`Claude skipped: $${u.spent.toFixed(2)} used this month (cap $${CLAUDE_MONTHLY_CAP})`);
@@ -58,7 +58,8 @@ export async function claudeChat(system, user, { json = false, temperature = 0.5
   for (const model of (await claudeModels()).slice(0, 3)) {
     try {
       const data = await call("/messages", { method: "POST", body: JSON.stringify({
-        model, max_tokens: maxTokens, temperature,
+        // newer models reject "temperature", and they think first: that counts toward max_tokens, so leave room for it
+        model, max_tokens: maxTokens + 6000,
         system: system + (json ? "\nReply with valid JSON only: no code fences, no text before or after." : ""),
         messages: [{ role: "user", content: user }]
       }) });
@@ -67,6 +68,7 @@ export async function claudeChat(system, user, { json = false, temperature = 0.5
       record(cost, who);
       const text = (data.content || []).filter((c) => c.type === "text").map((c) => c.text).join("").replace(/^```(?:json)?\s*|\s*```$/g, "").trim();
       if (!text) throw new Error("Claude returned an empty reply");
+      if (json && data.stop_reason === "max_tokens") throw new Error("Claude ran out of room before finishing its JSON");
       console.log(`  written by Claude ${model} ($${cost.toFixed(4)}; $${usage().spent.toFixed(2)} of $${CLAUDE_MONTHLY_CAP} this month)`);
       return text;
     } catch (e) {

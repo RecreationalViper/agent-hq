@@ -669,10 +669,10 @@ LIVE FACTS:
 ${facts.join("\n")}`;
   const convo = [...past.slice(-8), { role: "user", content: q }];
   let raw = "", why = [];
-  for (const ask of [groqChat, geminiChat, extraChat, openRouterChat, workersChat]) {
-    try { raw = stripPlanning(await ask(env, system, convo) || ""); if (raw) break; } catch (e) { why.push(`${ask.name}: ${String(e.message || e).slice(0, 80)}`); }
+  for (const ask of [claudeFridayChat, groqChat, geminiChat, extraChat, openRouterChat, workersChat]) {
+    try { raw = stripPlanning(await ask(env, system, convo) || ""); if (raw) { trace.brain = ask.name; break; } } catch (e) { why.push(`${ask.name}: ${String(e.message || e).slice(0, 80)}`); }
   }
-  trace.ai_ms = Date.now() - tf; trace.ai = why.length; tf = Date.now();
+  trace.ai_ms = Date.now() - tf; trace.ai = why.length; if (why.length) trace.ai_why = why[0].slice(0, 160); tf = Date.now();
   if (!raw) { await fridayLog(env, "brain", `No AI answered: ${why.join(" | ")}`); return out({ ok: false, say: "My brain's offline for a minute. All my AI services are busy. Try me again shortly.", why }); }
   let r = {};
   try { const m = raw.match(/\{[\s\S]*\}/); r = JSON.parse((m ? m[0] : raw).replace(/,\s*([}\]])/g, "$1")); } catch { r = { say: raw }; }
@@ -692,7 +692,7 @@ ${facts.join("\n")}`;
   }
   // ask the model again with a tool's result, so she answers from it
   const secondPass = async (label, act, result) => {
-    for (const ask of [groqChat, geminiChat, extraChat, openRouterChat, workersChat]) {
+    for (const ask of [claudeFridayChat, groqChat, geminiChat, extraChat, openRouterChat, workersChat]) {
       try {
         const t = stripPlanning(await ask(env, system, [...convo, { role: "assistant", content: JSON.stringify({ say: "(looking it up)", act }) }, { role: "user", content: `${label} (not from him; answer his question from this, as JSON with "say" only, spoken and short):\n${String(result).slice(0, 5000)}` }]) || "");
         if (!t) continue;
@@ -735,7 +735,7 @@ ${facts.join("\n")}`;
   trace.tools_ms = Date.now() - tf; trace.tools = [r.google && "google", r.lookup && "lookup", r.shop && "shop", r.phone && "phone", r.run && "run"].filter(Boolean).join(",");
   if (/^\s*one sec\.?\s*$/i.test(say)) say = owner ? "Sorry, I couldn't pull that up just now. Try me again in a moment." : "That one needs Josiah's key.";
   const listen = r.listen === true || (r.listen !== false && /\?\s*$/.test(say));
-  return out({ ok: true, heard, say, listen: listen ? "yes" : "", ran: r.run || null, remembered: r.remember || null, google: gResult, shop: sResult ? String(sResult).slice(0, 600) : null, lookup: lResult ? String(lResult).slice(0, 600) : null, phone, phone_json: phone ? JSON.stringify(phone) : "", phone_url: phone ? phoneUrl(phone) : (image || ""), image });
+  return out({ ok: true, brain: trace.brain, brain_why: why[0], heard, say, listen: listen ? "yes" : "", ran: r.run || null, remembered: r.remember || null, google: gResult, shop: sResult ? String(sResult).slice(0, 600) : null, lookup: lResult ? String(lResult).slice(0, 600) : null, phone, phone_json: phone ? JSON.stringify(phone) : "", phone_url: phone ? phoneUrl(phone) : (image || ""), image });
 }
 
 
@@ -1302,7 +1302,39 @@ async function fridayGoal(env, goal) {
   return `GOAL SAVED: ${g.title}${g.deadline ? ` (by ${g.deadline})` : ""}\n${g.steps.map((x, i) => `${i + 1}. ${x.text} [${x.owner}]`).join("\n")}\nAgent steps were handed to the agents.`;
 }
 
-const CLAUDE_FRIDAY_CAP = 2; // dollars per month
+// Friday's paid brain (owner OK, Dec 31 2026). Two separate monthly budgets, so chatting can't use up deep thinking.
+// Past a budget, out of credit or slow -> the free AIs answer, so she never goes quiet because of money.
+// Only Friday uses this. The public store chat stays on free AIs, so strangers can't spend his credit.
+const CLAUDE_CHAT_CAP = 3;   // dollars per month: everyday answers (Haiku)
+const CLAUDE_FRIDAY_CAP = 2; // dollars per month: hard questions (Sonnet)
+const CLAUDE_CHAT_MODEL = "claude-haiku-5-5", CLAUDE_THINK_MODEL = "claude-sonnet-5-6";
+const CLAUDE_PRICE = { [CLAUDE_CHAT_MODEL]: [0.1, 0.5], [CLAUDE_THINK_MODEL]: [2, 10] }; // $ per million tokens in, out
+async function claudeAsk(env, { model, system, messages, maxTokens, ledger, cap, ms, extra = {} }) {
+  if (!env.CLAUDE_API_KEY) throw new Error("no Claude key");
+  if (await env.SALES.get("friday:claude:out")) throw new Error("Claude is out of credit");
+  const k = ledger + new Date().toISOString().slice(0, 7);
+  if (Number(await env.SALES.get(k) || 0) >= cap) throw new Error(`Claude budget of $${cap} used this month`);
+  const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", signal: AbortSignal.timeout(ms), headers: { "x-api-key": env.CLAUDE_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+    body: JSON.stringify({ model, max_tokens: maxTokens, system, messages, ...extra }) });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    const msg = String(j.error?.message || "").slice(0, 160);
+    // checked again every hour, so topping up works soon after
+    if (r.status === 401 || /credit|billing|balance/i.test(msg)) await env.SALES.put("friday:claude:out", "1", { expirationTtl: 3600 });
+    throw new Error(`Claude ${r.status} ${msg}`);
+  }
+  const u = j.usage || {}, [pin, pout] = CLAUDE_PRICE[model];
+  const cost = ((u.input_tokens || 0) * pin + (u.output_tokens || 0) * pout) / 1e6;
+  try { await env.SALES.put(k, String(Number(await env.SALES.get(k) || 0) + cost), { expirationTtl: 40 * 864e5 }); } catch {}
+  const text = (j.content || []).filter((c) => c.type === "text").map((c) => c.text).join("").trim();
+  if (!text) throw new Error(`Claude gave no text (${j.stop_reason || "?"})`);
+  return text;
+}
+// Everyday answers: Haiku with thinking off, so she stays quick to talk to.
+async function claudeFridayChat(env, system, history) {
+  const messages = history.slice(Math.max(0, history.findIndex((m) => m.role === "user"))); // must open with him
+  return claudeAsk(env, { model: CLAUDE_CHAT_MODEL, system, messages, maxTokens: 1400, ledger: "friday:claude:chat:", cap: CLAUDE_CHAT_CAP, ms: 15000, extra: { thinking: { type: "disabled" } } });
+}
 async function fridayLookup(env, a = {}) {
   const q = String(a.query || "").slice(0, 400);
   try {
@@ -1333,20 +1365,12 @@ async function fridayLookup(env, a = {}) {
         }
         return "Deep thinking isn't available right now.";
       };
-      if (!env.CLAUDE_API_KEY || (await env.SALES.get("friday:claude:out"))) return deep();
-      const month = new Date().toISOString().slice(0, 7);
-      const spent = Number(await env.SALES.get("friday:claude:" + month) || 0);
-      if (spent >= CLAUDE_FRIDAY_CAP) return `I've used this month's $${CLAUDE_FRIDAY_CAP} Claude budget. Answer it yourself as best you can, and say so.`;
-      const ms = ((await (await fetch("https://api.anthropic.com/v1/models?limit=100", { signal: timeout(), headers: { "x-api-key": env.CLAUDE_API_KEY, "anthropic-version": "2023-06-01" } })).json()).data || []).map((m) => m.id);
-      const model = ms.find((m) => /sonnet/i.test(m)) || ms.find((m) => /haiku/i.test(m));
-      if (!model) return deep();
-      const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", signal: AbortSignal.timeout(90000), headers: { "x-api-key": env.CLAUDE_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-        body: JSON.stringify({ model, max_tokens: 900, system: "You're helping FRIDAY, Josiah's personal voice assistant, think through a hard question for him. Be accurate, practical and specific. Say what you're unsure of. Under 250 words, plain text.", messages: [{ role: "user", content: `${q}${a.context ? `\n\nContext: ${String(a.context).slice(0, 3000)}` : ""}` }] }) });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok) { if (/credit|billing|balance/i.test(j.error?.message || "")) await env.SALES.put("friday:claude:out", "1", { expirationTtl: 86400 }); return deep(); }
-      const cost = ((j.usage?.input_tokens || 0) * (/haiku/i.test(model) ? 1 : 3) + (j.usage?.output_tokens || 0) * (/haiku/i.test(model) ? 5 : 15)) / 1e6;
-      await env.SALES.put("friday:claude:" + month, String(spent + cost), { expirationTtl: 40 * 864e5 });
-      return (j.content || []).map((c) => c.text || "").join("").trim() || "Claude had nothing to add.";
+      try {
+        // Sonnet always thinks first and that counts toward the limit, so leave room for the answer too
+        return await claudeAsk(env, { model: CLAUDE_THINK_MODEL, maxTokens: 6000, ledger: "friday:claude:", cap: CLAUDE_FRIDAY_CAP, ms: 60000,
+          system: "You're helping FRIDAY, Josiah's personal voice assistant, think through a hard question for him. Be accurate, practical and specific. Say what you're unsure of. Under 250 words, plain text.",
+          messages: [{ role: "user", content: `${q}${a.context ? `\n\nContext: ${String(a.context).slice(0, 3000)}` : ""}` }] });
+      } catch (e) { console.log(`think: ${String(e.message || e).slice(0, 160)}`); return deep(); }
     }
     if (a.tool === "notion" || a.tool === "note") {
       if (!env.NOTION_TOKEN) return "Notion isn't connected to me yet.";

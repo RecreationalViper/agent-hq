@@ -8,7 +8,7 @@ for (const q of (process.env.QUESTIONS || "Good morning Friday, what's going on 
   const t0 = Date.now();
   const r = await fetch(URL_, { method: "POST", headers: { "x-friday-key": key, "content-type": "application/json" }, body: JSON.stringify({ q }) });
   const j = await r.json().catch(() => ({}));
-  console.log(`\nQ: ${q}  [${((Date.now() - t0) / 1000).toFixed(1)}s]\nA (${r.status}): ${j.say}${j.phone ? `\n[phone ${JSON.stringify(j.phone)}]` : ""}${j.ran ? `\n[ran ${j.ran}]` : ""}${j.image ? `\n[image ${j.image}]` : ""}${j.why ? `\n[why ${j.why.join(" | ")}]` : ""}`);
+  console.log(`\nQ: ${q}  [${((Date.now() - t0) / 1000).toFixed(1)}s]\n[brain ${j.brain || "?"}${j.brain_why ? `; ${j.brain_why}` : ""}]\nA (${r.status}): ${j.say}${j.phone ? `\n[phone ${JSON.stringify(j.phone)}]` : ""}${j.ran ? `\n[ran ${j.ran}]` : ""}${j.image ? `\n[image ${j.image}]` : ""}${j.why ? `\n[why ${j.why.join(" | ")}]` : ""}`);
 }
 
 // eyes: send a real store image and ask about it
