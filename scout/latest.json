@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T17:11:05.960Z",
-  "date": "2026-12-30",
+  "generatedAt": "2026-12-31T06:54:56.659Z",
+  "date": "2026-12-31",
   "token": true,
   "searches": {
     "ran": 12,
@@ -10,59 +10,59 @@
     "failed": 0
   },
   "apiCalls": 23,
-  "rateRemaining": 6,
-  "newItems": 8,
+  "rateRemaining": 7,
+  "newItems": 5,
   "blockedToday": 0,
-  "shortlist": [],
-  "watched": [
+  "shortlist": [
     {
-      "name": "NVIDIA/SkillEvaluator",
-      "url": "https://github.com/NVIDIA/SkillEvaluator",
-      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
-      "stars": 5217,
-      "forks": 468,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-29T15:36:01Z",
-      "category": "skills",
-      "score": 98,
-      "tier": "adopt",
+      "name": "mnfst/manifest",
+      "url": "https://github.com/mnfst/manifest",
+      "description": "Manifest: open-source LLM gateway for AI agents and apps 🦚",
+      "stars": 7739,
+      "forks": 551,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushedAt": "2026-12-31T04:51:07Z",
+      "category": "efficiency",
+      "score": 76,
+      "tier": "watch",
       "reasons": [
-        "new skill file: examples/shared-answer-key/SKILL.md",
-        "5,217 stars",
+        "7,739 stars",
         "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
+        "MIT license",
         "well established",
-        "contains SKILL.md skill files"
+        "directly cuts AI spend"
       ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "watched",
+      "flags": [
+        "self-host-required"
+      ],
+      "skillFiles": null,
+      "source": "search",
       "newborn": false,
-      "skillPath": "examples/shared-answer-key/SKILL.md",
-      "commitUrl": "https://github.com/NVIDIA/SkillEvaluator/commits/2d397db8930ceeea7542a16cdc3702e6f244904e"
+      "skillPath": null,
+      "commitUrl": null
     }
   ],
+  "watched": [],
   "newborn": [
     {
-      "name": "paipiange2/easygame",
-      "url": "https://github.com/paipiange2/easygame",
-      "description": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）\\| Visual studio & one-click publisher for 17 platforms",
-      "stars": 520,
-      "forks": 75,
-      "language": "JavaScript",
+      "name": "boraiks/illustrate",
+      "url": "https://github.com/boraiks/illustrate",
+      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
+      "stars": 341,
+      "forks": 40,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-30T06:24:29Z",
+      "pushedAt": "2026-12-30T17:19:41Z",
       "category": "skills",
       "score": 84,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "520 stars",
+        "341 stars",
         "updated this week",
         "MIT license",
-        "new repo, 4 days old",
+        "new repo, 8 days old",
         "early traction",
         "contains SKILL.md skill files"
       ],
@@ -76,53 +76,53 @@
       "commitUrl": null
     },
     {
-      "name": "Motionsites-AI/walk-in-skill",
-      "url": "https://github.com/Motionsites-AI/walk-in-skill",
-      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in sites with their build prompts. By MotionSites.",
-      "stars": 370,
-      "forks": 52,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2026-12-26T12:48:29Z",
-      "category": "skills",
-      "score": 84,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "370 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 10 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "bikinmotion/bloodmotion",
-      "url": "https://github.com/bikinmotion/bloodmotion",
-      "description": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
-      "stars": 324,
-      "forks": 33,
-      "language": "HTML",
+      "name": "realMatthewhsu/folkbench-mcp",
+      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "stars": 1027,
+      "forks": 94,
+      "language": "TypeScript",
       "license": "Apache-2.0",
-      "pushedAt": "2026-12-30T09:19:06Z",
+      "pushedAt": "2026-12-29T16:50:53Z",
       "category": "skills",
-      "score": 84,
+      "score": 82,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "324 stars",
+        "1,027 stars",
         "updated this week",
         "Apache-2.0 license",
-        "new repo, 4 days old",
+        "new repo, 9 days old",
+        "early traction"
+      ],
+      "flags": [
+        "newborn",
+        "third-party-proxy"
+      ],
+      "skillFiles": false,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "gokayfem/conceptual-smooth-rigging",
+      "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
+      "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
+      "stars": 374,
+      "forks": 38,
+      "language": "Python",
+      "license": "MIT",
+      "pushedAt": "2026-12-30T22:43:04Z",
+      "category": "skills",
+      "score": 82,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "374 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 5 days old",
         "early traction",
         "contains SKILL.md skill files"
       ],
@@ -140,7 +140,36 @@
     "skills": [],
     "enhancement": [],
     "free-tokens": [],
-    "efficiency": []
+    "efficiency": [
+      {
+        "name": "mnfst/manifest",
+        "url": "https://github.com/mnfst/manifest",
+        "description": "Manifest: open-source LLM gateway for AI agents and apps 🦚",
+        "stars": 7739,
+        "forks": 551,
+        "language": "TypeScript",
+        "license": "MIT",
+        "pushedAt": "2026-12-31T04:51:07Z",
+        "category": "efficiency",
+        "score": 76,
+        "tier": "watch",
+        "reasons": [
+          "7,739 stars",
+          "updated this week",
+          "MIT license",
+          "well established",
+          "directly cuts AI spend"
+        ],
+        "flags": [
+          "self-host-required"
+        ],
+        "skillFiles": null,
+        "source": "search",
+        "newborn": false,
+        "skillPath": null,
+        "commitUrl": null
+      }
+    ]
   },
   "blocked": [],
   "watching": [
@@ -189,6 +218,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }

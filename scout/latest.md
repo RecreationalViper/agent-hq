@@ -1,33 +1,30 @@
-# GitHub Radar — 2026-12-30
+# GitHub Radar — 2026-12-31
 
 > Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 23 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (0)
+## Start here (1)
 
-_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
-
-## New inside repos you watch (1)
-
-- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** 🟢 ADOPT · ⭐ 5,217 · Apache-2.0
-  - Added: [examples/shared-answer-key/SKILL.md](https://github.com/NVIDIA/SkillEvaluator/blob/HEAD/examples/shared-answer-key/SKILL.md)
+- **[mnfst/manifest](https://github.com/mnfst/manifest)** 🟡 WATCH · score 76/100 · ⭐ 7,739 · MIT · updated 0d ago
+  - Manifest: open-source LLM gateway for AI agents and apps 🦚
+  - Why: 7,739 stars; updated this week; MIT license; well established; directly cuts AI spend
+  - Watch out: needs a machine running, not phone-only
 
 ## Just launched — new repos (3)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[paipiange2/easygame](https://github.com/paipiange2/easygame)** 🟡 WATCH · score 84/100 · ⭐ 520 · MIT · updated 0d ago
-  - 拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）\| Visual studio & one-click publisher…
-  - Why: filed under skills; 520 stars; updated this week; MIT license; new repo, 4 days old; early traction; contains SKILL.md skill files
+- **[boraiks/illustrate](https://github.com/boraiks/illustrate)** 🟡 WATCH · score 84/100 · ⭐ 341 · MIT · updated 1d ago
+  - Name a thing, get an interactive cutaway of how it works. An agent skill.
+  - Why: filed under skills; 341 stars; updated this week; MIT license; new repo, 8 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
-- **[Motionsites-AI/walk-in-skill](https://github.com/Motionsites-AI/walk-in-skill)** 🟡 WATCH · score 84/100 · ⭐ 370 · MIT · updated 4d ago
-  - Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus seven open-source walk-in s…
-  - Why: filed under skills; 370 stars; updated this week; MIT license; new repo, 10 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
-- **[bikinmotion/bloodmotion](https://github.com/bikinmotion/bloodmotion)** 🟡 WATCH · score 84/100 · ⭐ 324 · Apache-2.0 · updated 0d ago
-  - Hyperframes alternative, written in blood language, HTML to video engine, without a browser
-  - Why: filed under skills; 324 stars; updated this week; Apache-2.0 license; new repo, 4 days old; early traction; contains SKILL.md skill files
+- **[realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)** 🟡 WATCH · score 82/100 · ⭐ 1,027 · Apache-2.0 · updated 2d ago
+  - Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便…
+  - Why: filed under skills; 1,027 stars; updated this week; Apache-2.0 license; new repo, 9 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting; your prompts pass through their server — never paste your own key
+- **[gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging)** 🟡 WATCH · score 82/100 · ⭐ 374 · MIT · updated 0d ago
+  - Blender rigging workflow, deformation checks and a worked orc parkour scene.
+  - Why: filed under skills; 374 stars; updated this week; MIT license; new repo, 5 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
 
