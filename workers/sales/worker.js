@@ -64,6 +64,7 @@ export default {
     if (url.pathname === "/chat") return chat(req, env, ctx);
     if (url.pathname === "/friday/connect" || url.pathname === "/friday/google/callback") return fridayGoogleRoute(req, url, env);
     if (url.pathname === "/friday/connections") return fridayConnections(req, env);
+    if (url.pathname === "/friday/activity") return fridayActivity(req, env);
     if (url.pathname === "/friday/spend") return fridaySpend(req, env);
     if (url.pathname.startsWith("/friday/img/")) return fridayImg(env, url);
     if (url.pathname === "/friday/tts" || url.pathname === "/friday/voice") {
@@ -652,7 +653,7 @@ When you use a lookup, "say" can be a short "One sec." because you'll answer aga
   {"do":"email_draft","to":"email address or a name he's emailed before","subject":"...","body":"the full email in his voice: plain paragraphs separated by blank lines, ending with a sign-off line like Best, (no name, the design adds his signature)","business":true if it's about Forever Held or work}   {"do":"email_send"}
 Email rule: NEVER send on the first ask. Draft first, tell him who it's to and the gist, and ask "Send it?". Use email_send only when his NEXT message clearly says to send it. Write emails like a real person, short and professional for business.
 For calendar events prefer google event_add when Google is connected; otherwise use the phone "event".
-You have real long-term memory: past conversations and facts that relate to his message appear under FROM YOUR LONG-TERM MEMORY; use them naturally like someone who knows him. When he gives you a goal, use the goal tool, then track it from ACTIVE GOALS. Use "run" only when he clearly asks to start an agent job. Use "remember" when he tells you something worth keeping (a preference, a plan, a person) or says "remember".
+You have real long-term memory: past conversations and facts that relate to his message appear under FROM YOUR LONG-TERM MEMORY; use them naturally like someone who knows him. When he gives you a goal, use the goal tool, then track it from ACTIVE GOALS. You may start these on your own judgment when it truly helps him: ${[...FREE_RUNS].join(", ")}. Say you did. For any other "run", set it only if he asked for it or it is clearly the next step; the system asks him first. When he only wants advice or an answer, start nothing. Use "remember" when he tells you something worth keeping (a preference, a plan, a person) or says "remember".
 "phone" makes HIS iPhone do something (his Shortcuts app carries it out). Use it only when he asks for it. Shapes:
   {"do":"text","to":"contact name or number","message":"..."}   {"do":"call","to":"contact name or number"}
   {"do":"reminder","title":"...","when":"YYYY-MM-DD HH:MM in New York time, or empty"}   {"do":"event","title":"...","when":"natural start time","minutes":60}
@@ -666,7 +667,7 @@ THINGS HE ASKED YOU TO REMEMBER:
 ${memory.slice(-40).map((m) => `- ${m}`).join("\n") || "- (nothing yet)"}
 ${recalled.length ? `\nFROM YOUR LONG-TERM MEMORY (past conversations and facts that relate to what he just said; use them naturally, never recite them):\n${recalled.map((m) => `- ${m}`).join("\n")}\n` : ""}
 LIVE FACTS:
-${facts.join("\n")}`;
+${facts.join("\n")}${owner ? `\n${await didLines(env)}` : ""}`;
   const convo = [...past.slice(-8), { role: "user", content: q }];
   let raw = "", why = [];
   for (const ask of [claudeFridayChat, groqChat, geminiChat, extraChat, openRouterChat, workersChat]) {
@@ -685,10 +686,21 @@ ${facts.join("\n")}`;
   let say = String(r.say || raw).replace(/\*\*?/g, "").replace(/^#+\s*/gm, "").trim().slice(0, 1500);
   if (/^\s*\{[\s\S]*\}\s*$/.test(say)) say = "One sec.";
   if (r.run === "mechanic" && !/\b(fix|broke|broken|bug|repair|upgrade|improve|mechanic|update) (your|her|my)?self|\bmechanic\b|you('re| are) (broken|buggy)/i.test(q)) r.run = null; // only when he asks
+  // free jobs start right away; the rest need his ask in this message, or his yes to her question
+  // the agents' test key can only start free jobs, so a test never publishes anything
+  const pend = owner ? JSON.parse(await env.SALES.get("friday:pending_run") || "null") : null;
+  if (pend) await env.SALES.delete("friday:pending_run");
+  if (pend && saidYes(q) && FRIDAY_RUNS[pend.job]) { r.run = pend.job; pend.ok = true; }
+  let ran = null;
   if (r.run && FRIDAY_RUNS[r.run]) {
-    const [wf, inputs] = FRIDAY_RUNS[r.run];
-    const res = env.GH_TOKEN ? await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "Friday", "content-type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }).catch(() => null) : null;
-    if (res?.status !== 204) say += ` Heads up: I couldn't start ${r.run.replace(/-/g, " ")} just now.`;
+    const name = r.run.replace(/-/g, " ");
+    if (FREE_RUNS.has(r.run) || (owner && (pend?.ok || askedFor(q)))) {
+      if (await startRun(env, r.run, owner ? "Friday" : "test")) ran = r.run; else say += ` Heads up: I couldn't start ${name} just now.`;
+      if (pend?.ok && ran) say = `On it. ${name[0].toUpperCase() + name.slice(1)} is running.`;
+    } else {
+      if (owner) await env.SALES.put("friday:pending_run", JSON.stringify({ job: r.run }), { expirationTtl: 600 });
+      say = `${say.replace(/\s*$/, "")} Want me to start ${name}?`; r.listen = true;
+    }
   }
   // ask the model again with a tool's result, so she answers from it
   const secondPass = async (label, act, result) => {
@@ -703,10 +715,12 @@ ${facts.join("\n")}`;
     }
     return "";
   };
+  const who = owner ? "Friday" : "test";
   let gResult = null, lResult = null, image = "";
   if (!r.lookup && /\b(think (hard|deep|it through|about it)|ask claude)\b/i.test(q)) r.lookup = { tool: "think", query: q, context: facts.join("\n").slice(0, 2500) };
   if (r.lookup && typeof r.lookup === "object" && (owner || ["web", "think", "report", "markets", "read", "image"].includes(r.lookup.tool))) {
     lResult = await fridayLookup(env, r.lookup);
+    await noteDid(env, "lookup", r.lookup, lResult, who);
     if (r.lookup.tool === "image") { if (/^IMAGE /.test(lResult)) { image = lResult.slice(6); say = /^\s*one sec\.?\s*$/i.test(say) || !say ? "Here it is." : say; } else say = lResult; }
     else if (["note", "direct", "wish"].includes(r.lookup.tool) || /^Couldn't|isn't connected|Unknown lookup/.test(lResult)) say = r.lookup.tool === "note" && lResult === "Saved to Notion." ? say : lResult;
     else { const a2 = await secondPass(`${r.lookup.tool.toUpperCase()} RESULT`, r.lookup, lResult); if (a2) say = a2; else { say = `Here's what I found: ${String(lResult).replace(/\n+/g, ". ").slice(0, 600)}`; await fridayLog(env, "lookup", `second pass gave no answer for ${r.lookup.tool}`); } }
@@ -714,11 +728,13 @@ ${facts.join("\n")}`;
   let sResult = null;
   if (owner && r.shop && typeof r.shop === "object" && r.shop.do) {
     sResult = await fridayShop(env, r.shop);
+    await noteDid(env, "shop", r.shop, sResult, who);
     if (/^(Couldn't|Need |Unknown|Payhip didn't|Stripe isn't)/.test(sResult)) say = sResult.replace(/^Stripe isn't connected, and/, "Stripe isn't hooked up yet, and");
     else { const a2 = await secondPass("SHOP RESULT", r.shop, sResult); say = a2 || `Here's the latest: ${String(sResult).replace(/\n+/g, ". ").slice(0, 600)}`; }
   }
   if (owner && r.google && typeof r.google === "object" && r.google.do) {
     gResult = await runGoogle(env, r.google);
+    await noteDid(env, "google", r.google, gResult, who);
     if (["calendar", "email_search", "drive_search", "doc_read"].includes(r.google.do) && !/^Couldn't/.test(gResult)) {
       // second pass: answer from what Google returned
       try {
@@ -731,11 +747,12 @@ ${facts.join("\n")}`;
   await env.SALES.put("friday:history", JSON.stringify([...convo, { role: "assistant", content: say }].slice(-12)), { expirationTtl: 6 * 3600 });
   const PHONE = ["text", "call", "reminder", "event", "timer", "alarm", "directions", "note", "music", "health", "open", "pay"];
   const phone = r.phone && typeof r.phone === "object" && PHONE.includes(r.phone.do) ? r.phone : null;
+  if (phone) await noteDid(env, "phone", phone, "", who);
   for (const [k, v] of [["google", gResult], ["lookup", lResult], ["shop", sResult]]) if (v && /^(Couldn't|Unknown)/.test(String(v))) await fridayLog(env, k, `${JSON.stringify(r[k]).slice(0, 200)} -> ${String(v).slice(0, 200)}`);
   trace.tools_ms = Date.now() - tf; trace.tools = [r.google && "google", r.lookup && "lookup", r.shop && "shop", r.phone && "phone", r.run && "run"].filter(Boolean).join(",");
   if (/^\s*one sec\.?\s*$/i.test(say)) say = owner ? "Sorry, I couldn't pull that up just now. Try me again in a moment." : "That one needs Josiah's key.";
   const listen = r.listen === true || (r.listen !== false && /\?\s*$/.test(say));
-  return out({ ok: true, brain: trace.brain, brain_why: why[0], heard, say, listen: listen ? "yes" : "", ran: r.run || null, remembered: r.remember || null, google: gResult, shop: sResult ? String(sResult).slice(0, 600) : null, lookup: lResult ? String(lResult).slice(0, 600) : null, phone, phone_json: phone ? JSON.stringify(phone) : "", phone_url: phone ? phoneUrl(phone) : (image || ""), image });
+  return out({ ok: true, brain: trace.brain, brain_why: why[0], heard, say, listen: listen ? "yes" : "", ran, remembered: r.remember || null, google: gResult, shop: sResult ? String(sResult).slice(0, 600) : null, lookup: lResult ? String(lResult).slice(0, 600) : null, phone, phone_json: phone ? JSON.stringify(phone) : "", phone_url: phone ? phoneUrl(phone) : (image || ""), image });
 }
 
 
@@ -797,14 +814,22 @@ async function fridayLive(req, env, isTool) {
   if (isTool) {
     const a = d.args || {};
     if (d.name === "get_status") return out({ ok: true, result: (await fridayFacts(env, new Date(), owner)).join("\n") });
-    if (d.name === "google") return out({ ok: true, result: owner ? await runGoogle(env, a) : "Google tools are owner-only." });
-    if (d.name === "shop") return out({ ok: true, result: owner ? await fridayShop(env, a) : "Shop tools are owner-only." });
-    if (d.name === "lookup") return out({ ok: true, result: owner || ["web", "think", "report", "markets", "read", "image"].includes(a.tool) ? await fridayLookup(env, a) : "That lookup is owner-only." });
+    if (d.name === "google") { if (!owner) return out({ ok: true, result: "Google tools are owner-only." }); const g = await runGoogle(env, a); await noteDid(env, "google", a, g); return out({ ok: true, result: g }); }
+    if (d.name === "shop") { if (!owner) return out({ ok: true, result: "Shop tools are owner-only." }); const g = await fridayShop(env, a); await noteDid(env, "shop", a, g); return out({ ok: true, result: g }); }
+    if (d.name === "lookup") return out({ ok: true, result: owner || ["web", "think", "report", "markets", "read", "image"].includes(a.tool) ? await (async () => { const g = await fridayLookup(env, a); await noteDid(env, "lookup", a, g, owner ? "Friday" : "test"); return g; })() : "That lookup is owner-only." });
     if (d.name === "remember" && a.fact) { memory.push(`${String(a.fact).slice(0, 200)} (${new Date().toISOString().slice(0, 10)})`); await env.SALES.put("friday:memory", JSON.stringify(memory.slice(-200))); return out({ ok: true, result: "Saved." }); }
     if (d.name === "run_agent" && FRIDAY_RUNS[a.job]) {
-      const [wf, inputs] = FRIDAY_RUNS[a.job];
-      const r = env.GH_TOKEN ? await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "Friday", "content-type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }).catch(() => null) : null;
-      return out({ ok: true, result: r?.status === 204 ? `Started ${a.job}.` : `Couldn't start ${a.job}.` });
+      if (!FREE_RUNS.has(a.job) && !owner) return out({ ok: true, result: "Only Josiah can start that." });
+      if (!FREE_RUNS.has(a.job)) {
+        // his words aren't visible here, so the first call only asks; the second must come after he's had time to answer
+        const p = JSON.parse(await env.SALES.get("friday:pending_run") || "null");
+        if (p?.job !== a.job || Date.now() - (p.at || 0) < 4000) {
+          if (p?.job !== a.job) await env.SALES.put("friday:pending_run", JSON.stringify({ job: a.job, at: Date.now() }), { expirationTtl: 600 });
+          return out({ ok: true, result: `NOT started yet. Ask him "Want me to start ${a.job.replace(/-/g, " ")}?" and call run_agent again only after he says yes.` });
+        }
+        await env.SALES.delete("friday:pending_run");
+      }
+      return out({ ok: true, result: (await startRun(env, a.job, owner ? "Friday" : "test")) ? `Started ${a.job}.` : `Couldn't start ${a.job}.` });
     }
     return out({ ok: false, result: "Unknown tool." });
   }
@@ -815,12 +840,12 @@ async function fridayLive(req, env, isTool) {
   const system = `You are FRIDAY, Josiah Cottingham's personal AI, modeled on Tony Stark's FRIDAY (and JARVIS before her). ${FRIDAY_PERSONA}
 This is a live voice conversation: keep turns short and natural, let him interrupt, and don't read lists aloud.
 It's ${ny} (New York). His world: Forever Held, his printable memorial keepsake shop (foreverheld.pages.dev, checkout on Payhip), run day to day by AI agents on GitHub (daily pins and posts, church email outreach, email care, reports). Claude is his head of development for bigger builds. Help with anything else too.
-Business questions: answer from the FACTS below (call get_status if he wants the very latest); never say things are fine without facts, never invent sales or results. Use phone_action to make his iPhone do things (text, call, reminder, event, timer, alarm, directions, note, music, health, open). Use remember for things worth keeping. Use run_agent only when he asks to start an agent job.
+Business questions: answer from the FACTS below (call get_status if he wants the very latest); never say things are fine without facts, never invent sales or results. Use phone_action to make his iPhone do things (text, call, reminder, event, timer, alarm, directions, note, music, health, open). Use remember for things worth keeping. You may use run_agent on your own judgment for ${[...FREE_RUNS].join(", ")}; for the others the tool makes you ask him first.
 Use lookup when you need outside or fresh info (web), deep thinking (think, asks Claude), his Notion, his Discord channels or agent reports. Say "one sec" while it runs.
 Use shop for his Payhip sales, orders, refunds, coupons and Stripe money.
 Use google for his Gmail and Google Calendar: calendar (look ahead), email_search (Gmail query), event_add (start as YYYY-MM-DDTHH:MM New York time), email_draft, email_send. Email rule: never send on the first ask. Draft, tell him who and the gist, ask "Send it?", and only call email_send after he says yes.
 THINGS HE ASKED YOU TO REMEMBER:\n${memory.map((m) => `- ${m}`).join("\n") || "- (nothing yet)"}
-FACTS AT THE START OF THIS CALL:\n${facts.join("\n")}`;
+FACTS AT THE START OF THIS CALL:\n${facts.join("\n")}${owner ? `\n${await didLines(env)}` : ""}`;
   const tools = [{ functionDeclarations: [
     { name: "get_status", description: "Fresh facts about his businesses: sales, posting, church outreach, agent health." },
     { name: "run_agent", description: "Start one of his agent jobs.", parameters: { type: "OBJECT", properties: { job: { type: "STRING", enum: Object.keys(FRIDAY_RUNS) } }, required: ["job"] } },
@@ -1551,6 +1576,55 @@ async function fridaySpend(req, env) {
 // ───────────────────────── Friday's self-repair loop ─────────────────────────
 // She logs her own failures (friday:log) and wishes (friday:wishes). The Friday Mechanic workflow reads them
 // nightly, writes a fix with AI, checks it, and opens a pull request. Nothing ships until the owner merges it.
+// ── What Friday did: every action she takes, newest last, for "what did you do today?" and Settings.
+// Reading and answering aren't listed, only things that change or start something. Private: owner's key only.
+async function fridayDid(env, what, by = "Friday") {
+  try {
+    const l = JSON.parse(await env.SALES.get("friday:did") || "[]");
+    l.push({ at: new Date().toISOString(), by, what: String(what).replace(/\s+/g, " ").slice(0, 220) });
+    await env.SALES.put("friday:did", JSON.stringify(l.slice(-300)));
+  } catch {}
+}
+async function didLines(env, hours = 48, max = 40) {
+  try {
+    const l = JSON.parse(await env.SALES.get("friday:did") || "[]").filter((x) => Date.now() - new Date(x.at) < hours * 36e5).slice(-max);
+    return `WHAT YOU DID (last ${hours} hours; the true record, read from it when he asks what you did, never add to it):\n${l.map((x) => `- ${nyTime(x.at)}: ${x.what}${x.by === "Friday" ? "" : ` (${x.by})`}`).join("\n") || "- (no actions)"}`;
+  } catch { return ""; }
+}
+// Turns a tool call into a line for the list. Lookups and failures return "".
+function didText(group, a = {}, result = "") {
+  if (/^(Couldn't|I couldn't|Need |Not sent|There's no|Unknown|Payhip didn't|Stripe isn't|Notion isn't)/.test(String(result))) return "";
+  const t = (x) => `"${String(x || "").slice(0, 90)}"`;
+  const by = {
+    google: { event_add: () => `Added ${t(a.title)} to your calendar`, email_draft: () => `Drafted an email to ${a.to || "someone"}: ${t(a.subject)}`, email_send: () => (/^SENT/.test(result) ? `Sent the email you approved: ${String(result).slice(5, 150)}` : ""), doc_create: () => `Created the Google Doc ${t(a.title)}`, sheet_append: () => `Added a row to the sheet ${t(a.query)}` }[a.do],
+    shop: { coupon_create: () => `Created the coupon ${a.code} (${a.percent}% off)` }[a.do],
+    lookup: { note: () => `Saved a note to Notion: ${t(a.title)}`, direct: () => `Gave ${a.agent || "an agent"} an instruction: ${t(a.text)}`, goal: () => `Set up a goal: ${t(a.query)}`, goal_done: () => `Marked goal progress: ${t(a.query)}`, wish: () => `Added to my upgrade list: ${t(a.text || a.query)}`, image: () => `Made a picture: ${t(a.query)}` }[a.tool],
+    phone: () => `Sent your phone an action: ${a.do}${a.to || a.title ? ` (${String(a.to || a.title).slice(0, 60)})` : ""}`
+  }[group];
+  return by ? by() : "";
+}
+async function noteDid(env, group, a, result, by) { const w = a && didText(group, a, result); if (w) await fridayDid(env, w, by); }
+async function fridayActivity(req, env) {
+  const origin = req.headers.get("origin") || "";
+  const cors = /^https:\/\/recreationalviper\.github\.io$/i.test(origin) ? { "access-control-allow-origin": origin, "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type, x-friday-key", vary: "origin" } : {};
+  const out = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": "application/json", "cache-control": "no-store", ...cors } });
+  if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+  if ((await sha256(sentKey(req))) !== FRIDAY_KEY_SHA) return out({ ok: false }, 401);
+  return out({ ok: true, did: JSON.parse(await env.SALES.get("friday:did") || "[]").slice(-100).reverse().map((x) => ({ ...x, when: nyTime(x.at) })) });
+}
+
+// ── Her freedom: she starts these on her own judgment. They only read, research, report or trade on paper.
+const FREE_RUNS = new Set(["research", "provider-check", "trading-desk", "head-trader-review", "all-due", "outreach-replies", "assistant-check", "pinterest-stats"]);
+// Everything else in FRIDAY_RUNS publishes, spends allowances or changes her code: he has to ask for it, or say yes.
+const askedFor = (q) => /\b(run|start|launch|kick off|publish|post|make|create|do|begin|trigger|go|fix|upgrade|update)\b/i.test(q) && !/\b(don'?t|do not|without|advice only|not yet|never)\b/i.test(q) && !/^\s*(what|how|why|should|when|who|is|are|did|does|can you tell)\b/i.test(q);
+const saidYes = (q) => /^\s*(yes|yeah|yep|yup|sure|ok|okay|go|go ahead|do it|please|start it|run it|sounds good)\b/i.test(q) && !/\b(don'?t|do not|wait|not yet)\b/i.test(q);
+async function startRun(env, job, by) {
+  const [wf, inputs] = FRIDAY_RUNS[job];
+  const res = env.GH_TOKEN ? await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, { method: "POST", headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "Friday", "content-type": "application/json" }, body: JSON.stringify({ ref: "main", inputs }) }).catch(() => null) : null;
+  const ok = res?.status === 204;
+  await fridayDid(env, `${ok ? "Started" : "Tried to start, but couldn't:"} ${job.replace(/-/g, " ")}`, by);
+  return ok;
+}
 async function fridayLog(env, kind, text) {
   try {
     const l = JSON.parse(await env.SALES.get("friday:log") || "[]");
@@ -1565,11 +1639,13 @@ async function fridayMechanic(req, env) {
   if (!ok) return out({ ok: false }, 401);
   if (req.method === "POST") {
     let d = {}; try { d = await req.json(); } catch {}
+    if (typeof d.did === "string") await fridayDid(env, d.did, "self-builder");
+    if (d.attempt?.title) { const l = JSON.parse(await env.SALES.get("friday:attempts") || "[]"); l.push({ at: new Date().toISOString(), title: String(d.attempt.title).slice(0, 140), result: String(d.attempt.result || "").slice(0, 260) }); await env.SALES.put("friday:attempts", JSON.stringify(l.slice(-30))); }
     const ids = new Set(d.clear || []);
     for (const k of ["friday:log", "friday:wishes"]) { const l = JSON.parse(await env.SALES.get(k) || "[]"); await env.SALES.put(k, JSON.stringify(l.filter((x) => !ids.has(x.id)))); }
     return out({ ok: true });
   }
-  return out({ ok: true, log: JSON.parse(await env.SALES.get("friday:log") || "[]"), wishes: JSON.parse(await env.SALES.get("friday:wishes") || "[]"), trace: JSON.parse(await env.SALES.get("friday:trace") || "[]") });
+  return out({ ok: true, log: JSON.parse(await env.SALES.get("friday:log") || "[]"), wishes: JSON.parse(await env.SALES.get("friday:wishes") || "[]"), attempts: JSON.parse(await env.SALES.get("friday:attempts") || "[]"), trace: JSON.parse(await env.SALES.get("friday:trace") || "[]") });
 }
 
 // One link the Friday Shortcut opens to carry out a phone action ("Open URLs").
@@ -1618,6 +1694,7 @@ async function fridayBriefing(req, env) {
     const id = chans["daily-focus"] || chans.inbox;
     if (id) posted = (await fetch(`https://discord.com/api/v10/channels/${id}/messages`, { method: "POST", headers: { Authorization: `Bot ${env.DISCORD_BOT_TOKEN}`, "content-type": "application/json" }, body: JSON.stringify({ embeds: [{ title: "◉ Friday · Morning briefing", description: text.slice(0, 3900), color: 0x4aa3ff }] }) }).catch(() => ({ ok: false }))).ok;
   }
+  await fridayDid(env, "Sent your morning briefing");
   await fridayNotify(env, "Good morning, Josiah", text.slice(0, 900)).catch(() => {});
   return out({ ok: true, posted, words: text.split(/\s+/).length });
 }
@@ -1654,6 +1731,7 @@ async function fridayWatch(req, env) {
   seen.add("init");
   await env.SALES.put("friday:watch:seen", JSON.stringify([...seen].slice(-400)));
   if (first || !lines.length) return out({ ok: true, sent: 0, learned: first ? newIds.length : 0 });
+  await fridayDid(env, `Pinged your phone about ${lines.length} thing${lines.length === 1 ? "" : "s"}`);
   await fridayNotify(env, lines.length === 1 ? "Friday" : `Friday · ${lines.length} things`, lines.join("\n"), "default").catch(() => {});
   await memAdd(env, lines.map((l) => ({ text: `Friday alerted him: ${l}`, kind: "alert" })));
   return out({ ok: true, sent: lines.length });

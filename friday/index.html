@@ -99,6 +99,8 @@
   <label class="t"><input type="checkbox" id="hands"> Keep listening after she answers</label>
   <h3>CONNECTIONS</h3>
   <div id="apps"><div class="note">Checking…</div></div>
+  <h3>WHAT FRIDAY DID</h3>
+  <div id="did"><div class="note">Checking…</div></div>
   <h3>ON YOUR IPHONE</h3>
   <div class="app"><div class="ic">📱</div><div class="tx"><b>Double-tap the back of your phone</b><small>Settings › Accessibility › Touch › Back Tap › Double Tap › Friday</small></div></div>
   <div class="app"><div class="ic">🗣️</div><div class="tx"><b>"Hey Siri, Friday"</b><small>Works hands-free once the Friday Shortcut exists</small></div></div>
@@ -125,10 +127,25 @@ $("#hands").checked = hands;
 $("#hands").onchange = (e) => { hands = e.target.checked; try { localStorage.setItem("friday-hands", hands ? "1" : "0"); } catch {} };
 if (!key) $("#setup").classList.add("on");
 $("#kf").onsubmit = (e) => { e.preventDefault(); const v = $("#k").value.trim(); if (!v) return; key = v; try { localStorage.setItem("friday-key", v); } catch {} $("#setup").classList.remove("on"); greet(); };
-$("#forget").onclick = () => { $("#sheet").classList.add("on"); loadApps(); };
+$("#forget").onclick = () => { $("#sheet").classList.add("on"); loadApps(); loadDid(); };
 $("#close").onclick = () => $("#sheet").classList.remove("on");
 $("#forget2").onclick = () => { if (confirm("Forget the key on this phone?")) { try { localStorage.removeItem("friday-key"); } catch {} location.reload(); } };
 $("#copykey").onclick = async () => { try { await navigator.clipboard.writeText(key); $("#copykey").textContent = "Copied ✓"; } catch { prompt("Copy your key:", key); } };
+let didAll = false;
+async function loadDid() {
+  const box = $("#did"), note = (t) => { const n = document.createElement("div"); n.className = "note"; n.textContent = t; box.replaceChildren(n); };
+  try {
+    const r = await fetch(API + "/activity", { method: "POST", headers: { "x-friday-key": key, "content-type": "application/json" }, body: "{}" });
+    if (!r.ok) throw 0;
+    const list = (await r.json()).did || [];
+    if (!list.length) return note("Nothing yet. Every action she takes from now on shows up here.");
+    box.replaceChildren(...list.slice(0, didAll ? 100 : 8).map((x) => {
+      const row = document.createElement("div"), tx = document.createElement("div"), b = document.createElement("b"), sm = document.createElement("small");
+      row.className = "app"; tx.className = "tx"; b.textContent = x.what; sm.textContent = x.when + (x.by && x.by !== "Friday" ? " · " + x.by : ""); tx.append(b, sm); row.append(tx); return row;
+    }));
+    if (!didAll && list.length > 8) { const m = document.createElement("button"); m.className = "ghost"; m.textContent = "Show more"; m.onclick = () => { didAll = true; loadDid(); }; box.append(m); }
+  } catch { note("Couldn't load the list right now."); }
+}
 async function loadApps() {
   const box = $("#apps");
   let d;
