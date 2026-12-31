@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:54:56.659Z",
+  "generatedAt": "2026-12-31T17:23:46.162Z",
   "date": "2026-12-31",
   "token": true,
   "searches": {
@@ -9,33 +9,30 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 23,
-  "rateRemaining": 7,
-  "newItems": 5,
+  "apiCalls": 26,
+  "rateRemaining": 9,
+  "newItems": 4,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "mnfst/manifest",
-      "url": "https://github.com/mnfst/manifest",
-      "description": "Manifest: open-source LLM gateway for AI agents and apps 🦚",
-      "stars": 7739,
-      "forks": 551,
-      "language": "TypeScript",
+      "name": "babysor/UniversalThroat",
+      "url": "https://github.com/babysor/UniversalThroat",
+      "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+      "stars": 36845,
+      "forks": 5122,
+      "language": "Rust",
       "license": "MIT",
-      "pushedAt": "2026-12-31T04:51:07Z",
-      "category": "efficiency",
-      "score": 76,
-      "tier": "watch",
+      "pushedAt": "2026-12-31T15:49:29Z",
+      "category": "skills",
+      "score": 78,
+      "tier": "adopt",
       "reasons": [
-        "7,739 stars",
+        "36,845 stars",
         "updated this week",
         "MIT license",
-        "well established",
-        "directly cuts AI spend"
+        "well established"
       ],
-      "flags": [
-        "self-host-required"
-      ],
+      "flags": [],
       "skillFiles": null,
       "source": "search",
       "newborn": false,
@@ -46,23 +43,23 @@
   "watched": [],
   "newborn": [
     {
-      "name": "boraiks/illustrate",
-      "url": "https://github.com/boraiks/illustrate",
-      "description": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
-      "stars": 341,
-      "forks": 40,
-      "language": "Python",
+      "name": "casoukmilert/ponytail",
+      "url": "https://github.com/casoukmilert/ponytail",
+      "description": "ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude Code and Codex.",
+      "stars": 313,
+      "forks": 9,
+      "language": "JavaScript",
       "license": "MIT",
-      "pushedAt": "2026-12-30T17:19:41Z",
+      "pushedAt": "2026-12-31T11:20:55Z",
       "category": "skills",
       "score": 84,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "341 stars",
+        "313 stars",
         "updated this week",
         "MIT license",
-        "new repo, 8 days old",
+        "new repo, 13 days old",
         "early traction",
         "contains SKILL.md skill files"
       ],
@@ -76,60 +73,57 @@
       "commitUrl": null
     },
     {
-      "name": "realMatthewhsu/folkbench-mcp",
-      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
-      "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
-      "stars": 1027,
-      "forks": 94,
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-29T16:50:53Z",
+      "name": "joranemla/automated-pentest",
+      "url": "https://github.com/joranemla/automated-pentest",
+      "description": "自动化渗透 — Automated pentest workflow: recon → probe → verify → report",
+      "stars": 260,
+      "forks": 63,
+      "language": "PowerShell",
+      "license": "MIT",
+      "pushedAt": "2026-12-31T10:58:31Z",
       "category": "skills",
-      "score": 82,
+      "score": 71,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "1,027 stars",
+        "260 stars",
         "updated this week",
-        "Apache-2.0 license",
-        "new repo, 9 days old",
+        "MIT license",
+        "new repo, 11 days old",
         "early traction"
       ],
       "flags": [
-        "newborn",
-        "third-party-proxy"
+        "newborn"
       ],
-      "skillFiles": false,
+      "skillFiles": null,
       "source": "search",
       "newborn": true,
       "skillPath": null,
       "commitUrl": null
     },
     {
-      "name": "gokayfem/conceptual-smooth-rigging",
-      "url": "https://github.com/gokayfem/conceptual-smooth-rigging",
-      "description": "Blender rigging workflow, deformation checks and a worked orc parkour scene.",
-      "stars": 374,
-      "forks": 38,
+      "name": "AJambla/agent-migrations",
+      "url": "https://github.com/AJambla/agent-migrations",
+      "description": "Executable migration & upgrade playbook skills (SKILL.md) for AI coding agents with read-only scanners and CI-verified fixtures.",
+      "stars": 12,
+      "forks": 23,
       "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-30T22:43:04Z",
+      "pushedAt": "2026-12-31T13:28:06Z",
       "category": "skills",
-      "score": 82,
+      "score": 61,
       "tier": "watch",
       "reasons": [
         "filed under skills",
-        "374 stars",
         "updated this week",
         "MIT license",
-        "new repo, 5 days old",
-        "early traction",
-        "contains SKILL.md skill files"
+        "new repo, 10 days old",
+        "early traction"
       ],
       "flags": [
         "newborn"
       ],
-      "skillFiles": true,
+      "skillFiles": null,
       "source": "search",
       "newborn": true,
       "skillPath": null,
@@ -137,39 +131,36 @@
     }
   ],
   "byCategory": {
-    "skills": [],
-    "enhancement": [],
-    "free-tokens": [],
-    "efficiency": [
+    "skills": [
       {
-        "name": "mnfst/manifest",
-        "url": "https://github.com/mnfst/manifest",
-        "description": "Manifest: open-source LLM gateway for AI agents and apps 🦚",
-        "stars": 7739,
-        "forks": 551,
-        "language": "TypeScript",
+        "name": "babysor/UniversalThroat",
+        "url": "https://github.com/babysor/UniversalThroat",
+        "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
+        "stars": 36845,
+        "forks": 5122,
+        "language": "Rust",
         "license": "MIT",
-        "pushedAt": "2026-12-31T04:51:07Z",
-        "category": "efficiency",
-        "score": 76,
-        "tier": "watch",
+        "pushedAt": "2026-12-31T15:49:29Z",
+        "category": "skills",
+        "score": 78,
+        "tier": "adopt",
         "reasons": [
-          "7,739 stars",
+          "36,845 stars",
           "updated this week",
           "MIT license",
-          "well established",
-          "directly cuts AI spend"
+          "well established"
         ],
-        "flags": [
-          "self-host-required"
-        ],
+        "flags": [],
         "skillFiles": null,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
-    ]
+    ],
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": []
   },
   "blocked": [],
   "watching": [

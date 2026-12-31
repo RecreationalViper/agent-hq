@@ -1,32 +1,30 @@
 # GitHub Radar — 2026-12-31
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 23 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 26 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (1)
 
-- **[mnfst/manifest](https://github.com/mnfst/manifest)** 🟡 WATCH · score 76/100 · ⭐ 7,739 · MIT · updated 0d ago
-  - Manifest: open-source LLM gateway for AI agents and apps 🦚
-  - Why: 7,739 stars; updated this week; MIT license; well established; directly cuts AI spend
-  - Watch out: needs a machine running, not phone-only
+- **[babysor/UniversalThroat](https://github.com/babysor/UniversalThroat)** 🟢 ADOPT · score 78/100 · ⭐ 36,845 · MIT · updated 0d ago
+  - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
+  - Why: 36,845 stars; updated this week; MIT license; well established
 
 ## Just launched — new repos (3)
 
 _Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
 
-- **[boraiks/illustrate](https://github.com/boraiks/illustrate)** 🟡 WATCH · score 84/100 · ⭐ 341 · MIT · updated 1d ago
-  - Name a thing, get an interactive cutaway of how it works. An agent skill.
-  - Why: filed under skills; 341 stars; updated this week; MIT license; new repo, 8 days old; early traction; contains SKILL.md skill files
+- **[casoukmilert/ponytail](https://github.com/casoukmilert/ponytail)** 🟡 WATCH · score 84/100 · ⭐ 313 · MIT · updated 0d ago
+  - ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude …
+  - Why: filed under skills; 313 stars; updated this week; MIT license; new repo, 13 days old; early traction; contains SKILL.md skill files
   - Watch out: brand-new repo — unproven, watch before adopting
   - Confirmed: contains `SKILL.md` skill files
-- **[realMatthewhsu/folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp)** 🟡 WATCH · score 82/100 · ⭐ 1,027 · Apache-2.0 · updated 2d ago
-  - Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便…
-  - Why: filed under skills; 1,027 stars; updated this week; Apache-2.0 license; new repo, 9 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting; your prompts pass through their server — never paste your own key
-- **[gokayfem/conceptual-smooth-rigging](https://github.com/gokayfem/conceptual-smooth-rigging)** 🟡 WATCH · score 82/100 · ⭐ 374 · MIT · updated 0d ago
-  - Blender rigging workflow, deformation checks and a worked orc parkour scene.
-  - Why: filed under skills; 374 stars; updated this week; MIT license; new repo, 5 days old; early traction; contains SKILL.md skill files
+- **[joranemla/automated-pentest](https://github.com/joranemla/automated-pentest)** 🟡 WATCH · score 71/100 · ⭐ 260 · MIT · updated 0d ago
+  - 自动化渗透 — Automated pentest workflow: recon → probe → verify → report
+  - Why: filed under skills; 260 stars; updated this week; MIT license; new repo, 11 days old; early traction
   - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
+- **[AJambla/agent-migrations](https://github.com/AJambla/agent-migrations)** 🟡 WATCH · score 61/100 · ⭐ 12 · MIT · updated 0d ago
+  - Executable migration & upgrade playbook skills (SKILL.md) for AI coding agents with read-only scanners and CI-verified fixtures.
+  - Why: filed under skills; updated this week; MIT license; new repo, 10 days old; early traction
+  - Watch out: brand-new repo — unproven, watch before adopting
 
 ## Agent skills you could install (0)
 
