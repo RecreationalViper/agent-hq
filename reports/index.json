@@ -1,5 +1,11 @@
 [
   {
+    "file": "2026-12-31-content-creator.md",
+    "agent": "content-creator",
+    "name": "Content Creator",
+    "date": "2026-12-31"
+  },
+  {
     "file": "2026-12-31-product-builder.md",
     "agent": "product-builder",
     "name": "Product Builder",
@@ -87,12 +93,6 @@
     "file": "2026-12-31-researcher.md",
     "agent": "researcher",
     "name": "Deep Researcher",
-    "date": "2026-12-31"
-  },
-  {
-    "file": "2026-12-31-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
     "date": "2026-12-31"
   },
   {
