@@ -1311,7 +1311,7 @@ const CLAUDE_CHAT_MODEL = "claude-haiku-5-5", CLAUDE_THINK_MODEL = "claude-sonne
 const CLAUDE_PRICE = { [CLAUDE_CHAT_MODEL]: [0.1, 0.5], [CLAUDE_THINK_MODEL]: [2, 10] }; // $ per million tokens in, out
 async function claudeAsk(env, { model, system, messages, maxTokens, ledger, cap, ms, extra = {} }) {
   if (!env.CLAUDE_API_KEY) throw new Error("no Claude key");
-  if (await env.SALES.get("friday:claude:out")) throw new Error("Claude is out of credit");
+  if (await env.SALES.get("friday:claude:nocredit")) throw new Error("Claude is out of credit");
   const k = ledger + new Date().toISOString().slice(0, 7);
   if (Number(await env.SALES.get(k) || 0) >= cap) throw new Error(`Claude budget of $${cap} used this month`);
   const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", signal: AbortSignal.timeout(ms), headers: { "x-api-key": env.CLAUDE_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
@@ -1320,7 +1320,7 @@ async function claudeAsk(env, { model, system, messages, maxTokens, ledger, cap,
   if (!r.ok) {
     const msg = String(j.error?.message || "").slice(0, 160);
     // checked again every hour, so topping up works soon after
-    if (r.status === 401 || /credit|billing|balance/i.test(msg)) await env.SALES.put("friday:claude:out", "1", { expirationTtl: 3600 });
+    if (r.status === 401 || /credit|billing|balance/i.test(msg)) await env.SALES.put("friday:claude:nocredit", "1", { expirationTtl: 3600 });
     throw new Error(`Claude ${r.status} ${msg}`);
   }
   const u = j.usage || {}, [pin, pout] = CLAUDE_PRICE[model];
