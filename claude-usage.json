@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "spent": 0.252,
-  "calls": 3,
+  "spent": 0.5103,
+  "calls": 5,
   "byAgent": {
     "claude-check": 0.0001,
-    "friday-mechanic": 0.2453,
-    "friday-mechanic-review": 0.0066
+    "friday-mechanic": 0.4926,
+    "friday-mechanic-review": 0.0176
   }
 }
