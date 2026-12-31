@@ -1,80 +1,102 @@
-# Product Builder (updated 2026-12-24)
+# Product Builder (updated 2026-12-31)
 
-**Product Build Spec – “Memory‑Candle Card” (4.25 × 5.5 in, single card)**  
+## 📋 Product Build Spec – “Year‑In‑Review Memory Card”
 
-**Why now?** – Suggested by the **Product Ideas** report (see “Memory‑candle card” under Longest Night). The seasonal planner (Dec 21 – Dec 27) shows a gap: the Longest Night suite already has a table sign, program, and candle‑lighting cards, but families often want a *single* keepsake card that they can attach to a printed candle or place in a memory box. Adding this card now gives a complete “candle‑memory” offering for Blue‑Christmas services and will be ready for the Dec 21 launch window.
+**Why now?**  
+*Team member:* **Content Planner** (see seasonal.md – “New Year’s Eve & New Year’s Day” section). The planner notes a gap for a printable that lets families reflect on the past year and look forward, complementing the existing Soft Botanical bundle and the cheap A Life Tonight Kit.
 
----
+**Product concept:** A single‑page, fill‑in PDF that fits on a US Letter sheet (landscape) and folds to the same size as the Soft Botanical program (5.5 × 8.5 in). It gives three gentle prompts:
 
-### 1. Overall Package
-- **Title (Payhip listing):** *Memory‑Candle Card – Soft Botanical – 4.25 × 5.5 in Fill‑in PDF*  
-- **Price:** **$3.99** (stand‑alone) – also offered as an **add‑on** to the existing *Soft Botanical* bundle (suggested bundle price $15.99, i.e., $12.99 + $3.99).  
-- **Collection:** Soft Botanical (fits the gentle watercolor‑leaf style).  
-- **Season:** Longest Night (Dec 21 – Dec 31) and evergreen for any candle‑remembrance moment.  
+1. “What I missed this year”  
+2. “What I cherished this year”  
+3. “Hope for the year ahead”
 
----
-
-### 2. PDF Layout (single‑page, portrait)
-
-| Page | Size (in) | Artwork needed | Fill‑in fields (name – sample text – lines) |
-|------|-----------|----------------|--------------------------------------------|
-| Front | 4.25 × 5.5 | • Soft Botanical background: pale teal watercolor wash with faint leaf veins (reuse existing Soft Botanical texture).<br>• Small illustration of a lit candle centered at bottom.<br>• Light decorative border (thin, white). | 1. **Header (optional)** – *“In Loving Memory”* – 1 line (pre‑filled, not editable).<br>2. **Name line** – *“[Name of Loved One]”* – 1 line.<br>3. **Date line** – *“[Date of Birth – Date of Passing]”* – 1 line.<br>4. **Memory line** – *“A gentle light for the moments we shared…”* – up to **3 lines** of user‑typed text.<br>5. **Candle dedication** – *“This candle is lit in your honor”* – 1 line (pre‑filled). |
-| Back (optional, blank) | 4.25 × 5.5 | Same background (no text). | No fields – left blank for personal doodle or photo paste. |
-
-*All fields are text boxes compatible with free Adobe Acrobat Reader on phone, tablet, or computer.*
+The design uses the Soft Botanical watercolor‑sky palette (soft blues, pastel clouds) so it can be sold **alone** or as an *add‑on* to the Soft Botanical bundle.
 
 ---
 
-### 3. Artwork Details
-- **Background PNG** (transparent) – 300 dpi, size 4.25 × 5.5 in.  
-- **Candle illustration** – simple line‑art candle with soft glow, placed 0.75 in from bottom edge, centered horizontally.  
-- **Typography:** Use the existing Soft Botanical font pair (elegant serif for header, clean sans‑serif for fill‑in). Keep font size legible on phone screens (minimum 12 pt).  
-- **Color palette:** Soft teal (#A8D5E2), muted sage (#C7D9B5), warm ivory (#F9F7F1) for text.
+### 1️⃣ File & Page Layout  
+
+| Page | Size (US) | Orientation | Fold | Description |
+|------|-----------|-------------|------|-------------|
+| Front cover | 11 × 8.5 in (US Letter landscape) | Landscape | Fold in half | Soft‑Botanical sky background, title “My Year‑In‑Review”, gentle candle‑light illustration at bottom‑right. |
+| Inside (single printable card) | 11 × 8.5 in (same sheet) | Landscape | Fold in half → final 5.5 × 8.5 in | Three bordered sections with prompts (see fill‑in fields). Light watercolor border matches Soft Botanical style. |
+| Back cover | 11 × 8.5 in | Landscape | Fold in half | Simple thank‑you note: “May your memories bring comfort. – Forever Held”. Small logo (brand/logo‑square) in lower‑right corner. |
+
+*All three pages are on one PDF (3‑page, printable on a single Letter sheet).*
 
 ---
 
-### 4. Pricing & Bundling
-| Offering | Price | Description |
-|----------|------|-------------|
-| **Memory‑Candle Card (stand‑alone)** | $3.99 | One printable card, perfect for candle‑lighting ceremonies or personal memory boxes. |
-| **Soft Botanical + Memory‑Candle Card Bundle** | $15.99 | Existing Soft Botanical suite ($12.99) + this card. Saves $0.99 and gives a complete candle‑memory set. |
-| **Coupon (owner approval needed)** | *PEACE25* (25 % off) can be applied to the bundle for a limited holiday promotion (Dec 21‑31). |
+### 2️⃣ Fill‑In Fields  
+
+| Field (exact label) | Sample placeholder text (gentle voice) | Lines / Space |
+|---------------------|------------------------------------------|---------------|
+| **What I missed** | “The laughter we shared at Sunday brunch…” | 4‑line text box (≈ 70 pt height) |
+| **What I cherished** | “The quiet moments we held hands while watching the sunrise…” | 4‑line text box |
+| **Hope for the year ahead** | “May we find peace in each new sunrise and comfort in each shared memory.” | 4‑line text box |
+
+*All fields are editable text boxes in Adobe Acrobat Reader (no fonts required from the user).*
 
 ---
 
-### 5. Payhip Listing Details
-- **Title:** *Memory‑Candle Card – Soft Botanical – 4.25 × 5.5 in Fill‑in PDF*  
-- **Short description (max 200 chars):** “A gentle, printable candle‑memory card in our Soft Botanical style. Fill in on any device, print, and attach to a candle or keep in a memory box.”  
-- **Long description (bullet style, phone‑friendly):**  
-  - Calm, respectful design – perfect for Blue‑Christmas/Longest Night services.  
-  - Editable on any device with free Adobe Acrobat Reader – no Canva needed.  
-  - Includes front and blank back page (optional photo or doodle).  
-  - Instant PDF download – print at home or at a print shop.  
-  - Works beautifully with the existing Soft Botanical program and welcome sign.  
+### 3️⃣ Artwork Needed  
 
-- **Checkout URL:** (to be created by owner) – placeholder `https://payhip.com/b/XXXXX` (owner to generate).  
+| Asset | Description | Size / Specs |
+|-------|-------------|--------------|
+| **Sky watercolor background** | Soft pastel gradient (light blue → pale pink) covering full page, with subtle cloud shapes. | 11 × 8.5 in, 300 dpi PNG (transparent where text sits). |
+| **Candle illustration** | Small, simple candle with a gentle flame, placed bottom‑right on front cover. | 1.2 in × 1.2 in PNG. |
+| **Section borders** | Thin, hand‑drawn leaf‑like dividers separating the three prompts. | Vector (SVG) or 300 dpi PNG, width 0.1 in. |
+| **Logo** | Brand square logo (brand/logo‑square.png) – already in media. | Use existing file, placed lower‑right on back cover. |
+| **Typography** | Use built‑in “Times New Roman” for body (readable) and “Playfair Display” (or similar) for headings – both are standard fonts in Acrobat Reader, no embedding needed. |
 
----
-
-### 6. Preview Image Ideas (for Payhip & Pinterest)
-1. **Front view mock‑up** – card placed on a simple wooden table beside a lit candle; Soft Botanical background visible.  
-2. **Close‑up of fill‑in fields** – screenshot of the PDF with sample text entered (“Jane Doe”, “1965 – 2023”, “Your laughter still echoes in our hearts.”).  
-3. **Back side blank** – card shown with a small family photo taped to the back, illustrating personal use.
-
-All images should be 1200 × 1800 px (2:3) for Pinterest and 800 × 800 px for Payhip thumbnail.
+*All artwork must be royalty‑free or created in‑house; no external paid assets.*
 
 ---
 
-### 7. Production Checklist (for Claude)
-- [ ] Create background PNG (reuse Soft Botanical texture).  
-- [ ] Design candle illustration (vector, 300 dpi).  
-- [ ] Set up PDF with two pages, correct dimensions, fill‑in fields (Acrobat form fields).  
-- [ ] Test on iPhone (free Adobe Acrobat Reader) to confirm editability and readability.  
-- [ ] Export PDF (optimized for web, under 2 MB).  
-- [ ] Generate three preview images per spec above.  
-- [ ] Prepare Payhip listing copy (title, short & long description).  
-- [ ] Add product to Soft Botanical collection page (owner to insert link).  
+### 4️⃣ Pricing & Bundling  
+
+| Option | Price | Rationale |
+|--------|-------|-----------|
+| **Standalone “Year‑In‑Review Memory Card”** | **$2.99** | Low‑ticket impulse item; fits budget‑conscious side‑income goal. |
+| **Bundle add‑on** – “Soft Botanical + Year‑In‑Review” | **$14.99** (instead of $12.99 + $2.99 = $15.98) | Gives a 6 % discount, encourages upsell from existing Soft Botanical buyers. |
+| **Bundle with A Life Tonight Kit** | **$6.49** (instead of $4.99 + $2.99 = $7.98) | Small discount for the $4.99 kit owners. |
+
+*Only the standalone product will be listed now; bundle pricing can be added later once the Soft Botanical bundle is well‑established.*
 
 ---
 
-**Owner: approve this spec and Claude will build the PDFs.**
+### 5️⃣ Payhip Listing Details  
+
+- **Title (Payhip)**: **“Year‑In‑Review Memory Card – Printable Fill‑In PDF (Soft Botanical Style)”**  
+- **Price**: $2.99  
+- **Description (short)**:  
+  > A gentle, printable card that lets you reflect on the past year and set hope for the next. Fill in the three prompts on any device with the free Adobe Acrobat Reader. Fits perfectly with our Soft Botanical suite.  
+- **Tags/Keywords**: year‑in‑review, memory card, printable memorial, grief support, New Year remembrance, soft botanical, fill‑in PDF, funeral program add‑on.  
+- **Checkout link**: (to be created by owner) – placeholder `https://payhip.com/b/XXXXXX`.  
+
+---
+
+### 6️⃣ Preview Image Ideas (3 images for Payhip & Pinterest)
+
+1. **Cover + back‑cover mockup** – side‑by‑side view of the front sky design and the back thank‑you page, displayed on a laptop screen.  
+2. **Inside card layout** – zoomed‑in view of the three prompt sections with sample placeholder text, showing the editable fields (highlighted in light gray).  
+3. **Styled scene** – a printed 5.5 × 8.5 in card placed on a small wooden table beside a candle and a sprig of eucalyptus, evoking a quiet New‑Year moment.  
+
+All images should be 1200 × 1800 px (2:3) for Pinterest and 1200 × 1200 px for Payhip thumbnails.
+
+---
+
+### 7️⃣ Production Checklist (what Claude will do)
+
+- ☐ Create a new PDF (3‑page, Letter landscape) with the layout described.  
+- ☐ Insert editable text fields with exact labels.  
+- ☐ Add the artwork assets (sky background, candle, borders).  
+- ☐ Test in Adobe Acrobat Reader on iPhone to confirm fill‑in works.  
+- ☐ Export PDF (optimized for web, ≤ 2 MB).  
+- ☐ Prepare three preview images per the ideas above.  
+- ☐ Draft Payhip listing copy (title, description, tags).  
+- ☐ Save files to the repo under `products/year-in-review/` (PDF and images).  
+
+---
+
+**Owner:** approve this spec and Claude will build the PDFs.

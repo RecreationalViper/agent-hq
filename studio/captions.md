@@ -1,25 +1,72 @@
-# Social Strategist (updated 2026-12-30)
+# Social Strategist (updated 2026-12-31)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 📽️ TODAY’S CLIP PACK (ready for Claude)
-
-| # | Clip (source) | Hook (on‑screen, ≤6 words) | TikTok Captions (3‑4) | Question (for comments) | Hashtags (5‑6) | YouTube Shorts Title (<60 chars) | Best Post Time (NY) | Why this time |
-|---|---------------|----------------------------|----------------------|--------------------------|----------------|----------------------------------|----------------------|----------------|
-| 1 | **Idris Elba ‑ “Very R‑Rated Sci‑Fi Thriller”** (official trailer released 26 Dec 2026) | **“Elba’s wildest role yet”** | 1. “Idris Elba goes full‑metal on the big screen 🔥” 2. “The sci‑fi thriller you didn’t know you needed 🚀” 3. “When a star turns villain… #IdrisElba” 4. “This scene alone explains the whole movie 🤯” | **“What’s the craziest thing you’ve seen Idris Elba do?”** | #IdrisElba #SciFiThriller #TrailerEdit #MovieMontage #ViralClip | “Idris Elba’s R‑Rated Sci‑Fi Thriller Trailer – 30‑sec Power Edit” | **7 PM ET** (prime‑time scroll) | Most U.S. users are on‑the‑go after dinner; high‑engagement window for 30‑sec hype clips. |
-| 2 | **“Goliath” on Netflix** (new episode dropped 30 Dec 2026, trending US search) | **“Goliath’s biggest twist yet”** | 1. “The courtroom showdown that flips the whole series ⚖️” 2. “You won’t believe who Goliath actually is… 😱” 3. “Legal drama meets thriller – watch the reveal!” 4. “One line that changes everything – replay it 🔁” | **“Did you spot the hidden Easter‑egg in this scene?”** | #Goliath #NetflixSeries #LegalThriller #SceneBreakdown #ClipEdit | “Goliath Netflix Episode – 30‑sec Twist Reveal” | **12 PM ET** (midday lunch scroll) | US viewers often browse TikTok/Shorts during lunch; legal‑drama fans are active then. |
-| 3 | **Ice Age: Boiling Point – Trailer** (released 15 Dec 2026, 28 k views on our channel) | **“Ice Age goes *boiling*”** | 1. “Manny’s new fire‑power? ❄️🔥” 2. “The herd returns – but this time it’s hotter! 😅” 3. “Watch the epic melt‑down in 3 seconds 🚀” 4. “What’s the wildest Ice Age moment you’ve seen?” | **“Which character would survive a real volcano?”** | #IceAge #BoilingPoint #AnimationEdit #FamilyFun #ViralCartoon | “Ice Age: Boiling Point Trailer – 30‑sec Epic Reveal” | **5 PM ET** (early evening) | Families start winding down; cartoon‑style clips get strong re‑watch value before dinner. |
-| 4 | **“One Piece” Ep 1181 – Opening (2026‑12‑31)** (OP just released, trending on Japan) | **“One Piece OP explodes!”** | 1. “The new OP hits harder than a Gomu‑Gomu Punch 💥” 2. “Luffy’s crew gets a fresh beat – listen! 🎶” 3. “Why this opening is already a meme” 4. “Replay the 2‑second drop that broke the internet” | **“What’s your favorite line from today’s OP?”** | #OnePiece #AnimeOpening #OPEdit #MangaFans #AnimeClip | “One Piece Ep 1181 – New Opening 30‑sec Highlight” | **9 AM ET** (morning anime‑fan window) | US anime fans often check new openings early morning; high chance of shares to Discord/Reddit. |
-| 5 | **“Ravyn Lenae – Love Me Not (Slowed)”** background for a **classic 90s game montage** (e.g., *Sonic 3* & *Mario Kart*) | **“Nostalgia on repeat”** | 1. “When the beat drops, the memories hit 🎮” 2. “90s gaming + slowed‑track = pure vibes 🌌” 3. “Your favorite childhood game, re‑imagined” 4. “Who else still plays this on repeat?” | **“Which game should we remix next?”** | #GamingEdit #RavynLenae #Nostalgia #RetroGames #SlowJam | “90s Game Montage – Ravyn Lenae ‘Love Me Not’ Remix” | **3 PM ET** (afternoon gaming break) | Gamers on phone during school/work breaks; the slowed‑track trend still spikes on TikTok. |
+# Social Packs for Today's 3 Clips  
+*All times **America/New_York**. Captions ≤ 150 chars. Hook text ≤ 6 words. YT titles ≤ 60 chars.*
 
 ---
 
-### How to use the table
+## 1. Avengers: Doomsday — Trailer Opening Montage  
+**Priority #1 — trailer dropped this morning, 48-h freshness window**
 
-1. **Copy the hook** into the first 1‑2 seconds of the edit (large, bold text).  
-2. **Add the caption** when you upload to TikTok – pick any three; always include the question line to spark comments.  
-3. **Insert the hashtags** (keep them in the caption, not the video).  
-4. **Upload the same 30‑second vertical edit** to YouTube Shorts with the given title.  
-5. **Schedule** each post for the suggested NY time (TikTok → “Schedule” → pick exact minute; Shorts → YouTube Studio “Schedule”).  
+### TikTok Captions
+1. The shield shattered. The pulse hit. **Who survives Doomsday?** 🌍💥 #AvengersDoomsday  
+2. That villain silhouette at 0:12… theories in 3… 2… 1 👇 #Marvel #SecretWars  
+3. **Which hero’s entrance gave you chills?** Thor’s lightning? Panther’s suit? Nova’s burst? ⚡🐾✨  
+4. 35 seconds. Every frame from today’s trailer. Rewatch for the glint at the end. 🔁 #MovieClip  
 
-*All edits should keep each source clip ≤ 3 seconds, add on‑screen title credit (e.g., “Idris Elba – Trailer”) and end on a strong beat or visual hook that encourages a rewatch.*
+### On-Screen Hook (6 words max)
+**THE SHIELD SHATTERED. DOOMSDAY BEGINS.**
+
+### Hashtags (5-6)
+`#AvengersDoomsday` `#Marvel` `#SecretWars` `#MovieClip` `#DoomsdayPulse` `#Avengers`
+
+### YouTube Shorts Title
+**Avengers: Doomsday Trailer — Shield Shatters, Pulse Hits 🌍💥**
+
+### Best Post Times (NY)
+| Platform | Time | Reason |
+|----------|------|--------|
+| TikTok | **12:00 PM** | Lunch scroll peak; trailer dropped this morning — catch same-day search surge |
+| YouTube Shorts | **3:00 PM** | After-school/after-work feed; Shorts shelf favors fresh trailer reactions |
+
+---
+
+## 2. The Fledgling Demon Lord's Starter Shop — Episode 2 Teaser Reveal  
+**Priority #2 — Ep 2 airs Jan 7, meme wave starting early**
+
+### TikTok Captions
+1. Demon Lord opens a shop. The **secret weapon** changes everything 😱✨ #FledglingDemonLord  
+2. That glowing artifact at 0:07… **what does it actually DO?** Theories below 👇 #Anime2027  
+3. **Wait — is the shopkeeper the strongest character now?** One push, whole vibe shifts 🚪➡️✨  
+4. New episode Jan 7. This teaser’s shop-door walk is *one unbroken shot*. Smooth. 🎥 #ShopMagic  
+
+### On-Screen Hook (6 words max)
+**NEW ANIME ALERT 🚀 SHOP OPENS**
+
+### Hashtags (5-6)
+`#FledglingDemonLord` `#Anime2027` `#NewEpisode` `#ShopMagic` `#Isekai` `#AnimeClip`
+
+### YouTube Shorts Title
+**Fledgling Demon Lord Ep 2 Teaser — Secret Weapon Revealed ✨**
+
+### Best Post Times (NY)
+| Platform | Time | Reason |
+|----------|------|--------|
+| TikTok | **7:00 PM** | Prime anime-scroll hour; "Jumanji Open World Theme" sound trending for adventure hooks |
+| YouTube Shorts | **8:00 PM** | Evening anime community active; Shorts algorithm pushes fresh series clips to subscribers |
+
+---
+
+## 3. ⚠️ Clip 3 Plan Incomplete  
+*The Director's plan cuts off at "Stretch 2 (12" for Clip 2 and Clip 3 is not shown.*  
+
+**Next steps:**  
+- Ask the Director to complete the 3rd shot plan (source, timestamps, audio, hook/beat structure).  
+- Likely candidates from Fandom Watcher: **Jumanji: Open World** (Japanese trailer, low competition) or **GTA 6 Patch** (high volume but saturated).  
+- Once the plan lands, I’ll turn around captions/hook/hashtags/title/times in < 5 min.
+
+---
+
+*Ready when Clip 3 is defined.*

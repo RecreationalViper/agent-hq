@@ -1,5 +1,89 @@
 [
   {
+    "file": "2026-12-31-product-builder.md",
+    "agent": "product-builder",
+    "name": "Product Builder",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-competitor-radar.md",
+    "agent": "competitor-radar",
+    "name": "Competitor Radar",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-growth-coach.md",
+    "agent": "growth-coach",
+    "name": "Growth Coach",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-studio-critic.md",
+    "agent": "studio-critic",
+    "name": "Studio Critic",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-studio-writer.md",
+    "agent": "studio-writer",
+    "name": "Social Strategist",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-studio-director.md",
+    "agent": "studio-director",
+    "name": "Director",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-youtube-watcher.md",
+    "agent": "youtube-watcher",
+    "name": "YouTube Shorts Watcher",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-tiktok-fandoms.md",
+    "agent": "tiktok-fandoms",
+    "name": "TikTok Fandom Watcher",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-tiktok-formats.md",
+    "agent": "tiktok-formats",
+    "name": "TikTok Format Watcher",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-tiktok-sounds.md",
+    "agent": "tiktok-sounds",
+    "name": "TikTok Sound Watcher",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-studio-scout.md",
+    "agent": "studio-scout",
+    "name": "Trend Scout",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-seo.md",
+    "agent": "seo",
+    "name": "SEO Scout",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-github-radar.md",
+    "agent": "github-radar",
+    "name": "GitHub Radar",
+    "date": "2026-12-31"
+  },
+  {
+    "file": "2026-12-31-daily-task.md",
+    "agent": "daily-task",
+    "name": "Daily Focus",
+    "date": "2026-12-31"
+  },
+  {
     "file": "2026-12-31-researcher.md",
     "agent": "researcher",
     "name": "Deep Researcher",
@@ -1714,89 +1798,5 @@
     "agent": "webdev",
     "name": "Web Developer",
     "date": "2026-12-13"
-  },
-  {
-    "file": "2026-12-12-growth-coach.md",
-    "agent": "growth-coach",
-    "name": "Growth Coach",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-studio-critic.md",
-    "agent": "studio-critic",
-    "name": "Studio Critic",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-studio-writer.md",
-    "agent": "studio-writer",
-    "name": "Social Strategist",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-studio-director.md",
-    "agent": "studio-director",
-    "name": "Director",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-youtube-watcher.md",
-    "agent": "youtube-watcher",
-    "name": "YouTube Shorts Watcher",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-tiktok-fandoms.md",
-    "agent": "tiktok-fandoms",
-    "name": "TikTok Fandom Watcher",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-tiktok-formats.md",
-    "agent": "tiktok-formats",
-    "name": "TikTok Format Watcher",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-tiktok-sounds.md",
-    "agent": "tiktok-sounds",
-    "name": "TikTok Sound Watcher",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-studio-scout.md",
-    "agent": "studio-scout",
-    "name": "Trend Scout",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-github-radar.md",
-    "agent": "github-radar",
-    "name": "GitHub Radar",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-daily-task.md",
-    "agent": "daily-task",
-    "name": "Daily Focus",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-content-creator.md",
-    "agent": "content-creator",
-    "name": "Content Creator",
-    "date": "2026-12-12"
-  },
-  {
-    "file": "2026-12-12-head-trader.md",
-    "agent": "head-trader",
-    "name": "Head Trader",
-    "date": "2026-12-12"
   }
 ]
