@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:23:46.162Z",
+  "generatedAt": "2026-12-31T23:46:46.265Z",
   "date": "2026-12-31",
   "token": true,
   "searches": {
@@ -9,149 +9,92 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 26,
-  "rateRemaining": 9,
-  "newItems": 4,
+  "apiCalls": 25,
+  "rateRemaining": 8,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "babysor/UniversalThroat",
-      "url": "https://github.com/babysor/UniversalThroat",
-      "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
-      "stars": 36845,
-      "forks": 5122,
-      "language": "Rust",
+      "name": "modelscope/FunClip",
+      "url": "https://github.com/modelscope/FunClip",
+      "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+      "stars": 6753,
+      "forks": 842,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2026-12-31T15:49:29Z",
+      "pushedAt": "2026-12-31T23:05:40Z",
       "category": "skills",
-      "score": 78,
-      "tier": "adopt",
+      "score": 70,
+      "tier": "watch",
       "reasons": [
-        "36,845 stars",
+        "filed under skills",
+        "6,753 stars",
         "updated this week",
         "MIT license",
         "well established"
       ],
       "flags": [],
-      "skillFiles": null,
+      "skillFiles": false,
       "source": "search",
       "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
-  "watched": [],
-  "newborn": [
+  "watched": [
     {
-      "name": "casoukmilert/ponytail",
-      "url": "https://github.com/casoukmilert/ponytail",
-      "description": "ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude Code and Codex.",
-      "stars": 313,
-      "forks": 9,
-      "language": "JavaScript",
-      "license": "MIT",
-      "pushedAt": "2026-12-31T11:20:55Z",
+      "name": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "stars": 5325,
+      "forks": 485,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "pushedAt": "2026-12-31T16:50:00Z",
       "category": "skills",
-      "score": 84,
-      "tier": "watch",
+      "score": 98,
+      "tier": "adopt",
       "reasons": [
-        "filed under skills",
-        "313 stars",
+        "new skill file: examples/revenue-retention/SKILL.md",
+        "5,325 stars",
         "updated this week",
-        "MIT license",
-        "new repo, 13 days old",
-        "early traction",
+        "Apache-2.0 license",
+        "first-party / well-known maintainer",
+        "well established",
         "contains SKILL.md skill files"
       ],
-      "flags": [
-        "newborn"
-      ],
+      "flags": [],
       "skillFiles": true,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "joranemla/automated-pentest",
-      "url": "https://github.com/joranemla/automated-pentest",
-      "description": "自动化渗透 — Automated pentest workflow: recon → probe → verify → report",
-      "stars": 260,
-      "forks": 63,
-      "language": "PowerShell",
-      "license": "MIT",
-      "pushedAt": "2026-12-31T10:58:31Z",
-      "category": "skills",
-      "score": 71,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "260 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 11 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "AJambla/agent-migrations",
-      "url": "https://github.com/AJambla/agent-migrations",
-      "description": "Executable migration & upgrade playbook skills (SKILL.md) for AI coding agents with read-only scanners and CI-verified fixtures.",
-      "stars": 12,
-      "forks": 23,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2026-12-31T13:28:06Z",
-      "category": "skills",
-      "score": 61,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "updated this week",
-        "MIT license",
-        "new repo, 10 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
+      "source": "watched",
+      "newborn": false,
+      "skillPath": "examples/revenue-retention/SKILL.md",
+      "commitUrl": "https://github.com/NVIDIA/SkillEvaluator/commits/fc01d5fd1799aba19684f8038c77d1f2009c91aa"
     }
   ],
+  "newborn": [],
   "byCategory": {
     "skills": [
       {
-        "name": "babysor/UniversalThroat",
-        "url": "https://github.com/babysor/UniversalThroat",
-        "description": "A voice you can play — real-time 3D physical vocal tract in Rust & WASM.",
-        "stars": 36845,
-        "forks": 5122,
-        "language": "Rust",
+        "name": "modelscope/FunClip",
+        "url": "https://github.com/modelscope/FunClip",
+        "description": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+        "stars": 6753,
+        "forks": 842,
+        "language": "Python",
         "license": "MIT",
-        "pushedAt": "2026-12-31T15:49:29Z",
+        "pushedAt": "2026-12-31T23:05:40Z",
         "category": "skills",
-        "score": 78,
-        "tier": "adopt",
+        "score": 70,
+        "tier": "watch",
         "reasons": [
-          "36,845 stars",
+          "filed under skills",
+          "6,753 stars",
           "updated this week",
           "MIT license",
           "well established"
         ],
         "flags": [],
-        "skillFiles": null,
+        "skillFiles": false,
         "source": "search",
         "newborn": false,
         "skillPath": null,
@@ -209,6 +152,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 1
   }
 }

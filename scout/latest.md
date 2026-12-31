@@ -1,30 +1,17 @@
 # GitHub Radar — 2026-12-31
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 26 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 25 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (1)
 
-- **[babysor/UniversalThroat](https://github.com/babysor/UniversalThroat)** 🟢 ADOPT · score 78/100 · ⭐ 36,845 · MIT · updated 0d ago
-  - A voice you can play — real-time 3D physical vocal tract in Rust & WASM.
-  - Why: 36,845 stars; updated this week; MIT license; well established
+- **[modelscope/FunClip](https://github.com/modelscope/FunClip)** 🟡 WATCH · score 70/100 · ⭐ 6,753 · MIT · updated 0d ago
+  - FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.
+  - Why: filed under skills; 6,753 stars; updated this week; MIT license; well established
 
-## Just launched — new repos (3)
+## New inside repos you watch (1)
 
-_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
-
-- **[casoukmilert/ponytail](https://github.com/casoukmilert/ponytail)** 🟡 WATCH · score 84/100 · ⭐ 313 · MIT · updated 0d ago
-  - ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude …
-  - Why: filed under skills; 313 stars; updated this week; MIT license; new repo, 13 days old; early traction; contains SKILL.md skill files
-  - Watch out: brand-new repo — unproven, watch before adopting
-  - Confirmed: contains `SKILL.md` skill files
-- **[joranemla/automated-pentest](https://github.com/joranemla/automated-pentest)** 🟡 WATCH · score 71/100 · ⭐ 260 · MIT · updated 0d ago
-  - 自动化渗透 — Automated pentest workflow: recon → probe → verify → report
-  - Why: filed under skills; 260 stars; updated this week; MIT license; new repo, 11 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
-- **[AJambla/agent-migrations](https://github.com/AJambla/agent-migrations)** 🟡 WATCH · score 61/100 · ⭐ 12 · MIT · updated 0d ago
-  - Executable migration & upgrade playbook skills (SKILL.md) for AI coding agents with read-only scanners and CI-verified fixtures.
-  - Why: filed under skills; updated this week; MIT license; new repo, 10 days old; early traction
-  - Watch out: brand-new repo — unproven, watch before adopting
+- **[NVIDIA/SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator)** 🟢 ADOPT · ⭐ 5,325 · Apache-2.0
+  - Added: [examples/revenue-retention/SKILL.md](https://github.com/NVIDIA/SkillEvaluator/blob/HEAD/examples/revenue-retention/SKILL.md)
 
 ## Agent skills you could install (0)
 
