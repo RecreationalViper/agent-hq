@@ -1,3 +1,4 @@
+import { isProviderNotice } from "./notice.mjs";
 import { gwFetch } from "./ai-gateway.mjs";
 import { trackResponse } from "./usage-log.mjs";
 import { outKey, skipIfOut, noteIfDaily } from "./ai-out.mjs";
@@ -273,6 +274,8 @@ function extraProvider([name, env, base, models]) {
         if (!res.ok) { const e = new Error(`${name} ${res.status}: ${(data.error?.message || data.message || text).toString().slice(0, 160)}`); e.status = res.status; throw e; }
         const out = (data.choices?.[0]?.message?.content || "").replace(/<think>[\s\S]*?<\/think>/g, "").trim();
         if (!out) throw new Error(`${name} returned an empty reply`);
+        if (isProviderNotice(out)) { const e = new Error(`${name} is out of free credits (sent a notice instead of an answer)`); e.status = 402; throw e; }
+        if (json && !looksLikeJson(out)) throw new Error(`${name} ${model} did not reply in JSON`);
         console.log(`  answered by backup AI: ${name} ${model}`);
         return out;
       } catch (e) { lastErr = e; console.log(`  ${name} ${model} failed: ${e.message}`); if (e.status === 401) break; } // 402/403 on one model: another may still be free
