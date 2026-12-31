@@ -2,73 +2,24 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# Social Pack — 2026-12-30
+## 📽️ TODAY’S CLIP PACK (ready for Claude)
+
+| # | Clip (source) | Hook (on‑screen, ≤6 words) | TikTok Captions (3‑4) | Question (for comments) | Hashtags (5‑6) | YouTube Shorts Title (<60 chars) | Best Post Time (NY) | Why this time |
+|---|---------------|----------------------------|----------------------|--------------------------|----------------|----------------------------------|----------------------|----------------|
+| 1 | **Idris Elba ‑ “Very R‑Rated Sci‑Fi Thriller”** (official trailer released 26 Dec 2026) | **“Elba’s wildest role yet”** | 1. “Idris Elba goes full‑metal on the big screen 🔥” 2. “The sci‑fi thriller you didn’t know you needed 🚀” 3. “When a star turns villain… #IdrisElba” 4. “This scene alone explains the whole movie 🤯” | **“What’s the craziest thing you’ve seen Idris Elba do?”** | #IdrisElba #SciFiThriller #TrailerEdit #MovieMontage #ViralClip | “Idris Elba’s R‑Rated Sci‑Fi Thriller Trailer – 30‑sec Power Edit” | **7 PM ET** (prime‑time scroll) | Most U.S. users are on‑the‑go after dinner; high‑engagement window for 30‑sec hype clips. |
+| 2 | **“Goliath” on Netflix** (new episode dropped 30 Dec 2026, trending US search) | **“Goliath’s biggest twist yet”** | 1. “The courtroom showdown that flips the whole series ⚖️” 2. “You won’t believe who Goliath actually is… 😱” 3. “Legal drama meets thriller – watch the reveal!” 4. “One line that changes everything – replay it 🔁” | **“Did you spot the hidden Easter‑egg in this scene?”** | #Goliath #NetflixSeries #LegalThriller #SceneBreakdown #ClipEdit | “Goliath Netflix Episode – 30‑sec Twist Reveal” | **12 PM ET** (midday lunch scroll) | US viewers often browse TikTok/Shorts during lunch; legal‑drama fans are active then. |
+| 3 | **Ice Age: Boiling Point – Trailer** (released 15 Dec 2026, 28 k views on our channel) | **“Ice Age goes *boiling*”** | 1. “Manny’s new fire‑power? ❄️🔥” 2. “The herd returns – but this time it’s hotter! 😅” 3. “Watch the epic melt‑down in 3 seconds 🚀” 4. “What’s the wildest Ice Age moment you’ve seen?” | **“Which character would survive a real volcano?”** | #IceAge #BoilingPoint #AnimationEdit #FamilyFun #ViralCartoon | “Ice Age: Boiling Point Trailer – 30‑sec Epic Reveal” | **5 PM ET** (early evening) | Families start winding down; cartoon‑style clips get strong re‑watch value before dinner. |
+| 4 | **“One Piece” Ep 1181 – Opening (2026‑12‑31)** (OP just released, trending on Japan) | **“One Piece OP explodes!”** | 1. “The new OP hits harder than a Gomu‑Gomu Punch 💥” 2. “Luffy’s crew gets a fresh beat – listen! 🎶” 3. “Why this opening is already a meme” 4. “Replay the 2‑second drop that broke the internet” | **“What’s your favorite line from today’s OP?”** | #OnePiece #AnimeOpening #OPEdit #MangaFans #AnimeClip | “One Piece Ep 1181 – New Opening 30‑sec Highlight” | **9 AM ET** (morning anime‑fan window) | US anime fans often check new openings early morning; high chance of shares to Discord/Reddit. |
+| 5 | **“Ravyn Lenae – Love Me Not (Slowed)”** background for a **classic 90s game montage** (e.g., *Sonic 3* & *Mario Kart*) | **“Nostalgia on repeat”** | 1. “When the beat drops, the memories hit 🎮” 2. “90s gaming + slowed‑track = pure vibes 🌌” 3. “Your favorite childhood game, re‑imagined” 4. “Who else still plays this on repeat?” | **“Which game should we remix next?”** | #GamingEdit #RavynLenae #Nostalgia #RetroGames #SlowJam | “90s Game Montage – Ravyn Lenae ‘Love Me Not’ Remix” | **3 PM ET** (afternoon gaming break) | Gamers on phone during school/work breaks; the slowed‑track trend still spikes on TikTok. |
 
 ---
 
-## 1. Harry Potter — "HBO Just Rewrote the Rules"
+### How to use the table
 
-### TikTok Captions
-1. HBO just changed the lore. The Boy Who Lived… now reboots. 🪄⚡
-2. That Elder Wand snap hits different knowing Season 2 is coming.
-3. **Which original cast member would you refuse to see recast?**
-4. 20 years of magic. One HBO announcement changes everything.
+1. **Copy the hook** into the first 1‑2 seconds of the edit (large, bold text).  
+2. **Add the caption** when you upload to TikTok – pick any three; always include the question line to spark comments.  
+3. **Insert the hashtags** (keep them in the caption, not the video).  
+4. **Upload the same 30‑second vertical edit** to YouTube Shorts with the given title.  
+5. **Schedule** each post for the suggested NY time (TikTok → “Schedule” → pick exact minute; Shorts → YouTube Studio “Schedule”).  
 
-### On-Screen Hook (6 words max)
-**HBO JUST CHANGED THE LORE**
-
-### Hashtags
-#HarryPotter #HBOHarryPotter #WizardingWorld #HarryPotterTV #MaraudersMap #ElderWand
-
-### YouTube Shorts Title (≤60 chars)
-**HBO Just Rewrote Harry Potter Lore 🪄**
-
-### Best Post Time (NY)
-- **TikTok: 7:30 PM EST** — Prime scroll window; HP fans active after work/school.
-- **Shorts: 8:00 PM EST** — YouTube's evening recommendation push catches search traffic from today's UK news spike.
-
----
-
-## 2. Cyberpunk: Edgerunners S2 — "This Anime Broke Me"
-
-### TikTok Captions
-1. Night City doesn't forget. Every chrome has a price. 🌧️🤖
-2. That rooftop scene in Ep 9… I'm still not okay.
-3. **Which S2 character's cyberpsychosis hit hardest?**
-3. Trigger outdid themselves. The synth score alone deserves an award.
-
-### On-Screen Hook (6 words max)
-**NIGHT CITY DOESN'T FORGET**
-
-### Hashtags
-#CyberpunkEdgerunners #EdgerunnersS2 #StudioTrigger #Cyberpunk2077 #AnimeEdits #TearsInRain
-
-### YouTube Shorts Title (≤60 chars)
-**Cyberpunk Edgerunners S2 Broke Me 🌧️**
-
-### Best Post Time (NY)
-- **TikTok: 9:00 PM EST** — Anime/edit community peaks late evening; phonk/aesthetic scrollers active.
-- **Shorts: 9:30 PM EST** — Slightly later catches West Coast anime fans + night-owl algorithm boost.
-
----
-
-## 3. Dune: Part Three — "The Most Terrifying Villain Isn't a Person"
-
-### TikTok Captions
-1. The desert doesn't negotiate. It just takes. 🏜️🐛
-2. Villeneuve's real villain was never Harkonnen. It's the planet itself.
-3. **What's scarier: the worm or the politics?**
-4. Paul's dream is becoming everyone's nightmare. #DunePartThree
-
-### On-Screen Hook (6 words max)
-**THE DESERT IS THE VILLAIN**
-
-### Hashtags
-#DunePartThree #Dune #DenisVilleneuve #PaulAtreides #ShaiHulud #SciFi
-
-### YouTube Shorts Title (≤60 chars)
-**Dune 3's Real Villain Isn't Human 🏜️**
-
-### Best Post Time (NY)
-- **TikTok: 11:00 AM EST** — Mid-morning "lore breakdown" slot; Dune theory crafters search during breaks.
-- **Shorts: 12:00 PM EST** — Lunch-hour YouTube browse; algorithm favors search-driven sci-fi shorts at noon.
+*All edits should keep each source clip ≤ 3 seconds, add on‑screen title credit (e.g., “Idris Elba – Trailer”) and end on a strong beat or visual hook that encourages a rewatch.*
