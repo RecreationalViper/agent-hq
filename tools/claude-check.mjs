@@ -9,7 +9,7 @@ else {
   try {
     const ms = await claudeModels();
     lines.push(`Models this key can use (tried in this order): ${ms.join(", ")}`);
-    const t = await claudeChat("You are a test.", "Reply with exactly: OK", { maxTokens: 10, temperature: 0, who: "claude-check" });
+    const t = await claudeChat("You are a test.", "Reply with exactly: OK", { maxTokens: 10, who: "claude-check" });
     lines.push(`RESULT claude: WORKS (reply "${t.slice(0, 20)}")`);
   } catch (e) { lines.push(`RESULT claude: FAILED: ${e.message.slice(0, 300)}`); process.exitCode = 1; }
   lines.push(`Spent this month: $${claudeSpent().toFixed(4)} of the $${CLAUDE_MONTHLY_CAP} cap`);
