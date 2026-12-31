@@ -50,7 +50,7 @@ export async function claudeModels() {
 }
 
 // Returns the reply text. Throws when Claude can't (or shouldn't) answer, so callers fall back.
-export async function claudeChat(system, user, { json = false, maxTokens = 3000, who = "agent" } = {}) {
+export async function claudeChat(system, user, { json = false, maxTokens = 3000, who = "agent", shared = "" } = {}) {
   if (!key()) throw new Error("Claude: no CLAUDE_API_KEY");
   const u = usage();
   if (u.spent >= CLAUDE_MONTHLY_CAP) throw new Error(`Claude skipped: $${u.spent.toFixed(2)} used this month (cap $${CLAUDE_MONTHLY_CAP})`);
@@ -60,11 +60,12 @@ export async function claudeChat(system, user, { json = false, maxTokens = 3000,
       const data = await call("/messages", { method: "POST", body: JSON.stringify({
         // newer models reject "temperature", and they think first: that counts toward max_tokens, so leave room for it
         model, max_tokens: maxTokens + 6000,
-        system: system + (json ? "\nReply with valid JSON only: no code fences, no text before or after." : ""),
+        // "shared" = long text reused by several calls in a row (like source code): Claude keeps it for 5 minutes at a fraction of the price
+        system: [...(shared ? [{ type: "text", text: shared, cache_control: { type: "ephemeral" } }] : []), { type: "text", text: system + (json ? "\nReply with valid JSON only: no code fences, no text before or after." : "") }],
         messages: [{ role: "user", content: user }]
       }) });
       const [pin, pout] = price(model);
-      const cost = ((data.usage?.input_tokens || 0) * pin + (data.usage?.output_tokens || 0) * pout) / 1e6;
+      const cost = (((data.usage?.input_tokens || 0) + (data.usage?.cache_creation_input_tokens || 0) * 1.25 + (data.usage?.cache_read_input_tokens || 0) * 0.1) * pin + (data.usage?.output_tokens || 0) * pout) / 1e6;
       record(cost, who);
       const text = (data.content || []).filter((c) => c.type === "text").map((c) => c.text).join("").replace(/^```(?:json)?\s*|\s*```$/g, "").trim();
       if (!text) throw new Error("Claude returned an empty reply");

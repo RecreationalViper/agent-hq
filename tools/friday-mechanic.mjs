@@ -72,60 +72,69 @@ HARD RULES (never break, never weaken):
 - If the item needs a new paid service, a new secret, or owner sign-in, don't code it: set "skip" and explain what the owner must do.
 Return ONLY JSON: {"item_ids":["ids you handled"], "title":"short PR title", "summary":"2-4 plain sentences for the owner: what was wrong or wanted, what you changed, how to test it by voice", "skip":null or "why", "edits":[{"file":"path","find":"exact text that appears exactly once in that file","replace":"new text"}]}
 Edits: copy "find" text exactly from the file (whitespace included), keep each edit small, at most 6 edits.`;
-const user = `PROBLEMS FROM TODAY'S HEALTH CHECK:\n${problems.join("\n") || "none"}\n\nFRIDAY'S ERROR LOG:\n${log.map((x) => `[${x.id}] ${x.at} ${x.kind}: ${x.text}`).join("\n") || "none"}\n\nFRIDAY'S WISH LIST (things he asked for that she couldn't do):\n${wishes.map((x) => `[${x.id}] ${x.at}: ${x.text}`).join("\n") || "none"}\n\nALREADY TRIED:\n${attempts.slice(-15).map((x) => `- ${x.at.slice(0, 10)} ${x.title}: ${x.result}`).join("\n") || "nothing yet"}\n\nCODE:\n${code}`;
+const user = `PROBLEMS FROM TODAY'S HEALTH CHECK:\n${problems.join("\n") || "none"}\n\nFRIDAY'S ERROR LOG:\n${log.map((x) => `[${x.id}] ${x.at} ${x.kind}: ${x.text}`).join("\n") || "none"}\n\nFRIDAY'S WISH LIST (things he asked for that she couldn't do):\n${wishes.map((x) => `[${x.id}] ${x.at}: ${x.text}`).join("\n") || "none"}\n\nALREADY TRIED:\n${attempts.slice(-15).map((x) => `- ${x.at.slice(0, 10)} ${x.title}: ${x.result}`).join("\n") || "nothing yet"}`;
 
-let plan = null;
-for (const tryIt of [
-  async () => (hasClaude() ? claudeChat(system, user, { json: true, maxTokens: 6000, temperature: 0.2, who: "friday-mechanic" }) : null),
-  async () => ask(system, user, { json: true, strong: true, temperature: 0.2, who: "friday-mechanic" })
-]) {
+const shared = `FRIDAY'S CURRENT CODE:\n${code}`;
+// Claude first (the code is sent once and reused for the review and any revision), then the free AIs.
+async function think(sys, usr, who) {
+  if (hasClaude()) try { const t = await claudeChat(sys, usr, { json: true, maxTokens: 6000, who, shared }); return JSON.parse(t.match(/\{[\s\S]*\}/)[0]); } catch (e) { console.log(`Claude attempt failed: ${String(e.message || e).slice(0, 160)}`); }
+  try { const t = await ask(sys, `${usr}\n\n${shared}`, { json: true, temperature: 0.2, who }); return typeof t === "string" ? JSON.parse(t.match(/\{[\s\S]*\}/)[0]) : t; } catch (e) { console.log(`free AI attempt failed: ${String(e.message || e).slice(0, 160)}`); }
+  return null;
+}
+
+// Her own limits (what she may start, spend, and who owns her) are not hers to change.
+const LIMITS = /const (FREE_RUNS|CLAUDE_CHAT_CAP|CLAUDE_FRIDAY_CAP|FRIDAY_KEY_SHA) = .*/g;
+const limits = fs.readFileSync("workers/sales/worker.js", "utf8").match(LIMITS).join();
+const undo = () => sh(`git checkout -- ${FILES.join(" ")}`);
+const diffNow = () => sh(`git diff -- ${FILES.join(" ")}`);
+// Applies a draft and checks it. Returns what's wrong, or "" when it's ready.
+async function problem(plan) {
+  const edits = plan.edits || [];
+  if (!edits.length) return "it has no edits";
+  if (edits.length > 6) return "it has more than 6 edits";
+  for (const e of edits) {
+    if (!FILES.includes(e.file)) return `it edits a file outside Friday's own (${e.file})`;
+    const before = fs.readFileSync(e.file, "utf8"), n = before.split(e.find).length - 1;
+    if (n !== 1) return `the "find" text of an edit in ${e.file} appears ${n} times instead of once: ${String(e.find).slice(0, 120)}`;
+    fs.writeFileSync(e.file, before.replace(e.find, () => e.replace));
+  }
+  const after = fs.readFileSync("workers/sales/worker.js", "utf8");
+  for (const must of ["pending_email", "pending_run", "friday:did", "owner-only"]) if (!after.includes(must)) return `it removes a safety rule (${must})`;
+  if ((after.match(LIMITS) || []).join() !== limits) return "it changes her own limits";
   try {
-    const raw = await tryIt();
-    if (!raw) continue;
-    plan = typeof raw === "string" ? JSON.parse(raw.match(/\{[\s\S]*\}/)[0]) : raw;
-    if (plan) break;
-  } catch (e) { console.log(`AI attempt failed: ${String(e.message || e).slice(0, 160)}`); }
-}
-if (!plan) { console.log("No AI could produce a plan this time."); await alert("🔧 Friday Mechanic: couldn't get an AI to write a fix today. Will retry tomorrow.").catch(() => {}); process.exit(0); }
-if (plan.skip) {
-  console.log(`Skipped: ${plan.skip}`);
-  await alert(`🔧 **Friday Mechanic** needs you for one thing: ${String(plan.skip).slice(0, 600)}`).catch(() => {});
-  if (!DRY && plan.item_ids?.length) await fetch(API + "/mechanic", { method: "POST", headers: { "x-friday-key": key, "content-type": "application/json" }, body: JSON.stringify({ clear: plan.item_ids }) }).catch(() => {});
-  process.exit(0);
+    fs.writeFileSync("/tmp/fm-worker.mjs", after); sh("node --check /tmp/fm-worker.mjs");
+    const html = fs.readFileSync("friday/index.html", "utf8").match(/<script>([\s\S]*)<\/script>/);
+    if (!html) return "the app's code is gone";
+    fs.writeFileSync("/tmp/fm-app.mjs", html[1]); sh("node --check /tmp/fm-app.mjs");
+    sh("node --check tools/friday-check.mjs");
+  } catch (e) { return `the code doesn't parse: ${(String(e.stderr || e.message).match(/SyntaxError.*/) || ["syntax error"])[0].slice(0, 200)}`; }
+  // second opinion: a separate review must approve the change
+  const v = await think(`You review one code change to FRIDAY (a Cloudflare Worker voice assistant, current code above). Reject it only for a real problem: it breaks or slows existing behavior, loses data, changes shared timeouts or limits, touches security or owner checks, or doesn't fix the stated item. Check names it uses against the code. Don't reject for style, or for a better design that isn't needed. When you reject, list every problem and say exactly how to fix each. Return ONLY JSON {"ok":true|false,"reason":"..."}.`,
+    `ITEM: ${plan.title}\nSUMMARY: ${plan.summary}\n\nCHANGE:\n${diffNow().slice(0, 30000)}`, "friday-mechanic-review");
+  console.log(`Review: ${v?.ok === true ? "approved" : "rejected"} (${v?.reason || "no review"})`);
+  return v?.ok === true ? "" : `her reviewer rejected it: ${String(v?.reason || "no review")}`;
 }
 
-// 4) apply + check. Her own limits (what she may start, spend, and who owns her) are not hers to change.
-const limits = fs.readFileSync("workers/sales/worker.js", "utf8").match(/const (FREE_RUNS|CLAUDE_CHAT_CAP|CLAUDE_FRIDAY_CAP|FRIDAY_KEY_SHA) = .*/g).join();
-const edits = (plan.edits || []).slice(0, 6);
-for (const e of edits) {
-  if (!FILES.includes(e.file)) throw new Error(`refusing edit outside Friday's files: ${e.file}`);
-  const before = fs.readFileSync(e.file, "utf8");
-  const n = before.split(e.find).length - 1;
-  if (n !== 1) await giveUp(plan.title, `an edit matched ${n} places in ${e.file} instead of 1`);
-  fs.writeFileSync(e.file, before.replace(e.find, () => e.replace));
+// 4) draft, check, and revise with the notes: up to 3 drafts per run
+let plan = null, notes = "", bad = "";
+for (let round = 1; round <= 3; round++) {
+  const next = await think(system, user + notes, "friday-mechanic");
+  if (!next) { if (plan) break; await giveUp("today's upgrade", "no AI could write one"); }
+  plan = next;
+  if (plan.skip) {
+    console.log(`Skipped: ${plan.skip}`);
+    if (!DRY) await alert(`🔧 **Friday** needs you for one thing: ${String(plan.skip).slice(0, 600)}`).catch(() => {});
+    await tell({ clear: plan.item_ids || [], attempt: { title: plan.title || "skipped", result: `needs Josiah: ${plan.skip}` } });
+    process.exit(0);
+  }
+  bad = await problem(plan);
+  console.log(`Draft ${round}: ${plan.title}: ${bad ? `not ready: ${bad}` : "ready"}`);
+  if (!bad) break;
+  notes = `\n\nYOUR LAST DRAFT WAS NOT ACCEPTED.\nTitle: ${plan.title}\nIts edits: ${JSON.stringify(plan.edits || []).slice(0, 14000)}\nWhat was wrong: ${bad}\nReturn the full corrected JSON: every edit again, written against the CURRENT CODE (your last draft was undone). Fix every point and keep it as small and simple as you can.`;
+  undo();
 }
-const after = fs.readFileSync("workers/sales/worker.js", "utf8");
-for (const must of ["FRIDAY_KEY_SHA", "CLAUDE_FRIDAY_CAP", "CLAUDE_CHAT_CAP", "pending_email", "pending_run", "FREE_RUNS", "friday:did", "owner-only"]) if (!after.includes(must)) await giveUp(plan.title, `it would have removed a safety rule (${must})`);
-if (after.match(/const (FREE_RUNS|CLAUDE_CHAT_CAP|CLAUDE_FRIDAY_CAP|FRIDAY_KEY_SHA) = .*/g).join() !== limits) await giveUp(plan.title, "it tried to change her own limits");
-fs.writeFileSync("/tmp/fm-worker.mjs", after);
-try {
-  sh("node --check /tmp/fm-worker.mjs");
-  const html = fs.readFileSync("friday/index.html", "utf8").match(/<script>([\s\S]*)<\/script>/);
-  if (html) { fs.writeFileSync("/tmp/fm-app.mjs", html[1]); sh("node --check /tmp/fm-app.mjs"); }
-  sh("node --check tools/friday-check.mjs");
-} catch { await giveUp(plan.title, "the code didn't compile"); }
-console.log(`Change compiles. ${plan.title}\n${sh("git diff --stat")}`);
-// second opinion: a separate review pass must approve the diff
-const diff = sh("git diff");
-let verdict = null;
-try {
-  verdict = await ask(`You review code changes to FRIDAY (a Cloudflare Worker voice assistant). Be strict. Reject a change if it could break existing behavior, slow or weaken other features, change timeouts or limits globally, touch security/owner checks, or doesn't clearly fix the stated item. Return ONLY JSON {"ok":true|false,"reason":"one sentence"}.`,
-    `ITEM: ${plan.title}\nSUMMARY: ${plan.summary}\n\nDIFF:\n${diff.slice(0, 20000)}`, { json: true, strong: true, temperature: 0, who: "friday-mechanic-review" });
-  if (typeof verdict === "string") verdict = JSON.parse(verdict.match(/\{[\s\S]*\}/)[0]);
-} catch (e) { console.log(`review failed: ${e.message}`); }
-console.log(`Review: ${verdict?.ok ? "approved" : "rejected"} (${verdict?.reason || "no review"})`);
-if (DRY) { console.log(diff.slice(0, 6000)); process.exit(0); }
-if (!verdict?.ok) await giveUp(plan.title, `her reviewer rejected it: ${String(verdict?.reason || "no review")}`);
+if (bad) await giveUp(plan.title, `3 drafts, last problem: ${bad}`);
+if (DRY) { console.log(diffNow().slice(0, 6000)); process.exit(0); }
 
 // 5) branch + pull request
 const branch = `friday-mechanic/${new Date().toISOString().slice(0, 16).replace(/[:T]/g, "-")}`;
