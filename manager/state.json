@@ -1,5 +1,10 @@
 {
  "handledRuns": {
+  "53031255101": {
+   "at": "2027-01-01T09:42:24.672Z",
+   "workflow": "Repo Checks",
+   "category": "unknown"
+  },
   "53031255100": {
    "at": "2027-01-01T01:39:32.808Z",
    "workflow": "Friday Guard",
@@ -426,6 +431,12 @@
    "issue": 75,
    "at": "2027-01-01T01:39:32.807Z",
    "last": "2027-01-01T01:39:32.808Z"
+  },
+  "423504403:unknown": {
+   "count": 1,
+   "issue": 76,
+   "at": "2027-01-01T09:42:24.672Z",
+   "last": "2027-01-01T09:42:24.672Z"
   }
  },
  "hired": {
@@ -437,15 +448,15 @@
  },
  "aiCalls": {
   "2026-12": 65,
-  "2027-01": 3
+  "2027-01": 4
  },
  "stats": {
-  "failures": 68,
+  "failures": 69,
   "merged": 0,
-  "delegated": 14,
+  "delegated": 15,
   "hired": 5
  },
  "heartbeatSeen": {},
- "heartbeatAt": "2027-01-01T01:39:41.245Z",
- "lastRun": "2027-01-01T01:39:47.772Z"
+ "heartbeatAt": "2027-01-01T09:42:32.284Z",
+ "lastRun": "2027-01-01T09:42:38.001Z"
 }

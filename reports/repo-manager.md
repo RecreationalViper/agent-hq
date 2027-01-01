@@ -1,49 +1,29 @@
 # Repo Manager
 
-_2027-01-01 01:39 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2027-01-01 09:42 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Web Developer
+### Repo Checks
 
-**What broke:** Guide validation script exited with code 1 because the draft contained a prohibited mention of "Canva" which failed the content checks
+**What broke:** Log download returned HTTP 404; run logs and workflow file are unavailable.
 
-**Fix:** Update the validation logic (e.g., in tools/validateGuide.js) to either remove the Canva mention from the draft or adjust the whitelist to allow Canva if it is now acceptable
+**Fix:** Inspect the run directly in the GitHub Actions UI or re-trigger the workflow to obtain logs.
 
-_category `code-bug` · confidence `high` · you: Review the draft content and either remove the Canva reference or approve it by updating the validation whitelist; then re‑run the workflow_
+_category `unknown` · confidence `low` · you: Review the workflow run at https://github.com/RecreationalViper/agent-hq/actions/runs/53031255101 directly on GitHub or re-run it to view error logs._
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53041977419)
+Briefed to Mechanic: [#76](https://github.com/RecreationalViper/agent-hq/issues/76)
 
-### HQ Audit
-
-**What broke:** Payhip links returned HTTP 403 causing the audit script to exit with code 1
-
-**Fix:** Modify the audit script (e.g., workers/0_audit) to treat 403 responses from Payhip as non‑fatal and continue processing instead of exiting with an error
-
-_category `code-bug` · confidence `medium` · you: Review and merge the proposed PR that updates the script to handle 403 responses gracefully_
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53041454834)
-
-### Friday Guard
-
-**What broke:** log download refused: HTTP 404
-
-**Fix:** Add the repository secret DISCORD_BOT_TOKEN (value must be a valid Discord bot token) in the repository settings under Settings → Secrets and variables → Actions.
-
-_category `missing-secret` · confidence `high` · you: Create the missing DISCORD_BOT_TOKEN secret in the repo settings._
-
-Briefed to Config Keeper: [#75](https://github.com/RecreationalViper/agent-hq/issues/75)
-
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53031255100)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53031255101)
 
 ## Waiting on you
 
 - **#74** Friday: Hold memories for later when saving them fails — no "manager:merge" label
 - **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **13 days old**
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **19 days old**
-- **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **20 days old**
+- **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **21 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **22 days old**
-- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **24 days old**
+- **#53** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **25 days old**
 
 ## The org
 
