@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T07:19:03.404Z",
+  "generatedAt": "2027-01-01T17:37:29.076Z",
   "date": "2027-01-01",
   "token": true,
   "searches": {
@@ -9,245 +9,124 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 26,
-  "rateRemaining": 6,
-  "newItems": 10,
+  "apiCalls": 18,
+  "rateRemaining": 8,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [
     {
-      "name": "agentgateway/agentgateway",
-      "url": "https://github.com/agentgateway/agentgateway",
-      "description": "Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers",
-      "stars": 7172,
-      "forks": 1280,
+      "name": "babysor/UniThroat",
+      "url": "https://github.com/babysor/UniThroat",
+      "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+      "stars": 36849,
+      "forks": 5123,
       "language": "Rust",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-31T08:25:08Z",
-      "category": "efficiency",
-      "score": 70,
-      "tier": "watch",
-      "reasons": [
-        "7,172 stars",
-        "updated this week",
-        "Apache-2.0 license",
-        "well established"
-      ],
-      "flags": [
-        "third-party-proxy",
-        "self-host-required"
-      ],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "mw00/MayaEngine",
-      "url": "https://github.com/mw00/MayaEngine",
-      "description": "An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.",
-      "stars": 4625,
-      "forks": 718,
-      "language": "C++",
       "license": "MIT",
-      "pushedAt": "2026-12-31T20:42:25Z",
-      "category": "efficiency",
-      "score": 66,
-      "tier": "watch",
-      "reasons": [
-        "4,625 stars",
-        "updated this week",
-        "MIT license",
-        "directly cuts AI spend"
-      ],
-      "flags": [],
-      "skillFiles": null,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    }
-  ],
-  "watched": [
-    {
-      "name": "google/skills",
-      "url": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 28042,
-      "forks": 2328,
-      "language": "Python",
-      "license": "Apache-2.0",
-      "pushedAt": "2026-12-31T00:07:53Z",
+      "pushedAt": "2027-01-01T16:00:50Z",
       "category": "skills",
-      "score": 100,
+      "score": 86,
       "tier": "adopt",
       "reasons": [
-        "new skill file: skills/cloud/agent-platform-semantic-governance/SKILL.md",
-        "28,042 stars",
+        "36,849 stars",
         "updated this week",
-        "Apache-2.0 license",
-        "first-party / well-known maintainer",
+        "MIT license",
         "well established",
         "contains SKILL.md skill files"
       ],
       "flags": [],
       "skillFiles": true,
-      "source": "watched",
+      "source": "search",
       "newborn": false,
-      "skillPath": "skills/cloud/agent-platform-semantic-governance/SKILL.md",
-      "commitUrl": "https://github.com/google/skills/commits/6b178b3d204f26def0ba36df99090e288b3ed469"
-    }
-  ],
-  "newborn": [
-    {
-      "name": "anomalyco/bleed",
-      "url": "https://github.com/anomalyco/bleed",
-      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "stars": 1250,
-      "forks": 71,
-      "language": "",
-      "license": "MIT",
-      "pushedAt": "2027-01-01T06:42:28Z",
-      "category": "skills",
-      "score": 90,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "1,250 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 3 days old",
-        "early traction",
-        "contains SKILL.md skill files"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": true,
       "skillPath": null,
       "commitUrl": null
     },
     {
-      "name": "farrashaykar/not-just-x",
-      "url": "https://github.com/farrashaykar/not-just-x",
-      "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
-      "stars": 1182,
-      "forks": 199,
-      "language": "JavaScript",
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+      "stars": 16547,
+      "forks": 1345,
+      "language": "Python",
       "license": "MIT",
-      "pushedAt": "2027-01-01T07:15:12Z",
+      "pushedAt": "2027-01-01T17:08:08Z",
       "category": "skills",
       "score": 82,
-      "tier": "watch",
+      "tier": "adopt",
       "reasons": [
-        "filed under skills",
-        "1,182 stars",
+        "16,547 stars",
         "updated this week",
         "MIT license",
-        "new repo, 4 days old",
-        "early traction"
-      ],
-      "flags": [
-        "newborn"
-      ],
-      "skillFiles": false,
-      "source": "search",
-      "newborn": true,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "lusor-ai/phone-cli",
-      "url": "https://github.com/lusor-ai/phone-cli",
-      "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
-      "stars": 557,
-      "forks": 62,
-      "language": "Rust",
-      "license": "MIT",
-      "pushedAt": "2027-01-01T01:14:46Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "watch",
-      "reasons": [
-        "filed under skills",
-        "557 stars",
-        "updated this week",
-        "MIT license",
-        "new repo, 6 days old",
-        "early traction",
+        "well established",
         "contains SKILL.md skill files"
       ],
-      "flags": [
-        "newborn"
-      ],
+      "flags": [],
       "skillFiles": true,
       "source": "search",
-      "newborn": true,
+      "newborn": false,
       "skillPath": null,
       "commitUrl": null
     }
   ],
+  "watched": [],
+  "newborn": [],
   "byCategory": {
-    "skills": [],
-    "enhancement": [],
-    "free-tokens": [],
-    "efficiency": [
+    "skills": [
       {
-        "name": "agentgateway/agentgateway",
-        "url": "https://github.com/agentgateway/agentgateway",
-        "description": "Agentgateway is a next Generation Agentic Proxy for AI Agents and MCP servers",
-        "stars": 7172,
-        "forks": 1280,
+        "name": "babysor/UniThroat",
+        "url": "https://github.com/babysor/UniThroat",
+        "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+        "stars": 36849,
+        "forks": 5123,
         "language": "Rust",
-        "license": "Apache-2.0",
-        "pushedAt": "2026-12-31T08:25:08Z",
-        "category": "efficiency",
-        "score": 70,
-        "tier": "watch",
+        "license": "MIT",
+        "pushedAt": "2027-01-01T16:00:50Z",
+        "category": "skills",
+        "score": 86,
+        "tier": "adopt",
         "reasons": [
-          "7,172 stars",
+          "36,849 stars",
           "updated this week",
-          "Apache-2.0 license",
-          "well established"
+          "MIT license",
+          "well established",
+          "contains SKILL.md skill files"
         ],
-        "flags": [
-          "third-party-proxy",
-          "self-host-required"
-        ],
-        "skillFiles": null,
+        "flags": [],
+        "skillFiles": true,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       },
       {
-        "name": "mw00/MayaEngine",
-        "url": "https://github.com/mw00/MayaEngine",
-        "description": "An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.",
-        "stars": 4625,
-        "forks": 718,
-        "language": "C++",
+        "name": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+        "stars": 16547,
+        "forks": 1345,
+        "language": "Python",
         "license": "MIT",
-        "pushedAt": "2026-12-31T20:42:25Z",
-        "category": "efficiency",
-        "score": 66,
-        "tier": "watch",
+        "pushedAt": "2027-01-01T17:08:08Z",
+        "category": "skills",
+        "score": 82,
+        "tier": "adopt",
         "reasons": [
-          "4,625 stars",
+          "16,547 stars",
           "updated this week",
           "MIT license",
-          "directly cuts AI spend"
+          "well established",
+          "contains SKILL.md skill files"
         ],
         "flags": [],
-        "skillFiles": null,
+        "skillFiles": true,
         "source": "search",
         "newborn": false,
         "skillPath": null,
         "commitUrl": null
       }
-    ]
+    ],
+    "enhancement": [],
+    "free-tokens": [],
+    "efficiency": []
   },
   "blocked": [],
   "watching": [
@@ -273,6 +152,13 @@
       "first": "2026-11-06"
     },
     {
+      "name": "google/skills",
+      "score": 94,
+      "tier": "adopt",
+      "category": "skills",
+      "first": "2026-11-06"
+    },
+    {
       "name": "wrong-nebula/sculta",
       "score": 92,
       "tier": "watch",
@@ -285,17 +171,10 @@
       "tier": "adopt",
       "category": "skills",
       "first": "2026-12-10"
-    },
-    {
-      "name": "agentes-chat/agentes-chat",
-      "score": 90,
-      "tier": "watch",
-      "category": "skills",
-      "first": "2026-11-17"
     }
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }
