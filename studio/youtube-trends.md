@@ -1,56 +1,57 @@
-# YouTube trends, US (2026-12-31)
+# YouTube trends, US (2027-01-01)
 
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 67,117,811 views · 642,114/hr · 554,682 likes · 3,269 comments · 0:41
-- [Why did he smile after I ruined his car? 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 27,380,532 views · 527,423/hr · 154,914 likes · 268 comments · 0:27
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 42,875,945 views · 471,287/hr · 578,911 likes · 3,222 comments · 0:13
-- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 17,026,767 views · 355,272/hr · 453,069 likes · 3,319 comments · 0:32
-- [He wasn't afraid of her monster #shorts #love #animation](https://youtu.be/FFD2w84N-So) · madeforus · 12,379,355 views · 324,388/hr · 636,500 likes · 5,346 comments · 0:46
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 46,090,326 views · 301,178/hr · 286,889 likes · 544 comments · 0:24
-- [She Was STOLEN As A Baby, Then Her Sister Found Her 😭❤️‍🩹](https://youtu.be/MckUpDJ-EWA) · Breefex · 5,513,444 views · 300,630/hr · 80,625 likes · 414 comments · 1:24
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 44,145,438 views · 300,190/hr · 1,640,439 likes · 30,240 comments · 0:59
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,609/hr · 57,803 likes · 237 comments · 0:24
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,858/hr · 563,054 likes · 3,328 comments · 0:41
+- [Why did he smile after I ruined his car? 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 29,402,577 views · 508,002/hr · 160,498 likes · 277 comments · 0:27
+- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,225/hr · 43,867 likes · 217 comments · 1:40
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
+- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 19,014,104 views · 352,824/hr · 466,518 likes · 3,447 comments · 0:32
+- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 51,597,373 views · 340,870/hr · 722,792 likes · 4,726 comments · 0:16
+- [She Was STOLEN As A Baby, Then Her Sister Found Her 😭❤️‍🩹](https://youtu.be/MckUpDJ-EWA) · Breefex · 7,376,279 views · 303,491/hr · 91,219 likes · 455 comments · 1:24
 
 ## Film & Animation: short videos (3 min or less)
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 67,117,811 views · 642,114/hr · 554,682 likes · 3,269 comments · 0:41
-- [Why did he smile after I ruined his car? 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 27,380,532 views · 527,423/hr · 154,914 likes · 268 comments · 0:27
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 42,875,945 views · 471,287/hr · 578,911 likes · 3,222 comments · 0:13
-- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 17,026,767 views · 355,272/hr · 453,069 likes · 3,319 comments · 0:32
-- [He wasn't afraid of her monster #shorts #love #animation](https://youtu.be/FFD2w84N-So) · madeforus · 12,379,355 views · 324,388/hr · 636,500 likes · 5,346 comments · 0:46
-- [My mom made it🥺 #mom #sweater #animation](https://youtu.be/QgsI7j4iLMs) · Denys Reach · 46,090,326 views · 301,178/hr · 286,889 likes · 544 comments · 0:24
-- [She Was STOLEN As A Baby, Then Her Sister Found Her 😭❤️‍🩹](https://youtu.be/MckUpDJ-EWA) · Breefex · 5,513,444 views · 300,630/hr · 80,625 likes · 414 comments · 1:24
-- [Lee was shocked at how casually the locals carried g*ns around | Frisco King #movie #friscoking](https://youtu.be/8i94ua2oGpw) · FROM ZERO REBORN · 44,145,438 views · 300,190/hr · 1,640,439 likes · 30,240 comments · 0:59
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,609/hr · 57,803 likes · 237 comments · 0:24
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,858/hr · 563,054 likes · 3,328 comments · 0:41
+- [Why did he smile after I ruined his car? 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 29,402,577 views · 508,002/hr · 160,498 likes · 277 comments · 0:27
+- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,225/hr · 43,867 likes · 217 comments · 1:40
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
+- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 19,014,104 views · 352,824/hr · 466,518 likes · 3,447 comments · 0:32
+- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 51,597,373 views · 340,870/hr · 722,792 likes · 4,726 comments · 0:16
+- [She Was STOLEN As A Baby, Then Her Sister Found Her 😭❤️‍🩹](https://youtu.be/MckUpDJ-EWA) · Breefex · 7,376,279 views · 303,491/hr · 91,219 likes · 455 comments · 1:24
 
 ## Gaming: fastest-rising
-- [TERRIFYING GAME ALL TIME | THE LAST ELEVATOR](https://youtu.be/xH9y6LRl0nM) · Kapten Clix · 6,191,929 views · 566,237/hr · 4,163 likes · 1 comments · 217:21
-- [Dont look away!](https://youtu.be/EaziiQJJUV4) · Zen Juggling · 4,362,387 views · 310,142/hr · 3,573 likes · 12 comments · 230:51
-- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 1,044,710 views · 276,443/hr · 150,724 likes · 11,575 comments · 1:38
-- [$10,000 Every Bank You Rob](https://youtu.be/GJCMYGD3Spk) · MrBeast Gaming · 787,524 views · 268,453/hr · 48,940 likes · 3,486 comments · 24:50
-- [🔴LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE](https://youtu.be/KfYjb4PwxHQ) · TheBurntPeanut · 1,357,683 views · 119,670/hr · 12,666 likes · 94 comments · 541:43
-- [I WILL BE GRAND MASTER ONE DAY](https://youtu.be/QWswztx6G6I) · Jynxzi · 1,354,190 views · 69,628/hr · 12,310 likes · 354 comments · 240:52
-- [The Big Announcement](https://youtu.be/5VocahAMU60) · Asmongold TV   · 363,689 views · 56,564/hr · 54,674 likes · 4,193 comments · 93:09
-- [THINKING SPACE II 95%x3 (29-100x5) 🔴 31 END ATTEMPTS](https://youtu.be/DEgF_PeVRnY) · Doggie · 633,251 views · 47,878/hr · 8,570 likes · 265 comments · 258:29
+- [trust no one](https://youtu.be/CTK4x-WkULM) · Zen Juggling · 7,402,298 views · 1,859,194/hr · 10,630 likes · 33 comments · 286:41
+- [Full Body VR Fortnite](https://youtu.be/Ou0mKk0fU64) · SenseiTenacity · 2,718,001 views · 834,365/hr · 2,191 likes · 0 comments · 186:08
+- [$10,000 Every Bank You Rob](https://youtu.be/GJCMYGD3Spk) · MrBeast Gaming · 6,163,967 views · 692,683/hr · 81,870 likes · 4,446 comments · 24:50
+- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 5,119,003 views · 525,337/hr · 194,815 likes · 13,171 comments · 1:38
+- [LAST STREAM OF 2026..](https://youtu.be/HqKna1GsCPo) · vanilbean · 757,133 views · 172,378/hr · 15,846 likes · 240 comments · 360:49
+- [Jynxzi Chess Situation is Actually Crazy](https://youtu.be/ngLcM2Jh_fM) · GothamChess · 1,264,199 views · 129,472/hr · 28,211 likes · 2,820 comments · 35:08
+- [🔴LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE](https://youtu.be/KfYjb4PwxHQ) · TheBurntPeanut · 1,412,219 views · 81,582/hr · 12,720 likes · 100 comments · 541:43
+- [The Big Announcement](https://youtu.be/5VocahAMU60) · Asmongold TV   · 876,691 views · 70,731/hr · 58,450 likes · 5,156 comments · 93:09
 
 ## Gaming: short videos (3 min or less)
-- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 1,044,710 views · 276,443/hr · 150,724 likes · 11,575 comments · 1:38
+- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 5,119,003 views · 525,337/hr · 194,815 likes · 13,171 comments · 1:38
+- [It's Completely Over.](https://youtu.be/cIWfCTCKXDM) · Dolan Darkest · 357,472 views · 41,334/hr · 15,035 likes · 1,192 comments · 1:43
 
 ## Entertainment: fastest-rising
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 67,117,811 views · 642,114/hr · 554,682 likes · 3,269 comments · 0:41
-- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 25,391,673 views · 565,121/hr · 291,593 likes · 3,056 comments · 0:14
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 42,875,945 views · 471,287/hr · 578,911 likes · 3,222 comments · 0:13
-- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 38,060,348 views · 380,207/hr · 1,006,868 likes · 2,152 comments · 1:15
-- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 49,849,756 views · 353,539/hr · 711,887 likes · 8,481 comments · 0:14
-- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 47,463,306 views · 326,422/hr · 692,715 likes · 4,432 comments · 0:16
-- [Where do pilots sleep on long flights?](https://youtu.be/XjRJi1rlemk) · That British Guy · 31,927,632 views · 326,023/hr · 747,411 likes · 2,072 comments · 2:14
-- [He wasn't afraid of her monster #shorts #love #animation](https://youtu.be/FFD2w84N-So) · madeforus · 12,379,355 views · 324,388/hr · 636,500 likes · 5,346 comments · 0:46
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,604/hr · 57,803 likes · 237 comments · 0:24
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,857/hr · 563,054 likes · 3,328 comments · 0:41
+- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 27,181,690 views · 534,058/hr · 304,069 likes · 3,144 comments · 0:14
+- [My New Year's Eve plans #shorts](https://youtu.be/BMSc-nQLnAY) · evildogi · 6,486,409 views · 486,883/hr · 139,784 likes · 3,449 comments · 0:11
+- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,221/hr · 43,867 likes · 217 comments · 1:40
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
+- [Happy New Year 2027 ❤️](https://youtu.be/5vsN6y1P2II) · Tiyam Jiy · 8,263,590 views · 431,673/hr · 141,215 likes · 6,000 comments · 0:27
+- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 39,761,167 views · 374,860/hr · 1,031,445 likes · 2,197 comments · 1:15
 
 ## Entertainment: short videos (3 min or less)
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 67,117,811 views · 642,114/hr · 554,682 likes · 3,269 comments · 0:41
-- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 25,391,673 views · 565,121/hr · 291,593 likes · 3,056 comments · 0:14
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 42,875,945 views · 471,287/hr · 578,911 likes · 3,222 comments · 0:13
-- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 38,060,348 views · 380,207/hr · 1,006,868 likes · 2,152 comments · 1:15
-- [The way she shock hands with only the teachers she liked and ignored the rest 😭 #graduation #viral](https://youtu.be/JIdraoUlG38) · Royal step  · 49,849,756 views · 353,539/hr · 711,887 likes · 8,481 comments · 0:14
-- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 47,463,306 views · 326,422/hr · 692,715 likes · 4,432 comments · 0:16
-- [Where do pilots sleep on long flights?](https://youtu.be/XjRJi1rlemk) · That British Guy · 31,927,632 views · 326,023/hr · 747,411 likes · 2,072 comments · 2:14
-- [He wasn't afraid of her monster #shorts #love #animation](https://youtu.be/FFD2w84N-So) · madeforus · 12,379,355 views · 324,388/hr · 636,500 likes · 5,346 comments · 0:46
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,604/hr · 57,803 likes · 237 comments · 0:24
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,857/hr · 563,054 likes · 3,328 comments · 0:41
+- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 27,181,690 views · 534,058/hr · 304,069 likes · 3,144 comments · 0:14
+- [My New Year's Eve plans #shorts](https://youtu.be/BMSc-nQLnAY) · evildogi · 6,486,409 views · 486,883/hr · 139,784 likes · 3,449 comments · 0:11
+- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,221/hr · 43,867 likes · 217 comments · 1:40
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
+- [Happy New Year 2027 ❤️](https://youtu.be/5vsN6y1P2II) · Tiyam Jiy · 8,263,590 views · 431,673/hr · 141,215 likes · 6,000 comments · 0:27
+- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 39,761,167 views · 374,860/hr · 1,031,445 likes · 2,197 comments · 1:15

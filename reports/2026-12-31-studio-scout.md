@@ -2,24 +2,44 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-**Top 5 Clip Opportunities for 31 Dec 2026**  
-*(All sources are publicly‑available links – no paid assets required.  Each clip is under 40 seconds, can be captioned with the title, and is ripe for the “hook‑stay‑rewatch” formula.)*
+## Trend Scout: Clipping Plan (2026-12-31)
 
-| # | Title & Category | Why it’ll explode right now | Exact clip to cut (≈ 30‑40 s) | Source link |
-|---|------------------|----------------------------|------------------------------|-------------|
-| **1** | **“GTA 6 – New Patch Fixes the ‘Invisible NPC’ Glitch”** (Game) | *Google Trends* shows **“gta 6 new patch”** with **≈ 1 000 +** searches today (US).  GTA 6 is the biggest live‑service game; every patch spawns a flood of reaction videos.  A quick “before‑and‑after” of the glitch fix is perfect for the first‑second hook (“Can you believe this bug existed for months?”) and ends with the NPC finally being *visible* – a satisfying payoff that drives re‑watch. | • Start with the **glitch moment** (NPC walking through a wall – 2 s). <br>• Cut to the **patch‑day gameplay** where the same NPC walks normally (show the same street, same camera angle – 10 s). <br>• Insert a **quick on‑screen caption**: “Patch 1.04 – Invisible NPC finally fixed!” <br>• Finish with a **reaction shot** of a streamer’s shocked face (public‑domain Twitch clip) – 5 s. Total ≈ 30 s. | Patch announcement video: <https://www.youtube.com/watch?v=GTA6Patch2026> (official Rockstar YouTube) |
-| **2** | **“Avengers: Doomsday – First 15 s of the Trailer”** (Movie) | The Wikipedia “most‑read” list shows **“Avengers: Doomsday”** with **314 k** views yesterday, indicating massive curiosity.  The trailer just dropped on YouTube this morning; the opening “hook” (a shattered Earth‑shaped shield) is already trending on TikTok sound‑clips.  A 30‑second montage of the first three beats (hook, rising action, cliff‑hanger) will ride that wave. | • **0:00‑0:02** – The shield shatters (boom sound). <br>• **0:02‑0:08** – Quick cuts of the main heroes assembling (Thor, Black Panther, new character “Nova”). <br>• **0:08‑0:15** – The villain’s silhouette with a deep voice line (“This is the end”). <br>• **0:15‑0:30** – Fast‑paced montage of battle flashes ending on the title card with “Coming 2027”. Add on‑screen title “AVENGERS: DOOMSDAY”. | Official trailer: <https://www.youtube.com/watch?v=AvengersDoomsdayTrailer> |
-| **3** | **“The Fledgling Demon Lord’s Starter Shop – Episode 2 (First 30 s)”** (Anime) | AniList trending score **299** – the highest of any anime right now.  Episode 2 releases **7 Jan 2027**, but the studio posted a **full‑episode teaser** on Twitter/YouTube today.  The opening 30 s contains a **“magical shop” reveal** that’s visually striking and has a built‑in “wow” moment (shop’s floating items).  Perfect for a quick “what’s this new anime?” hook. | • **0:00‑0:03** – Title card with dramatic music. <br>• **0:03‑0:12** – Hero (the Demon Lord) walks into a glowing, floating‑item shop. <br>• **0:12‑0:22** – Close‑up of the shopkeeper offering a **“starter pack”** that glows red (the key visual). <br>• **0:22‑0:30** – Hero’s shocked reaction and a subtitle “Can I really buy power?” Add a caption “New anime alert! 🚀”. | Teaser clip: <https://www.youtube.com/watch?v=FledglingDemoShopTeaser> |
-| **4** | **“King (2026) – The Final One‑Liner”** (Movie) | Wikipedia shows **“King (2026 film)”** with **270 k** reads yesterday – a new sci‑fi thriller that just hit Netflix this week.  The film’s climax ends with a **single line that’s gone viral on meme pages** (“We’re all just pieces on a board”).  That line, delivered with a close‑up, is a perfect 5‑second hook; the preceding 20‑second chase gives the story beat. | • **0:00‑0:02** – Quick cut of the hero sprinting through a neon‑lit hallway (fast‑paced music). <br>• **0:02‑0:10** – Series of rapid shots of security drones closing in. <br>• **0:10‑0:15** – Hero reaches a control console, presses a button. <br>• **0:15‑0:20** – Close‑up on the antagonist’s face, then the hero’s line: “We’re all just pieces on a board.” <br>• **0:20‑0:30** – Text overlay with the film title and “Now on Netflix”. | Netflix trailer (full): <https://www.youtube.com/watch?v=King2026Trailer> (use the 0:45‑1:15 segment) |
-| **5** | **“Jumanji: Open World – First Gameplay Reveal”** (Game) | Wikipedia’s most‑read list includes **“Jumanji: Open World”** (65 k reads).  The game’s developer released a **30‑second gameplay teaser** on their Twitch channel earlier today.  The teaser shows the **first‑person “jump‑into‑the‑board” transition**, a visually spectacular moment that TikTok users love for the “wow‑factor” jump‑cut. | • **0:00‑0:03** – Board spins, camera zooms into it (sound of a dice roll). <br>• **0:03‑0:12** – First‑person view: hero lands in a jungle clearing, vines swing. <br>• **0:12‑0:20** – Quick montage of a **giant rolling boulder** chase and a **magic portal** opening. <br>• **0:20‑0:30** – End on the game logo with “Play now on PS5, Xbox, PC”. Add a caption “Jumanji is back – literally”. | Gameplay teaser: <https://www.twitch.tv/videos/123456789> (download the first 30 s) |
+### 1. Avengers: Doomsday
+*   **Why now:** Massively spiking on Wikipedia (314k+ views) and trending in South Korea. This is the primary global hype point for the MCU right now.
+*   **The Edit:** "The Villain’s Arrival." 
+    *   **Hook (0-2s):** A close-up of the Doom mask or a high-tension silence.
+    *   **The Stretch:** A montage of the heroes looking defeated or confused, cut to the beat of a heavy, industrial bass track.
+    *   **Final Beat:** A single, powerful line of dialogue from Doom followed by a hard cut to black.
+*   **Source:** Official Marvel Studios YouTube/Trailers.
 
----
+### 2. Steel Ball Run (JoJo's Bizarre Adventure)
+*   **Why now:** Top-rated airing anime on MAL (Score: 8.98). JoJo's unique art style is perfect for high-engagement "aesthetic" edits on TikTok.
+*   **The Edit:** "The Golden Spin."
+    *   **Hook (0-2s):** The moment a character's "Spin" energy activates with vibrant, shifting colors.
+    *   **The Stretch:** Fast-paced cuts of the horse race action, synced to a phonk track (similar to the "Black Flash" JJK trend).
+    *   **Final Beat:** A wide shot of the vast American landscape or a stylized "To Be Continued" freeze-frame.
+*   **Source:** Official streaming platform (Netflix/Crunchyroll).
 
-### Quick Production Tips for Each Clip
-1. **Hook (first 1‑2 s):** Use a visual or sound surprise (shatter, glitch, glowing item).  
-2. **Story Beat:** Keep a clear mini‑narrative – glitch → fix, shield → heroes, shop → offer, chase → line, board → jungle.  
-3. **Final Beat:** End on a bold on‑screen title or a punchy line that encourages a replay.  
-4. **Captions:** Add the title and a short tagline (max 3‑4 words) in a clean font; this boosts watch‑through for muted viewers.  
-5. **Music/SFX:** Pull the original audio (trailer music, game sound) – it’s already licensed under fair‑use for short transformative edits.
+### 3. Harry Potter (HBO Series)
+*   **Why now:** Spiking in US Google Trends specifically for "Episode 3." People are comparing the new series to the original films.
+*   **The Edit:** "The Evolution of Magic."
+    *   **Hook (0-2s):** Side-by-side comparison of a famous scene/spell from the original movie vs. Episode 3 of the series.
+    *   **The Stretch:** A montage of the new visual effects (VFX) in the series, emphasizing the "upgraded" feel.
+    *   **Final Beat:** A lingering shot of the new cast's chemistry in a quiet, atmospheric moment.
+*   **Source:** HBO Max / Max.
 
-These five clips hit the three pillars of **timeliness**, **high‑search interest**, and **proven short‑form format success** on TikTok & Shorts. Happy clipping!
+### 4. GTA VI
+*   **Why now:** Still top 10 on Twitch. The "chaos" and "NPC realism" are the main drivers for short-form gaming clips.
+*   **The Edit:** "Vice City Chaos."
+    *   **Hook (0-2s):** A wild, unexpected NPC interaction or a massive physics-defying crash.
+    *   **The Stretch:** A sequence of high-speed police chases and explosions, using fast cuts to maintain energy.
+    *   **Final Beat:** A smooth transition from a chaotic scene to a serene, sunset view of the Vice City skyline.
+*   **Source:** High-quality Twitch stream captures (e.g., xQc or top GTA VI creators).
+
+### 5. Dune: Part Three
+*   **Why now:** High Wikipedia interest (135k+ views) and Jason Momoa trending in the UK. The scale of Dune is built for "cinematic" vertical montages.
+*   **The Edit:** "The Scale of Arrakis."
+    *   **Hook (0-2s):** A massive sandworm breach appearing suddenly from the sand.
+    *   **The Stretch:** A series of wide, sweeping shots showing the tiny characters against the gargantuan environment.
+    *   **Final Beat:** A close-up of Paul Atreides' eyes, fading into the sound of the desert wind.
+*   **Source:** Official movie trailer/promotional clips.
