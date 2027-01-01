@@ -1,5 +1,11 @@
 [
   {
+    "file": "2027-01-01-researcher.md",
+    "agent": "researcher",
+    "name": "Deep Researcher",
+    "date": "2027-01-01"
+  },
+  {
     "file": "2027-01-01-content-creator.md",
     "agent": "content-creator",
     "name": "Content Creator",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-13-daily-task.md",
     "agent": "daily-task",
     "name": "Daily Focus",
-    "date": "2026-12-13"
-  },
-  {
-    "file": "2026-12-13-researcher.md",
-    "agent": "researcher",
-    "name": "Deep Researcher",
     "date": "2026-12-13"
   }
 ]

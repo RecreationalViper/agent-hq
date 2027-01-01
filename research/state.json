@@ -1,5 +1,19 @@
 {
   "covered": [
+    "https://supercrzy.com/news/gemini-flash-prices-doubled-overnight-the-free-tier-did-not",
+    "https://river.ai/river-1-base",
+    "https://spacexsi.com/news/grok-5",
+    "https://emergent.fm/news/1042",
+    "https://github.com/openai/codex/issues/71902",
+    "https://news.ycombinator.com/item?id=51145835",
+    "https://news.ycombinator.com/item?id=51139671",
+    "https://awfulaitools.com/blog",
+    "https://arxiv.org/abs/2612.50997v1",
+    "https://arxiv.org/abs/2612.51073v1",
+    "https://arxiv.org/abs/2612.51000v1",
+    "https://github.com/sunmodza/picgrep",
+    "https://svelte.dev/blog/whats-new-in-svelte-january-2027",
+    "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
     "https://thespecialtynews.com/article/google-doubles-gemini-flash-api-prices-january-1",
     "https://dev.to/j8c2026/i-turned-which-ai-apis-are-actually-free-into-a-dataset-and-an-mcp-server-36g2",
     "https://www.lainyzine.com/ja/@lznews/gemini-3-8-flash-3-6-flash-api-price-doubled/",
@@ -536,6 +550,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2026-12-31",
-  "lastNotion": "2026-12-31"
+  "lastRun": "2027-01-01",
+  "lastNotion": "2027-01-01"
 }
