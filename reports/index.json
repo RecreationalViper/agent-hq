@@ -1,5 +1,11 @@
 [
   {
+    "file": "2027-01-01-webdev.md",
+    "agent": "webdev",
+    "name": "Web Developer",
+    "date": "2027-01-01"
+  },
+  {
     "file": "2027-01-01-trading-desk.md",
     "agent": "trading-desk",
     "name": "Trading Desk",
@@ -1791,12 +1797,6 @@
     "file": "2026-12-14-tiktok-fandoms.md",
     "agent": "tiktok-fandoms",
     "name": "TikTok Fandom Watcher",
-    "date": "2026-12-14"
-  },
-  {
-    "file": "2026-12-14-tiktok-formats.md",
-    "agent": "tiktok-formats",
-    "name": "TikTok Format Watcher",
     "date": "2026-12-14"
   }
 ]
