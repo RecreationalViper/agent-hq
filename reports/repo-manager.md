@@ -1,35 +1,45 @@
 # Repo Manager
 
-_2026-12-31 20:13 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
+_2027-01-01 01:39 UTC · `RecreationalViper/agent-hq` · token: `app` (downscoped to policy.json)_
 
 ## Broken runs
 
-### Claude Check
+### Web Developer
 
-**What broke:** tools/claude-check.mjs sends a `temperature` parameter in the API request, which is rejected with a 400 error by Anthropic for the configured model.
+**What broke:** Guide validation script exited with code 1 because the draft contained a prohibited mention of "Canva" which failed the content checks
 
-**Fix:** Remove or update the `temperature` parameter in tools/claude-check.mjs to comply with the model's API requirements.
+**Fix:** Update the validation logic (e.g., in tools/validateGuide.js) to either remove the Canva mention from the draft or adjust the whitelist to allow Canva if it is now acceptable
 
-_category `code-bug` · confidence `high`_
+_category `code-bug` · confidence `high` · you: Review the draft content and either remove the Canva reference or approve it by updating the validation whitelist; then re‑run the workflow_
 
-Briefed to Mechanic: [#70](https://github.com/RecreationalViper/agent-hq/issues/70)
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53041977419)
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53030612666)
+### HQ Audit
 
-### Gmail Junk Sweeper + Customer Care
+**What broke:** Payhip links returned HTTP 403 causing the audit script to exit with code 1
 
-**What broke:** Google sign-in failed: invalid_grant — the refresh token is wrong, expired or revoked
+**Fix:** Modify the audit script (e.g., workers/0_audit) to treat 403 responses from Payhip as non‑fatal and continue processing instead of exiting with an error
 
-**Fix:** Create a new OAuth refresh token (testing-mode tokens last 7 days) via the Google OAuth Playground and update the repository secret used for Gmail authentication (e.g., GMAIL_REFRESH_TOKEN)
+_category `code-bug` · confidence `medium` · you: Review and merge the proposed PR that updates the script to handle 403 responses gracefully_
 
-_category `missing-secret` · confidence `high` · you: Generate a fresh refresh token in the OAuth Playground and store it in the appropriate GitHub secret; ensure the token has the required scopes and is not expired_
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53041454834)
 
-[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53013824312)
+### Friday Guard
+
+**What broke:** log download refused: HTTP 404
+
+**Fix:** Add the repository secret DISCORD_BOT_TOKEN (value must be a valid Discord bot token) in the repository settings under Settings → Secrets and variables → Actions.
+
+_category `missing-secret` · confidence `high` · you: Create the missing DISCORD_BOT_TOKEN secret in the repo settings._
+
+Briefed to Config Keeper: [#75](https://github.com/RecreationalViper/agent-hq/issues/75)
+
+[run](https://github.com/RecreationalViper/agent-hq/actions/runs/53031255100)
 
 ## Waiting on you
 
-- **#69** Friday: a paid Claude brain with spending caps — no "manager:merge" label
-- **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **12 days old**
+- **#74** Friday: Hold memories for later when saving them fails — no "manager:merge" label
+- **#63** Hire: Network Specialist — draft — a draft is never merged by a robot · **13 days old**
 - **#60** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **19 days old**
 - **#58** Hire: Missing Secret Specialist — draft — a draft is never merged by a robot · **20 days old**
 - **#57** Hire: Code Bug Specialist — draft — a draft is never merged by a robot · **22 days old**
