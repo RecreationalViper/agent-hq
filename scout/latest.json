@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:37:29.076Z",
+  "generatedAt": "2027-01-01T23:54:20.805Z",
   "date": "2027-01-01",
   "token": true,
   "searches": {
@@ -9,121 +9,44 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 18,
-  "rateRemaining": 8,
-  "newItems": 2,
+  "apiCalls": 21,
+  "rateRemaining": 10,
+  "newItems": 1,
   "blockedToday": 0,
-  "shortlist": [
+  "shortlist": [],
+  "watched": [
     {
-      "name": "babysor/UniThroat",
-      "url": "https://github.com/babysor/UniThroat",
-      "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
-      "stars": 36849,
-      "forks": 5123,
-      "language": "Rust",
-      "license": "MIT",
-      "pushedAt": "2027-01-01T16:00:50Z",
+      "name": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "description": "Model Context Protocol Reference Servers",
+      "stars": 93368,
+      "forks": 12123,
+      "language": "TypeScript",
+      "license": null,
+      "pushedAt": "2027-01-01T21:21:38Z",
       "category": "skills",
-      "score": 86,
-      "tier": "adopt",
+      "score": 78,
+      "tier": "watch",
       "reasons": [
-        "36,849 stars",
+        "new skill file: .claude/skills/work-milestone/SKILL.md",
+        "filed under enhancement",
+        "93,368 stars",
         "updated this week",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
+        "first-party / well-known maintainer"
       ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "search",
-      "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
-    },
-    {
-      "name": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
-      "stars": 16547,
-      "forks": 1345,
-      "language": "Python",
-      "license": "MIT",
-      "pushedAt": "2027-01-01T17:08:08Z",
-      "category": "skills",
-      "score": 82,
-      "tier": "adopt",
-      "reasons": [
-        "16,547 stars",
-        "updated this week",
-        "MIT license",
-        "well established",
-        "contains SKILL.md skill files"
+      "flags": [
+        "no-license"
       ],
-      "flags": [],
-      "skillFiles": true,
-      "source": "search",
+      "skillFiles": null,
+      "source": "watched",
       "newborn": false,
-      "skillPath": null,
-      "commitUrl": null
+      "skillPath": ".claude/skills/work-milestone/SKILL.md",
+      "commitUrl": "https://github.com/modelcontextprotocol/servers/commits/6e7752a2b0c46ad0359dd1b22251a88ba6893dd4"
     }
   ],
-  "watched": [],
   "newborn": [],
   "byCategory": {
-    "skills": [
-      {
-        "name": "babysor/UniThroat",
-        "url": "https://github.com/babysor/UniThroat",
-        "description": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
-        "stars": 36849,
-        "forks": 5123,
-        "language": "Rust",
-        "license": "MIT",
-        "pushedAt": "2027-01-01T16:00:50Z",
-        "category": "skills",
-        "score": 86,
-        "tier": "adopt",
-        "reasons": [
-          "36,849 stars",
-          "updated this week",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
-        ],
-        "flags": [],
-        "skillFiles": true,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      },
-      {
-        "name": "0x0funky/agent-sprite-forge",
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
-        "stars": 16547,
-        "forks": 1345,
-        "language": "Python",
-        "license": "MIT",
-        "pushedAt": "2027-01-01T17:08:08Z",
-        "category": "skills",
-        "score": 82,
-        "tier": "adopt",
-        "reasons": [
-          "16,547 stars",
-          "updated this week",
-          "MIT license",
-          "well established",
-          "contains SKILL.md skill files"
-        ],
-        "flags": [],
-        "skillFiles": true,
-        "source": "search",
-        "newborn": false,
-        "skillPath": null,
-        "commitUrl": null
-      }
-    ],
+    "skills": [],
     "enhancement": [],
     "free-tokens": [],
     "efficiency": []
@@ -175,6 +98,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 0
+    "newSkillFiles": 1
   }
 }

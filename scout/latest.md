@@ -1,17 +1,16 @@
 # GitHub Radar — 2027-01-01
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 18 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 21 GitHub API calls, authenticated. Zero AI tokens used.
 
-## Start here (2)
+## Start here (0)
 
-- **[babysor/UniThroat](https://github.com/babysor/UniThroat)** 🟢 ADOPT · score 86/100 · ⭐ 36,849 · MIT · updated 0d ago
-  - Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.
-  - Why: 36,849 stars; updated this week; MIT license; well established; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
-- **[0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)** 🟢 ADOPT · score 82/100 · ⭐ 16,547 · MIT · updated 0d ago
-  - Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in t…
-  - Why: 16,547 stars; updated this week; MIT license; well established; contains SKILL.md skill files
-  - Confirmed: contains `SKILL.md` skill files
+_Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
+
+## New inside repos you watch (1)
+
+- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** 🟡 WATCH · ⭐ 93,368 · no license
+  - Added: [.claude/skills/work-milestone/SKILL.md](https://github.com/modelcontextprotocol/servers/blob/HEAD/.claude/skills/work-milestone/SKILL.md)
+  - Watch out: no license — check before reusing
 
 ## Agent skills you could install (0)
 
