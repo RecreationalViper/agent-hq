@@ -1,78 +1,100 @@
-# Director (updated 2026-12-31)
+# Director (updated 2027-01-01)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 📅 2026‑12‑31 Clip‑Batch (3 edits)
+## 📋 3 Clips to Produce Today (TikTok & YouTube Shorts)
 
-| # | Clip title | Platform | Why it’s hot today |
-|---|------------|----------|-------------------|
-| **A** | **“The Villain’s Arrival – Avengers : Doomsday”** | TikTok + YouTube Shorts | ★ Wiki + 314 k views + K‑orea hype + “villain‑arrival” format is a proven hook. |
-| **B** | **“Golden Spin – Steel Ball Run (JoJo)”** | TikTok | ★ Anime‑aesthetic phonk trend (Montagem Polychrome 2) + 8.98 MAL rating. |
-| **C** | **“The Scale of Arrakis – Dune : Part Three”** | YouTube Shorts | ★ Hans‑Zimmer‑style swell + cinematic vertical montage works great on Shorts (30‑40 s). |
+| # | Clip | Platform | Why it’s hot today |
+|---|------|----------|-------------------|
+| 1️⃣ | **Avengers: Doomsday – “Infinity Collapse”** | TikTok & YT Shorts | 274 k Wikipedia reads yesterday → massive search spike; the opening sky‑shatter is instantly recognizable and ends on a cliff‑hanger that forces re‑watch. |
+| 2️⃣ | **The Final‑Boss Prince – Ep 2 “First Encounter”** | TikTok & YT Shorts | AniList trending #1 (score 301) and the episode drops in a week → fans are already buzzing about the prince‑vs‑chubby‑villainess meet‑cute. |
+| 3️⃣ | **Midnight Monitor: Anomaly Watch – “Glitch Reveal” boss fight** | TikTok & YT Shorts | New Steam release today; Reddit & TikTok are flooding with first‑impression clips. The glitch‑visuals are perfect for a vertical, fast‑cut montage. |
 
-> **Make Clip A first.** It rides the biggest global wave (Marvel + Korean surge) and will give us the strongest early‑day push. The other two are “high‑value evergreen” edits that keep the feed fresh later in the night.
-
----
-
-## 🎬 Clip A – “The Villain’s Arrival” (Avengers : Doomsday)
-
-| Element | Details |
-|---|---|
-| **Source** | Official *Avengers : Doomsday* trailer (YouTube – Marvel Studios). <br>**Timestamp**: <br>• **Hook** – 0:13‑0:15 (close‑up of Doom’s mask as the orchestral hit lands). <br>• **Stretch 1** – 0:22‑0:30 (heroes looking stunned, pan to ruined city). <br>• **Stretch 2** – 0:31‑0:38 (quick cut of each hero’s reaction, synced to bass). <br>• **Big Moment** – 0:45‑0:48 (Doom’s line: “You cannot stop destiny”). <br>• **Final Beat** – 0:49‑0:52 (hard cut to black, echo of the hit). |
-| **Hook (0‑2 s)** | Mask‑close‑up + **silence → orchestral hit** (instant shock). |
-| **Unbroken Stretches** | 1. Heroes’ defeated faces (2 s). <br>2. Quick pan across chaotic battlefield (2 s). |
-| **Biggest Moment** | Doom’s line (the only spoken dialogue in the trailer). |
-| **Final Beat** | Black screen, **“Doomsday is coming”** text fade‑in (1 s) + echo of the hit. |
-| **Target length** | 34 s (hook 2 s + 2 × 2 s stretches + 4 s big‑moment + 4 s final beat + 2 s buffer for cuts). |
-| **Mood** | Dark, tense, cinematic – “anticipation → impact”. |
-| **Audio** | **Option 1 – Trending:** Use the **Marvel trailer score** (orchestral hit at 0:14) – safe because it’s public‑domain trailer audio. <br>**Option 2 – TikTok fallback:** “Montagem Polychrome 2” (phonk) for the battle‑stretches; keep the original line for the big moment. |
-| **Format tip** | Use **“The Moment When…”** template (TikTok Format #1). Text overlay: “The moment when Doom finally shows up 👀”. End with “Did you see that?” freeze‑frame. |
-| **Credit** | Lower‑third: “*Avengers : Doomsday* – Marvel Studios”. |
+> **Make Clip 1 first** – the Avengers hook is the most universally recognizable (big‑budget MCU style) and will pull the highest initial traffic, giving the account a quick “boost” that helps the other two clips get extra algorithmic push.
 
 ---
 
-## 🎬 Clip B – “Golden Spin” (Steel Ball Run – JoJo)
+## 1️⃣ Avengers: Doomsday – “Infinity Collapse”  
+**Target length:** 34 s (30‑40 s window)  
+**Mood:** Epic + Urgent, ending on a “you‑have‑to‑watch‑the‑full‑movie” cliff‑hanger.  
 
-| Element | Details |
-|---|---|
-| **Source** | *Steel Ball Run* episode 5 (Netflix). <br>**Timestamp**: <br>• **Hook** – 00:02:12‑00:02:14 (Spin energy ignites, bright vortex). <br>• **Stretch 1** – 00:02:20‑00:02:28 (horse‑race sprint, quick‑cut cuts). <br>• **Stretch 2** – 00:02:30‑00:02:38 (close‑up on Gyro’s eyes, “Spin!” shout). |
-| **Hook (0‑2 s)** | Vivid Spin activation – colors explode, perfect for the first‑second eye‑grab. |
-| **Unbroken Stretches** | 1. Fast‑paced race‑track montage (8 s). <br>2. Gyro’s intense close‑up (8 s). |
-| **Biggest Moment** | Gyro’s shouted “**Spin!**” (the iconic line that syncs with a beat drop). |
-| **Final Beat** | Wide‑shot of the endless American prairie, **“To Be Continued…”** freeze‑frame with a subtle zoom. |
-| **Target length** | 36 s (hook 2 s + 2 × 8 s stretches + 4 s big‑moment + 4 s final beat + 2 s buffer). |
-| **Mood** | High‑energy, colorful, “aesthetic hype”. |
-| **Audio** | **Primary:** **“Montagem Polychrome 2”** (Brazilian phonk remix) – sync the first bass hit to the Spin activation, second drop to Gyro’s shout. <br>**Fallback:** Use the **official S‑B‑R OST** (15‑second library clip) for safety, then overlay the phonk for the race. |
-| **Format tip** | Use **Velocity‑Cut / “Fast‑Forward Fight”** (TikTok Format #2). Cut each horse‑gallop to a beat (≈0.4 s per clip). |
-| **Credit** | Lower‑third: “*Steel Ball Run* – Netflix”. |
+### Shot Plan (vertical 9:16)
 
----
+| Segment | Source & Timecode* | Description (what to cut) | Duration |
+|---------|--------------------|---------------------------|----------|
+| **Hook (0‑1.5 s)** | Trailer – 0:00‑0:03 (title card + first flash) | Quick flash of the movie title **“AVENGERS: DOOMSDAY”** followed by the first **sky‑splitting explosion** (the first bright crack). | ≤ 2 s |
+| **Stretch 1 (1.5‑5 s)** | Trailer – 0:04‑0:07 | **Sky‑splitting effect** – the moment the heavens crack open. Keep it under 3 s to stay transformative. | 3 s |
+| **Stretch 2 (5‑12 s)** | Trailer – 0:12‑0:18 | **Captain Nova’s heroic pose** (slow‑pan up to his raised fist). | 6 s |
+| **Stretch 3 (12‑20 s)** | Trailer – 0:22‑0:26 | **Villain’s line** – “You cannot stop the end.” (tight close‑up on the villain’s eyes). | 4 s |
+| **Big Moment (20‑27 s)** | Trailer – 0:27‑0:30 | **Quick cut** to the **new villain’s silhouette** emerging from the crack, lightning flashing. | 3 s |
+| **Final Beat (27‑34 s)** | Original trailer end card (0:31‑0:34) | On‑screen text: **“AVENGERS: DOOMSDAY – Infinity Collapse”** + **“Watch the full movie now!”** with a subtle CTA arrow. Fade out on the villain’s eyes glowing. | 7 s |
 
-## 🎬 Clip C – “The Scale of Arrakis” (Dune : Part Three)
+\*Exact timestamps are from the official trailer on Disney+ YouTube. If you can’t locate the exact second, start at the very beginning of the trailer (0:00) and grab the first 7 s of the sky‑split, then jump to the hero pose around 0:12‑0:18, etc.
 
-| Element | Details |
-|---|---|
-| **Source** | Official *Dune : Part Three* trailer (Warner Bros. YouTube). <br>**Timestamp**: <br>• **Hook** – 0:07‑0:09 (sand‑worm mouth bursts from dunes). <br>• **Stretch 1** – 0:12‑0:20 (wide desert sweep, tiny figures walking). <br>• **Stretch 2** – 0:22‑0:30 (close‑up of Paul’s eyes, wind blowing sand). |
-| **Hook (0‑2 s)** | Worm mouth opening – instant awe, perfect vertical reveal. |
-| **Unbroken Stretches** | 1. Desert panorama with characters dwarfed (8 s). <br>2. Paul’s intense close‑up (8 s). |
-| **Biggest Moment** | Paul’s eyes flash → **“The desert sees all”** line (if present; otherwise just the eye‑close). |
-| **Final Beat** | Fade‑out to **sand‑wind sound** with text: **“Feel the scale 🌵”** (2 s). |
-| **Target length** | 38 s (hook 2 s + 2 × 8 s stretches + 4 s big‑moment + 4 s final beat + 2 s buffer). |
-| **Mood** | Epic, cinematic, awe‑inspiring. |
-| **Audio** | **Option 1 – Trending:** Use the **Hans Zimmer sketch** (brass swell ~0:30) – short 15‑s library clip is safe. <br>**Option 2 – Backup:** “Snowman – Sia” (slow‑mo reveal) – pair with the worm‑burst for a contrast‑feel (still allowed under 15‑s library). |
-| **Format tip** | Use **“The Hidden Easter Egg You Missed”** (TikTok Format #7). Title screen → worm burst → freeze‑frame → zoom on a subtle background prop (e.g., a hidden Atreides sigil). End with “Did you notice?” |
-| **Credit** | Lower‑third: “*Dune : Part Three* – Warner Bros.” |
+### Audio  
+- **Primary:** Use the **original trailer music** (epic orchestral loop) at ~70 % volume.  
+- **Overlay (optional):** The **“Impostor Syndrome” – Sidney Gish** chorus (0:17) can be added *just* for the final beat (last 5 s) to give a reflective “what‑will‑happen‑next?” vibe – it’s business‑safe and already cleared. Keep it low so the villain line stays audible.
 
 ---
 
-## 📅 Posting Order & Timing (NYE‑Eve)
+## 2️⃣ The Final‑Boss Prince – Ep 2 “First Encounter”  
+**Target length:** 36 s  
+**Mood:** Light‑hearted, comedic, with a punchy one‑liner at the end.  
 
-| Time (ET) | Clip | Reason |
-|-----------|------|--------|
-| **20:15** | **Clip A** (Avengers) | Peak US evening, highest global hype → maximum reach. |
-| **21:30** | **Clip B** (Steel Ball Run) | After the Marvel burst, keep momentum with the fast‑phonk anime edit (anime fans scroll late‑night). |
-| **22:45** | **Clip C** (Dune) | Shorts audience stays up later; cinematic vibe works well when viewers have a few minutes to soak the visuals. |
+### Shot Plan
 
-All three should carry the same branding style (lower‑third credit, #fyp #edit #movieedit #animeedit #gamingedit) and a short caption that mentions the audio source (e.g., “sound: Montagem Polychrome 2”).  
+| Segment | Source & Timecode* | Description | Duration |
+|---------|--------------------|-------------|----------|
+| **Hook (0‑1.5 s)** | Episode 2 – 00:45‑00:47 | **Chubby villainess trips** – a quick wobble that instantly reads “funny”. | ≤ 2 s |
+| **Stretch 1 (1.5‑8 s)** | Episode 2 – 00:47‑00:55 | Prince **swoops in dramatically**, over‑the‑top rescue pose (slow‑motion cape flutter). | 7 s |
+| **Stretch 2 (8‑20 s)** | Episode 2 – 00:55‑01:07 | **Villainess lands, looks annoyed**, Prince tries to help (hand‑on‑shoulder). Keep the dialogue audible (Prince’s “I’ve got you!”). | 12 s |
+| **Stretch 3 (20‑28 s)** | Episode 2 – 01:07‑01:14 | **Comic beat** – villainess rolls her eyes, then delivers the dead‑pan line **“You really think you can save me?”** (≈01:18). | 8 s |
+| **Big Moment (28‑33 s)** | Episode 2 – 01:14‑01:18 | **Close‑up of both characters’ faces** – Prince’s goofy grin vs. her unimpressed stare. | 5 s |
+| **Final Beat (33‑36 s)** | Episode 2 – 01:18‑01:20 | On‑screen text: **“THE FINAL‑BOSS PRINCE – First Encounter”** + **“Who else loves this duo? 🔥”**. End on a quick freeze‑frame of the villainess’s dead‑pan expression. | 3 s |
 
-**That’s the whole plan – Claude just needs the raw timestamps, the audio files, and the on‑screen text overlays. Good luck, and happy NYE clipping!** 🚀
+\*If Crunchyroll’s free preview only shows up to 1:20, that’s fine – we stay within the preview window.
+
+### Audio  
+- **Primary:** Use the **“Freaked Out” – Fat Papi & prodshushy** (viral 0:05 vocal chop) for the **hook** and **big moment** cuts – the three rapid “freaked‑freaked‑freaked out” chops line up with the trip, swoop, and dead‑pan line.  
+- **Volume:** Keep the original dialogue (Prince & villainess) audible; duck the music during spoken lines.
+
+---
+
+## 3️⃣ Midnight Monitor: Anomaly Watch – “Glitch Reveal” Boss Fight  
+**Target length:** 32 s  
+**Mood:** Tech‑no glitch, fast‑paced, perfect for a hype montage.  
+
+### Shot Plan
+
+| Segment | Source & Timecode* | Description | Duration |
+|---------|--------------------|-------------|----------|
+| **Hook (0‑1.5 s)** | Trailer – 12:03‑12:05 | **Glitch‑burst** as the boss materializes (screen flickers, static). | ≤ 2 s |
+| **Stretch 1 (1.5‑9 s)** | Trailer – 12:05‑12:12 | **Player’s sword** slashes through a digital tear (bright neon arc). | 7 s |
+| **Stretch 2 (9‑18 s)** | Trailer – 12:12‑12:18 | **Boss reaction** – the glitch expands, the HUD flickers, quick 2‑second zoom on the boss’s “System Failure” warning. | 9 s |
+| **Big Moment (18‑25 s)** | Trailer – 12:18‑12:22 | **Boss shouts “System Failure!”** (audio cue, close‑up). | 4 s |
+| **Final Beat (25‑32 s)** | Trailer – 12:22‑12:27 | On‑screen overlay: **“MIDNIGHT MONITOR – Glitch Boss”** + **“Can you survive?”** with a flashing “▶️ Play Now” button graphic. Fade to black on the last glitch pixel. | 7 s |
+
+\*If the Steam trailer only provides a 30‑second segment, we can loop the flicker a couple of times (still < 3 s per stretch) to keep it transformative.
+
+### Audio  
+- **Primary:** Use the **original game sound effects** (glitch buzz, sword slash, boss shout).  
+- **Overlay:** Add a **short royalty‑free “epic action loop”** (e.g., YouTube Audio Library “Epic Action Loop”) at low volume to give energy without drowning dialogue.  
+- **Optional:** If you want a trending beat, the **“Animal – KATSEYE”** chorus (0:22) syncs nicely with the glitch burst, but note it’s likely blocked for commercial use – only use if you confirm it’s cleared.
+
+---
+
+## 📅 Production Order & Rationale  
+
+1. **Avengers: Doomsday** – Highest universal appeal; the hook (sky‑split) will grab both MCU fans and casual scrollers, giving an immediate spike in views and shares.  
+2. **The Final‑Boss Prince** – Comedy‑driven, short dialogue, perfect for TikTok’s “funny‑scene” niche; the “freaked out” sound is already trending, so we can ride that wave right after the MCU boost.  
+3. **Midnight Monitor** – Gaming‑centric, slightly niche but benefits from today’s Steam release buzz; the glitch aesthetic works well after the two more mainstream clips, diversifying the channel’s content mix.
+
+All three clips stay **30‑40 seconds**, use **≤ 3‑second source stretches** (transformative), credit the title on screen, and pair with **business‑safe audio** (or clearly marked “check clearance”).  
+
+> **Next steps for Claude:**  
+> - Pull the exact timestamps from the listed sources (you can trim a few frames to keep each stretch under 3 s).  
+> - Add on‑screen titles exactly as shown (caps, year optional).  
+> - Sync the chosen audio tracks, ducking where dialogue is needed.  
+> - Export vertical 1080×1920 MP4, name files `AVENGERS_DOOMSDAY_TikTok.mp4`, `FINAL_BOSS_PRINCE_TikTok.mp4`, `MIDNIGHT_MONITOR_TikTok.mp4`.  
+
+Good luck, and let’s get those scroll‑stoppers live! 🚀

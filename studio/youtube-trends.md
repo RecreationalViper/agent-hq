@@ -3,55 +3,54 @@
 Live from the YouTube Data API. Views/hr = views since upload ÷ hours since upload.
 
 ## Film & Animation: fastest-rising
-- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,609/hr · 57,803 likes · 237 comments · 0:24
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,858/hr · 563,054 likes · 3,328 comments · 0:41
-- [Why did he smile after I ruined his car? 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 29,402,577 views · 508,002/hr · 160,498 likes · 277 comments · 0:27
-- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,225/hr · 43,867 likes · 217 comments · 1:40
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
-- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 19,014,104 views · 352,824/hr · 466,518 likes · 3,447 comments · 0:32
-- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 51,597,373 views · 340,870/hr · 722,792 likes · 4,726 comments · 0:16
-- [She Was STOLEN As A Baby, Then Her Sister Found Her 😭❤️‍🩹](https://youtu.be/MckUpDJ-EWA) · Breefex · 7,376,279 views · 303,491/hr · 91,219 likes · 455 comments · 1:24
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 22,420,572 views · 674,443/hr · 85,335 likes · 349 comments · 0:24
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 73,365,568 views · 570,795/hr · 592,841 likes · 3,462 comments · 0:41
+- [Happy New Year 🧨🎆 #animation #newyear #kindness](https://youtu.be/dumiLdA55nI) · Nicklas Gundersen · 17,719,889 views · 556,509/hr · 234,419 likes · 450 comments · 0:27
+- [Can Tony Stark Survive SCP 096?](https://youtu.be/VYtf87VkA5o) · Claude Knows My API Key · 12,716,619 views · 458,485/hr · 316,850 likes · 3,833 comments · 0:42
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,521,644 views · 378,507/hr · 584,790 likes · 3,258 comments · 0:13
+- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 57,118,581 views · 337,161/hr · 797,692 likes · 5,207 comments · 0:16
+- [New SNAPE Getting BACKLASH For This😳](https://youtu.be/BLoIo33_o5I) · Abundance Wisdom · 8,304,452 views · 327,976/hr · 239,551 likes · 20,521 comments · 0:45
+- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 21,258,730 views · 295,539/hr · 488,443 likes · 3,675 comments · 0:32
 
 ## Film & Animation: short videos (3 min or less)
-- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,609/hr · 57,803 likes · 237 comments · 0:24
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,858/hr · 563,054 likes · 3,328 comments · 0:41
-- [Why did he smile after I ruined his car? 🫟 #supercars #animation #kindness](https://youtu.be/WJncHZcPalE) · Nicklas Gundersen · 29,402,577 views · 508,002/hr · 160,498 likes · 277 comments · 0:27
-- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,225/hr · 43,867 likes · 217 comments · 1:40
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
-- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 19,014,104 views · 352,824/hr · 466,518 likes · 3,447 comments · 0:32
-- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 51,597,373 views · 340,870/hr · 722,792 likes · 4,726 comments · 0:16
-- [She Was STOLEN As A Baby, Then Her Sister Found Her 😭❤️‍🩹](https://youtu.be/MckUpDJ-EWA) · Breefex · 7,376,279 views · 303,491/hr · 91,219 likes · 455 comments · 1:24
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 22,420,572 views · 674,443/hr · 85,335 likes · 349 comments · 0:24
+- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 73,365,568 views · 570,795/hr · 592,841 likes · 3,462 comments · 0:41
+- [Happy New Year 🧨🎆 #animation #newyear #kindness](https://youtu.be/dumiLdA55nI) · Nicklas Gundersen · 17,719,889 views · 556,509/hr · 234,419 likes · 450 comments · 0:27
+- [Can Tony Stark Survive SCP 096?](https://youtu.be/VYtf87VkA5o) · Claude Knows My API Key · 12,716,619 views · 458,485/hr · 316,850 likes · 3,833 comments · 0:42
+- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,521,644 views · 378,507/hr · 584,790 likes · 3,258 comments · 0:13
+- [she just exposed where she's from💀](https://youtu.be/KvepFJKhl9s) · Qorvyn · 57,118,581 views · 337,161/hr · 797,692 likes · 5,207 comments · 0:16
+- [New SNAPE Getting BACKLASH For This😳](https://youtu.be/BLoIo33_o5I) · Abundance Wisdom · 8,304,452 views · 327,976/hr · 239,551 likes · 20,521 comments · 0:45
+- [?](https://youtu.be/E0F7l7PjI9s) · Huguino21 · 21,258,730 views · 295,539/hr · 488,443 likes · 3,675 comments · 0:32
 
 ## Gaming: fastest-rising
-- [trust no one](https://youtu.be/CTK4x-WkULM) · Zen Juggling · 7,402,298 views · 1,859,194/hr · 10,630 likes · 33 comments · 286:41
-- [Full Body VR Fortnite](https://youtu.be/Ou0mKk0fU64) · SenseiTenacity · 2,718,001 views · 834,365/hr · 2,191 likes · 0 comments · 186:08
-- [$10,000 Every Bank You Rob](https://youtu.be/GJCMYGD3Spk) · MrBeast Gaming · 6,163,967 views · 692,683/hr · 81,870 likes · 4,446 comments · 24:50
-- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 5,119,003 views · 525,337/hr · 194,815 likes · 13,171 comments · 1:38
-- [LAST STREAM OF 2026..](https://youtu.be/HqKna1GsCPo) · vanilbean · 757,133 views · 172,378/hr · 15,846 likes · 240 comments · 360:49
-- [Jynxzi Chess Situation is Actually Crazy](https://youtu.be/ngLcM2Jh_fM) · GothamChess · 1,264,199 views · 129,472/hr · 28,211 likes · 2,820 comments · 35:08
-- [🔴LIVE | TARKOV NEW Season | WE'RE BACK BABY | NEW BOSS 100% | CLOAKZY X JOHN | #BUNGULATE](https://youtu.be/KfYjb4PwxHQ) · TheBurntPeanut · 1,412,219 views · 81,582/hr · 12,720 likes · 100 comments · 541:43
-- [The Big Announcement](https://youtu.be/5VocahAMU60) · Asmongold TV   · 876,691 views · 70,731/hr · 58,450 likes · 5,156 comments · 93:09
+- [$10,000 Every Bank You Rob](https://youtu.be/GJCMYGD3Spk) · MrBeast Gaming · 14,038,100 views · 521,096/hr · 154,604 likes · 5,920 comments · 24:50
+- [trust no one](https://youtu.be/CTK4x-WkULM) · Zen Juggling · 7,380,313 views · 335,129/hr · 10,535 likes · 11 comments · 286:41
+- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 7,561,426 views · 272,140/hr · 237,313 likes · 14,593 comments · 1:38
+- [🔴LIVE | Goose Goose Duck | NEW YEARS SPECIAL STREAM | PEANUT & FRIENDS | #BUNGULATE](https://youtu.be/YZcKOoTV4ao) · TheBurntPeanut · 2,463,362 views · 212,754/hr · 24,020 likes · 195 comments · 735:25
+- [Jynxzi Chess Situation is Actually Crazy](https://youtu.be/ngLcM2Jh_fM) · GothamChess · 2,334,542 views · 83,961/hr · 43,385 likes · 3,773 comments · 35:08
+- [Does Jynxzi Have a Chance Against Me With 10 Queens?!?!?](https://youtu.be/7Gf8fVTpc14) · GMHikaru · 1,396,145 views · 67,739/hr · 13,448 likes · 797 comments · 39:46
+- [ROBLOX THATS NOT AUNTIE…](https://youtu.be/RoyE9AezTF4) · Techys · 236,536 views · 60,041/hr · 4,643 likes · 1,069 comments · 30:58
+- [[Limbus Company - PV] Chapter 10.5 -  Raindrops Keep Falling on My Head / 신규 외형 투영](https://youtu.be/OciAluOD2s4) · ProjectMoon Official · 506,302 views · 50,935/hr · 22,136 likes · 1,607 comments · 6:56
 
 ## Gaming: short videos (3 min or less)
-- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 5,119,003 views · 525,337/hr · 194,815 likes · 13,171 comments · 1:38
-- [It's Completely Over.](https://youtu.be/cIWfCTCKXDM) · Dolan Darkest · 357,472 views · 41,334/hr · 15,035 likes · 1,192 comments · 1:43
+- [ISHOWSPEED ENTERS BRAWL STARS!](https://youtu.be/u4e1hzt_Gew) · Brawl Stars · 7,561,426 views · 272,140/hr · 237,313 likes · 14,593 comments · 1:38
 
 ## Entertainment: fastest-rising
-- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,604/hr · 57,803 likes · 237 comments · 0:24
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,857/hr · 563,054 likes · 3,328 comments · 0:41
-- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 27,181,690 views · 534,058/hr · 304,069 likes · 3,144 comments · 0:14
-- [My New Year's Eve plans #shorts](https://youtu.be/BMSc-nQLnAY) · evildogi · 6,486,409 views · 486,883/hr · 139,784 likes · 3,449 comments · 0:11
-- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,221/hr · 43,867 likes · 217 comments · 1:40
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
-- [Happy New Year 2027 ❤️](https://youtu.be/5vsN6y1P2II) · Tiyam Jiy · 8,263,590 views · 431,673/hr · 141,215 likes · 6,000 comments · 0:27
-- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 39,761,167 views · 374,860/hr · 1,031,445 likes · 2,197 comments · 1:15
+- [these friends didn't want to let go of 2026 🥹🩷 #usa](https://youtu.be/0MvVbqHF9k0) · GJShortz · 33,790,784 views · 1,783,900/hr · 223,024 likes · 9,898 comments · 0:26
+- [New Year’s countdown 2027: LIVE ball drop and fireworks in New York](https://youtu.be/1pfJJ2zwwmg) · Associated Press · 16,399,957 views · 1,157,156/hr · 49,194 likes · 535 comments · 14:36
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 22,420,572 views · 674,441/hr · 85,335 likes · 349 comments · 0:24
+- [Bro’s FIRST Words Of The New Year 😂🎆](https://youtu.be/nm3uMEYW3sk) · Wild Cam · 13,975,140 views · 603,384/hr · 129,065 likes · 1,667 comments · 0:13
+- [Can Tony Stark Survive SCP 096?](https://youtu.be/VYtf87VkA5o) · Claude Knows My API Key · 12,716,619 views · 458,484/hr · 316,850 likes · 3,833 comments · 0:42
+- [New Year’s Eve be like.. #relatablestories #comedy #funnymemes](https://youtu.be/K1rCPj6ha18) · Tyler Vitelli · 8,040,676 views · 457,496/hr · 149,061 likes · 6,075 comments · 0:13
+- [Happy New Year 2027 ❤️](https://youtu.be/5vsN6y1P2II) · Tiyam Jiy · 15,625,174 views · 420,212/hr · 250,781 likes · 9,944 comments · 0:27
+- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 28,217,501 views · 409,321/hr · 314,122 likes · 3,219 comments · 0:14
 
 ## Entertainment: short videos (3 min or less)
-- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 13,417,639 views · 882,604/hr · 57,803 likes · 237 comments · 0:24
-- [They All Walked Over Him... Then They Call Him Selfish. #reality   #animation](https://youtu.be/_gygRLgkpIQ) · Blame Animation · 69,041,410 views · 624,857/hr · 563,054 likes · 3,328 comments · 0:41
-- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 27,181,690 views · 534,058/hr · 304,069 likes · 3,144 comments · 0:14
-- [My New Year's Eve plans #shorts](https://youtu.be/BMSc-nQLnAY) · evildogi · 6,486,409 views · 486,883/hr · 139,784 likes · 3,449 comments · 0:11
-- [Do this to never get your bag stolen 👀](https://youtu.be/8F6nPDHteLc) · Lockopia · 5,133,351 views · 480,221/hr · 43,867 likes · 217 comments · 1:40
-- [Spider-Man's Deleted Scene Reaction When His Skin Bent the A Needle Was Hilarious 😂 #SpiderMan4](https://youtu.be/Nj-mz7AwAWc) · DAN KUNAMA · 43,151,840 views · 445,133/hr · 580,946 likes · 3,235 comments · 0:13
-- [Happy New Year 2027 ❤️](https://youtu.be/5vsN6y1P2II) · Tiyam Jiy · 8,263,590 views · 431,673/hr · 141,215 likes · 6,000 comments · 0:27
-- [Speed GAVE UP on it but He DIDN'T❤️‍🩹❤️‍🩹](https://youtu.be/ym6xk7hh5cc) · SpeedShor7s · 39,761,167 views · 374,860/hr · 1,031,445 likes · 2,197 comments · 1:15
+- [these friends didn't want to let go of 2026 🥹🩷 #usa](https://youtu.be/0MvVbqHF9k0) · GJShortz · 33,790,784 views · 1,783,900/hr · 223,024 likes · 9,898 comments · 0:26
+- [I sneezed and ruined a biker’s tattoo…🤧 #tattoo #biker #animation](https://youtu.be/KeRY0PP-i_A) · Denys Reach · 22,420,572 views · 674,441/hr · 85,335 likes · 349 comments · 0:24
+- [Bro’s FIRST Words Of The New Year 😂🎆](https://youtu.be/nm3uMEYW3sk) · Wild Cam · 13,975,140 views · 603,384/hr · 129,065 likes · 1,667 comments · 0:13
+- [Can Tony Stark Survive SCP 096?](https://youtu.be/VYtf87VkA5o) · Claude Knows My API Key · 12,716,619 views · 458,484/hr · 316,850 likes · 3,833 comments · 0:42
+- [New Year’s Eve be like.. #relatablestories #comedy #funnymemes](https://youtu.be/K1rCPj6ha18) · Tyler Vitelli · 8,040,676 views · 457,496/hr · 149,061 likes · 6,075 comments · 0:13
+- [Happy New Year 2027 ❤️](https://youtu.be/5vsN6y1P2II) · Tiyam Jiy · 15,625,174 views · 420,212/hr · 250,781 likes · 9,944 comments · 0:27
+- [Big sis clearly doesn’t get it 🥀🫩](https://youtu.be/8Vv3lgdn3eY) · ᴄᴀᴘ...ʜᴏᴏᴅ · 28,217,501 views · 409,321/hr · 314,122 likes · 3,219 comments · 0:14
+- [My New Year's Eve plans #shorts](https://youtu.be/BMSc-nQLnAY) · evildogi · 12,338,891 views · 393,419/hr · 212,225 likes · 4,986 comments · 0:11

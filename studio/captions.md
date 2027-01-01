@@ -1,77 +1,80 @@
-# Social Strategist (updated 2026-12-31)
+# Social Strategist (updated 2027-01-01)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-# MotionVault Social Pack — 2026-12-31 Batch
+## 📅 Posting Schedule (New York Time)
+
+| Clip | Best time to post | Why |
+|------|-------------------|-----|
+| **Avengers: Doomsday – “Infinity Collapse”** | **12 PM – 1 PM** | Lunchtime scroll‑stop; the MCU hook gets the biggest casual‑viewer boost and the algorithm tends to push fresh “viral‑ready” movie clips in the midday window. |
+| **The Final‑Boss Prince – Ep 2 “First Encounter”** | **6 PM – 7 PM** | Evening “funny‑scene” binge time; users are looking for quick laughs after work and the “Freaked Out” sound is already trending in this slot. |
+| **Midnight Monitor: Anomaly Watch – “Glitch Reveal”** | **9 PM – 10 PM** | Late‑night gamers are active, and the glitch‑beat fits the low‑light, high‑energy vibe of the night‑time feed. |
 
 ---
 
-## Clip A — “The Villain’s Arrival” (Avengers: Doomsday)  
-**Platforms:** TikTok + YouTube Shorts  
-**Post time (NY):** **20:15 ET** — peak US evening + KR hype wave = max algorithm push.
-
-### TikTok Captions (3–4)
-1. The mask drop nobody saw coming 👀 #AvengersDoomsday  
-2. Doom’s first line changes everything… **What would you do if you heard “You cannot stop destiny” in a theater?**  
-3. 34 seconds. One villain. The entire MCU shakes.  
-4. Marvel just gave us the perfect villain entrance. Sound on 🔊
-
-### On-Screen Hook Text (≤6 words)
-**THE MOMENT DOOM ARRIVES**
-
-### Hashtags (5–6)
-#AvengersDoomsday #MCU #MarvelEdits #Doom #VillainArc #FYP
-
-### YouTube Shorts Title (≤60 chars)
-**The Moment Doom Arrives — Avengers: Doomsday Edit**
-
----
-
-## Clip B — “Golden Spin” (Steel Ball Run / JoJo)  
-**Platform:** TikTok only  
-**Post time (NY):** **21:30 ET** — anime/phonk crowd scrolls late; rides Clip A’s momentum.
-
-### TikTok Captions (3–4)
-1. Gyro’s Spin just hit different 🌪️ #SteelBallRun #JoJo  
-2. **Which JoJo “Spin” moment lives rent-free in your head?**  
-3. Phonk + horses + pure velocity. 36 seconds of adrenaline.  
-4. Netflix dropped SBR Ep 5 — this frame at 02:14 is cinema.
-
-### On-Screen Hook Text (≤6 words)
-**SPIN ACTIVATED — WATCH THE VORTEX**
-
-### Hashtags (5–6)
-#SteelBallRun #JoJo #AnimeEdits #Phonk #GyroZeppeli #AnimeTok
-
-### YouTube Shorts Title  
-*(not posted to Shorts — TikTok only)*
-
----
-
-## Clip C — “The Scale of Arrakis” (Dune: Part Three)  
-**Platform:** YouTube Shorts only  
-**Post time (NY):** **22:45 ET** — Shorts night-owl audience; cinematic awe works when viewers can watch full-screen.
+## 1️⃣ Avengers: Doomsday – “Infinity Collapse”
 
 ### TikTok Captions  
-*(not posted to TikTok — Shorts only)*
+1. **“The sky just cracked… 🌌 What’s next?”**  
+2. **“If you thought the MCU was over, think again 👀”**  
+3. **“Which hero would you be in this chaos?”** *(question for comments)*  
+4. **“Infinity Collapse = the ultimate cliff‑hanger 🔥”**
 
-### On-Screen Hook Text (≤6 words)
-**SANDWORM BREACHES — FEEL THE SCALE**
+### On‑screen Hook Text (≤ 6 words)  
+**“Sky splits. Doom begins.”**
 
-### Hashtags (5–6)
-#DunePartThree #Dune #SciFiEdits #HansZimmer #Arrakis #Shorts
+### Hashtags  
+- `#AvengersDoomsday`  
+- `#InfinityCollapse`  
+- `#MCU`  
+- `#EpicMoment`  
+- `#MovieEdit`  
 
-### YouTube Shorts Title (≤60 chars)
-**Sandworm Emerges — The Scale of Arrakis (Dune: Part Three)**
+### YouTube Shorts Title (≤ 60 chars)  
+**Avengers: Doomsday – Sky‑Split Infinity Collapse (34 s)**  
 
 ---
 
-## Quick Copy-Paste Block for Scheduling
+## 2️⃣ The Final‑Boss Prince – Ep 2 “First Encounter”
 
-| Clip | Platform | Time (ET) | Caption #1 (Question) | Hook Text | YT Title |
-|------|----------|-----------|------------------------|-----------|----------|
-| A | TikTok + Shorts | 20:15 | What would you do if you heard “You cannot stop destiny” in a theater? | THE MOMENT DOOM ARRIVES | The Moment Doom Arrives — Avengers: Doomsday Edit |
-| B | TikTok | 21:30 | Which JoJo “Spin” moment lives rent-free in your head? | SPIN ACTIVATED — WATCH THE VORTEX | — |
-| C | Shorts | 22:45 | — | SANDWORM BREACHES — FEEL THE SCALE | Sandworm Emerges — The Scale of Arrakis (Dune: Part Three) |
+### TikTok Captions  
+1. **“When a chubby villainess trips… 😂”**  
+2. **“Prince saves the day… or not?”**  
+3. **“Who else is obsessed with this duo? 🙋‍♀️”** *(question for comments)*  
+4. **“Epic rescue meets dead‑pan sarcasm 💥”**
 
-All credits baked in lower-third per plan. Audio sources noted in captions (trailer score / Montagem Polychrome 2 / Zimmer sketch).
+### On‑screen Hook Text (≤ 6 words)  
+**“Trip. Rescue. Dead‑pan showdown.”**
+
+### Hashtags  
+- `#FinalBossPrince`  
+- `#AnimeComedy`  
+- `#RescueFail`  
+- `#FreakedOut` *(sound cue)*  
+- `#AnimeEdit`  
+
+### YouTube Shorts Title (≤ 60 chars)  
+**Final‑Boss Prince Ep 2 – First Encounter (36 s)**  
+
+---
+
+## 3️⃣ Midnight Monitor: Anomaly Watch – “Glitch Reveal” Boss Fight
+
+### TikTok Captions  
+1. **“Glitch boss appears… can you survive?”**  
+2. **“When the game literally breaks the screen ⚡”**  
+3. **“What’s the craziest glitch you’ve seen? 👾”** *(question for comments)*  
+4. **“Watch the glitch‑boss hit the “System Failure” alarm 🔊”**
+
+### On‑screen Hook Text (≤ 6 words)  
+**“Glitch burst. Boss awakens.”**
+
+### Hashtags  
+- `#MidnightMonitor`  
+- `#GlitchBoss`  
+- `#SteamRelease`  
+- `#GamingEdit`  
+- `#EpicGlitch`  
+
+### YouTube Shorts Title (≤ 60 chars)  
+**Midnight Monitor – Glitch Reveal Boss Fight (32 s)**
