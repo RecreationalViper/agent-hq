@@ -1,49 +1,56 @@
-# Social Strategist (updated 2027-01-01)
+# Social Strategist (updated 2027-01-02)
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## Clip 1 – **Avengers: Doomsday** – “New Year, New Reign”  
-*Audio: **Retro‑Rumble – DJ Blast***  
+# Social Pack — 2027-01-02
 
-| Element | Details |
-|---|---|
-| **TikTok captions** (3‑4) | 1. “Doom drops his mask—what’s his next move? 💥”  <br>2. “New Year, New Reign? 🤔 #Marvel2027”  <br>3. **Question:** “Do you think Doom will beat the Avengers? 🔥”  <br>4. “The biggest MCU surprise of 2027! 🚨” |
-| **On‑screen hook (≤ 6 words)** | **“DOOM ARRIVES IN AVENGERS”** |
-| **Hashtags** (mix big + niche) | `#AvengersDoomsday` `#RetroRumble` `#Marvel2027` `#DoctorDoom` `#NewYearReign` `#MovieSounds` |
-| **YouTube Shorts title** (< 60 chars) | **“Doctor Doom’s Epic MCU Reveal – New Year Reign”** |
-| **Best posting time (NY EST)** | • **TikTok 7:30 PM** – Evening scroll peak; fans are still watching the fresh trailer after dinner. <br>• **YouTube Shorts 6:00 PM** – Pre‑prime‑time window when many users browse Shorts on the commute home, boosting re‑watch loops. |
+---
 
----  
+## 1. Avengers: Doomsday — “The Moment the Quantum‑Pulse Fires”
 
-## Clip 2 – **One Piece** – Gear 5 “White Transformation” Montage  
-*Audio: **Moonlit Melo – Juno & Co***  
+### TikTok Captions
+1. That Quantum‑Pulse flash changed everything… 👀 #AvengersDoomsday
+2. **Who is that silhouette at the end? Replay and tell me.** 🔁
+3. MCU Phase 6 just got real. Doom incoming. 💀
+4. 38 seconds. One bass drop. Infinite replays. 🎧
 
-| Element | Details |
-|---|---|
-| **TikTok captions** (3‑4) | 1. “Gear 5’s white flash—feel the power! ⚡”  <br>2. “Luffy’s new form is insane! 😱”  <br>3. **Question:** “Which Gear 5 moment blew your mind? 🔥”  <br>4. “White hair, white lightning—Gear 5 unleashed!” |
-| **On‑screen hook (≤ 6 words)** | **“GEAR 5 UNLEASHED”** |
-| **Hashtags** | `#OnePiece` `#Gear5` `#MoonlitMelo` `#AnimePower` `#ToeiAnimation` `#OP` |
-| **YouTube Shorts title** (< 60 chars) | **“One Piece Gear 5 White Transformation – Epic Montage”** |
-| **Best posting time (NY EST)** | • **TikTok 12:00 PM** – Lunch‑break binge; anime fans often open TikTok for quick “wow” clips. <br>• **YouTube Shorts 3:00 PM** – Mid‑afternoon YouTube traffic spike, perfect for loop‑friendly anime moments. |
+### On-Screen Hook (6 words max)
+**THE MOMENT THE QUANTUM‑PULSE FIRED**
 
----  
+### Hashtags (5–6)
+#avengersdoomsday #mcu #doomsday #marveledit #quantumpulse #phase6
 
-## Clip 3 – **The Final‑Boss Prince…** – Ep 1 “Neck‑Grab Confession”  
-*Audio: **Moonlit Melo – Juno & Co***  *(TikTok‑only, but title provided for possible Shorts cross‑post)*  
+### YouTube Shorts Title (<60 chars)
+**The Moment the Quantum‑Pulse Fired | Avengers: Doomsday Edit**
 
-| Element | Details |
-|---|---|
-| **TikTok captions** (3‑4) | 1. “Prince’s confession—will she accept? 💖”  <br>2. “The moment he claims the chubby villainess! 😍”  <br>3. **Question:** “Who else is shipping them? 🌟”  <br>4. “Do you think they’ll end up together? 🤔” |
-| **On‑screen hook (≤ 6 words)** | **“HE CLAIMS HER”** |
-| **Hashtags** | `#FinalBossPrince` `#ChubbyVillainess` `#AnimeRomance` `#MoonlitMelo` `#NewAnime2027` `#TikTokAnime` |
-| **YouTube Shorts title** (< 60 chars) | **“Final‑Boss Prince Confession – Must‑Watch Anime Moment”** |
-| **Best posting time (NY EST)** | • **TikTok 9:00 PM** – Late‑night binge window; romance/plot‑twist clips get high comments before sleep. <br>• **YouTube Shorts 8:00 PM** – Prime evening slot for Shorts viewers looking for quick anime drama. |
+### Best Post Times (New York)
+- **TikTok:** 7:30 PM — MCU fans scroll after dinner; trailer dropped Jan 1 so conversation peaks evening.
+- **YouTube Shorts:** 12:30 PM — Lunch‑break “quick watch” slot; algorithm tests new Shorts to home feed midday.
 
----  
+---
 
-**Quick reminder:**  
-- Keep every source clip ≤ 3 seconds (except the single‑shot reaction stretch).  
-- Add a lower‑third credit (“Avengers: Doomsday (2027)”, “One Piece (Toei)”, “The Final‑Boss Prince (2027)”) at the end.  
-- End each edit on the big beat of the chosen sound and include a subtle “↺” loop cue to encourage re‑watch.  
+## 2. SOR.OP: Dark Shades — “First Boss: Shadow Burst”
 
-Good luck clipping! 🎬✨
+### TikTok Captions
+1. First boss? That “WARNING” flash said otherwise. ⚠️ #SOROP
+2. **Which boss entrance scared you more — this or Elden Ring?** 🎮
+3. Velocity ramp on the Shadow Burst hit different. 🌊
+4. 34 seconds of pure adrenaline. No skip. ⚡
+
+### On-Screen Hook (6 words max)
+**FIRST BOSS? NOPE.**
+
+### Hashtags (5–6)
+#sorop #darkshades #gamingedit #bossfight #velocityedit #eldenring
+
+### YouTube Shorts Title (<60 chars)
+**First Boss: Shadow Burst | SOR.OP Dark Shades Velocity Edit**
+
+### Best Post Times (New York)
+- **TikTok:** 8:00 PM — Gaming/velocity-edit crowd peaks post‑dinner; “Boss Intro” sound trending now.
+- **YouTube Shorts:** 3:00 PM — Afternoon gaming scroll; Shorts feed pushes velocity edits to 18‑34 male demo.
+
+---
+
+## 3. Third Clip — *Not specified in today’s plan*
+The Director’s clip‑plan only details two clips (Avengers: Doomsday and SOR.OP: Dark Shades). If a third clip is added later, send the shot plan and I’ll generate the pack immediately.

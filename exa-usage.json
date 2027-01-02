@@ -1,13 +1,13 @@
 {
   "month": "2027-01",
-  "spent": 0.175,
-  "calls": 25,
+  "spent": 0.224,
+  "calls": 32,
   "byAgent": {
-    "studio-scout": 0.042,
-    "tiktok-formats": 0.021,
-    "tiktok-fandoms": 0.021,
+    "studio-scout": 0.056,
+    "tiktok-formats": 0.028,
+    "tiktok-fandoms": 0.028,
     "content-creator": 0.028,
     "researcher": 0.042,
-    "github-radar": 0.021
+    "github-radar": 0.042
   }
 }
