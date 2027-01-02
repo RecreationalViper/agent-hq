@@ -1,16 +1,25 @@
-# GitHub Radar — 2027-01-01
+# GitHub Radar — 2027-01-02
 
-> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 21 GitHub API calls, authenticated. Zero AI tokens used.
+> Scanned 12 of 33 saved searches (12 returned data, 0 unchanged, 0 failed). 19 GitHub API calls, authenticated. Zero AI tokens used.
 
 ## Start here (0)
 
 _Nothing new cleared the quality bar this scan. That is a normal, healthy result — the radar is rotating through its searches and will cover the rest next time._
 
-## New inside repos you watch (1)
+## Just launched — new repos (2)
 
-- **[modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)** 🟡 WATCH · ⭐ 93,368 · no license
-  - Added: [.claude/skills/work-milestone/SKILL.md](https://github.com/modelcontextprotocol/servers/blob/HEAD/.claude/skills/work-milestone/SKILL.md)
-  - Watch out: no license — check before reusing
+_Created in the last few weeks. Surfaced early on purpose, so they stay WATCH until they have a track record._
+
+- **[chenhonggang-dev/astra-playbook](https://github.com/chenhonggang-dev/astra-playbook)** 🟡 WATCH · score 74/100 · ⭐ 168 · MIT · updated 2d ago
+  - Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less total t…
+  - Why: filed under skills; 168 stars; updated this week; MIT license; new repo, 2 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
+- **[MarcelinoBudiman/make-disney-animation](https://github.com/MarcelinoBudiman/make-disney-animation)** 🟡 WATCH · score 74/100 · ⭐ 124 · MIT · updated 4d ago
+  - AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js
+  - Why: filed under skills; 124 stars; updated this week; MIT license; new repo, 5 days old; early traction; contains SKILL.md skill files
+  - Watch out: brand-new repo — unproven, watch before adopting
+  - Confirmed: contains `SKILL.md` skill files
 
 ## Agent skills you could install (0)
 

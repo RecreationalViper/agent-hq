@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T23:54:20.805Z",
-  "date": "2027-01-01",
+  "generatedAt": "2027-01-02T06:49:30.926Z",
+  "date": "2027-01-02",
   "token": true,
   "searches": {
     "ran": 12,
@@ -9,42 +9,74 @@
     "unchanged": 0,
     "failed": 0
   },
-  "apiCalls": 21,
-  "rateRemaining": 10,
-  "newItems": 1,
+  "apiCalls": 19,
+  "rateRemaining": 8,
+  "newItems": 2,
   "blockedToday": 0,
   "shortlist": [],
-  "watched": [
+  "watched": [],
+  "newborn": [
     {
-      "name": "modelcontextprotocol/servers",
-      "url": "https://github.com/modelcontextprotocol/servers",
-      "description": "Model Context Protocol Reference Servers",
-      "stars": 93368,
-      "forks": 12123,
-      "language": "TypeScript",
-      "license": null,
-      "pushedAt": "2027-01-01T21:21:38Z",
+      "name": "chenhonggang-dev/astra-playbook",
+      "url": "https://github.com/chenhonggang-dev/astra-playbook",
+      "description": "Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less total time with the instructions; both groups passed 4/4 functional checks.",
+      "stars": 168,
+      "forks": 20,
+      "language": "",
+      "license": "MIT",
+      "pushedAt": "2026-12-31T04:41:24Z",
       "category": "skills",
-      "score": 78,
+      "score": 74,
       "tier": "watch",
       "reasons": [
-        "new skill file: .claude/skills/work-milestone/SKILL.md",
-        "filed under enhancement",
-        "93,368 stars",
+        "filed under skills",
+        "168 stars",
         "updated this week",
-        "first-party / well-known maintainer"
+        "MIT license",
+        "new repo, 2 days old",
+        "early traction",
+        "contains SKILL.md skill files"
       ],
       "flags": [
-        "no-license"
+        "newborn"
       ],
-      "skillFiles": null,
-      "source": "watched",
-      "newborn": false,
-      "skillPath": ".claude/skills/work-milestone/SKILL.md",
-      "commitUrl": "https://github.com/modelcontextprotocol/servers/commits/6e7752a2b0c46ad0359dd1b22251a88ba6893dd4"
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
+    },
+    {
+      "name": "MarcelinoBudiman/make-disney-animation",
+      "url": "https://github.com/MarcelinoBudiman/make-disney-animation",
+      "description": "AI agent skill for cinematic procedural 3D/2D animation (Disney 12 Principles, GLSL VFX, 7-stem stereo sound) in Remotion & Three.js",
+      "stars": 124,
+      "forks": 9,
+      "language": "HTML",
+      "license": "MIT",
+      "pushedAt": "2026-12-29T11:39:04Z",
+      "category": "skills",
+      "score": 74,
+      "tier": "watch",
+      "reasons": [
+        "filed under skills",
+        "124 stars",
+        "updated this week",
+        "MIT license",
+        "new repo, 5 days old",
+        "early traction",
+        "contains SKILL.md skill files"
+      ],
+      "flags": [
+        "newborn"
+      ],
+      "skillFiles": true,
+      "source": "search",
+      "newborn": true,
+      "skillPath": null,
+      "commitUrl": null
     }
   ],
-  "newborn": [],
   "byCategory": {
     "skills": [],
     "enhancement": [],
@@ -98,6 +130,6 @@
   ],
   "watchedRepos": {
     "ran": 3,
-    "newSkillFiles": 1
+    "newSkillFiles": 0
   }
 }
