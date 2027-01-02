@@ -1,4 +1,4 @@
 {
-  "date": "2026-12-12",
-  "priority": "1. **Move COST stop to breakeven (entry price):** Do not let a winning trade become an 8% loss.\n2. **Re-specify QQQ invalidation:** Replace the contradictory RSI rule with an explicit price level or moving average cross immediately.\n3. **Impose a risk-off filter:** Bar any new equity or index buys while the VIX remains above 25 and credit spreads widen."
+  "date": "2027-01-01",
+  "priority": "1. **Cut Losing Micro-Positions:** Liquidate the 4% VTI position to consolidate capital into cash.\n2. **Strict Invalidation Enforcement:** Exit VWO immediately if price closes below its 50-day moving average (-3.32% change since bought).\n3. **Macro Rate Guardrail:** Pause all new equity index entries while the 10-year Treasury yield trades above 5.0%."
 }
