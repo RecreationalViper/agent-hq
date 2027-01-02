@@ -2,79 +2,48 @@
 
 > ℹ️ Google Search was busy, so this is built from the live data and news feeds collected minutes before this run (links included).
 
-## 📅 Posting Schedule (New York Time)
+## Clip 1 – **Avengers: Doomsday** – “New Year, New Reign”  
+*Audio: **Retro‑Rumble – DJ Blast***  
 
-| Clip | Best time to post | Why |
-|------|-------------------|-----|
-| **Avengers: Doomsday – “Infinity Collapse”** | **12 PM – 1 PM** | Lunchtime scroll‑stop; the MCU hook gets the biggest casual‑viewer boost and the algorithm tends to push fresh “viral‑ready” movie clips in the midday window. |
-| **The Final‑Boss Prince – Ep 2 “First Encounter”** | **6 PM – 7 PM** | Evening “funny‑scene” binge time; users are looking for quick laughs after work and the “Freaked Out” sound is already trending in this slot. |
-| **Midnight Monitor: Anomaly Watch – “Glitch Reveal”** | **9 PM – 10 PM** | Late‑night gamers are active, and the glitch‑beat fits the low‑light, high‑energy vibe of the night‑time feed. |
+| Element | Details |
+|---|---|
+| **TikTok captions** (3‑4) | 1. “Doom drops his mask—what’s his next move? 💥”  <br>2. “New Year, New Reign? 🤔 #Marvel2027”  <br>3. **Question:** “Do you think Doom will beat the Avengers? 🔥”  <br>4. “The biggest MCU surprise of 2027! 🚨” |
+| **On‑screen hook (≤ 6 words)** | **“DOOM ARRIVES IN AVENGERS”** |
+| **Hashtags** (mix big + niche) | `#AvengersDoomsday` `#RetroRumble` `#Marvel2027` `#DoctorDoom` `#NewYearReign` `#MovieSounds` |
+| **YouTube Shorts title** (< 60 chars) | **“Doctor Doom’s Epic MCU Reveal – New Year Reign”** |
+| **Best posting time (NY EST)** | • **TikTok 7:30 PM** – Evening scroll peak; fans are still watching the fresh trailer after dinner. <br>• **YouTube Shorts 6:00 PM** – Pre‑prime‑time window when many users browse Shorts on the commute home, boosting re‑watch loops. |
 
----
+---  
 
-## 1️⃣ Avengers: Doomsday – “Infinity Collapse”
+## Clip 2 – **One Piece** – Gear 5 “White Transformation” Montage  
+*Audio: **Moonlit Melo – Juno & Co***  
 
-### TikTok Captions  
-1. **“The sky just cracked… 🌌 What’s next?”**  
-2. **“If you thought the MCU was over, think again 👀”**  
-3. **“Which hero would you be in this chaos?”** *(question for comments)*  
-4. **“Infinity Collapse = the ultimate cliff‑hanger 🔥”**
+| Element | Details |
+|---|---|
+| **TikTok captions** (3‑4) | 1. “Gear 5’s white flash—feel the power! ⚡”  <br>2. “Luffy’s new form is insane! 😱”  <br>3. **Question:** “Which Gear 5 moment blew your mind? 🔥”  <br>4. “White hair, white lightning—Gear 5 unleashed!” |
+| **On‑screen hook (≤ 6 words)** | **“GEAR 5 UNLEASHED”** |
+| **Hashtags** | `#OnePiece` `#Gear5` `#MoonlitMelo` `#AnimePower` `#ToeiAnimation` `#OP` |
+| **YouTube Shorts title** (< 60 chars) | **“One Piece Gear 5 White Transformation – Epic Montage”** |
+| **Best posting time (NY EST)** | • **TikTok 12:00 PM** – Lunch‑break binge; anime fans often open TikTok for quick “wow” clips. <br>• **YouTube Shorts 3:00 PM** – Mid‑afternoon YouTube traffic spike, perfect for loop‑friendly anime moments. |
 
-### On‑screen Hook Text (≤ 6 words)  
-**“Sky splits. Doom begins.”**
+---  
 
-### Hashtags  
-- `#AvengersDoomsday`  
-- `#InfinityCollapse`  
-- `#MCU`  
-- `#EpicMoment`  
-- `#MovieEdit`  
+## Clip 3 – **The Final‑Boss Prince…** – Ep 1 “Neck‑Grab Confession”  
+*Audio: **Moonlit Melo – Juno & Co***  *(TikTok‑only, but title provided for possible Shorts cross‑post)*  
 
-### YouTube Shorts Title (≤ 60 chars)  
-**Avengers: Doomsday – Sky‑Split Infinity Collapse (34 s)**  
+| Element | Details |
+|---|---|
+| **TikTok captions** (3‑4) | 1. “Prince’s confession—will she accept? 💖”  <br>2. “The moment he claims the chubby villainess! 😍”  <br>3. **Question:** “Who else is shipping them? 🌟”  <br>4. “Do you think they’ll end up together? 🤔” |
+| **On‑screen hook (≤ 6 words)** | **“HE CLAIMS HER”** |
+| **Hashtags** | `#FinalBossPrince` `#ChubbyVillainess` `#AnimeRomance` `#MoonlitMelo` `#NewAnime2027` `#TikTokAnime` |
+| **YouTube Shorts title** (< 60 chars) | **“Final‑Boss Prince Confession – Must‑Watch Anime Moment”** |
+| **Best posting time (NY EST)** | • **TikTok 9:00 PM** – Late‑night binge window; romance/plot‑twist clips get high comments before sleep. <br>• **YouTube Shorts 8:00 PM** – Prime evening slot for Shorts viewers looking for quick anime drama. |
 
----
+---  
 
-## 2️⃣ The Final‑Boss Prince – Ep 2 “First Encounter”
+**Quick reminder:**  
+- Keep every source clip ≤ 3 seconds (except the single‑shot reaction stretch).  
+- Add a lower‑third credit (“Avengers: Doomsday (2027)”, “One Piece (Toei)”, “The Final‑Boss Prince (2027)”) at the end.  
+- End each edit on the big beat of the chosen sound and include a subtle “↺” loop cue to encourage re‑watch.  
 
-### TikTok Captions  
-1. **“When a chubby villainess trips… 😂”**  
-2. **“Prince saves the day… or not?”**  
-3. **“Who else is obsessed with this duo? 🙋‍♀️”** *(question for comments)*  
-4. **“Epic rescue meets dead‑pan sarcasm 💥”**
-
-### On‑screen Hook Text (≤ 6 words)  
-**“Trip. Rescue. Dead‑pan showdown.”**
-
-### Hashtags  
-- `#FinalBossPrince`  
-- `#AnimeComedy`  
-- `#RescueFail`  
-- `#FreakedOut` *(sound cue)*  
-- `#AnimeEdit`  
-
-### YouTube Shorts Title (≤ 60 chars)  
-**Final‑Boss Prince Ep 2 – First Encounter (36 s)**  
-
----
-
-## 3️⃣ Midnight Monitor: Anomaly Watch – “Glitch Reveal” Boss Fight
-
-### TikTok Captions  
-1. **“Glitch boss appears… can you survive?”**  
-2. **“When the game literally breaks the screen ⚡”**  
-3. **“What’s the craziest glitch you’ve seen? 👾”** *(question for comments)*  
-4. **“Watch the glitch‑boss hit the “System Failure” alarm 🔊”**
-
-### On‑screen Hook Text (≤ 6 words)  
-**“Glitch burst. Boss awakens.”**
-
-### Hashtags  
-- `#MidnightMonitor`  
-- `#GlitchBoss`  
-- `#SteamRelease`  
-- `#GamingEdit`  
-- `#EpicGlitch`  
-
-### YouTube Shorts Title (≤ 60 chars)  
-**Midnight Monitor – Glitch Reveal Boss Fight (32 s)**
+Good luck clipping! 🎬✨
