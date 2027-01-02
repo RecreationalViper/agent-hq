@@ -1,5 +1,18 @@
 {
   "covered": [
+    "https://www.marktechpost.com/2027/01/02/spacexsi-grok-5-beta-release/",
+    "https://polylog.news/ai/2027-01-02/agnes-ai-releases-open-3-1-flash-model-with-million-token-co",
+    "https://bloomer.news/launches/arcee-releases-neo-flash-neo-lite-open-base-models/",
+    "https://microsoft.github.io/TRELLIS.3/",
+    "https://trustthebench.com/news/gemini-flash-api-price-doubles",
+    "https://i10x.ai/news/mistral-5-pricing-doubles-openrouter-january-2027",
+    "https://ai.info/news/river-1-base-vercel-ai-gateway",
+    "https://llmap.ai/news/ionstream-repriced-glm-5-3-flash-input-down-67-output-up-20-g502n",
+    "https://www.harness-hub.org/news/announcing-adk-for-kotlin-2-0-graph-based-workflows-and-production-ready-agents",
+    "https://news.ycombinator.com/item?id=51150413",
+    "https://spacexsi.com/legal/terms-of-service",
+    "https://twitter.com/Senerman/status/2138786177440219534",
+    "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
     "https://supercrzy.com/news/gemini-flash-prices-doubled-overnight-the-free-tier-did-not",
     "https://river.ai/river-1-base",
     "https://spacexsi.com/news/grok-5",
@@ -550,6 +563,6 @@
     "https://hunch.net/?p=13764006",
     "https://www.kadoa.com/companies/insights/ai-selloff-perspective"
   ],
-  "lastRun": "2027-01-01",
-  "lastNotion": "2027-01-01"
+  "lastRun": "2027-01-02",
+  "lastNotion": "2027-01-02"
 }
