@@ -1287,13 +1287,35 @@ async function memEmbed(env, texts) {
   const r = await env.AI.run("@cf/baai/bge-small-en-v1.5", { text: texts.map((t) => String(t).slice(0, 1500)) });
   return r.data;
 }
+async function memUpsert(env, items) {
+  const vecs = await memEmbed(env, items.map((i) => i.text));
+  await env.MEMVEC.upsert(items.map((it, n) => ({ id: it.id, values: vecs[n], metadata: { text: String(it.text).slice(0, 900), kind: it.kind, at: it.at } })));
+}
 async function memAdd(env, items) {
   if (!env.MEMVEC || !env.AI || !items.length) return;
+  const at = new Date().toISOString();
+  // ids are fixed up front, so writing a waiting batch twice can't duplicate a memory
+  const stamped = items.map((it) => ({ ...it, id: `${it.kind}-${crypto.randomUUID()}`, at }));
+  let ok = true;
+  for (let i = 0; i < stamped.length; i += 50) {
+    const batch = stamped.slice(i, i + 50);
+    try { await memUpsert(env, batch); }
+    catch (e) {
+      ok = false;
+      // one key per batch: nothing is overwritten or trimmed while it waits
+      const kept = await env.SALES.put(`friday:memq:${at}:${crypto.randomUUID()}`, JSON.stringify(batch)).then(() => true, () => false);
+      await fridayLog(env, "memory", `save ${kept ? "queued for later" : "failed"}: ${e.message}`);
+    }
+  }
+  if (!ok) return;
+  // saving works right now, so restore the oldest waiting batch
   try {
-    const vecs = await memEmbed(env, items.map((i) => i.text));
-    const at = new Date().toISOString();
-    await env.MEMVEC.upsert(items.map((it, n) => ({ id: `${it.kind}-${Date.now().toString(36)}-${n}-${Math.random().toString(36).slice(2, 6)}`, values: vecs[n], metadata: { text: String(it.text).slice(0, 900), kind: it.kind, at } })));
-  } catch (e) { await fridayLog(env, "memory", `save failed: ${e.message}`); }
+    const key = (await env.SALES.list({ prefix: "friday:memq:", limit: 1 })).keys[0]?.name;
+    if (!key) return;
+    const waiting = JSON.parse(await env.SALES.get(key) || "[]");
+    if (waiting.length) await memUpsert(env, waiting);
+    await env.SALES.delete(key);
+  } catch (e) { await fridayLog(env, "memory", `waiting save failed: ${e.message}`); }
 }
 async function memRecall(env, q, k = 6) {
   if (!env.MEMVEC || !env.AI || !q) return [];
